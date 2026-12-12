@@ -1,0 +1,148 @@
+{
+ "title": "🎵 Song 302: Palat (पलट)",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "male",
+ "fileName": "song-302-palat-sports",
+ "songTitle": "पलट",
+ "songEn": "Palat",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 106,
+ "key": "D minor",
+ "duration": 60,
+ "lang": "hi",
+ "vibe": "normal",
+ "genre": "sports",
+ "caption": "stadium sports anthem, Hindi, triumphant, patriotic, stomp clap, dhol, nagada, brass fanfare, power chords, crowd chants, gang vocals, powerful male lead, call and response hook, arena reverb, 106 BPM, D minor",
+ "captionFull": true,
+ "lyrics": "[intro] [chant]\nधम-धम! पलट!\nएक गेंद—सब साथ!\n\n[verse]\nछतों से झाँके मोहल्ला\nदादी जोड़े हाथ अपना\nलड़कियों की टीम उतरी\nसबकी बोली पलट गई\n\n[chorus]\nपलट, पलट, खेल पलट!\nपलट, पलट, दिल पलट!\nआख़िरी गेंद, ऊँचा वार\nपूरा मोहल्ला करे हुंकार\n\n[break] [spoken]\nअरे, गेंद हवा में—सीधा पार!\n\n[chorus]\nपलट, पलट, खेल पलट!\nपलट, पलट, दिल पलट!\nआख़िरी गेंद, ऊँचा वार\nपूरा मोहल्ला करे हुंकार",
+ "lines": [
+  {
+   "hi": "धम-धम! पलट!",
+   "sec": "Intro",
+   "img": 0
+  },
+  {
+   "hi": "एक गेंद—सब साथ!",
+   "sec": "Intro",
+   "img": 0
+  },
+  {
+   "hi": "छतों से झाँके मोहल्ला",
+   "sec": "Verse",
+   "img": 0
+  },
+  {
+   "hi": "दादी जोड़े हाथ अपना",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "लड़कियों की टीम उतरी",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "सबकी बोली पलट गई",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "पलट, पलट, खेल पलट!",
+   "sec": "Chorus",
+   "img": 2
+  },
+  {
+   "hi": "पलट, पलट, दिल पलट!",
+   "sec": "Chorus",
+   "img": 2
+  },
+  {
+   "hi": "आख़िरी गेंद, ऊँचा वार",
+   "sec": "Chorus",
+   "img": 2
+  },
+  {
+   "hi": "पूरा मोहल्ला करे हुंकार",
+   "sec": "Chorus",
+   "img": 3
+  },
+  {
+   "hi": "अरे, गेंद हवा में—सीधा पार!",
+   "sec": "Break",
+   "img": 3
+  },
+  {
+   "hi": "पलट, पलट, खेल पलट!",
+   "sec": "Chorus",
+   "img": 3
+  },
+  {
+   "hi": "पलट, पलट, दिल पलट!",
+   "sec": "Chorus",
+   "img": 4
+  },
+  {
+   "hi": "आख़िरी गेंद, ऊँचा वार",
+   "sec": "Chorus",
+   "img": 4
+  },
+  {
+   "hi": "पूरा मोहल्ला करे हुंकार",
+   "sec": "Chorus",
+   "img": 4
+  }
+ ],
+ "hl": "पलट",
+ "pov": "POV: मोहल्ले के फाइनल में आख़िरी गेंद",
+ "img": [
+  "commons:Wide view of a rooftop gully-cricket final in a close Indian neighborhood, the hero steps forward under bright winter afternoon light, focused and confident",
+  "commons:Close-up of the hero tightening his grip on a worn cricket bat beside the chalk boundary, sunlight catching his determined face",
+  "commons:Over-shoulder view of the hero noticing his girls' team walking onto the rooftop pitch as nearby spectators watch, warm afternoon light",
+  "commons:Medium shot of the hero cheering as the girls' team takes position, surprised spectators now leaning in with excitement",
+  "commons:Close-up of the hero's shoes planted at the batting crease beside the last ball, long winter shadows and tense eyes",
+  "commons:Wide shot of the hero swinging his bat as the ball rises over the rooftop boundary, teammates jumping and the crowd roaring",
+  "commons:Low-angle shot of the hero raising his bat while his teammates rush toward him, bright brass-like celebratory energy in the late-afternoon light",
+  "commons:Wide final shot of the hero celebrating with the girls' team as the neighborhood gathers around them, golden light and joyful faces"
+ ],
+ "hero": "19-year-old Indian man, medium-brown skin, short black hair, clean-shaven, royal-blue cricket jersey with yellow sleeves, black track pants, white sports shoes",
+ "imgLook": "floodlit stadium at night, dust and confetti, gully cricket street, village kabaddi ground, crowd with tricolour colours (no logos, no real players), motion blur",
+ "fx": {
+  "grade": "#ff9f1c",
+  "gradeA": 0.18,
+  "gradeMode": "soft-light",
+  "sat": 1.3,
+  "bright": 0.95,
+  "grain": 0.05,
+  "punch": 0.08,
+  "particles": "confetti",
+  "scoreboard": true,
+  "text": "slam",
+  "fonts": [
+   "'Khand'",
+   "'Teko'"
+  ],
+  "acc": "#FFD60A",
+  "ink": "#FFFFFF",
+  "cut": 4
+ },
+ "cta": "तुम्हारा आख़िरी गेंद वाला पल बताओ!",
+ "theme": 2,
+ "category": "sports",
+ "scenes": [],
+ "yt": {
+  "title": "Mohalle ke final ki aakh़िरी गेंद पर sab palat gaya 🏏🔥",
+  "description": "Mohalle ka final, aakh़िरी ball aur sabki saansein tham gayin!\nJab poori team ne milkar khel palat diya.\nDhol bajao, haath uthao—ab tum batao!\nTumhara favourite last-over moment? 👇",
+  "hashtags": [
+   "#CricketSong",
+   "#SportsAnthem",
+   "#GullyCricket",
+   "#shorts",
+   "#hindisong",
+   "#LastBall",
+   "#StadiumAnthem",
+   "#TeamSpirit"
+  ],
+  "playlist": "Kya Scene Hai? · Sports Anthems"
+ }
+}

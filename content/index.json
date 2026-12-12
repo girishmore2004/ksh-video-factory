@@ -221,5 +221,33 @@
   "title": "🎵 Song 294: Ghar Ki Awaaz (घर की आवाज़)",
   "vibe": "fast",
   "ai": true
+ },
+ {
+  "file": "song300.json",
+  "type": "song",
+  "title": "🎵 Song 300: Chalte Rah (चलते रह)",
+  "vibe": "fast",
+  "ai": true
+ },
+ {
+  "file": "song301.json",
+  "type": "song",
+  "title": "🎵 Song 301: Ek Kaam (एक काम)",
+  "vibe": "normal",
+  "ai": true
+ },
+ {
+  "file": "song302.json",
+  "type": "song",
+  "title": "🎵 Song 302: Palat (पलट)",
+  "vibe": "slow",
+  "ai": true
+ },
+ {
+  "file": "song304.json",
+  "type": "song",
+  "title": "🎵 Song 304: Tanki (टंकी)",
+  "vibe": "normal",
+  "ai": true
  }
 ]

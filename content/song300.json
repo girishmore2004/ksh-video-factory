@@ -1,0 +1,157 @@
+{
+ "title": "🎵 Song 300: Chalte Rah (चलते रह)",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "male",
+ "fileName": "song-300-chalte-rah-motivational",
+ "songTitle": "चलते रह",
+ "songEn": "Chalte Rah",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 129,
+ "key": "C minor",
+ "duration": 60,
+ "lang": "hi",
+ "vibe": "fast",
+ "genre": "motivational",
+ "caption": "cinematic Hindi hip-hop anthem, motivational, determined, epic, taiko and dhol drums, piano ostinato, choir, brass swells, distorted 808, gritty male rap verse, soaring chorus, builds from sparse to massive, 129 BPM, C minor",
+ "captionFull": true,
+ "lyrics": "[intro] [spoken]\nतीन बार गिरा… फिर भी चल पड़ा\nचलते रह, चलते रह\n\n[verse]\nछोटे शहर का कमरा छोटा\nपर मेरा इरादा था मोटा\nरात की शिफ्ट, फिर किताब\nनींद से लंबा मेरा हिसाब\n\n[build-up]\nकर्ज़ की पर्ची जेब में\nघर की उम्मीदें साथ में\n\n[chorus]\nचलते रह, चलते रह\nअपने दम पे चलते रह\nहँसने वालों को दिखला दे\nगिरकर भी तू उठता रह\n\n[break] [spoken]\nअबकी बार, मैं रुकूँगा नहीं।\n\n[chorus]\nचलते रह, चलते रह\nअपने दम पे चलते रह\nहँसने वालों को दिखला दे\nगिरकर भी तू उठता रह",
+ "lines": [
+  {
+   "hi": "तीन बार गिरा… फिर भी चल पड़ा",
+   "sec": "Intro",
+   "img": 0
+  },
+  {
+   "hi": "चलते रह, चलते रह",
+   "sec": "Intro",
+   "img": 0
+  },
+  {
+   "hi": "छोटे शहर का कमरा छोटा",
+   "sec": "Verse",
+   "img": 0
+  },
+  {
+   "hi": "पर मेरा इरादा था मोटा",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "रात की शिफ्ट, फिर किताब",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "नींद से लंबा मेरा हिसाब",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "कर्ज़ की पर्ची जेब में",
+   "sec": "Build-up",
+   "img": 2
+  },
+  {
+   "hi": "घर की उम्मीदें साथ में",
+   "sec": "Build-up",
+   "img": 2
+  },
+  {
+   "hi": "चलते रह, चलते रह",
+   "sec": "Chorus",
+   "img": 2
+  },
+  {
+   "hi": "अपने दम पे चलते रह",
+   "sec": "Chorus",
+   "img": 3
+  },
+  {
+   "hi": "हँसने वालों को दिखला दे",
+   "sec": "Chorus",
+   "img": 3
+  },
+  {
+   "hi": "गिरकर भी तू उठता रह",
+   "sec": "Chorus",
+   "img": 3
+  },
+  {
+   "hi": "अबकी बार, मैं रुकूँगा नहीं।",
+   "sec": "Break",
+   "img": 4
+  },
+  {
+   "hi": "चलते रह, चलते रह",
+   "sec": "Chorus",
+   "img": 4
+  },
+  {
+   "hi": "अपने दम पे चलते रह",
+   "sec": "Chorus",
+   "img": 4
+  },
+  {
+   "hi": "हँसने वालों को दिखला दे",
+   "sec": "Chorus",
+   "img": 5
+  },
+  {
+   "hi": "गिरकर भी तू उठता रह",
+   "sec": "Chorus",
+   "img": 5
+  }
+ ],
+ "hl": "चलते रह",
+ "pov": "POV: रात की शिफ्ट के बाद पढ़ाई",
+ "img": [
+  "commons:Wide shot of the same young man stepping off a late-night bus in a small Indian town, dim amber streetlight, tired but determined",
+  "commons:Close-up of his hand unfolding a small loan repayment slip beside a worn wallet, weak room light, anxious resolve",
+  "commons:Over-shoulder view of him studying at a cramped desk in a rented hostel room, a single bulb overhead, focused expression",
+  "commons:Detail shot of his rough hands turning a thick exam-prep notebook after a night shift, cool fluorescent workplace light, exhausted determination",
+  "commons:Wide shot of him walking into an exam centre alone with his worn backpack, pale morning light, nervous courage",
+  "commons:Close-up of a failed result sheet turned face down beside his clenched fist, soft window light, hurt shifting into resolve",
+  "commons:Medium shot of him returning to the desk and opening the notebook again, warm lamp light, steady focus",
+  "commons:Wide shot of the same man standing proudly outside a modest family home as his mother smiles in the doorway, bright golden daylight, relief and joy"
+ ],
+ "hero": "23-year-old Indian man, medium-brown skin, short black hair, light stubble, faded navy-blue shirt, charcoal trousers, worn black backpack",
+ "imgLook": "small room at 2 AM with a desk lamp, rain on window, early morning run, train platform at dawn; cold blue struggle turning golden sunrise triumph; volumetric light",
+ "fx": {
+  "grade": "#3b6ea8",
+  "gradeA": 0.3,
+  "gradeMode": "color",
+  "sat": 0.85,
+  "bright": 0.85,
+  "grain": 0.1,
+  "coldToWarm": true,
+  "particles": "dust",
+  "text": "slam",
+  "fonts": [
+   "'Teko'",
+   "'Khand'"
+  ],
+  "acc": "#FFC233",
+  "ink": "#FFFFFF",
+  "cut": 4
+ },
+ "cta": "अपनी जंग एक लाइन में लिखो",
+ "theme": 0,
+ "category": "motivational",
+ "scenes": [],
+ "yt": {
+  "title": "Teen baar gira, phir bhi chalta raha 🔥 | Motivational Song Hindi",
+  "description": "Raat ki shift ke baad bhi sapne nahi rukte.\nHar nakaami ke baad ek nayi koshish.\nYe gaana har mehnati dil ke naam.\nApni struggle ek line mein likho 💪",
+  "hashtags": [
+   "#Motivation",
+   "#StudyMotivation",
+   "#GymMotivation",
+   "#shorts",
+   "#hindisong",
+   "#StruggleToSuccess",
+   "#HindiRap",
+   "#NeverGiveUp"
+  ],
+  "playlist": "Kya Scene Hai? · Motivational Songs"
+ }
+}

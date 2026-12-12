@@ -1,0 +1,132 @@
+{
+ "title": "🎵 Song 304: Tanki (टंकी)",
+ "style": "song",
+ "mood": "maa",
+ "gender": "female",
+ "fileName": "song-304-tanki-family",
+ "songTitle": "टंकी",
+ "songEn": "Tanki",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 77,
+ "key": "G major",
+ "duration": 60,
+ "lang": "hi",
+ "vibe": "slow",
+ "genre": "family",
+ "caption": "tender Hindi lori-style ballad, warm female vocal, in-tune music box, acoustic guitar, soft strings, home ambience, bittersweet, 77 BPM, G major",
+ "captionFull": true,
+ "lyrics": "[intro] [spoken]\nपापा, टंकी भर दी?\nमाँ ने खाना रख दिया।\n\n[verse]\nमेरे डिब्बे में आलू पराठे\nमाँ खुद खाए सूखे टुकड़े\n\n[chorus]\nपापा, टंकी भर दी\nबिन बोले मोहब्बत कर दी\nमाँ, तुमने आख़िर खाया?\nफोन पे फिर वही पूछा\n\n[chorus]\nपापा, टंकी भर दी\nबिन बोले मोहब्बत कर दी\nमाँ, तुमने आख़िर खाया?\nफोन पे फिर वही पूछा",
+ "lines": [
+  {
+   "hi": "पापा, टंकी भर दी?",
+   "sec": "Intro",
+   "img": 0
+  },
+  {
+   "hi": "माँ ने खाना रख दिया।",
+   "sec": "Intro",
+   "img": 0
+  },
+  {
+   "hi": "मेरे डिब्बे में आलू पराठे",
+   "sec": "Verse",
+   "img": 0
+  },
+  {
+   "hi": "माँ खुद खाए सूखे टुकड़े",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "पापा, टंकी भर दी",
+   "sec": "Chorus",
+   "img": 1
+  },
+  {
+   "hi": "बिन बोले मोहब्बत कर दी",
+   "sec": "Chorus",
+   "img": 1
+  },
+  {
+   "hi": "माँ, तुमने आख़िर खाया?",
+   "sec": "Chorus",
+   "img": 2
+  },
+  {
+   "hi": "फोन पे फिर वही पूछा",
+   "sec": "Chorus",
+   "img": 2
+  },
+  {
+   "hi": "पापा, टंकी भर दी",
+   "sec": "Chorus",
+   "img": 2
+  },
+  {
+   "hi": "बिन बोले मोहब्बत कर दी",
+   "sec": "Chorus",
+   "img": 3
+  },
+  {
+   "hi": "माँ, तुमने आख़िर खाया?",
+   "sec": "Chorus",
+   "img": 3
+  },
+  {
+   "hi": "फोन पे फिर वही पूछा",
+   "sec": "Chorus",
+   "img": 3
+  }
+ ],
+ "hl": "पापा",
+ "pov": "POV: नौकरी के लिए घर छोड़ती बेटी",
+ "img": [
+  "commons:Wide shot of the same young woman beside her father's old scooter in a small Indian home courtyard, early morning winter light, tender expression",
+  "commons:Close-up of her mother placing potato parathas into a steel tiffin while the daughter watches, warm kitchen light, bittersweet mood",
+  "commons:Detail shot of the daughter's hand holding the tiffin as her mother quietly eats a small dry piece, intimate kitchen framing",
+  "commons:Over-shoulder shot of the daughter at a bus stand beside her father, he gestures toward her phone, pale December daylight, restrained emotion",
+  "commons:Close-up of the daughter holding her phone after a family call, crowded bus terminal behind her, soft natural light, homesick expression",
+  "commons:Detail shot of her father refilling the scooter tank before she leaves, the daughter watching from the doorway, gentle morning light",
+  "commons:Close-up of the daughter giving her parents a small first-salary gift at home, warm evening light, their smiles reflected in her eyes",
+  "commons:Close-up of the daughter noticing her father's grey hair as she hugs him before leaving for work, soft indoor light, bittersweet emotion"
+ ],
+ "hero": "23-year-old Indian woman, medium brown skin, long black hair in a low braid, cream kurta, maroon shawl, dark blue jeans",
+ "imgLook": "warm tungsten sepia Indian home, old scooter, kitchen with tiffin, family photo album, nostalgic Kodak tones",
+ "fx": {
+  "grade": "#c8913f",
+  "gradeA": 0.32,
+  "gradeMode": "color",
+  "sat": 0.85,
+  "bright": 0.92,
+  "grain": 0.1,
+  "particles": "dust",
+  "polaroid": true,
+  "text": "write",
+  "fonts": [
+   "'Kalam'",
+   "'Laila'"
+  ],
+  "acc": "#FFCF7A",
+  "ink": "#FFF6E6",
+  "cut": 8
+ },
+ "cta": "आपके घर की कौन-सी बात याद आती है?",
+ "theme": 4,
+ "category": "family",
+ "scenes": [],
+ "yt": {
+  "title": "पापा ने कभी कहा नहीं, बस मेरी स्कूटर की टंकी भर दी ❤️",
+  "description": "घर से नौकरी के लिए निकली बेटी की कहानी।\nमाँ का टिफ़िन, पापा की चुप मोहब्बत।\nअपने माँ-पापा को आज याद करो।\nPapa/Maa ki ek baat batao jo kabhi kahi nahi ❤️",
+  "hashtags": [
+   "#MaaPapa",
+   "#FamilySong",
+   "#MothersLove",
+   "#shorts",
+   "#hindisong",
+   "#PapaKiMohabbat",
+   "#GharKiYaad",
+   "#HindiReels"
+  ],
+  "playlist": "Kya Scene Hai? · Family Songs"
+ }
+}

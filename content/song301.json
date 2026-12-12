@@ -1,0 +1,145 @@
+{
+ "title": "🎵 Song 301: Ek Kaam (एक काम)",
+ "style": "song",
+ "mood": "dosti",
+ "gender": "male",
+ "fileName": "song-301-ek-kaam-funny",
+ "songTitle": "एक काम",
+ "songEn": "Ek Kaam",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 103,
+ "key": "G major",
+ "duration": 60,
+ "lang": "hi",
+ "vibe": "normal",
+ "genre": "funny",
+ "caption": "retro 80s Bollywood disco comedy, funky bass, synth brass, clap, over-the-top dramatic vocals, spoken punchlines, record scratch stop, 103 BPM, G major",
+ "captionFull": true,
+ "lyrics": "[chorus]\nएक काम, एक काम\nकामों का निकला जाम\nएक काम, एक काम\nबेटा बना पूरा इंतज़ाम\n\n[verse]\nपहले ये डिब्बा ऊपर रख\nफिर बाज़ार से धनिया रख\nफोन भी चार्ज लगा देना\nदरवाज़ा भी बंद कर देना\n\n[chorus]\nएक काम, एक काम\nकामों का निकला जाम\nएक काम, एक काम\nबेटा बना पूरा इंतज़ाम\n\n[break] [spoken]\nमम्मी, मैं बेटा हूँ या ऐप?\n\n[chorus]\nएक काम, एक काम\nकामों का निकला जाम\nएक काम, एक काम\nबेटा बना पूरा इंतज़ाम",
+ "lines": [
+  {
+   "hi": "एक काम, एक काम",
+   "sec": "Chorus",
+   "img": 0
+  },
+  {
+   "hi": "कामों का निकला जाम",
+   "sec": "Chorus",
+   "img": 0
+  },
+  {
+   "hi": "एक काम, एक काम",
+   "sec": "Chorus",
+   "img": 0
+  },
+  {
+   "hi": "बेटा बना पूरा इंतज़ाम",
+   "sec": "Chorus",
+   "img": 1
+  },
+  {
+   "hi": "पहले ये डिब्बा ऊपर रख",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "फिर बाज़ार से धनिया रख",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "फोन भी चार्ज लगा देना",
+   "sec": "Verse",
+   "img": 2
+  },
+  {
+   "hi": "दरवाज़ा भी बंद कर देना",
+   "sec": "Verse",
+   "img": 2
+  },
+  {
+   "hi": "एक काम, एक काम",
+   "sec": "Chorus",
+   "img": 2
+  },
+  {
+   "hi": "कामों का निकला जाम",
+   "sec": "Chorus",
+   "img": 3
+  },
+  {
+   "hi": "एक काम, एक काम",
+   "sec": "Chorus",
+   "img": 3
+  },
+  {
+   "hi": "बेटा बना पूरा इंतज़ाम",
+   "sec": "Chorus",
+   "img": 3
+  },
+  {
+   "hi": "मम्मी, मैं बेटा हूँ या ऐप?",
+   "sec": "Break",
+   "img": 4
+  },
+  {
+   "hi": "एक काम, एक काम",
+   "sec": "Chorus",
+   "img": 4
+  },
+  {
+   "hi": "कामों का निकला जाम",
+   "sec": "Chorus",
+   "img": 4
+  },
+  {
+   "hi": "एक काम, एक काम",
+   "sec": "Chorus",
+   "img": 5
+  },
+  {
+   "hi": "बेटा बना पूरा इंतज़ाम",
+   "sec": "Chorus",
+   "img": 5
+  }
+ ],
+ "hl": "एक काम",
+ "pov": "POV: मम्मी ने कहा, एक काम करो",
+ "img": [
+  "commons:Wide shot of the same young man in a modest Indian home, looking up as his mother calls from off frame, warm ceiling light, comic alarm in his eyes, no text",
+  "commons:Medium shot of him reaching to place a steel container on a high kitchen shelf, warm kitchen light, determined but puzzled expression, no text",
+  "commons:Close-up of his hand holding a small shopping bag of coriander at a neighborhood vegetable stall, bright daylight, earnest expression, no text",
+  "commons:Over-shoulder shot of him plugging a phone charger into a wall socket at home, soft indoor light, hurried concentration, no text",
+  "commons:Wide shot of him sweeping the living-room floor while a shopping bag hangs from his shoulder, warm home light, overwhelmed comic expression, no text",
+  "commons:Close-up of him juggling a broom, keys, and a steel container in the hallway, bright light, exaggerated panic, no text",
+  "commons:Medium shot of him hearing another request from off frame in the kitchen, warm light, frozen disbelief, no text",
+  "commons:Tight close-up of him facing the camera with a deadpan expression, broom in hand, simple home background, even light, no text"
+ ],
+ "hero": "24-year-old Indian man, medium-brown skin, short black hair, clean-shaven, bright red sweatshirt, dark blue jeans, white sneakers",
+ "imgLook": "bright oversaturated sitcom-style Indian home or office, exaggerated cartoonish expressions, non-photorealistic caricature style, funny everyday chaos",
+ "fx": {
+  "grade": "#ffe14d",
+  "gradeA": 0.16,
+  "gradeMode": "soft-light",
+  "sat": 1.35,
+  "bright": 1,
+  "grain": 0.03,
+  "punch": 0.1,
+  "particles": "emoji",
+  "text": "bouncy",
+  "fonts": [
+   "'Yatra One'",
+   "'Hind'"
+  ],
+  "acc": "#FF5DA2",
+  "ink": "#FFFFFF",
+  "cut": 4
+ },
+ "cta": "तुम्हारी मम्मी का पसंदीदा काम कौन सा?",
+ "theme": 1,
+ "category": "funny",
+ "scenes": [],
+ "yt": {
+  "playlist": "Kya Scene Hai? · Funny Songs"
+ }
+}
