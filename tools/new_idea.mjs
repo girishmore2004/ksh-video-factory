@@ -38,7 +38,10 @@ const SEASON = { December: "winter, shaadi season, New Year countdown, Christmas
   February: "Valentine week, spring, exam season", March: "Holi, exams ending, summer starting", April: "summer heat, results, IPL", May: "summer vacation, mango season, IPL finals",
   June: "first monsoon rain, college admissions", July: "monsoon, chai and pakode", August: "Independence Day, Raksha Bandhan, monsoon", September: "Ganesh Chaturthi, teachers day",
   October: "Navratri garba, Dussehra, festive shopping", November: "Diwali, chhath, wedding season starts" }[MONTH] || "";
-const TREND_NOTE = `It is ${MONTH} in India (${SEASON}). Today's top Google searches in India: ${TRENDS.join(", ") || "n/a"}. Make it feel like THIS week: borrow the mood/moment of one trend or the season, but NEVER use real people's names, brands, team names, or news claims.`;
+// each of the 5 daily videos gets a DIFFERENT seasonal hook (or none) — so not every song is about the same fog/winter
+const SEAS = SEASON.split(/,\s*/).filter(Boolean), SL = +(process.env.SLOT || Math.floor(Math.random() * 8));
+const SEASON_ONE = SL % 2 === 1 ? "" : SEAS[(Math.floor(Date.now() / 86400000) + SL) % Math.max(1, SEAS.length)] || "";
+const TREND_NOTE = `It is ${MONTH} in India.${SEASON_ONE ? ` Optional seasonal touch (use lightly, max one line): ${SEASON_ONE}.` : " Do NOT build it around weather or season."} Avoid overused motifs: fog/kohra/dhundh, rain on window, 2 AM, chai — unless they are the actual story. Today's top Google searches in India: ${TRENDS.join(", ") || "n/a"} (only borrow a mood/moment if it naturally fits). NEVER use real people's names, brands, team names, or news claims.`;
 if (TRENDS.length) console.error("📈 Trending aaj:", TRENDS.slice(0, 8).join(" | "));
 const userAsk = ownLines ? `IMPORTANT: the user wrote their own lines — use them EXACTLY, word for word, in this order: ${ownLines.join(" / ")}`
   : IDEA ? `IMPORTANT: the user asked for this topic/idea — the whole piece must be about it: "${IDEA}"` : "";
@@ -109,9 +112,13 @@ async function makeSong() {
   console.error(`🎼 Genre: ${catKey} · ${bpm} BPM · ${key}`);
   const j = await ask(SYS, `Write a NEW original Hindi song for a 60-second YouTube Short in the genre: ${catKey.toUpperCase()}.
 Genre brief: ${G.brief}
-Music: ${style}, ${bpm} BPM, ${key}. Song sections in order: ${G.scaffold.join(" → ")}. The first 3 seconds must already carry the hook / genre signature.
+Music: ${style}, ${bpm} BPM, ${key}. Singer voice: ${/female/i.test(style) && !/male vocal/i.test(style.replace(/female/gi, '')) ? 'female' : /male/i.test(style) ? 'male' : 'any'} (write the lyrics from this singer's point of view; the hero in the images must be the same gender). Song sections in order: ${G.scaffold.join(" → ")}. The first 3 seconds must already carry the hook / genre signature.
 Avoid these already-used titles/themes: ${used.join(" | ") || "none"}. ${TREND_NOTE}
 Pick ONE fresh, hyper-specific real-life Indian situation (from this world if it fits the genre: ${angle}). Every line should feel like the viewer's own life.
+LYRIC RULES (very important — an AI singer will sing this, it skips lines that are long or awkward):
+- simple everyday spoken Hindi (light Hinglish ok), grammatically correct, natural word order, every line makes sense on its own
+- each line 4-7 words, easy to sing, AABB rhyme in verse and chorus; the chorus first line = the hook and starts with the hook word
+- NO stage directions, labels, speaker names, quotes, brackets, emojis or English words like "deadpan" inside any line
 ${userAsk} (chorus = user lines 1-4, verse = lines 5-8 if given)
 Return JSON: {"title_hi": "1-3 word Hindi title (the hook word)", "title_en": "same in Roman", "gender": "male|female",
 "intro": [1-2 very short opening lines for the first section (whisper / spoken / chant / hook teaser as the section tag says)],
@@ -119,10 +126,15 @@ Return JSON: {"title_hi": "1-3 word Hindi title (the hook word)", "title_en": "s
 "bridge": [2 short lines, a twist or realisation], "break_line": "one short spoken/whispered line for the break (or empty)",
 "pov": "first-frame text in Hinglish, max 9 words, starting with 'POV:' or 'Jab' or a time like 'Raat 3 baje…'",
 "hl": "the hook word from the chorus", "cta": "short Hindi call-to-action for comments",
-"img": [6 vivid English scene descriptions for cinematic AI images, one per section, matching the lyrics (setting, light, emotion; Indian everyday life; no real people, no text)],
+"hero": "ONE main character in English, fixed look for every image: age, gender (match the singer), skin tone, hair, exact clothing colours — e.g. '22-year-old Indian man, short curly hair, light stubble, mustard hoodie, black jeans'",
+"img": [8 different English shots that tell the story line by line in order (what the hero is DOING + where + light + emotion; vary framing: wide, close-up, over-shoulder, detail of an object; keep the same hero; no real people, no text)],
 "yt_title": "YouTube Shorts title max 80 chars in this style: ${G.titleFormat}", "yt_description": "3 short Hinglish lines + this comment question: ${G.bait}",
 "hashtags": [8 hashtags without spaces; must include ${G.tags.slice(0, 3).join(" ")} #shorts #hindisong]}`);
   if (ownLines) { j.chorus = ownLines.slice(0, 4); j.verse = ownLines.length >= 8 ? ownLines.slice(4, 8) : j.chorus; }
+  // clean lines: no stage directions / labels / quotes / brackets / emojis — the singer would sing them and the screen would show them
+  const clean = (l) => String(l || "").replace(/\[[^\]]*\]|\([^)]*\)/g, " ").replace(/^\s*[^\s:]{1,14}\s*:\s*/u, "").replace(/["“”'‘’*_#]/g, "").replace(/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]/gu, "").replace(/\s+/g, " ").trim();
+  for (const k of ["intro", "verse", "chorus", "buildup", "bridge"]) j[k] = (j[k] || []).map(clean).filter(Boolean);
+  j.break_line = clean(j.break_line);
   const sec = (tag) => {
     const t = tag.toLowerCase();
     if (t.startsWith("[intro]")) return ["Intro", (j.intro || []).slice(0, 2)];
@@ -133,14 +145,28 @@ Return JSON: {"title_hi": "1-3 word Hindi title (the hook word)", "title_en": "s
     if (t.startsWith("[break]")) return ["Break", /silence/.test(t) || !j.break_line ? [] : [j.break_line]];
     return ["Outro", []];
   };
-  const parts = G.scaffold.map(tag => [tag, ...sec(tag)]);
+  // line budget: an AI singer needs ~1.6 bars per line on slow songs, ~1.2 bars on fast ones — too many lines and it skips/rushes them
+  const bar = 240 / bpm, budget = Math.round(60 / (bar * (bpm < 95 ? 1.6 : bpm < 115 ? 1.35 : 1.2)));
+  let parts = G.scaffold.map(tag => [tag, ...sec(tag)]);
+  const count = () => parts.reduce((a, p) => a + p[2].length, 0);
+  const drop = (re) => { for (let k = parts.length - 1; k > 0; k--) if (re.test(parts[k][0])) { parts.splice(k, 1); return true; } return false; };
+  while (count() > budget + 1) {
+    const choruses = parts.filter(p => /^\[(chorus|drop)\]/i.test(p[0])).length;
+    if (drop(/^\[build-up\]/i) || drop(/^\[break\]/i)) continue;
+    if (choruses >= 3 && drop(/^\[(chorus|drop)\]/i)) continue;
+    const v = parts.find(p => /^\[verse\]/i.test(p[0]) && p[2].length > 2); if (v) { v[2] = v[2].slice(0, 2); continue; }
+    if (drop(/^\[bridge\]/i)) continue;
+    break;
+  }
+  console.error(`📏 Line budget ${budget} for ${bpm} BPM → ${count()} lines`);
   const lyrics = parts.map(([tag, , ls]) => tag + (ls.length ? "\n" + ls.join("\n") : "")).join("\n\n");
   const imgs = (j.img || []).slice(0, 8), n = nextNum("song", 13);
   let li = 0; const lines = parts.flatMap(([, name, ls]) => ls.map(l => ({ hi: l, sec: name, img: Math.min(imgs.length - 1, Math.floor((li++) / 3)) })));
+  console.error(`📝 ${lines.length} sung lines · hero: ${j.hero || '-'}`);
   return [`song${n}.json`, { title: `🎵 Song ${n}: ${j.title_en} (${j.title_hi})`, style: "song", mood, gender: j.gender === "female" ? "female" : "male",
     fileName: `song-${n}-${slug(j.title_en)}-${catKey}`, songTitle: j.title_hi, songEn: j.title_en, takhallus: "Kya Scene Hai? · Original Song",
     bpm, key, duration: 60, lang: "hi", vibe: sp, genre: catKey, caption: `${style}, ${bpm} BPM, ${key}`, captionFull: true, lyrics, lines, hl: j.hl, pov: j.pov,
-    img: imgs.map(q => "commons:" + q), imgLook: G.look, fx: G.fx, cta: j.cta, theme, category: catKey, scenes: [],
+    img: imgs.map(q => "commons:" + q), hero: j.hero || "", imgLook: G.look, fx: G.fx, cta: j.cta, theme, category: catKey, scenes: [],
     yt: { title: j.yt_title, description: j.yt_description, hashtags: j.hashtags, playlist: "Kya Scene Hai? · " + G.playlist } }];
 }
 const tts = (hi) => hi.includes(",") ? hi.replace(/,\s*/, "... ") : hi.split(" ").map((w, i) => i === 2 ? w + "..." : w).join(" ");

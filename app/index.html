@@ -952,8 +952,11 @@ async function wikiSearch(query) {
 const AI_LOOK = { sad: "cold blue moody night light, rain", love: "warm golden hour glow, soft pink tones", maa: "warm diya light, soft homely tones", dosti: "vibrant sunny colours, joyful",
   zindagi: "dramatic sunrise light, epic", yaad: "nostalgic faded film tones, soft haze", sufi: "golden spiritual light, dust in sunbeams" };
 async function aiPic(q) {
-  const look = (CFG && CFG.imgLook) || AI_LOOK[(CFG && CFG.mood) || "sad"] || "", prompt = `${q}, India, cinematic film still, ${look}, shallow depth of field, 35mm anamorphic, volumetric light, highly detailed, photorealistic, vertical 9:16 composition, no text, no watermark, no logos, no celebrities`;
-  const b64 = await window.aiImage(prompt, Math.floor(Math.random() * 1e9)), bin = atob(b64), u = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i);
+  const look = (CFG && CFG.imgLook) || AI_LOOK[(CFG && CFG.mood) || "sad"] || "", toon = /cartoon|caricature|illustrat|non-photo|anime|comic/i.test(look);
+  const hero = CFG && CFG.hero && !/no people|empty|object|hands only/i.test(q) ? ` Main character (same person in every shot): ${CFG.hero}.` : "";
+  const prompt = `${q}.${hero} Indian setting. ${look}. ${toon ? "stylised illustration, bold clean shapes" : "cinematic film still, 35mm, shallow depth of field, photorealistic"}, vertical 9:16, highly detailed, no text, no watermark, no logos, no celebrities`;
+  if (CFG && !CFG.__seed) CFG.__seed = Math.floor(Math.random() * 1e8);
+  const b64 = await window.aiImage(prompt, (CFG && CFG.__seed || 0) + Math.floor(Math.random() * 7)), bin = atob(b64), u = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i);
   const bmp = await createImageBitmap(new Blob([u])); credits.push(`AI-generated image (Pollinations / FLUX) — "${q}" — no third-party copyright`); return bmp;
 }
 async function anyPhoto(q) {
@@ -1343,6 +1346,35 @@ async function masterSong(buf, total) {
   log(`Mastering: gain ${(20 * Math.log10(g0)).toFixed(1)} dB, glue compressor, air EQ, limiter −2 dB, fade-out`);
   return { mix: await oac.startRendering(), A };
 }
+// ---- song presentation SFX: riser into the chorus, impact on the drop, soft swells for emotional genres, horror stinger ----
+async function addSfx(buf, ev) {
+  if (!ev.length) return buf;
+  const sr = buf.sampleRate, oac = new OfflineAudioContext(buf.numberOfChannels, buf.length, sr);
+  const src = oac.createBufferSource(); src.buffer = buf;
+  const lim = oac.createDynamicsCompressor(); lim.threshold.value = -1.5; lim.knee.value = 0; lim.ratio.value = 20; lim.attack.value = 0.001; lim.release.value = 0.1;
+  src.connect(lim); lim.connect(oac.destination); src.start(0);
+  const noise = (sec) => { const b = oac.createBuffer(1, Math.ceil(sec * sr), sr), d = b.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1; return b; };
+  for (const e of ev) {
+    const t = e.t; if (t < 0.05 || t > buf.duration - 0.2) continue;
+    if (e.type === "riser" || e.type === "swell") {
+      const len = e.type === "riser" ? 2.0 : 1.6, t0 = Math.max(0, t - len), n = oac.createBufferSource(); n.buffer = noise(t - t0);
+      const f = oac.createBiquadFilter(); f.type = e.type === "riser" ? "bandpass" : "lowpass"; f.Q.value = e.type === "riser" ? 1.2 : 0.7;
+      f.frequency.setValueAtTime(e.type === "riser" ? 300 : 400, t0); f.frequency.exponentialRampToValueAtTime(e.type === "riser" ? 9000 : 2600, t);
+      const g = oac.createGain(), pk = e.type === "riser" ? 0.16 : 0.07; g.gain.setValueAtTime(0.0001, t0); g.gain.exponentialRampToValueAtTime(pk, t - 0.03); g.gain.linearRampToValueAtTime(0, t);
+      n.connect(f); f.connect(g); g.connect(lim); n.start(t0);
+    } else if (e.type === "boom") {
+      const o = oac.createOscillator(); o.frequency.setValueAtTime(e.deep ? 70 : 90, t); o.frequency.exponentialRampToValueAtTime(e.deep ? 28 : 38, t + 0.9);
+      const g = oac.createGain(); g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.55, t + 0.012); g.gain.exponentialRampToValueAtTime(0.0001, t + (e.deep ? 1.6 : 1.0));
+      o.connect(g); g.connect(lim); o.start(t); o.stop(t + 1.7);
+      const n = oac.createBufferSource(); n.buffer = noise(0.25); const hf = oac.createBiquadFilter(); hf.type = "lowpass"; hf.frequency.value = 2500; const ng = oac.createGain();
+      ng.gain.setValueAtTime(0.18, t); ng.gain.exponentialRampToValueAtTime(0.0001, t + 0.25); n.connect(hf); hf.connect(ng); ng.connect(lim); n.start(t);
+    } else if (e.type === "stinger") {
+      for (const fr of [880, 932, 1244, 1318]) { const o = oac.createOscillator(); o.type = "sawtooth"; o.frequency.setValueAtTime(fr, t); o.frequency.linearRampToValueAtTime(fr * 1.06, t + 0.6);
+        const g = oac.createGain(); g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.045, t + 0.02); g.gain.exponentialRampToValueAtTime(0.0001, t + 0.7); o.connect(g); g.connect(lim); o.start(t); o.stop(t + 0.75); }
+    }
+  }
+  return await oac.startRendering();
+}
 async function songMain() {
   if (!SONGBUF) { log("Pehle gaana chahiye: '🎼 AI se gaana banao' dabao, ya ACE-Step se bana mp3 upload karo."); return false; }
   $("go").disabled = true; $("out").innerHTML = "";
@@ -1352,7 +1384,7 @@ async function songMain() {
   const AL = window.__align || null; window.__align = null;
   let SB = SONGBUF, vAt = null, hookFirst = false, cut = 0;
   const vs = AL ? AL.lines[0].t : vocalStart(SONGBUF);
-  if (vs != null && vs > 0.6 && vs < 25 && !isFinite(parseFloat($("lyrstart").value))) {
+  if (vs != null && vs > 0.6 && vs < Math.max(25, SONGBUF.duration - 22) && !isFinite(parseFloat($("lyrstart").value))) {
     cut = Math.max(0, vs - 0.3); const sr = SONGBUF.sampleRate, from = Math.floor(cut * sr), len = SONGBUF.length - from;
     SB = new AudioBuffer({ length: len, numberOfChannels: SONGBUF.numberOfChannels, sampleRate: sr });
     for (let c = 0; c < SONGBUF.numberOfChannels; c++) SB.copyToChannel(SONGBUF.getChannelData(c).subarray(from), c);
@@ -1373,6 +1405,8 @@ async function songMain() {
   const per = (CFG.fx && CFG.fx.cut) || (CFG.vibe === "fast" ? 4 : 8), bt = A.beats.filter(b => b > 1.0), CUTS = [];
   if (bt.length > per * 2) for (let k = per; k < bt.length; k += per) CUTS.push(bt[k]); else for (let t = 4; t < total; t += 240 / (CFG.bpm || 90) * (per / 4)) CUTS.push(t);
   const lineAt = (t) => { let i = -1; for (let k = 0; k < T.length; k++) if (t >= T[k] - 0.05) i = k; return i; };
+  // a line stays only while it is being sung (+1.8 s); in long music gaps the screen breathes (only the next line is previewed)
+  const LEND = T.map((t0, k) => { const nx = k < T.length - 1 ? T[k + 1] : total; const lw = WT && WT[k] && WT[k].length ? WT[k][WT[k].length - 1] : t0 + Math.min(4, (nx - t0) * 0.8); return Math.min(nx, lw + 1.8); });
   // ---- genre look (style bible) ----
   const FX = CFG.fx || {};
   if (FX.fonts) { TH = Object.assign({}, TH, { f1: FX.fonts[0], f2: FX.fonts[1] || FX.fonts[0], acc: FX.acc || TH.acc }); await loadThemeFonts(); }
@@ -1430,34 +1464,47 @@ async function songMain() {
       ctx.save(); ctx.globalAlpha = a; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.font = "600 34px Poppins"; ctx.fillStyle = M.acc; ctx.fillText("ORIGINAL SONG", W / 2, ty);
       ctx.font = (hookFirst ? 76 : 120) + "px " + TH.f1; ctx.shadowColor = M.acc; ctx.shadowBlur = 30; ctx.fillStyle = "#FFF8EC"; ctx.fillText(CFG.songTitle, W / 2, ty + (hookFirst ? 90 : 160)); ctx.restore(); }
     // lyrics: previous (dim), current (karaoke reveal, scale on beat), next (preview)
-    if (i >= 0 && now >= LY) {
+    const gapNow = i >= 0 && now > LEND[i] && i < L.length - 1;
+    if (gapNow) { const a = 0.5 * clamp((now - LEND[i]) / 0.5); ctx.save(); ctx.globalAlpha = a; ctx.font = "56px " + TH.f2; ctx.textAlign = "center"; ctx.fillStyle = "#EDE6DA"; ctx.fillText(L[i + 1].hi, W / 2, TH.ly, 960); ctx.restore(); }
+    if (i >= 0 && now >= LY && !(now > LEND[i] + 0.35)) {
+      const fo = clamp((LEND[i] + 0.35 - now) / 0.35); ctx.save(); ctx.globalAlpha = fo;
       const dur = (i < T.length - 1 ? T[i + 1] : total - 1.5) - T[i]; let prog = clamp((now - T[i]) / Math.max(0.6, dur * 0.82));
       if (WT && WT[i] && WT[i].length) { const ws = L[i].hi.split(/\s+/).filter(Boolean), tot = ws.reduce((a, w) => a + w.length + 2, 0); let acc = 0, j = -1; const cs = ws.map(w => { const v = acc / tot; acc += w.length + 2; return v; }); cs.push(1);
         for (let q = 0; q < Math.min(ws.length, WT[i].length); q++) if (now >= WT[i][q] - 0.05) j = q;
         if (j < 0) prog = 0; else { const t1 = WT[i][j + 1] ?? (WT[i][j] + 0.5), fr = clamp((now - WT[i][j]) / Math.max(0.12, t1 - WT[i][j])); prog = cs[j] + 0.09 + (cs[j + 1] - cs[j]) * fr * 0.9; } }
       const LYY = TH.ly;
-      if (i > 0 && now - T[i] < dur) { ctx.save(); ctx.globalAlpha = 0.55 * clamp(1 - (now - T[i]) / 1.2); const up = clamp((now - T[i]) / 0.6); ctx.translate(0, -60 * easeOut(up)); revealLine(L[i - 1].hi, LYY - 200, 58, 1, null, true); ctx.restore(); }
       ctx.save(); const sc = 1 + 0.025 * bp; ctx.translate(W / 2, LYY); ctx.scale(sc, sc); ctx.translate(-W / 2, -LYY);
       const wsN = L[i].hi.split(/\s+/).filter(Boolean), wt = (WT && WT[i] && WT[i].length >= wsN.length) ? WT[i] : (() => { const tot = wsN.reduce((a, w) => a + w.length + 2, 0); let acc = 0; return wsN.map(w => { const v = T[i] + Math.max(0.6, dur * 0.8) * acc / tot; acc += w.length + 2; return v; }); })();
       kineticLine(L[i].hi, LYY, 88, wt, now, CFG.hl, TH.f1, FX.text || "pop", FX.ink || "#FFF8EC"); ctx.restore();
-      if (i < L.length - 1) { ctx.save(); ctx.globalAlpha = 0.32 * clamp((now - T[i]) / 0.8); ctx.font = "50px " + TH.f2; ctx.textAlign = "center"; ctx.fillStyle = "#EDE6DA"; ctx.fillText(L[i + 1].hi, W / 2, LYY + 190); ctx.restore(); }
-      ctx.save(); ctx.globalAlpha = 0.7; ctx.font = "600 28px Poppins"; ctx.textAlign = "center"; ctx.fillStyle = M.acc; ctx.fillText(L[i].sec.toUpperCase(), W / 2, LYY - 290); ctx.restore();
+      if (i < L.length - 1) { ctx.save(); ctx.globalAlpha = fo * 0.32 * clamp((now - T[i]) / 0.8); ctx.font = "50px " + TH.f2; ctx.textAlign = "center"; ctx.fillStyle = "#EDE6DA"; ctx.fillText(L[i + 1].hi, W / 2, LYY + 190); ctx.restore(); }
+      ctx.save(); ctx.globalAlpha = fo * 0.5; ctx.font = "600 26px Poppins"; ctx.textAlign = "center"; ctx.fillStyle = M.acc; ctx.fillText(L[i].sec.toUpperCase(), W / 2, LYY - 170); ctx.restore();
+      ctx.restore();
     }
     if (i < 0 && now >= (hookFirst ? 0 : 3.0) && T.length) { ctx.save(); ctx.globalAlpha = 0.45 * clamp((now - (hookFirst ? 0 : 3.0)) / 0.8); ctx.font = "56px " + TH.f2; ctx.textAlign = "center"; ctx.fillStyle = "#EDE6DA"; ctx.fillText(L[0].hi, W / 2, TH.ly); ctx.restore(); }
     // audio-reactive bars
     ctx.save(); const nb = 40, bw = 14, gap = 8, x0 = (W - nb * (bw + gap)) / 2;
-    for (let k = 0; k < nb; k++) { const e = env30(now - Math.abs(k - nb / 2) * 0.012), h = 8 + 120 * e * (0.55 + 0.45 * hash(k * 3 + Math.floor(now * 8))); ctx.globalAlpha = 0.55; ctx.fillStyle = M.acc; rr(x0 + k * (bw + gap), (TH.ly > 900 ? 640 : 1300) - h / 2, bw, h, 7); ctx.fill(); }
+    for (let k = 0; k < nb; k++) { const e = env30(now - Math.abs(k - nb / 2) * 0.012), h = 8 + 120 * e * (0.55 + 0.45 * hash(k * 3 + Math.floor(now * 8))); ctx.globalAlpha = 0.4; ctx.fillStyle = M.acc; rr(x0 + k * (bw + gap), TH.ly + 330 - h / 2, bw, h, 7); ctx.fill(); }
     ctx.restore();
     // CTA at the end
-    if (now > total - 5) { const a = clamp((now - (total - 5)) / 0.6); ctx.save(); ctx.globalAlpha = a; ctx.textAlign = "center"; ctx.font = "600 44px Poppins"; ctx.fillStyle = "#FFF8EC"; ctx.shadowColor = "#000"; ctx.shadowBlur = 20; ctx.fillText(CFG.cta || "", W / 2, 1180); ctx.restore(); }
+    if (now > total - 5) { const a = clamp((now - (total - 5)) / 0.6); if (CFG.cta) { ctx.save(); ctx.globalAlpha = a; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.font = "700 44px Poppins"; const tw = Math.min(980, ctx.measureText(CFG.cta).width + 70); rr((W - tw) / 2, 330, tw, 92, 46); ctx.fillStyle = "rgba(0,0,0,0.7)"; ctx.fill(); ctx.fillStyle = "#FFF8EC"; ctx.fillText(CFG.cta, W / 2, 377, 930); ctx.restore(); } }
     if (!CFG.fx && now > total - 0.8) { ctx.fillStyle = `rgba(0,0,0,${clamp((now - (total - 0.8)) / 0.8)})`; ctx.fillRect(0, 0, W, H); }
     cineOverlay(now, total);
     if (FX.grain) { const tl2 = grainTiles()[Math.floor(now * 30) % 4]; ctx.save(); ctx.globalAlpha = FX.grain; ctx.globalCompositeOperation = "overlay"; ctx.drawImage(tl2, 0, 0, W, H); ctx.restore(); }
     ctx.fillStyle = "#000"; ctx.fillRect(0, 0, W, 70); ctx.fillRect(0, H - 70, W, 70); // cinematic bars
   };
+  // sound design that follows the song's sections (genre-aware)
+  const G0 = CFG.genre || "", hype = /dj|sports|motivational|funny/.test(G0), soft = /romance|heartbreak|family/.test(G0), EV = [];
+  L.forEach((l, k) => { const isCh = /chorus|drop/i.test(l.sec), newSec = k === 0 || L[k - 1].sec !== l.sec, t = T[k];
+    if (!newSec || t < 1.2) return;
+    if (isCh && hype) { EV.push({ t, type: "riser" }, { t, type: "boom" }); }
+    else if (isCh && soft) EV.push({ t, type: "swell" });
+    else if (isCh && G0 === "horror") EV.push({ t, type: "boom", deep: true });
+  });
+  if (FX.jump && jumpT > 0) EV.push({ t: jumpT, type: "stinger" }, { t: jumpT, type: "boom", deep: true });
+  let mixF = mix; try { mixF = await addSfx(mix, EV); if (EV.length) log(`🎚 Sound design: ${EV.map(e => e.type + "@" + e.t.toFixed(1)).join(", ")}`); } catch (e) { log("sfx skipped: " + em(e)); }
   setProg(45, "Rendering lyric video…");
   try {
-    const blob = await renderOffline({ n: 0, voices: [], starts: [0], total, drawFrame, mixBuf: mix });
+    const blob = await renderOffline({ n: 0, voices: [], starts: [0], total, drawFrame, mixBuf: mixF });
     const url = URL.createObjectURL(blob);
     $("out").innerHTML = `<video controls src="${url}"></video><a class="dl" href="${url}" download="${CFG.fileName}.mp4">⬇ Download (${(blob.size / 1e6).toFixed(1)} MB)</a>`;
     if (credits.length) $("out").innerHTML += `<p class="note"><b>Photo credits:</b><br>${credits.map(c => c.replace(/</g, "&lt;")).join("<br>")}</p>`;

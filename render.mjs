@@ -5,7 +5,7 @@ const [type = "song", countArg = "1", custom = ""] = process.argv.slice(2);
 const BASE = "https://girish2004-ksh-video-maker.static.hf.space/";
 const bank = JSON.parse(fs.readFileSync("content/index.json", "utf8"));
 const made = fs.existsSync("made.txt") ? fs.readFileSync("made.txt", "utf8").split(/\s+/).filter(Boolean) : [];
-import { execFileSync } from "child_process";
+import { execFileSync, spawnSync } from "child_process";
 const vibe = process.env.VIBE || "random";
 let pick;
 if (custom.trim()) pick = custom.split(",").map(s => s.trim()).filter(Boolean).map(s => s.replace(/\.json$/, "") + ".json");
@@ -77,6 +77,17 @@ async function makeOne(file) {
   finally { try { await browser.close(); } catch {} }
 }
 for (const [k, f] of pick.entries()) { console.log(`\n######## Video ${k + 1}/${pick.length}: ${f} ########`); await makeOne(f); }
+// final polish: YouTube-ready loudness (-14 LUFS, peaks -1 dB, no squashed sound) + AAC audio (plays everywhere: phone, WhatsApp, Instagram)
+for (const f of fs.readdirSync("out").filter(f => f.endsWith(".mp4"))) {
+  try {
+    const p = "out/" + f, tmp = "/tmp/fin.mp4";
+    const m = spawnSync("ffmpeg", ["-hide_banner", "-i", p, "-af", "loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"], { encoding: "utf8" }).stderr;
+    const j = JSON.parse(m.slice(m.lastIndexOf("{")));
+    const af = `loudnorm=I=-14:TP=-1.5:LRA=11:measured_I=${j.input_i}:measured_TP=${j.input_tp}:measured_LRA=${j.input_lra}:measured_thresh=${j.input_thresh}:offset=${j.target_offset}:linear=true,aresample=48000`;
+    execFileSync("ffmpeg", ["-hide_banner", "-loglevel", "error", "-y", "-i", p, "-map", "0:v", "-map", "0:a", "-c:v", "copy", "-af", af, "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", tmp]);
+    fs.copyFileSync(tmp, p); console.log(`🔊 ${f}: loudness ${j.input_i} → -14 LUFS, AAC audio ✓`);
+  } catch (e) { console.error("audio polish skipped:", (e.message || "").slice(0, 200)); }
+}
 const outs = fs.readdirSync("out"); console.log("Files:", outs);
 // remember what was made, so next run picks NEW ideas
 const done = pick.filter(f => { try { const c = JSON.parse(fs.readFileSync("content/" + f, "utf8")); return outs.includes(c.fileName + ".mp4"); } catch { return false; } });
