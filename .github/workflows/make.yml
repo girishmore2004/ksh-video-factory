@@ -50,7 +50,7 @@ jobs:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       VIBE: ${{ inputs.vibe }}
       IDEA: ${{ inputs.idea }}
-      SLOT: ${{ inputs.custom == '' && matrix.slot || '' }}
+      SLOT: ${{ inputs.custom == '' && format('{0}', matrix.slot) || '' }}
       RUN_NO: ${{ github.run_number }}
     steps:
       - uses: actions/checkout@v4
