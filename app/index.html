@@ -1,0 +1,1667 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kya Scene Hai? — Video Maker</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=Poppins:wght@400;600;700;800&family=Tiro+Devanagari+Hindi&family=Rozha+One&family=Yatra+One&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#0F0F16; --y:#FFD60A; --p:#FF3D5A; --g:#2ECC71; --t:#f4f4f6; --m:#9a9aab; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--t); font-family:Poppins, system-ui, sans-serif; }
+  .wrap { max-width:1100px; margin:0 auto; padding:24px 18px 60px; display:grid; grid-template-columns: minmax(0,1fr) 380px; gap:28px; }
+  @media (max-width: 860px) { .wrap { grid-template-columns: 1fr; } }
+  h1 { font-family:'Archivo Black', sans-serif; font-size:28px; margin:0 0 4px; }
+  h1 span { color:var(--y); }
+  .sub { color:var(--m); margin:0 0 20px; font-size:14px; }
+  .card { background:#17171f; border:1px solid #26262f; border-radius:14px; padding:18px; margin-bottom:16px; }
+  .card h2 { font-size:15px; margin:0 0 10px; color:var(--y); letter-spacing:.3px; }
+  button { font-family:inherit; font-weight:700; font-size:16px; border:0; border-radius:10px; padding:14px 18px; cursor:pointer; }
+  .go { background:var(--p); color:#fff; width:100%; font-size:18px; }
+  .go:disabled { opacity:.5; cursor:default; }
+  .sec { background:#26262f; color:var(--t); }
+  label { font-size:13px; color:var(--m); display:block; margin:10px 0 4px; }
+  input[type=password], input[type=text] { width:100%; padding:10px 12px; border-radius:8px; border:1px solid #33333d; background:#0f0f16; color:var(--t); font-family:inherit; }
+  .row { display:flex; gap:10px; align-items:center; margin-top:10px; font-size:14px; }
+  #log { font-family: ui-monospace, Menlo, monospace; font-size:12px; color:#c8c8d4; white-space:pre-wrap; max-height:260px; overflow:auto; background:#0f0f16; border-radius:8px; padding:10px; }
+  .bar { height:10px; background:#26262f; border-radius:6px; overflow:hidden; margin:12px 0 6px; }
+  .bar > div { height:100%; width:0%; background:var(--y); transition: width .3s; }
+  #stage { width:100%; aspect-ratio:9/16; background:#000; border-radius:14px; display:block; }
+  .note { font-size:12px; color:var(--m); line-height:1.5; }
+  a.dl { display:block; text-align:center; background:var(--g); color:#06130b; text-decoration:none; font-weight:800; padding:14px; border-radius:10px; margin-top:12px; }
+  video { width:100%; border-radius:12px; margin-top:12px; background:#000; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div>
+    <h1>Kya Scene <span>Hai?</span> Video Maker</h1>
+    <p class="sub" id="vtitle">Loading today's script…</p>
+
+    <div class="card">
+      <h2>1 · Make the video</h2>
+      <select id="pick" style="width:100%;padding:10px;margin-bottom:12px;border-radius:8px;background:#0f0f16;color:#f4f4f6;border:1px solid #33333d;font-family:inherit"></select>
+      <button class="go" id="go" disabled>Loading…</button>
+      <div class="row"><span style="white-space:nowrap">Make many:</span><input type="text" id="range" value="39-44" style="width:90px"><button class="sec" id="all" type="button">⏩ Make all & auto-download</button></div>
+      <p class="note">Every finished video now downloads automatically (plus a credits .txt). For "Make many", Chrome may ask once to allow multiple downloads: click Allow.</p>
+      <div class="bar"><div id="prog"></div></div>
+      <div id="status" class="note">Video is now built frame-by-frame, so it works even if you switch tabs (keep the page open).</div>
+      <div id="out"></div>
+    </div>
+
+    <div class="card" id="songcard" style="display:none">
+      <h2>🎵 Song Studio — original Hindi gaana</h2>
+      <p class="note" id="songinfo"></p>
+      <button class="go" id="autosong" type="button" style="background:#7c4dff">🎼 AI se gaana banao (auto)</button>
+      <div class="row" style="flex-wrap:wrap"><button class="sec" id="cpcap" type="button">📋 Copy style</button><button class="sec" id="cplyr" type="button">📋 Copy lyrics</button><a class="sec" style="padding:14px 18px;border-radius:10px;text-decoration:none;color:#f4f4f6;font-weight:700" href="https://huggingface.co/spaces/ACE-Music/Ace-Step-v1.5" target="_blank">Open ACE-Step ↗</a></div>
+      <label for="songfile">Ya apna bana gaana upload karo (ACE-Step se download kiya mp3/wav)</label>
+      <input type="file" id="songfile" accept="audio/*" style="width:100%;color:#9a9aab">
+      <audio id="songprev" controls style="width:100%;margin-top:10px;display:none"></audio>
+      <label for="lrc">LRC timestamps (optional — ACE-Step se copy karo, lyrics exact beat par aayenge)</label>
+      <textarea id="lrc" rows="3" style="width:100%;background:#0f0f16;color:#f4f4f6;border:1px solid #33333d;border-radius:8px;padding:8px;font-family:ui-monospace,monospace;font-size:12px" placeholder="[00:05.20]तेरा नाम लिखूँ..."></textarea>
+      <label for="lyrstart">Lyrics kab shuru hon (seconds) — khali = auto</label>
+      <input type="text" id="lyrstart" placeholder="auto">
+    </div>
+
+    <div class="card">
+      <h2>Options</h2>
+      <label for="voice">Voice</label>
+      <div class="row" style="margin-top:0">
+        <select id="voice" style="flex:1;padding:10px;border-radius:8px;background:#0f0f16;color:#f4f4f6;border:1px solid #33333d;font-family:inherit">
+          <option value="auto" selected>✨ Auto — is video ke liye best aawaz (recommended)</option>
+          <option value="parler:rohit">🎭 Rohit — emotional shayari voice (beta, free daily limit)</option>
+          <option value="parler:divya">🎭 Divya — emotional shayari voice female (beta)</option>
+          <option value="edge:madhur">⭐ Madhur — natural Hindi male (best)</option>
+          <option value="edge:swara">⭐ Swara — natural Hindi female</option>
+          <option value="hm_omega">Male voice 1 (Kokoro Omega, old)</option>
+          <option value="hm_psi">Male voice 2 (Kokoro Psi, old)</option>
+          <option value="hf_alpha">Female voice 1 (Kokoro, old)</option>
+          <option value="hf_beta">Female voice 2 (Kokoro, old)</option>
+        </select>
+        <button class="sec" id="test" type="button">▶ Test voice</button>
+      </div>
+      <label for="pace">Bolne ka andaaz (speed)</label>
+      <select id="pace" style="width:100%;padding:10px;border-radius:8px;background:#0f0f16;color:#f4f4f6;border:1px solid #33333d;font-family:inherit">
+        <option value="28">⚡ Explainer — tez aur energetic (YouTube style)</option>
+        <option value="20" selected>🎯 Explainer — thoda tez (recommended)</option>
+        <option value="10">Normal</option>
+        <option value="0">Dheema (news style)</option>
+      </select>
+      <p class="note">Press "Test voice" to hear one Hindi line in the selected voice (about 15 seconds). Pick the one you like, then make the video.</p>
+      <div class="row"><input type="checkbox" id="music"> <span>Soft background music (off = voice only, cleanest sound)</span></div>
+      <label for="bgfile">Apna background music (optional — YouTube Audio Library se download kiya mp3)</label>
+      <input type="file" id="bgfile" accept="audio/*" style="width:100%;color:#9a9aab">
+      <p class="note">Shayari videos mein music hamesha bajta hai: file na ho to app khud soft piano banata hai.</p>
+      <div class="row"><input type="checkbox" id="sfx" checked> <span>Whoosh sound on scene change</span></div>
+      <div class="row"><input type="checkbox" id="aiimg" checked> <span>Background photos</span></div>
+      <div class="row"><input type="checkbox" id="fx3d" checked> <span>3D photo cards (photo ghoomta hua 3D card, blur background)</span></div>
+      <label for="tok">Hugging Face token (optional — emotional voice ki free daily limit badhata hai; AI images bhi)</label>
+      <input type="password" id="tok" placeholder="hf_… (leave empty normally)">
+      <p class="note">Voice: ⭐ Madhur/Swara = Microsoft natural Hindi voices (free, clear, no stammer) via public Edge-TTS servers; if one server is busy the next is tried automatically. Kokoro = old voice. Photos: real photos from Wikimedia Commons (free, no limit). Credits appear below the video. The first voice can take up to a minute if the voice server was asleep.</p>
+    </div>
+
+    <div class="card">
+      <h2>Log</h2>
+      <div id="log"></div>
+    </div>
+  </div>
+
+  <div>
+    <canvas id="stage" width="1080" height="1920"></canvas>
+    <p class="note" style="text-align:center;margin-top:8px">Live preview · 1080×1920 · 30 fps</p>
+  </div>
+</div>
+
+<script type="module">
+import { Client, handle_file } from "https://cdn.jsdelivr.net/npm/@gradio/client/+esm";
+
+const W = 1080, H = 1920, FPS = 30;
+const C = { bg:"#0F0F16", y:"#FFD60A", p:"#FF3D5A", g:"#2ECC71", w:"#FFFFFF", m:"#B8B8C6" };
+const TTS_SPACES = ["leonelhs/kokoro-tts-hindi"];
+const voiceRef = () => { const v = $("voice").value || "auto"; if (v !== "auto") return v; return (CFG && CFG.gender === "female") ? "edge:swara" : "edge:madhur"; };
+const IMG_SPACES = ["black-forest-labs/FLUX.1-schnell", "evalstate/flux1_schnell"];
+
+const $ = (id) => document.getElementById(id);
+const canvas = $("stage"), ctx = canvas.getContext("2d");
+let CFG = null;
+
+function em(e) { if (!e) return "unknown error"; if (typeof e === "string") return e; if (e.message) return e.message; try { return JSON.stringify(e).slice(0, 400); } catch (_) { return String(e); } }
+function log(msg) { const el = $("log"); el.textContent += msg + "\n"; el.scrollTop = el.scrollHeight; console.log(msg); }
+function setProg(p, msg) { $("prog").style.width = Math.max(0, Math.min(100, p)) + "%"; if (msg) $("status").textContent = msg; }
+
+// ---------- helpers ----------
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const easeOut = (x) => 1 - Math.pow(1 - clamp(x), 3);
+const easeBack = (x) => { x = clamp(x); const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
+
+function font(px, fam = "Anton", weight = "") { return `${weight} ${px}px ${fam === "Anton" ? "Anton" : fam === "Archivo" ? "'Archivo Black'" : "Poppins"}`.trim(); }
+
+function fitFont(text, px, fam, weight, maxW) {
+  let s = px;
+  while (s > 20) { ctx.font = font(s, fam, weight); if (ctx.measureText(text).width <= maxW) break; s -= 4; }
+  return s;
+}
+
+// draw text centred at (x,y) with pop-in starting at t0
+function popText(t, t0, text, x, y, px, color, fam = "Anton", weight = "", maxW = 980, kind = "pop") {
+  if (t < t0) return;
+  const p = (t - t0) / 0.35;
+  const a = clamp((t - t0) / 0.18);
+  const s = kind === "pop" ? Math.max(0.01, easeBack(p)) : 1;
+  const dy = kind === "up" ? (1 - easeOut(p)) * 60 : 0;
+  const size = fitFont(text, px, fam, weight, maxW);
+  ctx.save();
+  ctx.globalAlpha = a;
+  ctx.translate(x, y + dy);
+  ctx.scale(s, s);
+  ctx.font = font(size, fam, weight);
+  ctx.textAlign = "center"; ctx.textBaseline = "middle";
+  ctx.shadowColor = "rgba(0,0,0,0.75)"; ctx.shadowBlur = 18; ctx.shadowOffsetY = 4;
+  ctx.lineWidth = Math.max(4, size / 14); ctx.strokeStyle = "rgba(0,0,0,0.85)"; ctx.lineJoin = "round";
+  ctx.strokeText(text, 0, 0);
+  ctx.shadowBlur = 0; ctx.shadowOffsetY = 0;
+  ctx.fillStyle = color; ctx.fillText(text, 0, 0);
+  ctx.restore();
+}
+
+function rr(x, y, w, h, r) { ctx.beginPath(); ctx.roundRect(x, y, w, h, r); }
+
+function popBox(t, t0, x, y, w, h, fill, stroke, r = 28, fn) {
+  if (t < t0) return;
+  const s = Math.max(0.01, easeBack((t - t0) / 0.35)), a = clamp((t - t0) / 0.18);
+  ctx.save(); ctx.globalAlpha = a;
+  ctx.translate(x + w / 2, y + h / 2); ctx.scale(s, s); ctx.translate(-(x + w / 2), -(y + h / 2));
+  ctx.shadowColor = "rgba(0,0,0,0.6)"; ctx.shadowBlur = 30;
+  rr(x, y, w, h, r); ctx.fillStyle = fill; ctx.fill();
+  ctx.shadowBlur = 0;
+  if (stroke) { ctx.lineWidth = 6; ctx.strokeStyle = stroke; ctx.stroke(); }
+  if (fn) fn();
+  ctx.restore();
+}
+
+function plainText(text, x, y, px, color, fam = "Poppins", weight = "700", align = "center", maxW = 900) {
+  const size = fitFont(text, px, fam, weight, maxW);
+  ctx.font = font(size, fam, weight); ctx.fillStyle = color; ctx.textAlign = align; ctx.textBaseline = "middle";
+  ctx.fillText(text, x, y);
+}
+
+function wrapLines(text, px, fam, weight, maxW) {
+  ctx.font = font(px, fam, weight);
+  const words = text.split(" "); const lines = []; let cur = "";
+  for (const w of words) { const test = cur ? cur + " " + w : w; if (ctx.measureText(test).width > maxW && cur) { lines.push(cur); cur = w; } else cur = test; }
+  if (cur) lines.push(cur); return lines;
+}
+
+// ---------- background ----------
+function drawImg(pic, t, d, idx, alpha) {
+  const img = pic.img || pic;
+  if (pic.blur && $("fx3d") && $("fx3d").checked) return drawImg3d(pic, t, d, idx, alpha);
+  const z = 1.04 + 0.12 * clamp(t / d);
+  const sc = Math.max(W / img.width, H / img.height) * z;
+  const iw = img.width * sc, ih = img.height * sc;
+  const dx = (idx % 2 ? -1 : 1) * 25 * clamp(t / d);
+  ctx.save(); ctx.globalAlpha = alpha; ctx.drawImage(img, (W - iw) / 2 + dx, (H - ih) / 2, iw, ih); ctx.restore();
+}
+// 3D card: photo on a rotating card with perspective, blurred copy behind
+function drawImg3d(pic, t, d, idx, alpha) {
+  const img = pic.img, p = clamp(t / d), dir = idx % 2 ? 1 : -1;
+  ctx.save(); ctx.globalAlpha = alpha;
+  const bz = 1.15 + 0.08 * p, bs = Math.max(W / pic.blur.width, H / pic.blur.height) * bz;
+  ctx.drawImage(pic.blur, (W - pic.blur.width * bs) / 2, (H - pic.blur.height * bs) / 2, pic.blur.width * bs, pic.blur.height * bs);
+  // card size keeps photo aspect inside 920 x 1180
+  const asp = img.width / img.height;
+  let cw = 920, ch = cw / asp; if (ch > 1180) { ch = 1180; cw = ch * asp; } if (ch < 620) { ch = 620; }
+  const grow = 1 + 0.06 * p; cw *= grow; ch *= grow;
+  const cx = W / 2, cy = 960;
+  let ang = dir * (12 - 24 * p) * Math.PI / 180;
+  if (t < 0.55) ang += dir * (1 - easeOut(t / 0.55)) * 75 * Math.PI / 180;
+  const F = 2000, N = 64, cosA = Math.cos(ang), sinA = Math.sin(ang);
+  const casp = cw / ch, iasp = img.width / img.height;
+  let sx = 0, sy = 0, sw = img.width, sh = img.height;
+  if (iasp > casp) { sw = img.height * casp; sx = (img.width - sw) / 2; } else { sh = img.width / casp; sy = (img.height - sh) / 2; }
+  const proj = (xl) => { const z = xl * sinA, s = F / (F + z); return [cx + xl * cosA * s, s]; };
+  const [lx, ls] = proj(-cw / 2), [rx, rs] = proj(cw / 2);
+  ctx.fillStyle = "rgba(0,0,0,0.45)"; ctx.beginPath();
+  ctx.moveTo(lx + 20, cy - ch * ls / 2 + 30); ctx.lineTo(rx + 20, cy - ch * rs / 2 + 30); ctx.lineTo(rx + 20, cy + ch * rs / 2 + 30); ctx.lineTo(lx + 20, cy + ch * ls / 2 + 30); ctx.closePath();
+  ctx.filter = "blur(18px)"; ctx.fill(); ctx.filter = "none";
+  for (let k = 0; k < N; k++) {
+    const xa = -cw / 2 + cw * k / N, xb = -cw / 2 + cw * (k + 1) / N;
+    const [x0, s0] = proj(xa), [x1, s1] = proj(xb), sm = (s0 + s1) / 2, hh = ch * sm;
+    const L = Math.min(x0, x1), Wd = Math.abs(x1 - x0) + 1;
+    ctx.drawImage(img, sx + sw * k / N, sy, sw / N, sh, L, cy - hh / 2, Wd, hh);
+  }
+  const shade = Math.abs(Math.sin(ang)) * 0.35;
+  ctx.strokeStyle = "rgba(255,214,10,0.85)"; ctx.lineWidth = 6; ctx.beginPath();
+  ctx.moveTo(lx, cy - ch * ls / 2); ctx.lineTo(rx, cy - ch * rs / 2); ctx.lineTo(rx, cy + ch * rs / 2); ctx.lineTo(lx, cy + ch * ls / 2); ctx.closePath(); ctx.stroke();
+  if (shade > 0.01) { ctx.fillStyle = `rgba(0,0,0,${shade})`; ctx.fill(); }
+  ctx.restore();
+}
+function drawBg(img, t, d, idx, light) {
+  ctx.fillStyle = C.bg; ctx.fillRect(0, 0, W, H);
+  const list = Array.isArray(img) ? img : (img ? [img] : []);
+  if (list.length) {
+    const seg = d / list.length, k = Math.min(list.length - 1, Math.floor(t / seg)), lt = t - k * seg;
+    if (k > 0 && lt < 0.4) drawImg(list[k - 1], seg + lt, seg, idx + k - 1, 1);
+    drawImg(list[k], lt, seg, idx + k, k > 0 ? clamp(lt / 0.4) : 1);
+  } else {
+    const g = ctx.createRadialGradient(W / 2, H * 0.45, 50, W / 2, H * 0.45, 900);
+    g.addColorStop(0, "#2a2a36"); g.addColorStop(1, C.bg); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  }
+  const g = ctx.createLinearGradient(0, 0, 0, H);
+  g.addColorStop(0, "rgba(10,10,16,0.82)"); const is3d = list.length && list[0].blur && $("fx3d") && $("fx3d").checked; const mid = is3d ? (light ? 0.1 : 0.45) : (light ? 0.3 : 0.55); g.addColorStop(0.35, `rgba(10,10,16,${mid})`);
+  g.addColorStop(0.65, `rgba(10,10,16,${mid})`); g.addColorStop(1, "rgba(10,10,16,0.92)");
+  ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+}
+
+function brandTag() {
+  ctx.save();
+  ctx.font = font(44, "Archivo"); const a = "KYA SCENE ", b = "HAI?";
+  const wa = ctx.measureText(a).width, wb = ctx.measureText(b).width, w = wa + wb + 56;
+  const x = (W - w) / 2, y = 92;
+  rr(x, y, w, 76, 18); ctx.fillStyle = "rgba(0,0,0,0.65)"; ctx.fill(); ctx.lineWidth = 4; ctx.strokeStyle = C.y; ctx.stroke();
+  ctx.textBaseline = "middle"; ctx.textAlign = "left";
+  ctx.fillStyle = C.w; ctx.fillText(a, x + 28, y + 40); ctx.fillStyle = C.y; ctx.fillText(b, x + 28 + wa, y + 40);
+  ctx.restore();
+}
+
+// ---------- CINEMATIC style (shayari / songs) ----------
+const MOODS = {
+  sad:   { acc: "#7FA7D9", glow: "rgba(90,130,200,", parts: "rain" },
+  love:  { acc: "#F2B8A0", glow: "rgba(240,140,150,", parts: "bokeh" },
+  maa:   { acc: "#F5C26B", glow: "rgba(245,170,80,", parts: "dust" },
+  dosti: { acc: "#7ED6B3", glow: "rgba(80,200,160,", parts: "dust" },
+  zindagi:{ acc: "#E8D5A8", glow: "rgba(220,190,130,", parts: "dust" },
+  yaad:  { acc: "#B9A3E8", glow: "rgba(150,120,220,", parts: "rain" },
+  sufi:  { acc: "#E6C35C", glow: "rgba(60,170,120,", parts: "dust" },
+};
+const mood = () => MOODS[(CFG && CFG.mood) || "sad"] || MOODS.sad;
+const hash = (k) => { const x = Math.sin(k * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
+let GRAIN = null;
+function grainTiles() {
+  if (GRAIN) return GRAIN;
+  GRAIN = [0, 1, 2, 3].map(() => { const c = new OffscreenCanvas(270, 480), o = c.getContext("2d"), im = o.createImageData(270, 480);
+    for (let i = 0; i < im.data.length; i += 4) { const v = Math.random() * 255; im.data[i] = im.data[i + 1] = im.data[i + 2] = v; im.data[i + 3] = 255; }
+    o.putImageData(im, 0, 0); return c; });
+  return GRAIN;
+}
+let FOCUS = 0;
+function cineImg(pic, t, d, alpha) {
+  const img = pic.img || pic, p = clamp(t / Math.max(d, 0.1));
+  const z = 1.0 + 0.08 * p, sc = Math.max(W / img.width, H / img.height) * z;
+  const iw = img.width * sc, ih = img.height * sc;
+  ctx.save(); ctx.globalAlpha = alpha; ctx.filter = `saturate(0.8) contrast(1.05) brightness(0.8)${FOCUS > 0.02 ? ` blur(${(FOCUS * 5).toFixed(1)}px)` : ""}`;
+  ctx.drawImage(img, (W - iw) / 2 - 20 * p, (H - ih) / 2 - 10 * p, iw, ih); ctx.filter = "none"; ctx.restore();
+}
+function cineBg(list, lt, d, prevList, now) {
+  const M = mood();
+  ctx.fillStyle = "#0B0B12"; ctx.fillRect(0, 0, W, H);
+  if (prevList && prevList.length && lt < 0.7) cineImg(prevList[prevList.length - 1], d + lt, d + 0.7, 1);
+  if (list && list.length) cineImg(list[0], lt, d, prevList && prevList.length ? clamp(lt / 0.7) : 1);
+  else { const g = ctx.createRadialGradient(W / 2, H * 0.4, 50, W / 2, H * 0.4, 1100); g.addColorStop(0, "#232338"); g.addColorStop(1, "#0B0B12"); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H); }
+  // colour grade
+  ctx.save(); ctx.globalCompositeOperation = "soft-light"; ctx.fillStyle = M.acc; ctx.globalAlpha = 0.35; ctx.fillRect(0, 0, W, H); ctx.restore();
+  const g2 = ctx.createLinearGradient(0, 0, 0, H);
+  g2.addColorStop(0, "rgba(5,5,10,0.75)"); g2.addColorStop(0.3, "rgba(5,5,10,0.35)"); g2.addColorStop(0.6, "rgba(5,5,10,0.45)"); g2.addColorStop(1, "rgba(5,5,10,0.9)");
+  ctx.fillStyle = g2; ctx.fillRect(0, 0, W, H);
+  // particles
+  ctx.save();
+  if (M.parts === "rain") {
+    ctx.strokeStyle = "rgba(200,220,255,0.18)"; ctx.lineWidth = 2;
+    for (let k = 0; k < 90; k++) { const x = (hash(k) * W + now * 40) % W, y = (hash(k + 99) * H + now * (900 + hash(k + 7) * 500)) % H; ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x - 6, y + 38); ctx.stroke(); }
+  } else {
+    for (let k = 0; k < 45; k++) {
+      const r = M.parts === "bokeh" ? 10 + hash(k + 3) * 28 : 2 + hash(k + 3) * 4;
+      const x = (hash(k) * W + Math.sin(now * 0.4 + k) * 30) % W, y = (hash(k + 50) * H - now * (12 + hash(k + 9) * 25) + H * 10) % H;
+      ctx.globalAlpha = (M.parts === "bokeh" ? 0.12 : 0.35) * (0.5 + 0.5 * Math.sin(now * 1.3 + k));
+      ctx.fillStyle = M.parts === "bokeh" ? M.acc : "#FFF3D6"; ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fill();
+    }
+  }
+  ctx.restore();
+  // light leak at scene start
+  if (lt < 0.6) { ctx.save(); ctx.globalCompositeOperation = "screen"; const a = (1 - lt / 0.6) * 0.4;
+    const lg = ctx.createRadialGradient(W * 0.15, H * 0.2, 10, W * 0.15, H * 0.2, 900); lg.addColorStop(0, M.glow + a + ")"); lg.addColorStop(1, M.glow + "0)");
+    ctx.fillStyle = lg; ctx.fillRect(0, 0, W, H); ctx.restore(); }
+  // vignette
+  const vg = ctx.createRadialGradient(W / 2, H / 2, H * 0.25, W / 2, H / 2, H * 0.75);
+  vg.addColorStop(0, "rgba(0,0,0,0)"); vg.addColorStop(1, "rgba(0,0,0,0.8)"); ctx.fillStyle = vg; ctx.fillRect(0, 0, W, H);
+}
+function cineOverlay(now, total) {
+  const M = mood();
+  // film grain
+  const tiles = grainTiles(), tl = tiles[Math.floor(now * 24) % 4];
+  ctx.save(); ctx.globalAlpha = 0.09; ctx.globalCompositeOperation = "overlay"; ctx.drawImage(tl, 0, 0, W, H); ctx.restore();
+  // letterbox opening
+  const lb = 170 * (1 - easeOut(now / 1.4)) + 0;
+  if (lb > 1) { ctx.fillStyle = "#000"; ctx.fillRect(0, 0, W, lb); ctx.fillRect(0, H - lb, W, lb); }
+  // signature + thin progress
+  ctx.save(); ctx.font = "600 30px Poppins"; ctx.textAlign = "center"; ctx.fillStyle = "rgba(255,255,255,0.55)";
+  ctx.fillText("— " + ((CFG && CFG.takhallus) || "Kya Scene Hai?") + " —", W / 2, 1420); ctx.restore();
+  ctx.fillStyle = M.acc; ctx.globalAlpha = 0.8; ctx.fillRect(0, H - 6, W * clamp(now / total), 6); ctx.globalAlpha = 1;
+}
+// word layout for Devanagari line, wrapped, centred
+function layoutWords(words, px, maxW, fam) {
+  ctx.font = `${px}px ${fam}`; const sp = ctx.measureText(" ").width;
+  const lines = []; let cur = [], w = 0;
+  for (const wd of words) { const ww = ctx.measureText(wd).width; if (cur.length && w + sp + ww > maxW) { lines.push({ ws: cur, w }); cur = []; w = 0; } w += (cur.length ? sp : 0) + ww; cur.push({ t: wd, w: ww }); }
+  if (cur.length) lines.push({ ws: cur, w });
+  return { lines, sp };
+}
+function revealLine(text, y, px, prog, hlWord, done, fam = "'Tiro Devanagari Hindi'") {
+  const words = text.split(/\s+/).filter(Boolean); const M = mood();
+  const { lines, sp } = layoutWords(words, px, 940, fam);
+  const tot = words.reduce((a, w) => a + w.length + 2, 0); let acc = 0, idx = 0;
+  const lh = px * 1.45, y0 = y - (lines.length - 1) * lh / 2;
+  lines.forEach((ln, li) => {
+    let x = (W - ln.w) / 2;
+    for (const wd of ln.ws) {
+      const st = acc / tot; acc += wd.t.length + 2; idx++;
+      const a = done ? 1 : clamp((prog - st) / 0.08);
+      if (a > 0) {
+        ctx.save(); ctx.globalAlpha = done ? 0.42 : a;
+        if (!done && a < 1) ctx.filter = `blur(${(1 - a) * 10}px)`;
+        ctx.font = `${px}px ${fam}`; ctx.textAlign = "left"; ctx.textBaseline = "middle";
+        ctx.shadowColor = "rgba(0,0,0,0.85)"; ctx.shadowBlur = 24;
+        const clean = wd.t.replace(/[,।!?…]/g, ""), isHl = hlWord && clean === hlWord && !done;
+        if (isHl) { ctx.shadowColor = M.acc; ctx.shadowBlur = 38; }
+        ctx.fillStyle = isHl ? M.acc : "#FFF8EC";
+        ctx.fillText(wd.t, x, y0 + li * lh + (1 - a) * 14);
+        ctx.restore();
+      }
+      x += wd.w + sp;
+    }
+  });
+  return y0 + (lines.length - 1) * lh + lh * 0.75;
+}
+const CR = {
+  cHook(t, d, D) {
+    const a = clamp(t / 0.6);
+    ctx.save(); ctx.globalAlpha = a; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+    ctx.font = "600 34px Poppins"; ctx.fillStyle = mood().acc; ctx.fillText((D.tag || "").toUpperCase(), W / 2, 560); ctx.restore();
+    revealLine(D.text, 760, 84, clamp(t / (d * 0.8)), D.hl, false, "'Rozha One'");
+    if (D.ro) { ctx.save(); ctx.globalAlpha = clamp((t - d * 0.6) / 0.5) * 0.8; ctx.font = "400 40px Poppins"; ctx.textAlign = "center"; ctx.fillStyle = "#EDE6DA"; ctx.fillText(D.ro, W / 2, 1000); ctx.restore(); }
+  },
+  cSher(t, d, D) {
+    const lines = D.lines || []; let y = lines.length > 1 ? 620 : 760; const rd = D.rd || 0, tl = t - rd;
+    lines.forEach((L, k) => {
+      const last = k === lines.length - 1, repeating = !last && rd > 0 && t < rd;
+      const yEnd = revealLine(L.hi, y, 76, last ? clamp(tl / (D.vdur || d) / 0.92) : 1, L.hl, !last && !repeating);
+      if (L.ro) { ctx.save(); ctx.globalAlpha = (last ? clamp((tl - (D.vdur || d) * 0.55) / 0.6) : 1) * (last ? 0.82 : repeating ? 0.7 : 0.38);
+        ctx.font = "400 36px Poppins"; ctx.textAlign = "center"; ctx.fillStyle = "#EDE6DA"; ctx.fillText(L.ro, W / 2, yEnd + 10); ctx.restore(); }
+      y = yEnd + 150;
+    });
+  },
+  cOutro(t, d, D) {
+    revealLine(D.big, 760, 88, clamp(t / 0.9), null, false, "'Rozha One'");
+    ctx.save(); ctx.globalAlpha = clamp((t - 0.6) / 0.5); ctx.textAlign = "center"; ctx.font = "600 42px Poppins"; ctx.fillStyle = mood().acc;
+    ctx.fillText(D.sub || "", W / 2, 920); ctx.restore();
+  }
+};
+// soft generative piano (original) for cinematic mode
+function makeReverb(ac, sec = 2.2) {
+  const len = Math.floor(ac.sampleRate * sec), b = ac.createBuffer(2, len, ac.sampleRate);
+  for (let c = 0; c < 2; c++) { const d = b.getChannelData(c); for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / len, 2.5); }
+  const cv = ac.createConvolver(); cv.buffer = b; return cv;
+}
+function schedulePiano(ac, dest, t0, total) {
+  const minor = !["love", "dosti", "zindagi"].includes((CFG && CFG.mood) || "sad");
+  const prog = minor ? [[57, 60, 64], [53, 57, 60], [48, 52, 55], [55, 59, 62]] : [[48, 52, 55], [55, 59, 62], [57, 60, 64], [53, 57, 60]];
+  const out = ac.createGain(); out.gain.value = 0; out.connect(dest);
+  out.gain.setValueAtTime(0, t0); out.gain.linearRampToValueAtTime(0.16, t0 + 1.5);
+  out.gain.setValueAtTime(0.16, t0 + Math.max(1.6, total - 2)); out.gain.linearRampToValueAtTime(0, t0 + total);
+  const rv = makeReverb(ac), wet = ac.createGain(); wet.gain.value = 0.55; rv.connect(wet); wet.connect(out);
+  const dry = ac.createGain(); dry.gain.value = 0.6; dry.connect(out);
+  const lp = ac.createBiquadFilter(); lp.type = "lowpass"; lp.frequency.value = 2600; lp.connect(dry); lp.connect(rv);
+  const hz = (m) => 440 * Math.pow(2, (m - 69) / 12);
+  const note = (m, t, vel, len = 2.8) => {
+    [1, 2, 3].forEach((h, hi) => { const o = ac.createOscillator(); o.type = hi ? "sine" : "triangle"; o.frequency.value = hz(m) * h;
+      const g = ac.createGain(); const v = vel * [0.5, 0.18, 0.06][hi];
+      g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(v, t + 0.01); g.gain.exponentialRampToValueAtTime(0.0008, t + len);
+      o.connect(g); g.connect(lp); o.start(t); o.stop(t + len + 0.05); });
+  };
+  const beat = 60 / 64, bar = beat * 4;
+  for (let b = 0, t = t0; t < t0 + total; b++, t += bar) {
+    const ch = prog[b % 4];
+    note(ch[0] - 12, t, 0.5, 4.5);
+    const arp = [ch[0], ch[1], ch[2], ch[1] + 12, ch[2], ch[1]];
+    arp.forEach((m, k) => { const tk = t + k * (bar / 6); if (tk < t0 + total - 0.5) note(m, tk, 0.22 + 0.06 * hash(b * 7 + k), 2.4); });
+  }
+}
+// ---------- MOOD SCORE: original generative music per shayari mood (raga-flavoured, no samples, copyright-free) ----------
+const SCORES = {
+  sad:     { root: 50, bpm: 56, beats: 4, scale: [0, 2, 3, 5, 7, 8, 10], ch: [[0, 3, 7], [-4, 0, 3], [-2, 2, 5], [0, 3, 7]], lead: "piano", drone: 1, pad: 0.8, rain: 1, mel: [7, 5, 3, 2, 0] },
+  love:    { root: 52, bpm: 66, beats: 4, scale: [0, 2, 4, 6, 7, 9, 11], ch: [[0, 4, 7, 11], [-3, 0, 4, 7], [5, 9, 12], [7, 11, 14]], lead: "flute", drone: 0.7, pad: 1, mel: [4, 6, 7, 11, 9] },
+  maa:     { root: 55, bpm: 72, beats: 3, scale: [0, 2, 4, 7, 9], ch: [[0, 4, 7], [5, 9, 12], [0, 4, 7], [7, 11, 14]], lead: "bell", drone: 0.8, pad: 0.7, mel: [4, 2, 0, 7, 4] },
+  dosti:   { root: 55, bpm: 84, beats: 4, scale: [0, 2, 4, 7, 9], ch: [[0, 4, 7], [7, 11, 14], [9, 12, 16], [5, 9, 12]], lead: "guitar", drone: 0, pad: 0.6, mel: [7, 9, 4, 2, 0] },
+  zindagi: { root: 50, bpm: 70, beats: 4, scale: [0, 2, 3, 5, 7, 9, 10], ch: [[0, 3, 7, 10], [5, 9, 12], [0, 3, 7, 10], [-2, 2, 5]], lead: "flute", drone: 1, pad: 0.9, mel: [10, 9, 7, 3, 2] },
+  yaad:    { root: 52, bpm: 58, beats: 4, scale: [0, 2, 3, 5, 7, 8, 10], ch: [[0, 3, 7], [5, 8, 12], [-4, 0, 3], [-5, -1, 2]], lead: "echo", drone: 0.6, pad: 1, rain: 0.6, mel: [3, 2, 0, 7, 5] },
+};
+SCORES.sufi = SCORES.zindagi;
+const _pk = new Map();
+function pluckBuf(ac, f, dur = 2.2) {
+  const key = ac.sampleRate + ":" + Math.round(f * 10) + ":" + dur; if (_pk.has(key) && _pk.get(key).ac === ac) return _pk.get(key).b;
+  const b0 = pluckRaw(ac, f, dur); _pk.set(key, { ac, b: b0 }); return b0;
+}
+function pluckRaw(ac, f, dur) {
+  const sr = ac.sampleRate, N = Math.max(2, Math.round(sr / f)), len = Math.round(sr * dur), b = ac.createBuffer(1, len, sr), d = b.getChannelData(0);
+  for (let i = 0; i < N; i++) d[i] = Math.random() * 2 - 1;
+  for (let i = N; i < len; i++) d[i] = 0.497 * (d[i - N] + d[i - N + 1]);
+  return b;
+}
+function scheduleScore(ac, dest, t0, total, moodKey, accents = []) {
+  const S = SCORES[moodKey] || SCORES.sad, hz = (m) => 440 * Math.pow(2, (m - 69) / 12), R = S.root;
+  const out = ac.createGain(); out.connect(dest);
+  out.gain.setValueAtTime(0, t0); out.gain.linearRampToValueAtTime(1, t0 + 2.0);
+  out.gain.setValueAtTime(1, t0 + Math.max(2.1, total - 2.2)); out.gain.linearRampToValueAtTime(0, t0 + total);
+  const rv = makeReverb(ac, 3.0), wet = ac.createGain(); wet.gain.value = 0.5; rv.connect(wet); wet.connect(out);
+  const bus = ac.createGain(); bus.gain.value = 0.55; bus.connect(out); bus.connect(rv);
+  const beat = 60 / S.bpm, bar = beat * S.beats, end = t0 + total;
+  const env = (g, t, a, peak, len) => { g.gain.setValueAtTime(0.0001, t); g.gain.linearRampToValueAtTime(peak, t + a); g.gain.exponentialRampToValueAtTime(0.0006, t + len); };
+  const voices = {
+    piano(m, t, v, len = 3) { [1, 2, 3].forEach((h, k) => { const o = ac.createOscillator(); o.type = k ? "sine" : "triangle"; o.frequency.value = hz(m) * h; const g = ac.createGain(); env(g, t, 0.008, v * [0.5, 0.16, 0.05][k], len); o.connect(g); g.connect(bus); o.start(t); o.stop(t + len + 0.1); }); },
+    bell(m, t, v, len = 2.5) { [[1, 0.5], [2.76, 0.18], [5.4, 0.07]].forEach(([r, a]) => { const o = ac.createOscillator(); o.frequency.value = hz(m) * r; const g = ac.createGain(); env(g, t, 0.004, v * a, len / r ** 0.3); o.connect(g); g.connect(bus); o.start(t); o.stop(t + len + 0.1); }); },
+    flute(m, t, v, len = 1.6) {
+      const o = ac.createOscillator(); o.type = "sine"; o.frequency.value = hz(m);
+      const lfo = ac.createOscillator(), ld = ac.createGain(); lfo.frequency.value = 5.2; ld.gain.value = hz(m) * 0.006; lfo.connect(ld); ld.connect(o.frequency);
+      const o2 = ac.createOscillator(); o2.type = "triangle"; o2.frequency.value = hz(m) * 2; const g2 = ac.createGain(); g2.gain.value = 0.12; o2.connect(g2);
+      const g = ac.createGain(); g.gain.setValueAtTime(0.0001, t); g.gain.linearRampToValueAtTime(v * 0.42, t + 0.14); g.gain.setValueAtTime(v * 0.38, t + len * 0.7); g.gain.linearRampToValueAtTime(0.0001, t + len);
+      o.connect(g); g2.connect(g); g.connect(bus); [o, o2, lfo].forEach(x => { x.start(t); x.stop(t + len + 0.05); });
+    },
+    guitar(m, t, v) { const s = ac.createBufferSource(); s.buffer = pluckBuf(ac, hz(m)); const g = ac.createGain(); g.gain.value = v * 0.9; const lp = ac.createBiquadFilter(); lp.frequency.value = 3200; s.connect(lp); lp.connect(g); g.connect(bus); s.start(t); },
+  };
+  voices.echo = (m, t, v) => { voices.piano(m, t, v, 3.2); voices.piano(m, t + beat * 0.75, v * 0.38, 2.6); voices.piano(m, t + beat * 1.5, v * 0.15, 2.2); };
+  // tanpura-style drone: Pa Sa' Sa' Sa cycle, soft plucks + sustained low Sa
+  if (S.drone) {
+    const dl = ac.createOscillator(); dl.type = "sawtooth"; dl.frequency.value = hz(R - 12); const lp = ac.createBiquadFilter(); lp.frequency.value = 420;
+    const dg = ac.createGain(); dg.gain.setValueAtTime(0, t0); dg.gain.linearRampToValueAtTime(0.05 * S.drone, t0 + 3); dl.connect(lp); lp.connect(dg); dg.connect(bus); dl.start(t0); dl.stop(end);
+    const cyc = [R - 5, R, R, R - 12], step = 1.3;
+    for (let t = t0 + 0.4, k = 0; t < end - 1; t += step, k++) { const s = ac.createBufferSource(); s.buffer = pluckBuf(ac, hz(cyc[k % 4]), 3.5); const g = ac.createGain(); g.gain.value = 0.16 * S.drone; const f = ac.createBiquadFilter(); f.frequency.value = 2200; s.connect(f); f.connect(g); g.connect(bus); s.start(t); }
+  }
+  // warm pad + bass + lead melody, chord per bar
+  for (let b = 0, t = t0; t < end - 0.5; b++, t += bar) {
+    const ch = S.ch[b % S.ch.length];
+    if (S.pad) ch.forEach((iv, k) => [-6, 6].forEach(dt => {
+      const o = ac.createOscillator(); o.type = "sawtooth"; o.frequency.value = hz(R + iv); o.detune.value = dt;
+      const f = ac.createBiquadFilter(); f.frequency.value = 700; const g = ac.createGain(); const p = 0.022 * S.pad / ch.length * 3;
+      g.gain.setValueAtTime(0.0001, t); g.gain.linearRampToValueAtTime(p, t + bar * 0.45); g.gain.linearRampToValueAtTime(0.0001, t + bar + 0.6);
+      o.connect(f); f.connect(g); g.connect(bus); o.start(t); o.stop(t + bar + 0.7);
+    }));
+    voices.piano(R + ch[0] - 12, t, 0.45, bar + 1);
+    if (S.lead === "guitar") { for (let k = 0; k < S.beats * 2; k++) { const tk = t + k * beat / 2; if (tk < end - 0.5) voices.guitar(R + ch[[0, 1, 2, 1][k % 4] % ch.length] + (k % 4 === 2 ? 12 : 0), tk, 0.35 + 0.1 * hash(b * 9 + k)); } }
+    else if (S.lead === "piano" || S.lead === "echo" || S.lead === "bell") {
+      const arp = [ch[0], ch[1], ch[2], ch[1] + 12, ch[2], ch[1]], steps = S.beats * 2;
+      for (let k = 0; k < steps; k++) { const tk = t + k * (bar / steps); if (tk < end - 0.8 && (S.lead !== "echo" || k % 2 === 0)) (S.lead === "bell" ? voices.bell : voices.piano)(R + 12 + arp[k % arp.length], tk, 0.2 + 0.06 * hash(b * 7 + k), 2.4); }
+    } else { ch.forEach((iv, k) => voices.piano(R + iv, t + k * 0.06, 0.16, bar)); }
+    // melody motif every 2nd bar (fills the pauses, voice ducks it)
+    if (b % 2 === 1) { const mel = S.mel; for (let k = 0; k < mel.length; k++) { const tk = t + k * beat * (S.beats === 3 ? 0.6 : 0.75); if (tk < end - 1) (S.lead === "flute" ? voices.flute : S.lead === "guitar" ? voices.flute : voices.bell)(R + 12 + mel[(k + b) % mel.length], tk, 0.3, beat * 1.1); } }
+  }
+  // soft rain ambience for sad moods
+  if (S.rain) { const n = ac.createBufferSource(); n.buffer = noiseBuf(ac, 2); n.loop = true; const bp = ac.createBiquadFilter(); bp.type = "bandpass"; bp.frequency.value = 2500; bp.Q.value = 0.4; const g = ac.createGain(); g.gain.value = 0.018 * S.rain; n.connect(bp); bp.connect(g); g.connect(out); n.start(t0); n.stop(end); }
+  // word accents: punch-line of each sher gets a bell + swell, outro gets a resolving chord
+  for (const a of accents) {
+    const t = t0 + a.t; if (t >= end - 0.3) continue;
+    if (a.kind === "punch") { voices.bell(R + 24, t, 0.35, 3); voices.bell(R + 19, t + 0.02, 0.2, 3); const sw = ac.createGain(); env(sw, t - 0.6, 0.6, 0.05, 2.5); const o = ac.createOscillator(); o.type = "sawtooth"; o.frequency.value = hz(R + 12); const f = ac.createBiquadFilter(); f.frequency.value = 1200; o.connect(f); f.connect(sw); sw.connect(rv); o.start(t - 0.6); o.stop(t + 2.6); }
+    else if (a.kind === "end") { S.ch[0].forEach((iv, k) => voices.piano(R + iv, t + k * 0.09, 0.3, 4)); voices.bell(R + 24, t + 0.3, 0.25, 4); }
+  }
+}
+// sidechain-style ducking: music dips while the voice speaks, rises in pauses
+function duckNode(ac, dest, t0, spans) {
+  const g = ac.createGain(); g.connect(dest); g.gain.setValueAtTime(1, t0);
+  for (const [a, b] of spans) { g.gain.setTargetAtTime(0.42, t0 + a - 0.15, 0.08); g.gain.setTargetAtTime(1, t0 + b + 0.1, 0.35); }
+  return g;
+}
+let BGFILE = null;
+async function loadBgFile(ac) {
+  const f = $("bgfile") && $("bgfile").files[0]; if (!f) return null;
+  try { return await ac.decodeAudioData(await f.arrayBuffer()); } catch (e) { log("Music file padh nahi paya: " + em(e)); return null; }
+}
+function scheduleBgFile(ac, dest, buf, t0, total) {
+  const src = ac.createBufferSource(); src.buffer = buf; src.loop = true;
+  const g = ac.createGain(); g.gain.setValueAtTime(0, t0); g.gain.linearRampToValueAtTime(0.22, t0 + 1.2);
+  g.gain.setValueAtTime(0.22, t0 + Math.max(1.3, total - 2)); g.gain.linearRampToValueAtTime(0, t0 + total);
+  src.connect(g); g.connect(dest); src.start(t0); src.stop(t0 + total + 0.1);
+}
+const isCine = () => CFG && CFG.style === "cinematic";
+
+// ---------- scene renderers (content area y 230..1380) ----------
+const R = {
+  storyTitle(t, d, D) {
+    popBox(t, 0.0, 390, 280, 300, 100, C.y, null, 50, () => plainText(D.ep, 540, 331, 64, "#111", "Anton", "", "center", 260));
+    popText(t, 0.2, D.series, 540, 450, 60, C.w, "Poppins", "800");
+    const sh = t > 0.9 && t < 1.5 ? Math.sin(t * 60) * 6 : 0;
+    ctx.save(); ctx.translate(sh, 0);
+    popText(t, 0.45, D.l1, 540, 640, 130, C.w);
+    popText(t, 0.8, D.l2, 540, 820, 170, C.y);
+    ctx.restore();
+    if (D.l3) popBox(t, 1.3, 140, 980, 800, 120, C.p, null, 60, () => plainText(D.l3, 540, 1041, 62, C.w, "Poppins", "800", "center", 740));
+  },
+  story(t, d, D) {
+    let y = 320;
+    if (D.year) { popBox(t, 0.0, 340, 260, 400, 110, C.p, null, 55, () => plainText(D.year, 540, 316, 72, C.w, "Anton", "", "center", 360)); y = 470; }
+    const lines = wrapLines(D.head, 118, "Anton", "", 960);
+    lines.forEach((l, i) => popText(t, 0.2 + i * 0.15, l, 540, y + i * 135, 118, i === lines.length - 1 && D.hl ? C.y : C.w));
+    if (D.sub) {
+      const yb = y + lines.length * 135 + 40;
+      popBox(t, d * 0.4, 90, yb, 900, 150, "rgba(15,15,22,0.9)", C.y, 30, () => {
+        const sl = wrapLines(D.sub, 56, "Poppins", "800", 840);
+        sl.forEach((l, k) => plainText(l, 540, yb + 75 - (sl.length - 1) * 33 + k * 66, 56, C.w, "Poppins", "800", "center", 860));
+      });
+    }
+  },
+  timeline(t, d, D) {
+    popText(t, 0.0, D.title, 540, 320, 100, C.w);
+    const n = D.items.length, top = 500, bot = 1300, x = 230, step = (bot - top) / (n - 1);
+    const p = easeOut(t / 1.2);
+    ctx.save(); ctx.strokeStyle = "rgba(255,255,255,0.5)"; ctx.lineWidth = 10;
+    ctx.beginPath(); ctx.moveTo(x, top); ctx.lineTo(x, top + (bot - top) * p); ctx.stroke(); ctx.restore();
+    D.items.forEach((it, i) => {
+      const t0 = 0.3 + i * 0.35; if (t < t0) return;
+      const y = top + i * step, cur = i === D.cur, a = clamp((t - t0) / 0.3);
+      const pulse = cur ? 1 + 0.12 * Math.sin(t * 6) : 1;
+      ctx.save(); ctx.globalAlpha = a;
+      ctx.beginPath(); ctx.arc(x, y, (cur ? 38 : 24) * pulse, 0, Math.PI * 2); ctx.fillStyle = cur ? C.y : C.w; ctx.fill();
+      plainText(it[0], x + 80, y - 32, cur ? 70 : 56, cur ? C.y : C.w, "Anton", "", "left", 700);
+      plainText(it[1], x + 80, y + 34, cur ? 50 : 44, cur ? C.w : C.m, "Poppins", "800", "left", 720);
+      ctx.restore();
+    });
+  },
+  points(t, d, D) {
+    popText(t, 0.0, D.title, 540, 330, 110, C.y);
+    D.items.forEach((it, i) => {
+      const t0 = 0.4 + i * (d * 0.25), y = 470 + i * 270;
+      popBox(t, t0, 70, y, 940, 230, "rgba(15,15,22,0.92)", [C.p, C.y, C.g][i % 3], 30, () => {
+        plainText(it[0], 110, y + 80, 100, [C.p, C.y, C.g][i % 3], "Anton", "", "left", 840);
+        plainText(it[1], 110, y + 170, 50, C.w, "Poppins", "800", "left", 860);
+      });
+    });
+  },
+  next(t, d, D) {
+    popText(t, 0.0, D.t1, 540, 340, 100, C.w);
+    popText(t, 0.3, D.t2, 540, 520, 160, C.y);
+    if (D.t3) popText(t, 0.6, D.t3, 540, 670, 64, C.w, "Poppins", "800");
+    popBox(t, d * 0.3, 340, 760, 400, 110, C.p, null, 55, () => plainText(D.ep, 540, 816, 66, C.w, "Anton", "", "center", 360));
+    if (t > d * 0.5) {
+      const pulse = 1 + 0.04 * Math.sin((t - d * 0.5) * 6);
+      ctx.save(); ctx.translate(540, 1030); ctx.scale(pulse, pulse); ctx.translate(-540, -1030);
+      popBox(t, d * 0.5, 140, 950, 800, 160, C.y, null, 80, () => plainText(D.btn, 540, 1030, 96, "#111", "Anton", "", "center", 740));
+      ctx.restore();
+    }
+  },
+  hook(t, d, D) {
+    const sh = t > 0.6 && t < 1.4 ? Math.sin(t * 60) * 6 : 0;
+    ctx.save(); ctx.translate(sh, 0);
+    popText(t, 0.0, D.line1, 540, 430, 140, C.w);
+    popText(t, 0.35, D.a, 265, 700, 240, C.p, "Anton", "", 380);
+    popText(t, 0.55, D.mid, 520, 715, 90, C.w, "Anton", "", 110);
+    popText(t, 0.75, D.b, 790, 700, 240, C.y, "Anton", "", 430);
+    ctx.restore();
+    popBox(t, 1.4, 190, 900, 700, 130, C.p, null, 65, () => plainText(D.pill, 540, 966, 74, C.w, "Poppins", "800"));
+    if (t > 0.9) { const p = easeOut((t - 0.9) / 0.5); ctx.save(); ctx.globalAlpha = p; ctx.fillStyle = C.p;
+      const y = 1300 - p * 50; ctx.beginPath(); ctx.moveTo(540, y - 120); ctx.lineTo(450, y - 20); ctx.lineTo(510, y - 20); ctx.lineTo(510, y + 60); ctx.lineTo(570, y + 60); ctx.lineTo(570, y - 20); ctx.lineTo(630, y - 20); ctx.closePath(); ctx.fill(); ctx.restore(); }
+  },
+  twocards(t, d, D) {
+    popText(t, 0.0, D.head, 540, 330, 110, C.w);
+    const card = (t0, x, title, num, tag, col) => {
+      popBox(t, t0, x, 470, 440, 700, "rgba(15,15,22,0.92)", col, 36, () => {
+        plainText(title, x + 220, 560, 54, C.w, "Poppins", "800", "center", 400);
+        const n = Math.round(num * easeOut((t - t0 - 0.2) / 0.9));
+        ctx.font = font(220, "Anton"); ctx.fillStyle = col; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText(String(n), x + 220, 820);
+        rr(x + 50, 1000, 340, 96, 48); ctx.fillStyle = col; ctx.fill();
+        plainText(tag, x + 220, 1049, 52, "#111", "Poppins", "800", "center", 310);
+      });
+    };
+    card(0.4, 70, D.l_title, D.l_num, D.l_tag, C.p);
+    card(Math.min(d * 0.55, 3.2), 570, D.r_title, D.r_num, D.r_tag, C.y);
+  },
+  title2pills(t, d, D) {
+    popText(t, 0.0, D.t1, 540, 380, 170, C.w);
+    popText(t, 0.3, D.t2, 540, 560, 150, C.y);
+    const pill = (t0, y, main, small, col) => popBox(t, t0, 80, y, 920, 210, "rgba(15,15,22,0.92)", col, 30, () => {
+      plainText(main, 540, y + 80, 70, C.w, "Poppins", "800", "center", 860);
+      plainText(small, 540, y + 155, 46, col, "Poppins", "700", "center", 860);
+    });
+    pill(d * 0.25, 760, D.p1, D.p1s, C.p);
+    pill(d * 0.62, 1030, D.p2, D.p2s, C.g);
+  },
+  scaletable(t, d, D) {
+    popText(t, 0.0, D.title, 540, 330, 110, C.w);
+    const top = 470, rh = 118, x = 130, w = 820;
+    D.rows.forEach((r, i) => {
+      const t0 = 0.25 + i * 0.18; if (t < t0) return;
+      const p = easeOut((t - t0) / 0.4);
+      ctx.save(); ctx.globalAlpha = p; ctx.translate((1 - p) * -200, 0);
+      const y = top + i * rh;
+      rr(x, y, w, rh - 16, 20); ctx.fillStyle = r[2]; ctx.fill();
+      const hi = i === D.mark && t > d * 0.5;
+      if (hi) { ctx.lineWidth = 10; ctx.strokeStyle = C.w; ctx.stroke(); }
+      plainText(r[0], x + 40, y + (rh - 16) / 2, 58, i <= 2 ? "#111" : C.w, "Poppins", "800", "left", 460);
+      plainText(r[1], x + w - 40, y + (rh - 16) / 2, 58, i <= 2 ? "#111" : C.w, "Anton", "", "right", 300);
+      ctx.restore();
+    });
+    if (t > d * 0.5) {
+      const p = easeBack((t - d * 0.5) / 0.4), y = top + D.mark * rh + (rh - 16) / 2;
+      ctx.save(); ctx.globalAlpha = clamp(p);
+      ctx.fillStyle = C.w; ctx.beginPath(); ctx.moveTo(x - 10, y); ctx.lineTo(x - 70, y - 40); ctx.lineTo(x - 70, y + 40); ctx.closePath(); ctx.fill();
+      ctx.restore();
+      popText(t, d * 0.5, D.markText + " = Very Poor", 540, top + 6 * rh + 70, 90, C.p);
+    }
+  },
+  bignumber(t, d, D) {
+    popText(t, 0.0, D.t1, 540, 360, 120, C.w);
+    popText(t, 0.25, D.t2, 540, 560, 280, C.y);
+    popText(t, d * 0.45, D.sub, 540, 880, 80, C.w, "Poppins", "800");
+    if (t > d * 0.5) {
+      const n = Math.round(D.num * easeOut((t - d * 0.5) / 1.0));
+      popText(t, d * 0.5, n + D.unit, 540, 1060, 190, C.p, "Anton", "", 980, "none");
+    }
+  },
+  bars(t, d, D) {
+    popText(t, 0.0, D.title, 540, 340, 100, C.w);
+    const max = Math.max(...D.rows.map(r => r[1])), x0 = 440, mw = 520;
+    D.rows.forEach((r, i) => {
+      const t0 = 0.4 + i * (d * 0.22); if (t < t0) return;
+      const y = 520 + i * 170, p = easeOut((t - t0) / 0.8);
+      ctx.save(); ctx.globalAlpha = clamp((t - t0) / 0.2);
+      plainText(r[0], 80, y + 45, 52, r[2], "Poppins", "800", "left", 340);
+      rr(x0, y, mw, 90, 16); ctx.fillStyle = "rgba(255,255,255,0.12)"; ctx.fill();
+      const bw = Math.max(24, mw * (r[1] / max) * p);
+      rr(x0, y, bw, 90, 16); ctx.fillStyle = r[2]; ctx.fill();
+      plainText(String(Math.round(r[1] * p)), x0 + mw + 30, y + 45, 64, r[2], "Anton", "", "left", 140);
+      ctx.restore();
+    });
+    popBox(t, d * 0.62, 90, 1060, 900, 200, "rgba(15,15,22,0.92)", C.p, 30, () => {
+      const lines = wrapLines(D.box, 64, "Poppins", "800", 820);
+      lines.forEach((l, i) => plainText(l, 540, 1160 - (lines.length - 1) * 38 + i * 76, 64, C.w, "Poppins", "800", "center", 840));
+    });
+  },
+  donut(t, d, D) {
+    popText(t, 0.0, D.t1, 540, 360, 110, C.w);
+    const sh = t > 0.4 && t < 1.0 ? Math.sin(t * 70) * 7 : 0;
+    ctx.save(); ctx.translate(sh, 0); popText(t, 0.3, D.t2, 540, 560, 230, C.p); ctx.restore();
+    if (t > d * 0.45) {
+      const p = easeOut((t - d * 0.45) / 1.0), cx = 540, cy = 930, r = 190;
+      ctx.save(); ctx.globalAlpha = clamp((t - d * 0.45) / 0.2);
+      ctx.lineWidth = 70; ctx.lineCap = "butt";
+      ctx.beginPath(); ctx.arc(cx, cy, r, 0, Math.PI * 2); ctx.strokeStyle = "rgba(255,255,255,0.18)"; ctx.stroke();
+      ctx.beginPath(); ctx.arc(cx, cy, r, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * (D.pct / 100) * p); ctx.strokeStyle = C.p; ctx.stroke();
+      ctx.font = font(130, "Anton"); ctx.fillStyle = C.w; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText("~" + Math.round(D.pct * p) + "%", cx, cy);
+      ctx.restore();
+      popText(t, d * 0.5, D.label, 540, 1210, 70, C.w, "Poppins", "800");
+    }
+  },
+  tips(t, d, D) {
+    popText(t, 0.0, D.title, 540, 380, 160, C.g);
+    D.tips.forEach((tp, i) => {
+      const t0 = i === 0 ? d * 0.2 : d * 0.55, y = 600 + i * 300;
+      popBox(t, t0, 70, y, 940, 240, "rgba(15,15,22,0.92)", tp[0] === "no" ? C.p : C.g, 30, () => {
+        const cx = 190, cy = y + 120, col = tp[0] === "no" ? C.p : C.g;
+        ctx.beginPath(); ctx.arc(cx, cy, 70, 0, Math.PI * 2); ctx.fillStyle = col; ctx.fill();
+        ctx.strokeStyle = "#111"; ctx.lineWidth = 16; ctx.lineCap = "round"; ctx.beginPath();
+        if (tp[0] === "no") { ctx.moveTo(cx - 30, cy - 30); ctx.lineTo(cx + 30, cy + 30); ctx.moveTo(cx + 30, cy - 30); ctx.lineTo(cx - 30, cy + 30); }
+        else { ctx.moveTo(cx - 34, cy + 2); ctx.lineTo(cx - 8, cy + 28); ctx.lineTo(cx + 36, cy - 24); }
+        ctx.stroke();
+        const lines = wrapLines(tp[1], 60, "Poppins", "800", 640);
+        lines.forEach((l, k) => plainText(l, 300, cy - (lines.length - 1) * 36 + k * 72, 60, C.w, "Poppins", "800", "left", 660));
+      });
+    });
+  },
+  cta(t, d, D) {
+    popText(t, 0.0, D.t1, 540, 360, 110, C.w);
+    popText(t, 0.25, D.t2, 540, 520, 150, C.y);
+    popBox(t, d * 0.25, 260, 640, 560, 120, "rgba(15,15,22,0.92)", C.y, 60, () => plainText(D.t3, 540, 700, 66, C.w, "Poppins", "800", "center", 520));
+    if (t > d * 0.45) {
+      const pulse = 1 + 0.04 * Math.sin((t - d * 0.45) * 6);
+      ctx.save(); ctx.translate(540, 940); ctx.scale(pulse, pulse); ctx.translate(-540, -940);
+      popBox(t, d * 0.45, 140, 860, 800, 160, C.p, null, 80, () => plainText(D.btn, 540, 940, 100, C.w, "Anton", "", "center", 740));
+      ctx.restore();
+      popText(t, d * 0.5, D.sub, 540, 1120, 54, C.w, "Poppins", "700");
+    }
+  }
+};
+
+// ---------- captions ----------
+function buildCaption(text, dur) {
+  const words = text.split(/\s+/).filter(Boolean);
+  const wts = words.map(w => w.length + 3); const tot = wts.reduce((a, b) => a + b, 0);
+  let acc = 0; const timed = words.map((w, i) => { const s = acc / tot * dur; acc += wts[i]; return { w, s, e: acc / tot * dur }; });
+  const chunks = []; let cur = [], len = 0;
+  for (const t of timed) { if (cur.length && (cur.length >= 4 || len + t.w.length > 24)) { chunks.push(cur); cur = []; len = 0; } cur.push(t); len += t.w.length + 1; }
+  if (cur.length) chunks.push(cur);
+  return chunks;
+}
+function drawCaption(chunks, t) {
+  const ch = chunks.find(c => t >= c[0].s && t < c[c.length - 1].e + 0.05) || (t > 0 ? null : null);
+  if (!ch) return;
+  ctx.save();
+  let px = 64; ctx.font = font(px, "Poppins", "800");
+  let full = ch.map(c => c.w).join(" "); let w = ctx.measureText(full).width;
+  while (w > 940 && px > 36) { px -= 4; ctx.font = font(px, "Poppins", "800"); w = ctx.measureText(full).width; }
+  const x0 = (W - w) / 2, y = 1470;
+  rr(x0 - 28, y - px * 0.85, w + 56, px * 1.7, 22); ctx.fillStyle = "rgba(0,0,0,0.72)"; ctx.fill();
+  ctx.textBaseline = "middle"; ctx.textAlign = "left";
+  let x = x0; const space = ctx.measureText(" ").width;
+  for (const c of ch) { const on = t >= c.s && t < c.e; ctx.fillStyle = on ? C.y : C.w; ctx.fillText(c.w, x, y); x += ctx.measureText(c.w).width + space; }
+  ctx.restore();
+}
+
+// ---------- gradio helpers ----------
+async function connect(space) {
+  const tok = $("tok").value.trim();
+  return await Client.connect(space, tok ? { hf_token: tok } : {});
+}
+function pickEndpoint(api, want) {
+  const named = api.named_endpoints || {};
+  for (const [name, ep] of Object.entries(named)) {
+    const ps = (ep.parameters || []).map(p => p.parameter_name || p.label || "");
+    if (want(name, ps)) return { name, params: ep.parameters || [] };
+  }
+  return null;
+}
+function buildPayload(params, values) {
+  const obj = {};
+  for (const p of params) {
+    const n = p.parameter_name;
+    if (n in values) obj[n] = values[n];
+    else if (p.parameter_has_default) obj[n] = p.parameter_default;
+    else obj[n] = null;
+  }
+  return obj;
+}
+function findUrl(data) {
+  for (const d of data) {
+    if (!d) continue;
+    if (typeof d === "string" && d.startsWith("http")) return d;
+    if (d.url) return d.url;
+    if (Array.isArray(d)) { const u = findUrl(d); if (u) return u; }
+    if (d.image && d.image.url) return d.image.url;
+  }
+  return null;
+}
+
+// ---- natural Hindi voices (Microsoft Edge TTS via public Spaces) ----
+const EDGE = [
+  { space: "amnamuneer/microsoft-edge-tts", ep: "/tts", v: (n, g) => `${n} (hi-IN)` },
+  { space: "redstoneleo/Edge-TTS-MCP-Server", ep: "/text_to_speech", v: (n, g) => `${n} - ${g}` },
+  { space: "andrewxie/Edge-TTS-Text-to-Speech", ep: "/predict", v: (n, g) => `${n} - hi-IN (${g})` },
+];
+const EDGE_VOICES = { "edge:madhur": ["hi-IN-MadhurNeural", "Male"], "edge:swara": ["hi-IN-SwaraNeural", "Female"] };
+let edgeClient = null, edgeIdx = -1;
+async function edgeTts(text, opt = {}) {
+  const [n, g] = EDGE_VOICES[voiceRef()];
+  let rate = Number($("pace").value || 20), pitch = rate >= 20 ? 2 : 0;
+  if (isCine()) { rate = (CFG.reciteRate ?? -3) + (opt.rate || 0); pitch = ((g === "Male" ? CFG.edgePitchM : CFG.edgePitchF) ?? (g === "Male" ? -3 : 0)) + (opt.pitch || 0); }
+  const order = edgeIdx >= 0 ? [edgeIdx, ...EDGE.map((_, i) => i).filter(i => i !== edgeIdx)] : EDGE.map((_, i) => i);
+  for (const k of order) {
+    const S = EDGE[k];
+    try {
+      if (!edgeClient || edgeIdx !== k) { log("Connecting natural Hindi voice server: " + S.space); edgeClient = await connect(S.space); edgeIdx = k; log("  ready ✓"); }
+      const res = await edgeClient.predict(S.ep, [text, S.v(n, g), rate, pitch]);
+      const url = findUrl(res.data); if (!url) throw new Error("no audio returned");
+      return await (await fetch(url)).arrayBuffer();
+    } catch (e) { log("  " + S.space + " failed: " + em(e)); edgeClient = null; edgeIdx = -1; }
+  }
+  throw new Error("Natural Hindi voice servers busy right now — thodi der baad try karein, ya Options mein Kokoro voice chunein.");
+}
+
+// ---- emotional Hindi voice: Indic Parler-TTS (ai4bharat, Apache-2.0) on ZeroGPU ----
+const PARLER_DESC = {
+  "parler:rohit": "Rohit speaks slowly in a deep, soft and emotional tone, with clear pronunciation and natural pauses, like reciting poetry. The recording is very high quality, close-up, with no background noise.",
+  "parler:divya": "Divya speaks slowly in a soft, warm and emotional tone, with clear pronunciation and natural pauses, like reciting poetry. The recording is very high quality, close-up, with no background noise.",
+};
+let parlerClient = null;
+async function parlerTts(text) {
+  if (!parlerClient) { log("Connecting emotional voice (ai4bharat/indic-parler-tts)…"); parlerClient = await connect("ai4bharat/indic-parler-tts"); log("  ready ✓"); }
+  const res = await parlerClient.predict("/generate_finetuned", [text, (CFG && CFG.parlerDesc && CFG.parlerDesc[voiceRef()]) || PARLER_DESC[voiceRef()]]);
+  const url = findUrl(res.data); if (!url) throw new Error("no audio returned");
+  return await (await fetch(url)).arrayBuffer();
+}
+
+let ttsClient = null;
+async function tts(text, seed, opt) {
+  if (voiceRef().startsWith("parler:")) return await parlerTts(text);
+  if (voiceRef().startsWith("edge:")) return await edgeTts(text, opt);
+  if (!ttsClient) {
+    for (const s of TTS_SPACES) {
+      try { log("Connecting voice server: " + s + " (may take a minute to wake up)"); ttsClient = await connect(s); log("  voice server ready"); break; }
+      catch (e) { log("  failed: " + em(e)); }
+    }
+    if (!ttsClient) throw new Error("Voice server not reachable right now.");
+  }
+  const res = await ttsClient.predict("/predict", [text, voiceRef(), CFG.kokoroSpeed ?? 1.1]);
+  const url = findUrl(res.data); if (!url) throw new Error("No audio returned");
+  return await (await fetch(url)).arrayBuffer();
+}
+
+let imgClient = null, imgEp = null;
+const usedImg = new Set(); const credits = [];
+const strip = (h) => (h || "").replace(/<[^>]*>/g, "").trim();
+async function loadBmp(url) {
+  const r = await fetch(url); if (!r.ok) throw new Error("HTTP " + r.status);
+  return await createImageBitmap(await r.blob());
+}
+async function wiki(title) {
+  const api = "https://en.wikipedia.org/w/api.php?action=query&format=json&origin=*&redirects=1&prop=pageimages&piprop=thumbnail|name&pithumbsize=1280&titles=" + encodeURIComponent(title);
+  const j = await (await fetch(api)).json();
+  const pg = Object.values((j.query && j.query.pages) || {})[0];
+  if (!pg || !pg.thumbnail) throw new Error("no lead image on Wikipedia '" + title + "'");
+  if (usedImg.has(pg.pageimage)) throw new Error("already used");
+  const bmp = await loadBmp(pg.thumbnail.source);
+  usedImg.add(pg.pageimage);
+  credits.push(`${pg.pageimage} — via Wikipedia "${pg.title}" — https://commons.wikimedia.org/wiki/File:${encodeURIComponent(pg.pageimage)}`);
+  return bmp;
+}
+async function commons(query) {
+  // step 1: search file titles
+  const s1 = "https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&list=search&srnamespace=6&srlimit=20&srsearch=" + encodeURIComponent("filetype:bitmap " + query);
+  const sj = await (await fetch(s1)).json();
+  const titles = ((sj.query && sj.query.search) || []).map(r => r.title).filter(t => /\.(jpe?g|png|webp)$/i.test(t));
+  if (!titles.length) throw new Error("no search results for '" + query + "'");
+  let why = "";
+  // step 2: image details in small batches
+  for (let b = 0; b < titles.length; b += 10) {
+    const batch = titles.slice(b, b + 10);
+    const api = "https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1280&titles=" + encodeURIComponent(batch.join("|"));
+    const j = await (await fetch(api)).json();
+    const pages = Object.values((j.query && j.query.pages) || {});
+    const byT = {}; pages.forEach(p => byT[p.title] = p);
+    let list = batch.map(t => byT[t]).filter(Boolean); if (!list.length) list = pages;
+    for (const p of list) {
+      const ii = p.imageinfo && p.imageinfo[0]; if (!ii) { why = "no image details"; continue; }
+      if (usedImg.has(ii.url)) continue;
+      if (ii.width < 500 || ii.height < 350) { why = "too small"; continue; }
+      try {
+        const bmp = await loadBmp(ii.thumburl || ii.url);
+        usedImg.add(ii.url);
+        const m = ii.extmetadata || {};
+        credits.push(`${p.title.replace("File:", "")} — ${strip(m.Artist && m.Artist.value) || "unknown"} — ${strip(m.LicenseShortName && m.LicenseShortName.value)} — ${ii.descriptionurl || ""}`);
+        return bmp;
+      } catch (e) { why = em(e); }
+    }
+  }
+  throw new Error("no usable photo for '" + query + "' " + why);
+}
+// backup: search Wikipedia articles and use their (free) lead photo
+async function wikiSearch(query) {
+  const api = "https://en.wikipedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrlimit=8&prop=pageimages&piprop=thumbnail|name&pithumbsize=1280&gsrsearch=" + encodeURIComponent(query);
+  const j = await (await fetch(api)).json();
+  const pages = Object.values((j.query && j.query.pages) || {}).sort((a, b) => a.index - b.index);
+  for (const pg of pages) {
+    if (!pg.thumbnail || !pg.pageimage || /\.svg$/i.test(pg.pageimage) || usedImg.has(pg.pageimage)) continue;
+    if ((pg.thumbnail.width || 0) < 400) continue;
+    try {
+      const bmp = await loadBmp(pg.thumbnail.source);
+      usedImg.add(pg.pageimage);
+      credits.push(`${pg.pageimage} — via Wikipedia "${pg.title}" — https://commons.wikimedia.org/wiki/File:${encodeURIComponent(pg.pageimage)}`);
+      return bmp;
+    } catch (_) {}
+  }
+  throw new Error("no Wikipedia photo for '" + query + "'");
+}
+async function anyPhoto(q) {
+  try { return await commons(q); } catch (e1) { try { return await wikiSearch(q); } catch (e2) { throw new Error(em(e1) + " / " + em(e2)); } }
+}
+function mkPic(bmp) {
+  const bw = 216, bh = 384, oc = new OffscreenCanvas(bw, bh), o = oc.getContext("2d");
+  const sc = Math.max(bw / bmp.width, bh / bmp.height);
+  o.filter = "blur(10px) brightness(0.7)";
+  o.drawImage(bmp, (bw - bmp.width * sc) / 2, (bh - bmp.height * sc) / 2, bmp.width * sc, bmp.height * sc);
+  return { img: bmp, blur: oc, width: bmp.width, height: bmp.height };
+}
+async function sceneImages(sc, i) {
+  const list = sc.img || (sc.photo ? ["commons:" + sc.photo] : []);
+  const out = [];
+  for (const item of list) {
+    const k = item.indexOf(":"), kind = item.slice(0, k), q = item.slice(k + 1);
+    try { out.push(mkPic(kind === "wiki" ? await wiki(q) : await anyPhoto(q))); log(`  scene ${i + 1}: ${item} ✓`); }
+    catch (e) {
+      if (kind === "wiki") { try { out.push(mkPic(await anyPhoto(q))); log(`  scene ${i + 1}: ${item} → search ✓`); continue; } catch (_) {} }
+      log(`  scene ${i + 1}: ${item} ✗ (${em(e)})`);
+    }
+  }
+  if (!out.length && $("tok").value.trim() && sc.bg) { try { out.push(mkPic(await genImageFlux(sc.bg, 1000 + i))); } catch (e) { log("  AI image: " + em(e)); } }
+  return out;
+}
+async function genImageFlux(prompt, seed) {
+  if (!imgClient) {
+    for (const s of IMG_SPACES) {
+      try {
+        log("Connecting image model: " + s);
+        const c = await connect(s); const api = await c.view_api();
+        const ep = pickEndpoint(api, (n, ps) => ps.includes("prompt"));
+        if (ep) { imgClient = c; imgEp = ep; log("  image endpoint " + ep.name); break; }
+      } catch (e) { log("  failed: " + em(e)); }
+    }
+    if (!imgClient) throw new Error("Image model not reachable");
+  }
+  const vals = { prompt, seed, randomize_seed: false, width: 768, height: 1344, num_inference_steps: 4 };
+  const res = await imgClient.predict(imgEp.name, buildPayload(imgEp.params, vals));
+  const url = findUrl(res.data); if (!url) throw new Error("No image returned");
+  const blob = await (await fetch(url)).blob();
+  return await createImageBitmap(blob);
+}
+
+// ---------- voice clean-up: trim silence, normalise, speed up without changing pitch (WSOLA) ----------
+function toMono(buf) {
+  const n = buf.length, x = new Float32Array(n);
+  for (let c = 0; c < buf.numberOfChannels; c++) { const d = buf.getChannelData(c); for (let i = 0; i < n; i++) x[i] += d[i] / buf.numberOfChannels; }
+  return x;
+}
+function trimNorm(x, sr) {
+  let peak = 0; for (let i = 0; i < x.length; i++) peak = Math.max(peak, Math.abs(x[i]));
+  if (peak < 1e-4) return x;
+  const th = peak * 0.03, m = Math.round(sr * 0.04);
+  let a = 0, b = x.length - 1; while (a < b && Math.abs(x[a]) < th) a++; while (b > a && Math.abs(x[b]) < th) b--;
+  a = Math.max(0, a - m); b = Math.min(x.length - 1, b + m);
+  const y = x.slice(a, b + 1), g = 0.89 / peak; for (let i = 0; i < y.length; i++) y[i] *= g;
+  const f = Math.round(sr * 0.01); for (let i = 0; i < f && i < y.length; i++) { y[i] *= i / f; y[y.length - 1 - i] *= i / f; }
+  return y;
+}
+function wsola(x, sr, rate) {
+  if (Math.abs(rate - 1) < 0.01) return x;
+  const N = Math.round(sr * 0.03), Hs = N >> 1, Ha = Hs * rate, delta = Math.round(sr * 0.008);
+  const win = new Float32Array(N); for (let i = 0; i < N; i++) win[i] = 0.5 - 0.5 * Math.cos(2 * Math.PI * i / N);
+  const outLen = Math.ceil(x.length / rate) + N; const y = new Float32Array(outLen), ws = new Float32Array(outLen);
+  let prev = 0, last = 0;
+  for (let k = 0; ; k++) {
+    const outPos = k * Hs, target = Math.round(k * Ha);
+    if (target + N + delta >= x.length || outPos + N >= outLen) break;
+    let best = 0;
+    if (k > 0) {
+      const nat = prev + Hs; let bestC = -Infinity;
+      if (nat + N < x.length) for (let d = -delta; d <= delta; d += 2) { const p = target + d; if (p < 0) continue; let c = 0; for (let i = 0; i < N; i += 4) c += x[p + i] * x[nat + i]; if (c > bestC) { bestC = c; best = d; } }
+    }
+    const p = Math.max(0, target + best);
+    for (let i = 0; i < N; i++) { y[outPos + i] += x[p + i] * win[i]; ws[outPos + i] += win[i]; }
+    prev = p; last = outPos + N;
+  }
+  for (let i = 0; i < last; i++) if (ws[i] > 1e-3) y[i] /= ws[i];
+  return y.slice(0, last);
+}
+function peakOf(b) { let p = 0; const d = b.getChannelData(0); for (let i = 0; i < d.length; i += 64) p = Math.max(p, Math.abs(d[i])); return p; }
+function cleanVoice(ac, buf, rate) {
+  const sr = buf.sampleRate;
+  const y = wsola(trimNorm(toMono(buf), sr), sr, rate);
+  const out = ac.createBuffer(1, y.length, sr); out.copyToChannel(y, 0); return out;
+}
+
+// ---------- music & sfx (Web Audio, original) ----------
+function scheduleMusic(ac, dest, t0, total) {
+  const master = ac.createGain(); master.gain.value = 0.0; master.connect(dest);
+  master.gain.setValueAtTime(0.0, t0); master.gain.linearRampToValueAtTime(0.07, t0 + 1.0);
+  master.gain.setValueAtTime(0.07, t0 + total - 1.5); master.gain.linearRampToValueAtTime(0.0, t0 + total);
+  const lp = ac.createBiquadFilter(); lp.type = "lowpass"; lp.frequency.value = 1400; lp.connect(master);
+  const bpm = 84, beat = 60 / bpm, bar = beat * 4;
+  const chords = [[57, 60, 64, 67], [53, 57, 60, 64], [48, 52, 55, 59], [55, 59, 62, 65]];
+  const hz = (m) => 440 * Math.pow(2, (m - 69) / 12);
+  for (let b = 0, t = t0; t < t0 + total; b++, t += bar) {
+    const ch = chords[b % 4];
+    ch.forEach((m, i) => {
+      const o = ac.createOscillator(); o.type = i === 0 ? "triangle" : "sine"; o.frequency.value = hz(m - (i === 0 ? 12 : 0));
+      const g = ac.createGain(); g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(i === 0 ? 0.35 : 0.18, t + 0.25); g.gain.linearRampToValueAtTime(0.0, t + bar);
+      o.connect(g); g.connect(lp); o.start(t); o.stop(t + bar + 0.05);
+    });
+    for (let k = 0; k < 4; k++) {
+      const tk = t + k * beat; if (tk > t0 + total) break;
+      if (k === 0 || k === 2) { const o = ac.createOscillator(); o.type = "sine"; const g = ac.createGain();
+        o.frequency.setValueAtTime(120, tk); o.frequency.exponentialRampToValueAtTime(45, tk + 0.18);
+        g.gain.setValueAtTime(0.9, tk); g.gain.exponentialRampToValueAtTime(0.001, tk + 0.22); o.connect(g); g.connect(master); o.start(tk); o.stop(tk + 0.25); }
+      const th = tk + beat / 2, n = ac.createBufferSource(); n.buffer = noiseBuf(ac, 0.6); const hp = ac.createBiquadFilter(); hp.type = "highpass"; hp.frequency.value = 8000;
+      const g2 = ac.createGain(); g2.gain.setValueAtTime(0.12, th); g2.gain.exponentialRampToValueAtTime(0.001, th + 0.035);
+      n.connect(hp); hp.connect(g2); g2.connect(master); n.start(th, Math.random() * 0.4); n.stop(th + 0.04);
+    }
+  }
+}
+let _nb = null;
+function noiseBuf(ac, sec) { if (_nb && _nb.duration >= sec) return _nb; const b = ac.createBuffer(1, Math.ceil(ac.sampleRate * Math.max(sec, 0.6)), ac.sampleRate); const d = b.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1; _nb = b; return b; }
+function whoosh(ac, dest, t) {
+  const n = ac.createBufferSource(); n.buffer = noiseBuf(ac, 0.6);
+  const bp = ac.createBiquadFilter(); bp.type = "bandpass"; bp.Q.value = 1.2; bp.frequency.setValueAtTime(400, t); bp.frequency.exponentialRampToValueAtTime(4000, t + 0.35);
+  const g = ac.createGain(); g.gain.setValueAtTime(0.0, t); g.gain.linearRampToValueAtTime(0.22, t + 0.12); g.gain.linearRampToValueAtTime(0.0, t + 0.4);
+  n.connect(bp); bp.connect(g); g.connect(dest); n.start(t); n.stop(t + 0.45);
+}
+
+// ---------- RECITATION engine (shayari): phrase-wise TTS + real pauses + slow tempo + ritardando + mukarrar ----------
+function splitPhrases(text, fine) {
+  const out = []; const re = fine ? /(\.\.\.|…|,|।|\?|!)/ : /(\.\.\.|…)/;
+  const parts = text.split(re); let cur = "";
+  for (const p of parts) {
+    if (!p) continue;
+    if (re.test(p) && p.length <= 3) { cur += p; const pause = (p === "..." || p === "…") ? 0.45 : p === "," ? 0.22 : 0; if (cur.trim()) out.push({ text: cur.trim(), pause }); cur = ""; }
+    else cur += p;
+  }
+  if (cur.trim()) out.push({ text: cur.trim(), pause: 0 });
+  return out.filter(o => o.text.replace(/[.,…।?!\s]/g, "").length);
+}
+function concatPCM(list, sr) {
+  const len = list.reduce((a, o) => a + o.x.length + Math.round(o.pause * sr), 0); const y = new Float32Array(len); let p = 0;
+  for (const o of list) { y.set(o.x, p); p += o.x.length + Math.round(o.pause * sr); }
+  return y;
+}
+function ritardando(x, sr, sec = 0.6, factor = 0.74) {
+  const n = Math.min(x.length, Math.round(sec * sr)); if (n < sr * 0.2) return x;
+  const head = x.slice(0, x.length - n), tail = factor >= 0.99 ? x.slice(x.length - n) : wsola(x.slice(x.length - n), sr, factor);
+  const f = Math.min(Math.round(sr * 0.012), head.length, tail.length), y = new Float32Array(head.length + tail.length - f);
+  y.set(head.slice(0, head.length - f)); for (let i = 0; i < f; i++) { const a = i / f; y[head.length - f + i] = head[head.length - f + i] * (1 - a) + tail[i] * a; }
+  y.set(tail.slice(f), head.length);
+  // decrescendo over the last 35%
+  const d0 = Math.floor(y.length * 0.65); for (let i = d0; i < y.length; i++) y[i] *= 1 - 0.38 * (i - d0) / (y.length - d0);
+  return y;
+}
+// tone map: hook = curious, misra-1 = lifted & open, misra-2 = lower & slower, last words = slowest and deepest (like a shayar landing the sher)
+function toneOf(scene, k, n) {
+  const L = ((scene.data && scene.data.lines) || []).length, last = k === n - 1;
+  if (scene.type === "cHook") return { rate: last ? -2 : 0, pitch: last ? 2 : 1 };
+  if (scene.type === "cOutro") return { rate: 4, pitch: 1 };
+  if (scene.type === "cSher" && L === 1) return { rate: last ? -2 : 0, pitch: last ? 1 : 2 };
+  if (scene.type === "cSher") return { rate: last ? -9 : -5, pitch: last ? -3 : -1 };
+  return {};
+}
+async function reciteScene(ac, scene, prevPCM, sr0) {
+  const fine = !voiceRef().startsWith("parler:");
+  const stretch = CFG.reciteStretch ?? 1.0;
+  const phrases = scene.type === "cSher" || scene.type === "cHook" ? splitPhrases(scene.tts, fine) : [{ text: scene.tts, pause: 0 }];
+  const list = []; let sr = sr0;
+  for (let k = 0; k < phrases.length; k++) {
+    const buf = await tts(phrases[k].text, CFG.voiceSeed || 42, toneOf(scene, k, phrases.length));
+    const ab = await ac.decodeAudioData(buf); sr = ab.sampleRate;
+    let x = wsola(trimNorm(toMono(ab), sr), sr, stretch);
+    if (k === phrases.length - 1 && scene.type === "cSher") x = ritardando(x, sr, 0.6, 1.0);
+    list.push({ x, pause: phrases[k].pause });
+  }
+  let rd = 0;
+  const lines = (scene.data && scene.data.lines) || [];
+  if (scene.type === "cSher" && lines.length === 2 && prevPCM && CFG.mukarrar !== false) {
+    // mukarrar: softly repeat the first misra before the second
+    const rep = prevPCM.pcm.map(v => v * 0.78); list.unshift({ x: rep, pause: 0.75 }); rd = rep.length / sr + 0.75;
+  }
+  const y = concatPCM(list, sr), out = ac.createBuffer(1, y.length, sr); out.copyToChannel(y, 0);
+  return { buf: out, pcm: list[rd ? 1 : 0] ? concatPCM(list.slice(rd ? 1 : 0), sr) : y, rd };
+}
+
+// ================= SONG STUDIO: AI song (ACE-Step 1.5) → mastered, beat-synced cinematic lyric video =================
+let SONGBUF = null;
+const SONG_SPACES = [
+  { space: "victor/ace-step-jam", ep: "/generate", args: (c, l, d, s) => [c, l, d, 8, 7.0, s, "", 0.8] },
+  { space: "WeReCooking/ACE-Step-CPU", ep: "/generate", slow: true, named: true, args: (c, l, d, s, bpm) => ({ caption: c, lyrics: l, instrumental: false, bpm: bpm || 90, duration: d, seed: s, steps: 8, lora_select: "None (no LoRA)", lm_model_select: "acestep-5Hz-lm-1.7B-Q8_0.gguf" }) },
+  { space: "timefractal/ACE-Step-Turbo-Music-Gen", ep: "/generate_music", args: (c, l, d, s) => [c, l, Math.min(60, d), s, 8] },
+];
+async function audioFromResult(data) {
+  const flat = JSON.stringify(data);
+  const m = flat.match(/data:audio\/[a-z0-9.+-]+;base64,[A-Za-z0-9+/=]+/);
+  if (m) return await (await fetch(m[0])).arrayBuffer();
+  const url = findUrl(data); if (!url) throw new Error("no audio returned");
+  return await (await fetch(url)).arrayBuffer();
+}
+async function setSong(ab, label) {
+  const ac = new AudioContext(); SONGBUF = await ac.decodeAudioData(ab.slice(0)); ac.close();
+  $("songprev").src = URL.createObjectURL(new Blob([ab])); $("songprev").style.display = "block";
+  log(`🎵 Song ready (${label}): ${SONGBUF.duration.toFixed(1)}s`); $("go").disabled = false; $("go").textContent = "▶ Make lyric video";
+}
+// ---- song engine: ACE-Step 1.5 on the user's own GPU (WebGPU), code+models from HF (girish2004/ksh-song-engine), runs inside this page ----
+const ENG_BASE = "https://huggingface.co/spaces/girish2004/ksh-song-engine/resolve/main";
+let ENG = null;
+async function engPatched(path, lang, extra) {
+  const abs = ENG_BASE + path;
+  const r = await fetch(abs); if (!r.ok) throw new Error("engine file " + path + " HTTP " + r.status);
+  let src = await r.text(), n = 0;
+  src = src.split("import.meta.url").join("__U"); // same-origin fake URL: ORT then uses its built-in wasm glue (no .mjs download); real fetches are mapped back below
+  src = src.replace(/`\/(assets\/[\w.-]+|silence_[\w]+\.(?:bin|json))`/g, "`" + ENG_BASE + "/$1`");
+  src = src.replace(/# Languages(\\n|\n)en(\\n|\n)/g, (m, x, y) => { n++; return `# Languages${x}${lang}${y}`; });
+  src = src.replace(/=`en`(\)\{[^}]{0,120}Generate audio semantic tokens)/, (m, x) => { n++; return "=`" + lang + "`" + x; });
+  if (extra) src = extra(src);
+  const wasmName = (src.match(/ort-wasm[\w.-]+\.wasm/) || [null])[0];
+  // worker prelude: (1) every engine file / ORT wasm URL is pointed at the engine Space (blob workers resolve "/assets/…" against the wrong site),
+  // (2) wasm compiled from bytes (no MIME-type problems), (3) downloads auto-retry on network blips
+  const pre = `const __U=self.location.origin+${JSON.stringify("/__eng" + path)},__B=${JSON.stringify(ENG_BASE)},__W=${JSON.stringify(wasmName)},__f=self.fetch.bind(self);
+const __fix=(s)=>{try{const x=new URL(s,"https://x.invalid/");let p=x.pathname,own=s.startsWith(__B);
+if(x.origin===self.location.origin&&p.startsWith("/__eng/")){p=p.slice(6);own=true;}else if(own)p=s.slice(__B.length).split("?")[0];
+if(/ort-wasm[^/]*\\.wasm$/.test(p)){const n=p.split("/").pop();return __B+"/assets/"+(__W&&!/-[\\w-]{8}\\.wasm$/.test(n)?__W:n);}
+if(own)return s.startsWith(__B)?null:__B+p;
+if(x.host==="x.invalid"||x.protocol==="blob:"||x.host==="huggingface.co"&&!p.startsWith("/spaces/")&&!/\\/resolve\\//.test(p)){if(/^\\/(assets\\/|silence_)/.test(p))return __B+p;}}catch(_){}return null;};
+self.fetch=async(u,o)=>{let s=typeof u==="string"?u:u instanceof URL?u.href:(u&&u.url)||String(u);const fx=__fix(s);if(fx){s=fx;u=fx;}
+let e;for(let i=0;i<5;i++){try{let r=await __f(u,o);if(r.ok&&/\\.wasm(\\?|$)/.test(s))r=new Response(await r.arrayBuffer(),{status:200,headers:{"Content-Type":"application/wasm"}});if(r.ok||r.status<500)return r;e=new Error("HTTP "+r.status+" "+s);}catch(x){e=x;}await new Promise(z=>setTimeout(z,2000*(i+1)));}
+try{self.postMessage({type:"status",message:"download fail: "+s.slice(0,120)});}catch(_){}throw e;};
+WebAssembly.instantiateStreaming=async(r,imp)=>WebAssembly.instantiate(await (await r).arrayBuffer(),imp);
+WebAssembly.compileStreaming=async(r)=>WebAssembly.compile(await (await r).arrayBuffer());
+`;
+  src = pre + src;
+  return { url: URL.createObjectURL(new Blob([src], { type: "text/javascript" })), n };
+}
+async function engineStart(lang) {
+  if (ENG && ENG.lang === lang) return ENG;
+  let wPath = "/assets/worker-retwKpvq.js";
+  try { const html = await (await fetch(ENG_BASE + "/index.html")).text(); const m = html.match(/\/assets\/index-[\w-]+\.js/);
+    if (m) { const js = await (await fetch(ENG_BASE + m[0])).text(); const w = js.match(/[^-\w](worker-[\w-]+\.js)/); if (w) wPath = "/assets/" + w[1]; } } catch (_) {}
+  const mainSrc = await (await fetch(ENG_BASE + wPath)).text(); const lmM = mainSrc.match(/\/assets\/(lm-worker-[\w-]+\.js)/);
+  const lm = lmM ? await engPatched("/assets/" + lmM[1], lang) : null;
+  const main = await engPatched(wPath, lang, (s) => lm ? s.replace(/new URL\(`[^`]*lm-worker-[\w-]+\.js`,[^)]*\)/, JSON.stringify(lm.url)) : s);
+  log(`  🎛 Hindi mode: ${main.n + (lm ? lm.n : 0)} jagah language = ${lang}`);
+  ENG = { lang, worker: new Worker(main.url, { type: "module" }), loaded: false };
+  return ENG;
+}
+function engineSong() {
+  return new Promise(async (resolve, reject) => {
+    try {
+      if (!navigator.gpu) throw new Error("is browser mein WebGPU nahi hai (Chrome/Edge update karo)");
+      const E = await engineStart(CFG.lang || "hi"), w = E.worker; let lastT = 0, lastP = -1;
+      const gen = () => w.postMessage({ type: "generate", caption: CFG.caption + ", Hindi vocals" + HOOK_CAP, lyrics: songLyrics(), duration: Math.max(60, CFG.duration || 60), shift: 3.0, numSteps: 8 });
+      w.onerror = (e) => { reject(new Error("engine: " + (e.message || "worker error"))); ENG = null; };
+      w.onmessage = (e) => {
+        const d = e.data || {};
+        if (d.type === "status") { const sm = /^LM: (\d+) tokens.*\(([\d.]+) tok\/s\)/.exec(d.message || ""); if (sm && +sm[1] >= 60 && +sm[2] < 2) { reject(new Error(`GPU bahut slow (${sm[2]} tok/s) — is computer par gaana 20+ min lagega`)); return; } const busy = /^(LM:|Denoising)/.test(d.message); if (!busy || Date.now() - lastT > 5000) { lastT = Date.now(); log("  🎛 " + d.message); } setProg(E.loaded ? 60 : 30, "🎵 " + d.message); }
+        else if (d.type === "progress") { const p = Math.floor((d.percent || 0) / 10) * 10; if (d.total > 1) { setProg(5 + 0.5 * (d.percent || 0), `⬇ ${d.label}: ${Math.round(d.percent || 0)}% (${(d.total / 1e6).toFixed(0)} MB, sirf pehli baar)`); if (p !== lastP && p % 50 === 0) { lastP = p; log(`  ⬇ ${d.label}: ${p}%`); } } }
+        else if (d.type === "loaded") { E.loaded = true; log("  🎛 Models ready ✓ — gaana ban raha hai (1–4 min)…"); gen(); }
+        else if (d.type === "audio") { setProg(100, `🎵 Gaana ready (${d.totalTime}s)`); resolve(d.wavBuffer); }
+        else if (d.type === "error") { if (!E.loaded) ENG = null; reject(new Error(d.message)); }
+      };
+      if (E.loaded) gen(); else { log("  🎛 Models load ho rahe hain (pehli baar ~2 GB download, phir browser mein save)…"); w.postMessage({ type: "load" }); }
+    } catch (e) { reject(e); }
+  });
+}
+const HOOK_CAP = ", vocals start immediately at 0:00 with the chorus hook, no instrumental intro, catchy vocal hook first";
+const songLyrics = () => (CFG.lyrics || "").replace(/^\s*\[Intro\]\s*/i, "");
+async function aiSong() {
+  const b = $("autosong"); b.disabled = true;
+  const seed = Math.floor(Math.random() * 1e6);
+  const done = () => { b.disabled = false; b.textContent = "🎼 Dobara banao (naya version)"; };
+  const trySpace = async (S) => {
+    try {
+      b.textContent = S.slow ? "…free CPU server par gaana ban raha hai (10–25 min, tab khula rakho)" : "…AI gaana bana raha hai (1–3 min)";
+      log("Connecting song AI: " + S.space + (S.slow ? " (free CPU, koi quota nahi — 10–25 min lagenge, tab band mat karna)" : ""));
+      const c = await connect(S.space);
+      let ep = S.ep, args = S.args(CFG.caption + ", Hindi language vocals" + HOOK_CAP, songLyrics(), CFG.duration || 60, seed, CFG.bpm);
+      if (S.named) { // match the Space's real API: keep only parameters it accepts
+        const api = await c.view_api(), named = api.named_endpoints || {};
+        let E = named[S.ep] ? { name: S.ep, params: named[S.ep].parameters || [] } : pickEndpoint(api, (n, ps) => ps.includes("caption") && ps.includes("lyrics"));
+        if (!E) throw new Error("song endpoint not found");
+        ep = E.name; args = buildPayload(E.params, args); log("  API " + ep + ": " + Object.keys(args).join(", "));
+      }
+      const res = await c.predict(ep, args);
+      await setSong(await audioFromResult(res.data), "AI · " + S.space + " · seed " + seed);
+      return true;
+    } catch (e) { log("  " + S.space + " failed: " + em(e)); if (/ZeroGPU/i.test(em(e)) && !$("tok").value.trim()) log("  ↳ Tip: Options mein apna free Hugging Face token daalo — free GPU quota badh jaata hai."); return false; }
+  };
+  // 1) fast free online GPU (1–3 min) when its daily quota is available
+  if (await trySpace(SONG_SPACES[0])) return done();
+  // 2) your own GPU (WebGPU) — skipped automatically if the GPU is too slow / crashes
+  let gpuBad = window.__gpuSlow; try { gpuBad = gpuBad || localStorage.getItem("ksh_gpu_bad") === "1"; } catch (_) {}
+  if (!gpuBad) {
+    try {
+      b.textContent = "…aapke GPU par gaana ban raha hai (ye tab khula rakho)";
+      log("🎵 Online GPU busy — ab aapke computer ke GPU par try (pehli baar ~2 GB download, phir save).");
+      let wav = null;
+      for (let k = 1; k <= 2 && !wav; k++) {
+        try { wav = await engineSong(); }
+        catch (e) {
+          try { ENG && ENG.worker.terminate(); } catch (_) {} ENG = null;
+          if (/GPU bahut slow/.test(em(e))) window.__gpuSlow = true;
+          if (k === 2 || /WebGPU nahi|GPU bahut slow/.test(em(e))) { if (/slow|Instance reference|mapAsync|OrtRun/.test(em(e))) { window.__gpuSlow = true; try { localStorage.setItem("ksh_gpu_bad", "1"); } catch (_) {} log("  (Yaad rakh liya: aapka GPU gaane ke liye kamzor hai — agli baar seedha online servers)"); } throw e; }
+          log(`  🔁 ${em(e).slice(0, 160)} — GPU ek baar dobara try…`);
+          await new Promise(r => setTimeout(r, 3000));
+        }
+      }
+      await setSong(wav, "AI · WebGPU song engine");
+      return done();
+    } catch (e) { log("  Aapka GPU: " + em(e).slice(0, 200) + " — ab free online servers"); }
+  } else log("  (Aapka GPU is kaam ke liye slow hai — seedha online servers)");
+  // 3) remaining online servers (free CPU never runs out of quota)
+  for (const S of SONG_SPACES.slice(1)) if (await trySpace(S)) return done();
+  log("⚠ Auto song server busy/quota khatam. Manual: 'Open ACE-Step' dabao → Copy style + Copy lyrics paste karo → Vocal language: Hindi, BPM " + CFG.bpm + ", Key " + CFG.key + ", Duration 60 → Generate → file download karke yahan upload karo.");
+  b.disabled = false; b.textContent = "🎼 AI se gaana banao (auto)";
+}
+function parseLRC(txt) {
+  const out = []; for (const ln of (txt || "").split(/\n/)) { const m = ln.match(/\[(\d+):(\d+(?:\.\d+)?)\](.*)/); if (m && m[3].trim() && !/^\[/.test(m[3].trim())) out.push(+m[1] * 60 + +m[2]); }
+  return out;
+}
+function songAnalyze(buf) {
+  const sr = buf.sampleRate, x = toMono(buf), hop = Math.round(sr / 100), nH = Math.floor(x.length / hop);
+  const low = new Float32Array(nH), env = new Float32Array(nH); let lp = 0; const a = 1 - Math.exp(-2 * Math.PI * 150 / sr);
+  for (let h = 0; h < nH; h++) { let s = 0, sl = 0; for (let i = h * hop; i < (h + 1) * hop; i++) { lp += a * (x[i] - lp); s += x[i] * x[i]; sl += lp * lp; } env[h] = Math.sqrt(s / hop); low[h] = Math.sqrt(sl / hop); }
+  const on = new Float32Array(nH); for (let h = 1; h < nH; h++) on[h] = Math.max(0, low[h] - low[h - 1]);
+  let mu = 0, sd = 0; on.forEach(v => mu += v); mu /= nH; on.forEach(v => sd += (v - mu) ** 2); sd = Math.sqrt(sd / nH);
+  const beats = []; let last = -1e9;
+  for (let h = 2; h < nH - 2; h++) { if (on[h] > mu + 1.6 * sd && on[h] >= on[h - 1] && on[h] >= on[h + 1] && on[h] >= on[h - 2] && on[h] >= on[h + 2] && h - last > 25) { beats.push(h / 100); last = h; } }
+  let pk = 0; env.forEach(v => pk = Math.max(pk, v)); let rms = 0; for (let i = 0; i < x.length; i += 7) rms += x[i] * x[i]; rms = Math.sqrt(rms / (x.length / 7));
+  // first sustained sound (for intro detection)
+  let lead = 0; for (let h = 0; h < nH; h++) if (env[h] > pk * 0.12) { lead = h / 100; break; }
+  return { beats, env, pk, rms, lead };
+}
+// finds where the singer starts: harmonic peaks (180-1100 Hz) that glide/vibrato like a voice, sustained for ~3 s
+function vocalStart(buf) {
+  const src = toMono(buf), f = Math.max(1, Math.round(buf.sampleRate / 16000)), sr = buf.sampleRate / f;
+  const n0 = Math.min(Math.floor(src.length / f), Math.floor(sr * 40)), x = new Float32Array(n0);
+  for (let i = 0; i < n0; i++) { let a = 0; for (let k = 0; k < f; k++) a += src[i * f + k] || 0; x[i] = a / f; }
+  const N = 2048, hop = 256, nF = Math.floor((n0 - N) / hop); if (nF < 50) return null;
+  const win = new Float32Array(N); for (let i = 0; i < N; i++) win[i] = 0.5 - 0.5 * Math.cos(2 * Math.PI * i / N);
+  const lo = Math.floor(180 * N / sr), hi = Math.floor(1100 * N / sr), pk = new Float32Array(nF), st = new Float32Array(nF), en = new Float32Array(nF);
+  const re = new Float32Array(N), im = new Float32Array(N);
+  const fft = () => { for (let i = 1, j = 0; i < N; i++) { let b = N >> 1; for (; j & b; b >>= 1) j ^= b; j ^= b; if (i < j) { [re[i], re[j]] = [re[j], re[i]]; [im[i], im[j]] = [im[j], im[i]]; } }
+    for (let len = 2; len <= N; len <<= 1) { const ang = -2 * Math.PI / len, wr = Math.cos(ang), wi = Math.sin(ang);
+      for (let i = 0; i < N; i += len) { let cr = 1, ci = 0; for (let k = 0; k < len / 2; k++) { const a = i + k, b = a + len / 2, tr = re[b] * cr - im[b] * ci, ti = re[b] * ci + im[b] * cr;
+        re[b] = re[a] - tr; im[b] = im[a] - ti; re[a] += tr; im[a] += ti; const t = cr * wr - ci * wi; ci = cr * wi + ci * wr; cr = t; } } } };
+  for (let fi = 0; fi < nF; fi++) {
+    let e = 0; for (let i = 0; i < N; i++) { const v = x[fi * hop + i]; re[i] = v * win[i]; im[i] = 0; e += v * v; } en[fi] = Math.sqrt(e / N); fft();
+    let best = lo, bv = 0, sum = 0; for (let k = lo; k < hi; k++) { const m = Math.hypot(re[k], im[k]); sum += m; if (m > bv) { bv = m; best = k; } }
+    let off = 0; if (best > lo && best < hi - 1) { const a = Math.log(Math.hypot(re[best - 1], im[best - 1]) + 1e-9), c = Math.log(bv + 1e-9), d = Math.log(Math.hypot(re[best + 1], im[best + 1]) + 1e-9); const den = a - 2 * c + d; if (den) off = 0.5 * (a - d) / den; }
+    pk[fi] = (best + off) * sr / N; st[fi] = bv / (sum / (hi - lo) + 1e-9);
+  }
+  const es = [...en].sort((a, b) => a - b), gateE = 0.1 * es[Math.floor(es.length * 0.95)];
+  const g = new Float32Array(nF); for (let i = 1; i < nF; i++) { const r = Math.abs(Math.log(pk[i] + 1e-9) - Math.log(pk[i - 1] + 1e-9)); g[i] = r > 0.002 && r < 0.03 && st[i] > 4 && en[i] > gateE ? 1 : 0; }
+  const Wn = Math.round(0.6 * sr / hop), sm = new Float32Array(nF); let acc = 0;
+  for (let i = 0; i < nF; i++) { acc += g[i]; if (i >= Wn) acc -= g[i - Wn]; sm[Math.max(0, i - (Wn >> 1))] = acc / Wn; }
+  const S = Math.round(sr / hop), th = 0.3;
+  for (let i = 0; i < nF - 3 * S; i++) { if (sm[i] <= th) continue; let c = 0; for (let k = i; k < i + 3 * S; k++) if (sm[k] > th * 0.6) c++; if (c > 1.5 * S) return i * hop / sr; }
+  return null;
+}
+function songTiming(A, total, vAt) {
+  const L = CFG.lines, lrc = parseLRC($("lrc").value);
+  if (lrc.length >= Math.min(4, L.length)) { log(`Lyrics timing: LRC se (${lrc.length} lines)`); return L.map((_, i) => lrc[Math.min(i, lrc.length - 1)] + (i >= lrc.length ? (i - lrc.length + 1) * 3 : 0)); }
+  const bar = 240 / (CFG.bpm || 90), st0 = parseFloat($("lyrstart").value);
+  const start = isFinite(st0) ? st0 : vAt != null ? vAt : Math.max(A.lead + bar * 2, bar * 2), end = total - bar * 2;
+  const w = L.map((l, i) => l.hi.length + (i > 0 && L[i - 1].sec !== l.sec ? l.hi.length * 0.6 : 0)), W = w.reduce((a, b) => a + b, 0);
+  const t = []; let acc = start; L.forEach((l, i) => { if (i > 0 && L[i - 1].sec !== l.sec) acc += (end - start) * (l.hi.length * 0.6) / W; t.push(acc); acc += (end - start) * l.hi.length / W; });
+  log(`Lyrics timing: auto (start ${start.toFixed(1)}s). Exact sync ke liye ACE-Step ka LRC paste karo ya 'Lyrics start' badlo.`);
+  return t;
+}
+async function masterSong(buf, total) {
+  const SR = 48000, len = Math.ceil(total * SR), oac = new OfflineAudioContext(2, len, SR);
+  const A = songAnalyze(buf), g0 = Math.min(4, Math.pow(10, (-16 - 20 * Math.log10(A.rms + 1e-9)) / 20));
+  const src = oac.createBufferSource(); src.buffer = buf;
+  const hp = oac.createBiquadFilter(); hp.type = "highpass"; hp.frequency.value = 30;
+  const pre = oac.createGain(); pre.gain.value = g0;
+  const glue = oac.createDynamicsCompressor(); glue.threshold.value = -20; glue.ratio.value = 2.5; glue.knee.value = 8; glue.attack.value = 0.02; glue.release.value = 0.25;
+  const air = oac.createBiquadFilter(); air.type = "highshelf"; air.frequency.value = 9000; air.gain.value = 1.5;
+  const mk = oac.createGain(); mk.gain.value = 1.25;
+  const lim = oac.createDynamicsCompressor(); lim.threshold.value = -2; lim.knee.value = 0; lim.ratio.value = 20; lim.attack.value = 0.002; lim.release.value = 0.08;
+  const fade = oac.createGain(); fade.gain.setValueAtTime(0, 0); fade.gain.linearRampToValueAtTime(1, 0.25); fade.gain.setValueAtTime(1, Math.max(0.3, total - 2)); fade.gain.linearRampToValueAtTime(0, total);
+  src.connect(hp); hp.connect(pre); pre.connect(glue); glue.connect(air); air.connect(mk); mk.connect(lim); lim.connect(fade); fade.connect(oac.destination); src.start(0);
+  log(`Mastering: gain ${(20 * Math.log10(g0)).toFixed(1)} dB, glue compressor, air EQ, limiter −2 dB, fade-out`);
+  return { mix: await oac.startRendering(), A };
+}
+async function songMain() {
+  if (!SONGBUF) { log("Pehle gaana chahiye: '🎼 AI se gaana banao' dabao, ya ACE-Step se bana mp3 upload karo."); return false; }
+  $("go").disabled = true; $("out").innerHTML = "";
+  try { await document.fonts.load("88px 'Rozha One'", "क"); await document.fonts.load("80px 'Tiro Devanagari Hindi'", "क"); } catch (_) {}
+  usedImg.clear(); credits.length = 0;
+  setProg(8, "Singer kahan se shuru hota hai, dhoondh raha hoon…");
+  let SB = SONGBUF, vAt = null, hookFirst = false; const vs = vocalStart(SONGBUF);
+  if (vs != null && vs > 0.6 && vs < 25 && !isFinite(parseFloat($("lyrstart").value))) {
+    const cut = Math.max(0, vs - 0.25), sr = SONGBUF.sampleRate, from = Math.floor(cut * sr), len = SONGBUF.length - from;
+    SB = new AudioBuffer({ length: len, numberOfChannels: SONGBUF.numberOfChannels, sampleRate: sr });
+    for (let c = 0; c < SONGBUF.numberOfChannels; c++) SB.copyToChannel(SONGBUF.getChannelData(c).subarray(from), c);
+    vAt = vs - cut; hookFirst = true; log(`🎤 Singer ${vs.toFixed(1)}s par shuru hota tha — intro kaat diya, video ab pehle second se gaane se shuru`);
+  } else if (vs != null && vs <= 0.6) { vAt = vs; hookFirst = true; log("🎤 Gaana seedha aawaz se shuru ✓"); }
+  else log("🎤 Singer ka start pakka nahi mila — gaana jaisa hai waisa");
+  const total = Math.min(SB.duration, CFG.maxSec || 90);
+  setProg(10, "Mastering + beat detection…");
+  const { mix, A } = await masterSong(SB, total);
+  log(`Beats found: ${A.beats.length} (~${A.beats.length > 4 ? Math.round(60 * (A.beats.length - 1) / (A.beats[A.beats.length - 1] - A.beats[0])) : "?"} per min)`);
+  const T = songTiming(A, total, vAt), L = CFG.lines, TC = hookFirst ? 2.2 : 3.2, LY = hookFirst ? 0 : 2.6;
+  setProg(30, "Photos…"); const imgs = [];
+  for (let k = 0; k < (CFG.img || []).length; k++) { const q = CFG.img[k].slice(CFG.img[k].indexOf(":") + 1); try { imgs.push(mkPic(await anyPhoto(q))); log(`  photo ${k + 1}: ${q} ✓`); } catch (e) { imgs.push(null); log(`  photo ${k + 1}: ${q} ✗`); } }
+  const env30 = (t) => { const h = Math.min(A.env.length - 1, Math.max(0, Math.round(t * 100))); return A.env[h] / (A.pk || 1); };
+  let bi = 0;
+  const lineAt = (t) => { let i = -1; for (let k = 0; k < T.length; k++) if (t >= T[k] - 0.05) i = k; return i; };
+  const drawFrame = (now) => {
+    const i = lineAt(now), Ln = i >= 0 ? L[i] : null, M = mood();
+    // background: image follows section, crossfades on section change
+    const sec = Ln ? Ln.img : 0;
+    let s0 = 0; for (let k = i; k >= 0; k--) { if (L[k].img !== sec) break; s0 = T[k]; }
+    const prevImg = (() => { for (let k = i; k >= 0; k--) if (L[k].img !== sec) return L[k].img; return null; })();
+    FOCUS = 0.35;
+    cineBg(imgs[sec] ? [imgs[sec]] : null, Math.max(0, now - (i >= 0 ? s0 : 0)), 8, prevImg != null && imgs[prevImg] ? [imgs[prevImg]] : null, now);
+    // beat pulse
+    while (bi < A.beats.length - 1 && A.beats[bi + 1] <= now) bi++; while (bi > 0 && A.beats[bi] > now) bi--;
+    const bp = A.beats.length && now >= A.beats[bi] ? Math.exp(-(now - A.beats[bi]) * 7) : 0;
+    if (bp > 0.01) { ctx.save(); ctx.globalCompositeOperation = "screen"; const g = ctx.createRadialGradient(W / 2, 820, 50, W / 2, 820, 900); g.addColorStop(0, M.glow + (0.22 * bp) + ")"); g.addColorStop(1, M.glow + "0)"); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H); ctx.restore(); }
+    // title card
+    if (now < TC) { const a = clamp(now / (hookFirst ? 0.2 : 0.6)) * clamp((TC - now) / 0.6), ty = hookFirst ? 330 : 640;
+      ctx.save(); ctx.globalAlpha = a; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.font = "600 34px Poppins"; ctx.fillStyle = M.acc; ctx.fillText("ORIGINAL SONG", W / 2, ty);
+      ctx.font = (hookFirst ? 76 : 120) + "px 'Rozha One'"; ctx.shadowColor = M.acc; ctx.shadowBlur = 30; ctx.fillStyle = "#FFF8EC"; ctx.fillText(CFG.songTitle, W / 2, ty + (hookFirst ? 90 : 160)); ctx.restore(); }
+    // lyrics: previous (dim), current (karaoke reveal, scale on beat), next (preview)
+    if (i >= 0 && now >= LY) {
+      const dur = (i < T.length - 1 ? T[i + 1] : total - 1.5) - T[i], prog = clamp((now - T[i]) / Math.max(0.6, dur * 0.82));
+      if (i > 0 && now - T[i] < dur) { ctx.save(); ctx.globalAlpha = 0.55 * clamp(1 - (now - T[i]) / 1.2); revealLine(L[i - 1].hi, 640, 60, 1, null, true); ctx.restore(); }
+      ctx.save(); const sc = 1 + 0.025 * bp; ctx.translate(W / 2, 830); ctx.scale(sc, sc); ctx.translate(-W / 2, -830);
+      revealLine(L[i].hi, 830, 84, prog, CFG.hl, false, "'Rozha One'"); ctx.restore();
+      if (i < L.length - 1) { ctx.save(); ctx.globalAlpha = 0.32 * clamp((now - T[i]) / 0.8); ctx.font = "50px 'Tiro Devanagari Hindi'"; ctx.textAlign = "center"; ctx.fillStyle = "#EDE6DA"; ctx.fillText(L[i + 1].hi, W / 2, 1020); ctx.restore(); }
+      ctx.save(); ctx.globalAlpha = 0.7; ctx.font = "600 28px Poppins"; ctx.textAlign = "center"; ctx.fillStyle = M.acc; ctx.fillText(L[i].sec.toUpperCase(), W / 2, 540); ctx.restore();
+    }
+    if (i < 0 && now >= (hookFirst ? 0 : 3.0) && T.length) { ctx.save(); ctx.globalAlpha = 0.45 * clamp((now - (hookFirst ? 0 : 3.0)) / 0.8); ctx.font = "56px 'Tiro Devanagari Hindi'"; ctx.textAlign = "center"; ctx.fillStyle = "#EDE6DA"; ctx.fillText(L[0].hi, W / 2, 830); ctx.restore(); }
+    // audio-reactive bars
+    ctx.save(); const nb = 40, bw = 14, gap = 8, x0 = (W - nb * (bw + gap)) / 2;
+    for (let k = 0; k < nb; k++) { const e = env30(now - Math.abs(k - nb / 2) * 0.012), h = 8 + 120 * e * (0.55 + 0.45 * hash(k * 3 + Math.floor(now * 8))); ctx.globalAlpha = 0.55; ctx.fillStyle = M.acc; rr(x0 + k * (bw + gap), 1300 - h / 2, bw, h, 7); ctx.fill(); }
+    ctx.restore();
+    // CTA at the end
+    if (now > total - 5) { const a = clamp((now - (total - 5)) / 0.6); ctx.save(); ctx.globalAlpha = a; ctx.textAlign = "center"; ctx.font = "600 44px Poppins"; ctx.fillStyle = "#FFF8EC"; ctx.shadowColor = "#000"; ctx.shadowBlur = 20; ctx.fillText(CFG.cta || "", W / 2, 1180); ctx.restore(); }
+    if (now > total - 0.8) { ctx.fillStyle = `rgba(0,0,0,${clamp((now - (total - 0.8)) / 0.8)})`; ctx.fillRect(0, 0, W, H); }
+    cineOverlay(now, total);
+  };
+  setProg(45, "Rendering lyric video…");
+  try {
+    const blob = await renderOffline({ n: 0, voices: [], starts: [0], total, drawFrame, mixBuf: mix });
+    const url = URL.createObjectURL(blob);
+    $("out").innerHTML = `<video controls src="${url}"></video><a class="dl" href="${url}" download="${CFG.fileName}.mp4">⬇ Download (${(blob.size / 1e6).toFixed(1)} MB)</a>`;
+    if (credits.length) $("out").innerHTML += `<p class="note"><b>Photo credits:</b><br>${credits.map(c => c.replace(/</g, "&lt;")).join("<br>")}</p>`;
+    $("out").innerHTML += `<p class="note"><b>YouTube par upload karte waqt:</b> "Altered or synthetic content" = <b>Yes</b> chuniye (AI music). Description mein likhiye: "Lyrics: Kya Scene Hai? (original) · Music & vocals: AI (ACE-Step 1.5, MIT licence)".</p>`;
+    const a = document.createElement("a"); a.href = url; a.download = `${CFG.fileName}.mp4`; document.body.appendChild(a); a.click(); a.remove();
+    setProg(100, `Done! ${total.toFixed(0)}s lyric video ready.`); log("Video ready ✓");
+  } catch (e) { log("Render failed: " + em(e)); setProg(0, "Render failed (see log)"); }
+  $("go").disabled = false; return true;
+}
+
+// ---------- main ----------
+async function main() {
+  if (CFG && CFG.style === "song") return await songMain();
+  let done; const fin = new Promise(r => done = r);
+  $("go").disabled = true; $("out").innerHTML = "";
+  const ac = new AudioContext({ sampleRate: 44100 });
+  ac.resume().catch(() => {}); // no await: works even when started from a link (no click)
+  await document.fonts.load("100px Anton"); await document.fonts.load("800 60px Poppins"); await document.fonts.load("40px 'Archivo Black'");
+  const scenes = CFG.scenes, n = scenes.length;
+  const voices = [], imgs = []; usedImg.clear(); credits.length = 0;
+  try {
+    for (let i = 0; i < n; i++) {
+      setProg(5 + i * (55 / n), `Voice ${i + 1}/${n}…`);
+      if (isCine()) {
+        let r = null, restart = false;
+        for (let k = 0; k < 3 && !r; k++) {
+          try { r = await reciteScene(ac, scenes[i], scenes[i].type === "cSher" && i > 0 ? scenes[i - 1]._pcm : null, 24000); }
+          catch (e) {
+            log(`  voice ${i + 1} try ${k + 1} failed: ${em(e)}`);
+            if (voiceRef().startsWith("parler:")) { const alt = voiceRef() === "parler:divya" ? "edge:swara" : "edge:madhur"; log("⚠ Emotional voice ka free daily quota/server busy — poori video " + alt + " voice mein bana raha hoon"); $("voice").value = alt; restart = true; break; }
+            if (k === 2) throw e; await new Promise(rs => setTimeout(rs, 4000));
+          }
+        }
+        if (restart) { voices.length = 0; i = -1; continue; }
+        scenes[i]._pcm = r.pcm ? { pcm: r.pcm } : null; scenes[i]._rd = r.rd;
+        voices.push(r.buf); log(`Voice ${i + 1}: ${r.buf.duration.toFixed(1)}s ✓ (recitation${r.rd ? ", mukarrar" : ""})`);
+        continue;
+      }
+      let buf = null, restart = false;
+      for (let k = 0; k < 3 && !buf; k++) {
+        try { buf = await tts(scenes[i].tts, CFG.voiceSeed || 42); }
+        catch (e) {
+          log(`  voice ${i + 1} try ${k + 1} failed: ${em(e)}`);
+          if (voiceRef().startsWith("parler:")) { const alt = voiceRef() === "parler:divya" ? "edge:swara" : "edge:madhur"; log("⚠ Emotional voice ka free daily quota/server busy — poori video " + alt + " voice mein bana raha hoon (ek video mein ek hi aawaz)"); $("voice").value = alt; restart = true; break; }
+          if (k === 2) throw e; await new Promise(r => setTimeout(r, 4000));
+        }
+      }
+      if (restart) { voices.length = 0; i = -1; continue; }
+      let v = cleanVoice(ac, await ac.decodeAudioData(buf), CFG.wsolaSpeed || 1.0);
+      const words = scenes[i].tts.split(/\s+/).length;
+      if (v.duration < Math.max(1.5, words * 0.18) || peakOf(v) < 0.05) {
+        log(`  QC: voice ${i + 1} looks too short/quiet (${v.duration.toFixed(1)}s) — regenerating`);
+        try { const b2 = await tts(scenes[i].tts, (CFG.voiceSeed || 42) + 7); const v2 = cleanVoice(ac, await ac.decodeAudioData(b2), CFG.wsolaSpeed || 1.0); if (v2.duration > v.duration) v = v2; } catch (e) { log("  QC retry failed: " + em(e)); }
+      }
+      voices.push(v);
+      log(`Voice ${i + 1}: ${voices[i].duration.toFixed(1)}s ✓`);
+    }
+    for (let i = 0; i < n; i++) {
+      setProg(60 + i * (25 / n), `Photos ${i + 1}/${n}…`);
+      const ims = $("aiimg").checked ? await sceneImages(scenes[i], i) : [];
+      if ($("aiimg").checked && ims.length < (isCine() ? 1 : 2)) {
+        const topic = (CFG.title.split(":")[1] || CFG.title).trim(), D = scenes[i].data || {};
+        const fromImg = (scenes[i].img || []).map(x => x.slice(x.indexOf(":") + 1).split(" ").slice(0, 2).join(" "));
+        const extra = [...fromImg, D.head, D.l2, D.t2, D.title, topic].filter(Boolean).map(x => x.replace(/['"!?]/g, "").replace(/\b(ka|ki|ke|aur|se|mein|ne|ko)\b/gi, " ").trim());
+        for (const q of [...new Set(extra)]) {
+          if (ims.length >= 2) break;
+          try { ims.push(mkPic(await anyPhoto(q))); log(`  QC: scene ${i + 1} extra photo '${q}' ✓`); } catch (_) {}
+        }
+      }
+      imgs.push(ims);
+      drawBg(ims, 0, 1, i, !!scenes[i].light); brandTag();
+    }
+  } catch (e) {
+    log("STOPPED: " + em(e));
+    setProg(0, "Something failed (see log). Often the free GPU is busy — wait a few minutes and press the button again.");
+    $("go").disabled = false; return false;
+  }
+
+  // ---- quality report ----
+  const qc = scenes.map((s, i) => `Scene ${i + 1}: ${imgs[i].length} photo${imgs[i].length === 1 ? "" : "s"}, voice ${voices[i].duration.toFixed(1)}s ${imgs[i].length >= 2 ? "✓" : imgs[i].length === 1 ? "⚠ sirf 1 photo" : "✗ koi photo nahi"}`);
+  const missing = imgs.filter(x => !x.length).length;
+  log("===== QUALITY CHECK =====\n" + qc.join("\n") + `\nTotal: ${voices.reduce((a, v) => a + v.duration, 0).toFixed(0)}s voice, ${imgs.reduce((a, x) => a + x.length, 0)} photos` + (missing ? `\n⚠ ${missing} scene(s) bina photo ke (text + design dikhega)` : "\nSab scenes mein photo ✓"));
+
+  // timeline
+  const gap = isCine() ? 0.5 : voiceRef().startsWith("edge:") && Number($("pace").value) >= 20 ? 0.1 : (CFG.gapSec ?? 0.2);
+  const lead = isCine() ? 0.8 : 0;
+  const gapOf = (i) => (isCine() && scenes[i].pause != null) ? scenes[i].pause : gap;
+  const starts = []; let acc = 0;
+  for (let i = 0; i < n; i++) { starts.push(acc); acc += voices[i].duration + gapOf(i) + (i === 0 ? lead : 0); }
+  const total = acc + (isCine() ? 1.2 : 0.6);
+  const vStart = (i) => starts[i] + (i === 0 ? lead : 0);
+  const bgBuf = isCine() ? await loadBgFile(ac) : null;
+  const ACC = [];
+  if (isCine()) scenes.forEach((s, i) => { if (s.type === "cSher" && (s.data.lines || []).length === 2) ACC.push({ t: vStart(i) + (s._rd || 0) + 0.08, kind: "punch" }); if (s.type === "cOutro") ACC.push({ t: vStart(i) + voices[i].duration + 0.2, kind: "end" }); });
+  const caps = scenes.map((s, i) => buildCaption(s.caption, voices[i].duration));
+
+  const drawFrame = (now) => {
+    let i = 0; while (i < n - 1 && now >= starts[i + 1]) i++;
+    if (isCine()) {
+      const lt = Math.max(0, now - starts[i]), d = (i < n - 1 ? starts[i + 1] : total) - starts[i], s = scenes[i];
+      const vl = lt - (vStart(i) - starts[i]);
+      FOCUS = s.type === "cSher" ? clamp(vl / 1.2) : s.type === "cHook" ? 0.25 * clamp(vl / 1.5) : 0.15;
+      cineBg(imgs[i], lt, d, i > 0 ? imgs[i - 1] : null, now);
+      const newSher = (s.type === "cSher" && (s.data.lines || []).length === 1 && i > 1) || s.type === "cOutro";
+      try { (CR[s.type] || R[s.type] || (() => {}))(Math.max(0, vl), d, Object.assign({ vdur: voices[i].duration - (s._rd || 0), rd: s._rd || 0 }, s.data || {})); } catch (e) { console.error(e); }
+      if (newSher && lt < 0.4) { ctx.fillStyle = `rgba(0,0,0,${0.85 * (1 - lt / 0.4)})`; ctx.fillRect(0, 0, W, H); }
+      if (now > total - 0.8) { ctx.fillStyle = `rgba(0,0,0,${0.6 * clamp((now - (total - 0.8)) / 0.8)})`; ctx.fillRect(0, 0, W, H); }
+      cineOverlay(now, total);
+      return;
+    }
+    const lt = Math.max(0, now - starts[i]), d = voices[i].duration + gap;
+    const s = scenes[i];
+    drawBg(imgs[i], lt, d, i, !!s.light);
+    try { (R[s.type] || (() => {}))(lt, d, s.data || {}); } catch (e) { console.error(e); }
+    brandTag();
+    drawCaption(caps[i], lt - 0.08);
+    if (lt < 0.18) { ctx.fillStyle = `rgba(255,255,255,${0.35 * (1 - lt / 0.18)})`; ctx.fillRect(0, 0, W, H); }
+    ctx.fillStyle = C.y; ctx.fillRect(0, H - 12, W * clamp(now / total), 12);
+  };
+  const finish = (blob, ext) => {
+    const url = URL.createObjectURL(blob);
+    $("out").innerHTML = `<video controls src="${url}"></video><a class="dl" href="${url}" download="${CFG.fileName || "video"}.${ext}">⬇ Download video (${ext.toUpperCase()}, ${(blob.size / 1e6).toFixed(1)} MB)</a>`;
+    setProg(100, `Done! ${total.toFixed(0)}s video ready. YouTube accepts ${ext.toUpperCase()} directly.`);
+    log("Video ready: " + ext + ", " + (blob.size / 1e6).toFixed(1) + " MB");
+    $("out").innerHTML += `<p class="note"><b>Quality check:</b><br>${qc.join("<br>")}</p>`;
+    if (credits.length) $("out").innerHTML += `<p class="note"><b>Photo credits (paste in YouTube description):</b><br>${credits.map(c => c.replace(/</g, "&lt;")).join("<br>")}</p>`;
+    const a = document.createElement("a"); a.href = url; a.download = `${CFG.fileName || "video"}.${ext}`; document.body.appendChild(a); a.click(); a.remove();
+    if (credits.length) { const c = document.createElement("a"); c.href = URL.createObjectURL(new Blob(["Photo credits:\n" + credits.join("\n")], { type: "text/plain" })); c.download = `${CFG.fileName || "video"}-credits.txt`; document.body.appendChild(c); c.click(); c.remove(); }
+    log("Downloaded " + a.download);
+    $("go").disabled = false; $("go").textContent = "Make again";
+    done(true);
+  };
+
+  // ---- 1) Frame-by-frame render (works even if the tab is hidden) ----
+  try {
+    const blob = await renderOffline({ n, voices, starts, total, drawFrame, vStart, bgBuf, accents: ACC });
+    if (blob.size < 500000) throw new Error("output too small (" + blob.size + " bytes)");
+    finish(blob, "mp4");
+    return await fin;
+  } catch (e) {
+    log("Fast render not available (" + em(e) + ") — using real-time recording. Keep this tab visible!");
+  }
+
+  // ---- 2) Fallback: real-time recording ----
+  const dest = ac.createMediaStreamDestination();
+  const vox = ac.createGain(); vox.gain.value = 1.0; vox.connect(dest); vox.connect(ac.destination);
+  const T0 = ac.currentTime + 0.4;
+  voices.forEach((v, i) => { const src = ac.createBufferSource(); src.buffer = v; src.connect(vox); src.start(T0 + vStart(i) + 0.08); });
+  if (isCine()) { const mus = ac.createGain(); mus.connect(dest); mus.connect(ac.destination); const md = duckNode(ac, mus, T0, voices.map((v, i) => [vStart(i), vStart(i) + v.duration])); if (bgBuf) scheduleBgFile(ac, md, bgBuf, T0, total); else scheduleScore(ac, md, T0, total, CFG.mood, ACC); }
+  else if ($("music").checked) {
+    const mus = ac.createGain(); mus.gain.value = 1; mus.connect(dest); mus.connect(ac.destination);
+    scheduleMusic(ac, mus, T0, total);
+  }
+  if ($("sfx").checked && !isCine()) {
+    const fx = ac.createGain(); fx.gain.value = 0.6; fx.connect(dest); fx.connect(ac.destination);
+    starts.forEach((s, i) => { if (i > 0) whoosh(ac, fx, T0 + s - 0.12); });
+  }
+  const vStream = canvas.captureStream(FPS);
+  const stream = new MediaStream([...vStream.getVideoTracks(), ...dest.stream.getAudioTracks()]);
+  const types = ["video/mp4;codecs=avc1.640028,mp4a.40.2", "video/mp4;codecs=avc1,mp4a.40.2", "video/mp4", "video/webm;codecs=vp9,opus", "video/webm;codecs=vp8,opus", "video/webm"];
+  const mime = types.find(t => MediaRecorder.isTypeSupported(t)) || "";
+  const rec = new MediaRecorder(stream, { mimeType: mime, videoBitsPerSecond: 10_000_000, audioBitsPerSecond: 192_000 });
+  const chunks = []; rec.ondataavailable = e => { if (e.data.size) chunks.push(e.data); };
+  rec.onstop = () => { const type = mime.split(";")[0] || "video/webm"; finish(new Blob(chunks, { type }), type.includes("mp4") ? "mp4" : "webm"); };
+  log("Recording with " + (mime || "default") + " — total " + total.toFixed(1) + "s");
+  rec.start(1000);
+  const loop = () => {
+    const now = ac.currentTime - T0;
+    if (now >= total) { rec.stop(); return; }
+    drawFrame(now);
+    setProg(85 + 15 * clamp(now / total), `Recording… ${Math.floor(now)}s / ${Math.floor(total)}s (keep this tab visible)`);
+    requestAnimationFrame(loop);
+  };
+  requestAnimationFrame(loop);
+  return await fin;
+}
+
+// ---------- frame-by-frame MP4 render with WebCodecs ----------
+const yieldNow = () => new Promise(r => { const c = new MessageChannel(); c.port1.onmessage = () => r(); c.port2.postMessage(0); });
+async function renderOffline({ n, voices, starts, total, drawFrame, vStart = (i) => starts[i], bgBuf = null, accents = [], mixBuf = null }) {
+  if (!("VideoEncoder" in window) || !("AudioEncoder" in window)) throw new Error("WebCodecs missing");
+  const { Muxer, ArrayBufferTarget } = await import("https://cdn.jsdelivr.net/npm/mp4-muxer@5/+esm");
+  const SR = 48000;
+  // audio mix
+  const len = Math.ceil(total * SR);
+  const oac = new OfflineAudioContext(2, len, SR);
+  const vox = oac.createGain(); vox.connect(oac.destination);
+  if (!mixBuf) {
+  voices.forEach((v, i) => { const s = oac.createBufferSource(); s.buffer = v; s.connect(vox); s.start(vStart(i) + 0.08); });
+  if (isCine()) {
+    const rv = makeReverb(oac, 1.6), wet = oac.createGain(); wet.gain.value = 0.14; vox.connect(rv); rv.connect(wet); wet.connect(oac.destination);
+    const spans = voices.map((v, i) => [vStart(i), vStart(i) + v.duration]), mdest = duckNode(oac, oac.destination, 0, spans);
+    if (bgBuf) scheduleBgFile(oac, mdest, bgBuf, 0, total); else scheduleScore(oac, mdest, 0, total, CFG.mood, accents);
+  } else if ($("music").checked) scheduleMusic(oac, oac.destination, 0, total);
+  if ($("sfx").checked && !isCine()) { const fx = oac.createGain(); fx.gain.value = 0.6; fx.connect(oac.destination); starts.forEach((s, i) => { if (i > 0) whoosh(oac, fx, Math.max(0, s - 0.12)); }); }
+  }
+  setProg(86, "Mixing audio…");
+  const mix = mixBuf || await oac.startRendering();
+  // codecs
+  let vcfg = { codec: "avc1.640028", width: W, height: H, bitrate: 8_000_000, framerate: FPS };
+  if (!(await VideoEncoder.isConfigSupported(vcfg)).supported) { vcfg.codec = "avc1.4d0028"; if (!(await VideoEncoder.isConfigSupported(vcfg)).supported) throw new Error("H.264 encoder missing"); }
+  let acfg = { codec: "mp4a.40.2", sampleRate: SR, numberOfChannels: 2, bitrate: 160_000 }, aMux = "aac";
+  if (!(await AudioEncoder.isConfigSupported(acfg)).supported) { acfg = { codec: "opus", sampleRate: SR, numberOfChannels: 2, bitrate: 160_000 }; aMux = "opus"; if (!(await AudioEncoder.isConfigSupported(acfg)).supported) throw new Error("audio encoder missing"); }
+  const target = new ArrayBufferTarget();
+  const muxer = new Muxer({ target, video: { codec: "avc", width: W, height: H, frameRate: FPS }, audio: { codec: aMux, numberOfChannels: 2, sampleRate: SR }, fastStart: "in-memory", firstTimestampBehavior: "offset" });
+  let err = null;
+  const venc = new VideoEncoder({ output: (c, m) => muxer.addVideoChunk(c, m), error: e => err = e });
+  venc.configure(vcfg);
+  const aenc = new AudioEncoder({ output: (c, m) => muxer.addAudioChunk(c, m), error: e => err = e });
+  aenc.configure(acfg);
+  // audio
+  const L = mix.getChannelData(0), Rr = mix.getChannelData(1), B = 1024;
+  for (let p = 0; p < len; p += B) {
+    const k = Math.min(B, len - p), d = new Float32Array(k * 2);
+    d.set(L.subarray(p, p + k), 0); d.set(Rr.subarray(p, p + k), k);
+    const ad = new AudioData({ format: "f32-planar", sampleRate: SR, numberOfFrames: k, numberOfChannels: 2, timestamp: Math.round(p / SR * 1e6), data: d });
+    aenc.encode(ad); ad.close();
+  }
+  // video
+  const N = Math.ceil(total * FPS), dur = Math.round(1e6 / FPS);
+  log(`Rendering ${N} frames (${aMux.toUpperCase()} audio)…`);
+  for (let f = 0; f < N; f++) {
+    if (err) throw err;
+    drawFrame(f / FPS);
+    const vf = new VideoFrame(canvas, { timestamp: f * dur, duration: dur });
+    venc.encode(vf, { keyFrame: f % 60 === 0 }); vf.close();
+    while (venc.encodeQueueSize > 6) await new Promise(r => venc.addEventListener("dequeue", r, { once: true }));
+    if (f % 10 === 0) { setProg(88 + 12 * f / N, `Rendering video… ${Math.round(100 * f / N)}%`); await yieldNow(); }
+  }
+  await venc.flush(); await aenc.flush();
+  if (err) throw err;
+  muxer.finalize();
+  return new Blob([target.buffer], { type: "video/mp4" });
+}
+
+// ---------- boot ----------
+async function loadCfg(file) {
+  const r = await fetch(file + "?ts=" + Date.now()); CFG = await r.json();
+  $("vtitle").textContent = "Video: " + CFG.title + " · " + CFG.scenes.length + " scenes";
+  $("out").innerHTML = "";
+  await document.fonts.load("100px Anton"); await document.fonts.load("800 60px Poppins");
+  $("songcard").style.display = CFG.style === "song" ? "block" : "none";
+  if (CFG.style === "song") {
+    SONGBUF = null; $("songprev").style.display = "none"; $("lrc").value = ""; $("lyrstart").value = "";
+    $("songinfo").innerHTML = `<b>${CFG.songTitle}</b> · ${CFG.gender === "female" ? "female" : "male"} vocals · ${CFG.bpm} BPM · ${CFG.key} · Hindi<br>Step 1: "AI se gaana banao" dabao — ye aapke computer ke GPU par gaana banayega (free, koi limit nahi; pehli baar ~2 GB download). Ya ACE-Step mein Copy style + Copy lyrics paste karo, Vocal language = <b>Hindi (hi)</b>, BPM ${CFG.bpm}, Key ${CFG.key}, Duration 60s.<br>Step 2: "Make lyric video" — mastering, beat-sync aur karaoke lyrics apne aap.`;
+    try { await document.fonts.load("88px 'Rozha One'", "क"); } catch (_) {}
+    cineBg(null, 2, 5, null, 2); ctx.save(); ctx.textAlign = "center"; ctx.font = "600 34px Poppins"; ctx.fillStyle = mood().acc; ctx.fillText("ORIGINAL SONG", W / 2, 640); ctx.font = "120px 'Rozha One'"; ctx.fillStyle = "#FFF8EC"; ctx.fillText(CFG.songTitle, W / 2, 800); ctx.restore(); cineOverlay(3, 10);
+    $("go").disabled = true; $("go").textContent = "Pehle gaana banao ↑";
+    return;
+  }
+  if (isCine()) {
+    try { await document.fonts.load("80px 'Tiro Devanagari Hindi'", "क"); await document.fonts.load("80px 'Rozha One'", "क"); await document.fonts.load("400 40px Poppins"); } catch (_) {}
+    if (CFG.gender) { const v = voiceRef(), male = CFG.gender === "male";
+      if (v.startsWith("parler:")) $("voice").value = male ? "parler:rohit" : "parler:divya";
+      else if (v.startsWith("edge:") && $("voice").value !== "auto") $("voice").value = male ? "edge:madhur" : "edge:swara"; }
+    cineBg(null, 2, 5, null, 2); (CR[CFG.scenes[0].type] || (() => {}))(2.5, 3, CFG.scenes[0].data || {}); cineOverlay(3, 10);
+    return;
+  }
+  drawBg(null, 0, 1, 0); R[CFG.scenes[0].type](2, 5, CFG.scenes[0].data); brandTag();
+}
+(async () => {
+  try {
+    let list = [{ file: "config.json", title: "Today's video" }];
+    try { const r = await fetch("videos.json?ts=" + Date.now()); if (r.ok) list = await r.json(); } catch (_) {}
+    $("pick").innerHTML = list.map(v => `<option value="${v.file}">${v.title}</option>`).join("");
+    $("pick").addEventListener("change", () => loadCfg($("pick").value).then(() => { if (CFG.style !== "song") { $("go").disabled = false; $("go").textContent = "▶ Make this video"; } }).catch(e => log("Could not load: " + em(e))));
+    await loadCfg(list[0].file);
+    if (CFG.style !== "song") { $("go").disabled = false; $("go").textContent = "▶ Make this video"; }
+    const mk = new URLSearchParams(location.search).get("make");
+    if (mk) autoMake(mk);
+  } catch (e) { log("Could not load config: " + em(e)); }
+})();
+// ONE-LINK MODE: ?make=song01  |  ?make=songs  |  ?make=ep44  |  ?make=song01,ep40  |  ?make=all
+async function autoMake(spec) {
+  const opts = [...$("pick").options].map(o => o.value);
+  const files = spec === "songs" ? opts.filter(f => /^song/.test(f)) : spec === "all" ? opts : spec.split(",").map(x => x.trim()).filter(Boolean).map(x => /\.json$/.test(x) ? x : x + ".json");
+  log(`🚀 One-link mode: ${files.length} video(s) — sab apne aap banega aur download hoga. Tab khula rakho.`);
+  let ok = 0;
+  for (const f of files) {
+    if (!opts.includes(f)) { log(`  ${f}: list mein nahi, skip`); continue; }
+    $("pick").value = f; await loadCfg(f); log(`===== ${CFG.title} =====`);
+    try {
+      if (CFG.style === "song") { await aiSong(); if (!SONGBUF) { log("  gaana nahi bana — skip"); continue; } if (await songMain()) ok++; }
+      else { if (await main()) ok++; }
+    } catch (e) { log("  Error: " + em(e)); }
+    await new Promise(r => setTimeout(r, 3000));
+  }
+  log(`✅ One-link mode done: ${ok}/${files.length} video download ho gaye (Downloads folder dekho).`);
+}
+$("test").addEventListener("click", async () => {
+  const b = $("test"); b.disabled = true; b.textContent = "…generating";
+  try {
+    const ac = new AudioContext(); await ac.resume();
+    const buf = await tts(isCine() ? "तुम्हारी ख़ामोशी भी... मुझे ग़ज़ल लगती है।" : "सोचिए, सिर्फ़ पैंतालीस मिनट में एक कंपनी के चार सौ चालीस मिलियन डॉलर ग़ायब हो गए! कैसे? चलिए समझते हैं।", CFG.voiceSeed || 42);
+    const v = cleanVoice(ac, await ac.decodeAudioData(buf), CFG.wsolaSpeed || 1.0);
+    const src = ac.createBufferSource(); src.buffer = v; src.connect(ac.destination); src.start();
+    log("Test voice (" + voiceRef() + "): " + v.duration.toFixed(1) + "s");
+  } catch (e) { log("Test voice failed: " + em(e)); }
+  b.disabled = false; b.textContent = "▶ Test voice";
+});
+$("all").addEventListener("click", async () => {
+  const m = $("range").value.match(/(\d+)\s*-\s*(\d+)/) || [0, $("range").value, $("range").value];
+  const a = +m[1], b = +m[2]; if (!a || !b) { log("Range like 2-10 likho"); return; }
+  $("all").disabled = true;
+  for (let n = a; n <= b; n++) {
+    const file = `ep${String(n).padStart(2, "0")}.json`;
+    if (![...$("pick").options].some(o => o.value === file)) { log(`EP ${n}: not in list, skipped`); continue; }
+    $("pick").value = file; await loadCfg(file);
+    log(`===== EP ${n} =====`);
+    let ok = false;
+    for (let k = 0; k < 2 && !ok; k++) { try { ok = await main(); } catch (e) { log("Error: " + em(e)); } if (!ok) await new Promise(r => setTimeout(r, 20000)); }
+    if (!ok) log(`EP ${n} FAILED — make it again later`);
+    await new Promise(r => setTimeout(r, 3000));
+  }
+  $("all").disabled = false; log("All done!");
+});
+$("autosong").addEventListener("click", () => aiSong().catch(e => log("Song error: " + em(e))));
+$("cpcap").addEventListener("click", () => { navigator.clipboard.writeText(CFG.caption); log("Style copied ✓ (ACE-Step 'Caption/Tags' box mein paste karo)"); });
+$("cplyr").addEventListener("click", () => { navigator.clipboard.writeText(CFG.lyrics); log("Lyrics copied ✓ (ACE-Step 'Lyrics' box mein paste karo)"); });
+$("songfile").addEventListener("change", async () => { const f = $("songfile").files[0]; if (f) { try { await setSong(await f.arrayBuffer(), f.name); } catch (e) { log("Song file padh nahi paya: " + em(e)); } } });
+$("go").addEventListener("click", () => main().catch(e => { log("Error: " + em(e)); $("go").disabled = false; }));
+</script>
+</body>
+</html>
