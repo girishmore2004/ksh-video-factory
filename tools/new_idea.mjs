@@ -1,0 +1,110 @@
+// Writes a brand-new video idea with GitHub Models (free with the workflow's GITHUB_TOKEN). Falls back to the content bank.
+// usage: node tools/new_idea.mjs <song|shayari|other> <random|slow|normal|fast>  -> prints the new content file name
+import fs from "fs";
+const [type = "song", vibeIn = "random"] = process.argv.slice(2);
+const pickR = (a) => a[Math.floor(Math.random() * a.length)], rnd = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
+const speed = vibeIn === "random" ? pickR(["slow", "normal", "fast"]) : vibeIn;
+const index = JSON.parse(fs.readFileSync("content/index.json", "utf8"));
+const used = index.filter(x => x.type === type).map(x => x.title);
+
+// ---- vibes: every run picks a different sound / pace ----
+const SONG_VIBES = {
+  slow: [["Hindi lofi chill, soft breathy vocals, Rhodes piano, dusty lofi drums, vinyl crackle, rain ambience, mellow", 70, 80],
+         ["Hindi sad piano ballad, emotional vocals, grand piano, cello, soft strings, cinematic reverb", 62, 72],
+         ["Hindi sufi soul, soulful vocals, harmonium, tabla, soft strings, spiritual, slow build", 72, 84],
+         ["Hindi acoustic unplugged, intimate vocals, fingerpicked guitar, soft bansuri, warm", 74, 86]],
+  normal: [["Hindi romantic pop, sweet vocals, acoustic guitar, soft synths, clean pop drums, catchy melody", 88, 100],
+           ["Hindi indie folk pop, warm vocals, strummed guitar, claps, ukulele, light percussion, feel-good", 90, 104],
+           ["Hindi ghazal pop fusion, smooth vocals, piano, sitar touches, soft beat, elegant", 84, 96],
+           ["Hindi R&B pop, smooth vocals, groovy bass, finger snaps, modern drums, warm pads", 88, 98]],
+  fast: [["Punjabi bhangra pop, energetic vocals, dhol, tumbi, punchy drums, party vibe, hype ad-libs", 100, 112],
+         ["Hindi dance pop EDM, powerful vocals, four-on-the-floor kick, big synth drops, festival energy", 120, 128],
+         ["Hindi hip-hop, confident rap verses with sung hook, hard 808s, trap hi-hats, street vibe", 88, 96],
+         ["Gujarati garba dance pop, festive vocals, dhol, shehnai, fast claps, celebratory", 112, 124],
+         ["Hindi rock anthem, powerful vocals, electric guitars, live drums, stadium energy", 118, 132]],
+};
+const KEYS = ["C major", "D major", "E minor", "A minor", "G major", "F major", "B minor", "D minor"];
+
+async function ask(system, user) {
+  const tok = process.env.GITHUB_TOKEN; if (!tok) throw new Error("no GITHUB_TOKEN");
+  for (const model of ["openai/gpt-4.1", "openai/gpt-4o", "openai/gpt-4o-mini"]) {
+    try {
+      const r = await fetch("https://models.github.ai/inference/chat/completions", {
+        method: "POST", headers: { Authorization: "Bearer " + tok, "Content-Type": "application/json" },
+        body: JSON.stringify({ model, temperature: 1.0, response_format: { type: "json_object" }, messages: [{ role: "system", content: system }, { role: "user", content: user }] }) });
+      if (!r.ok) { console.error(model, r.status, (await r.text()).slice(0, 200)); continue; }
+      const j = await r.json(); console.error("idea by", model); return JSON.parse(j.choices[0].message.content);
+    } catch (e) { console.error(model, e.message); }
+  }
+  throw new Error("GitHub Models not reachable");
+}
+const SYS = "You are a top Hindi lyricist, shayar and YouTube Shorts script writer for the channel 'Kya Scene Hai?'. Write 100% ORIGINAL text (never copy or closely paraphrase any existing song, poem or shayari). Natural spoken Hindi/Urdu in Devanagari, simple words that every Indian understands, strong emotion, rhyme and rhythm. Output only valid JSON.";
+const MOODS = ["love", "sad", "maa", "dosti", "zindagi", "yaad", "sufi"];
+const slug = (s) => s.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 30) || "naya";
+const nextNum = (prefix, start) => { let n = start; while (fs.existsSync(`content/${prefix}${String(n).padStart(2, "0")}.json`)) n++; return n; };
+
+async function makeSong() {
+  const [style, lo, hi] = pickR(SONG_VIBES[speed]), bpm = rnd(lo, hi), key = pickR(KEYS);
+  const mood = speed === "fast" ? pickR(["love", "dosti", "zindagi"]) : pickR(MOODS);
+  const j = await ask(SYS, `Write a NEW original Hindi song for a 60-second YouTube Short.
+Mood/theme: ${mood}. Music: ${style}, ${bpm} BPM (${speed} pace). The singer starts at second 0 with the chorus, so the chorus must be an instant, catchy hook.
+Avoid these already-used titles/themes: ${used.join(" | ") || "none"}. Pick a fresh, specific everyday Indian situation.
+Return JSON: {"title_hi": "2-3 word Hindi title", "title_en": "same in Roman", "gender": "male|female", "chorus": [4 short lines, 5-8 words each, rhyming, singable],
+"verse": [4 short lines, vivid images], "hl": "one key word from the chorus", "cta": "short Hindi call-to-action for comments",
+"img": [6 concrete English photo search phrases for Wikimedia Commons matching the lyrics (places, objects, nature, Indian life; no celebrity names)]}`);
+  const n = nextNum("song", 13), parts = [["Chorus", j.chorus], ["Verse", j.verse], ["Chorus", j.chorus]];
+  const lyrics = parts.map(([p, ls]) => `[${p}]\n` + ls.join("\n")).join("\n\n") + "\n\n[Outro]";
+  const imgs = (j.img || []).slice(0, 8);
+  const lines = parts.flatMap(([p, ls], si) => ls.map((l, k) => ({ hi: l, sec: p, img: (si * 2 + Math.floor(k / 2)) % Math.max(1, imgs.length) })));
+  return [`song${n}.json`, { title: `🎵 Song ${n}: ${j.title_en} (${j.title_hi})`, style: "song", mood, gender: j.gender === "female" ? "female" : "male",
+    fileName: `song-${n}-${slug(j.title_en)}-${speed}`, songTitle: j.title_hi, songEn: j.title_en, takhallus: "Kya Scene Hai? · Original Song",
+    bpm, key, duration: 60, lang: "hi", vibe: speed, caption: `${style}, ${bpm} BPM, ${key}`, lyrics, lines, hl: j.hl, img: imgs.map(q => "commons:" + q),
+    cta: j.cta, scenes: [] }];
+}
+const tts = (hi) => hi.includes(",") ? hi.replace(/,\s*/, "... ") : hi.split(" ").map((w, i) => i === 2 ? w + "..." : w).join(" ");
+async function makeShayari() {
+  const mood = pickR(MOODS.filter(m => m !== "sufi")), gender = pickR(["male", "female"]);
+  const j = await ask(SYS, `Write a NEW original 2-sher Hindi/Urdu shayari for a 40-second YouTube Short. Mood: ${mood}. Pace: ${speed}.
+Avoid these already-used ideas: ${used.join(" | ") || "none"}. Use a fresh, specific, relatable image (not generic).
+Return JSON: {"title_en": "3-4 word Roman title", "tag": "one word Roman tag like dard/mohabbat/maa/dosti/zindagi/yaad",
+"hook": {"hi": "one curious question line in Devanagari", "ro": "Roman"},
+"sher1": [{"hi": "misra 1", "ro": "Roman", "hl": "key word from misra"}, {"hi": "misra 2 (rhymes)", "ro": "Roman", "hl": "key word"}],
+"sher2": [same shape, punchline sher], "outro": {"big": "short Hindi question for comments with 1 emoji", "sub": "Roman sub-line", "tts": "Hindi line to speak"},
+"img": [[2 English photo search phrases] x 6 — for hook, misra1, misra2, misra3, misra4, outro]}`);
+  const I = j.img || [], g = (k) => (I[k] && I[k].length ? I[k] : I[0] || ["night sky"]).slice(0, 2).map(q => "commons:" + q);
+  const H = { type: "cHook", img: g(0), data: { tag: j.tag, text: j.hook.hi, ro: j.hook.ro }, tts: tts(j.hook.hi), caption: j.hook.ro, pause: 0.6 };
+  const M = (img, ls, p) => ({ type: "cSher", img, data: { lines: ls.map(l => ({ hi: l.hi, ro: l.ro, hl: l.hl })) }, tts: tts(ls[ls.length - 1].hi), caption: ls[ls.length - 1].ro, pause: p });
+  const [a, b] = j.sher1, [c, d] = j.sher2, n = nextNum("sh", 13);
+  const rate = { slow: -9, normal: -3, fast: 3 }[speed], sbpm = { slow: 54, normal: 66, fast: 80 }[speed];
+  return [`sh${n}.json`, { title: `Shayari ${n}: ${j.title_en}`, fileName: `shayari-${n}-${slug(j.title_en)}-${speed}`, style: "cinematic", mood, gender,
+    takhallus: "Kya Scene Hai?", reciteRate: rate, scoreBpm: sbpm, vibe: speed, edgePitchM: -3, edgePitchF: 0, tag: "#" + j.tag + "shayari",
+    scenes: [H, M(g(1), [a], 0.9), M(g(2), [a, b], 1.3), M(g(3), [c], 0.9), M(g(4), [c, d], 1.4),
+      { type: "cOutro", img: g(5), data: { big: j.outro.big, sub: j.outro.sub }, tts: j.outro.tts, caption: j.outro.big, pause: 1.0 }] }];
+}
+async function makeOther() {
+  const j = await ask(SYS + " For business case studies use ONLY well-established, widely reported facts; avoid exact numbers unless you are certain; no rumours.",
+`Write a NEW 60-second Hindi YouTube Short "Case Study" about a famous, well-documented business success or failure (India or world). Pace: ${speed}.
+Do not repeat these: ${used.join(" | ")}.
+Return JSON: {"title": "Roman title", "hook": {"l1": "Roman 3-5 words", "l2": "BIG Roman 2-4 words", "l3": "Roman subtitle", "tts": "Devanagari spoken hook (curiosity)", "ro": "Roman of tts"},
+"scenes": [5 items: {"year": "year or short label", "head": "Roman headline 3-6 words", "sub": "Roman sub-line", "tts": "Devanagari narration 1-2 sentences", "ro": "Roman of tts", "img": [2 English photo search phrases]}],
+"lesson": {"items": [[ "Roman word", "Roman 2-4 words"] x3], "tts": "Devanagari lesson", "ro": "Roman"}, "cta": {"tts": "Devanagari question + follow ask", "ro": "Roman"},
+"hook_img": [2 English photo search phrases]}`);
+  const n = nextNum("cs", 22), c = (q) => (q || []).slice(0, 2).map(x => "commons:" + x);
+  const sc = [{ type: "storyTitle", light: true, img: c(j.hook_img), data: { ep: `CASE ${n}`, series: "CASE STUDY ANALYSIS", l1: j.hook.l1, l2: j.hook.l2, l3: j.hook.l3 }, tts: j.hook.tts, caption: j.hook.ro },
+    ...j.scenes.slice(0, 5).map(s => ({ type: "story", light: true, img: c(s.img), data: { year: s.year, head: s.head, sub: s.sub, hl: true }, tts: s.tts, caption: s.ro })),
+    { type: "points", img: c(j.hook_img), data: { title: "Sabak", items: j.lesson.items.slice(0, 3) }, tts: j.lesson.tts, caption: j.lesson.ro },
+    { type: "cta", img: c(j.hook_img), data: { t1: "Aisi kahaniyan", t2: "ROZ NAYI", t3: "Case Study Series", btn: "FOLLOW KARO", sub: "Comment: aapka sabak?" }, tts: j.cta.tts, caption: j.cta.ro }];
+  return [`cs${n}.json`, { title: `Case Study ${n}: ${j.title}`, fileName: `case-study-${n}-${slug(j.title)}-${speed}`, gapSec: 0.25, kokoroSpeed: 1.12, fx3d: true,
+    paceRate: { slow: 10, normal: 20, fast: 28 }[speed], vibe: speed, scenes: sc }];
+}
+try {
+  const [file, cfg] = await (type === "song" ? makeSong() : type === "shayari" ? makeShayari() : makeOther());
+  fs.writeFileSync("content/" + file, JSON.stringify(cfg, null, 1));
+  index.push({ file, type, title: cfg.title, vibe: speed, ai: true }); fs.writeFileSync("content/index.json", JSON.stringify(index, null, 1));
+  console.error(`✨ Naya idea (${speed}): ${cfg.title}`); console.log(file);
+} catch (e) {
+  console.error("⚠ Naya idea nahi likh paya (" + e.message + ") — content bank se agla idea");
+  const made = fs.existsSync("made.txt") ? fs.readFileSync("made.txt", "utf8").split(/\s+/) : [];
+  const f = index.filter(x => x.type === type && !made.includes(x.file))[0] || index.filter(x => x.type === type)[0];
+  console.log(f.file);
+}

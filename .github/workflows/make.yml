@@ -3,21 +3,27 @@ on:
   workflow_dispatch:
     inputs:
       type:
-        description: "Kaun si type ki video? (har baar NAYA idea)"
+        description: "Kaun si type? (har baar AI naya idea likhega)"
         type: choice
         options: [song, shayari, other]
         default: song
+      vibe:
+        description: "Vibe / speed"
+        type: choice
+        options: [random, slow, normal, fast]
+        default: random
       count:
         description: "Kitni videos?"
         type: choice
         options: ["1", "2", "3"]
         default: "1"
       custom:
-        description: "(Optional) koi khaas video, jaise ep44 ya song03 — khali chhodo normally"
+        description: "(Optional) purani khaas video, jaise ep44 ya song03 — normally khali chhodo"
         required: false
         default: ""
 permissions:
   contents: write
+  models: read
 concurrency:
   group: make-videos
   cancel-in-progress: false
@@ -25,24 +31,34 @@ jobs:
   make:
     runs-on: ubuntu-latest
     timeout-minutes: 340
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      VIBE: ${{ inputs.vibe }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 20 }
-      - run: npm i playwright@1.49.1
-      - name: Videos banao (GitHub ke server par)
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - name: Whisper model cache (lyrics sync)
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-medium-v1
+      - run: npm i playwright@1.49.1 && pip install -q faster-whisper==1.1.1
+      - name: Naya idea + video banao (GitHub ke server par)
         run: node render.mjs "${{ inputs.type }}" "${{ inputs.count }}" "${{ inputs.custom }}"
       - name: Yaad rakho kya ban chuka (agli baar naya)
         if: always()
         run: |
           git config user.name "video-bot"; git config user.email "video-bot@users.noreply.github.com"
-          git add made.txt 2>/dev/null && git commit -m "made: ${{ inputs.type }}" && git push || true
+          git add made.txt content 2>/dev/null; git commit -m "made: ${{ inputs.type }} (${{ inputs.vibe }})" && git pull --rebase -q && git push || true
       - name: Download page par daalo
         if: always()
         uses: softprops/action-gh-release@v2
         with:
           tag_name: videos-${{ github.run_number }}
-          name: "Videos #${{ github.run_number }} — ${{ inputs.custom || inputs.type }}"
+          name: "Videos #${{ github.run_number }} — ${{ inputs.custom || inputs.type }} (${{ inputs.vibe }})"
           body: "Neeche Assets se .mp4 download karo. Credits .txt file mein hain."
           files: out/*
           fail_on_unmatched_files: false

@@ -5,13 +5,17 @@ const [type = "song", countArg = "1", custom = ""] = process.argv.slice(2);
 const BASE = "https://girish2004-ksh-video-maker.static.hf.space/";
 const bank = JSON.parse(fs.readFileSync("content/index.json", "utf8"));
 const made = fs.existsSync("made.txt") ? fs.readFileSync("made.txt", "utf8").split(/\s+/).filter(Boolean) : [];
+import { execFileSync } from "child_process";
+const vibe = process.env.VIBE || "random";
 let pick;
 if (custom.trim()) pick = custom.split(",").map(s => s.trim()).filter(Boolean).map(s => s.replace(/\.json$/, "") + ".json");
 else {
-  const pool = bank.filter(b => b.type === type);
-  let fresh = pool.filter(b => !made.includes(b.file));
-  if (!fresh.length) { console.log(`⚠ '${type}' ka naya content khatam — purana dobara banega (nayi music/photos ke saath). Naye ideas ke liye Claude se aur likhwao.`); fresh = [...pool].sort((a, b) => made.lastIndexOf(a.file) - made.lastIndexOf(b.file)); }
-  pick = fresh.slice(0, Math.max(1, +countArg || 1)).map(b => b.file);
+  pick = [];
+  for (let k = 0; k < Math.max(1, +countArg || 1); k++) {
+    try { pick.push(execFileSync("node", ["tools/new_idea.mjs", type, vibe], { encoding: "utf8", stdio: ["ignore", "pipe", "inherit"] }).trim().split("\n").pop()); }
+    catch (e) { console.error("idea error", e.message); }
+  }
+  bank.length = 0; bank.push(...JSON.parse(fs.readFileSync("content/index.json", "utf8")));
 }
 console.log("Is baar banegi:", pick.join(", "));
 fs.mkdirSync("out", { recursive: true });
@@ -31,6 +35,13 @@ await ctx.route(/static\.hf\.space\/[^/?]+\.json/, async route => {
   return route.continue();
 });
 const page = await ctx.newPage();
+await page.exposeFunction("alignSong", async (b64, linesJson) => {
+  try {
+    fs.writeFileSync("/tmp/song.wav", Buffer.from(b64, "base64")); fs.writeFileSync("/tmp/lines.json", linesJson);
+    const out = execFileSync("python3", ["tools/align.py", "/tmp/song.wav", "/tmp/lines.json"], { encoding: "utf8", stdio: ["ignore", "pipe", "inherit"], timeout: 15 * 60 * 1000 }).trim().split("\n").pop();
+    return out === "null" ? null : JSON.parse(out);
+  } catch (e) { console.error("align error", e.message); return null; }
+});
 let finished = false; const saving = [];
 page.on("console", m => { const t = m.text(); console.log(t); if (/One-link mode done/.test(t)) finished = true; });
 page.on("download", d => { const n = d.suggestedFilename(); console.log("⬇ saving " + n); saving.push(d.saveAs("out/" + n)); });
