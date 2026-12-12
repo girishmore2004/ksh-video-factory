@@ -1,0 +1,30 @@
+name: Make videos
+on:
+  workflow_dispatch:
+    inputs:
+      videos:
+        description: "Kaun si videos? (jaise: ep44  |  ep39,ep40,ep41  |  song01  |  songs  |  all)"
+        required: true
+        default: "ep44"
+permissions:
+  contents: write
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: npm i playwright@1.49.1
+      - name: Videos banao (GitHub ke server par)
+        run: node render.mjs "${{ inputs.videos }}"
+      - name: Download page par daalo
+        if: always()
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: videos-${{ github.run_number }}
+          name: "Videos #${{ github.run_number }} — ${{ inputs.videos }}"
+          body: "Neeche Assets se .mp4 download karo. Credits .txt file mein hain."
+          files: out/*
+          fail_on_unmatched_files: false
