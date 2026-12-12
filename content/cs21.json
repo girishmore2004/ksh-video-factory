@@ -1,0 +1,131 @@
+{
+ "title": "Case Study 21: Tata Nano: Lakhtakia ka Sapna",
+ "fileName": "case-study-21-tata-nano",
+ "gapSec": 0.25,
+ "kokoroSpeed": 1.12,
+ "fx3d": true,
+ "scenes": [
+  {
+   "type": "storyTitle",
+   "light": true,
+   "img": [
+    "wiki:Tata Nano",
+    "commons:Tata Nano"
+   ],
+   "data": {
+    "ep": "CASE 21",
+    "series": "CASE STUDY ANALYSIS",
+    "l1": "1 lakh ki car",
+    "l2": "SAPNA YA SABAK?",
+    "l3": "Tata Nano ki kahani"
+   },
+   "tts": "एक लाख रुपये की कार, जो हर परिवार का सपना पूरा करने आई थी। फिर क्या हुआ?",
+   "caption": "Ek lakh rupaye ki car, jo har parivaar ka sapna poora karne aayi thi. Phir kya hua?"
+  },
+  {
+   "type": "story",
+   "light": true,
+   "img": [
+    "wiki:Ratan Tata",
+    "commons:Family on scooter India"
+   ],
+   "data": {
+    "head": "Scooter par poora parivaar",
+    "hl": true,
+    "year": "SOCH",
+    "sub": "Ratan Tata ka sapna"
+   },
+   "tts": "रतन टाटा ने बारिश में स्कूटर पर पूरे परिवार को भीगते देखा। सोचा, इनके लिए एक सस्ती, सुरक्षित कार हो।",
+   "caption": "Ratan Tata ne baarish mein scooter par poore parivaar ko bheegte dekha. Socha, inke liye ek sasti, surakshit car ho."
+  },
+  {
+   "type": "story",
+   "light": true,
+   "img": [
+    "wiki:Singur",
+    "wiki:Sanand"
+   ],
+   "data": {
+    "head": "Singur vivaad",
+    "hl": true,
+    "year": "2008",
+    "sub": "Plant Gujarat ke Sanand gaya"
+   },
+   "tts": "बंगाल के सिंगूर में ज़मीन पर विरोध हुआ। फ़ैक्ट्री गुजरात के साणंद ले जानी पड़ी, और देरी हुई।",
+   "caption": "Bengal ke Singur mein zameen par virodh hua. Factory Gujarat ke Sanand le jaani padi, aur deri hui."
+  },
+  {
+   "type": "story",
+   "light": true,
+   "img": [
+    "commons:Tata Nano",
+    "commons:Car showroom India"
+   ],
+   "data": {
+    "head": "'Sabse sasti car' ka tag",
+    "hl": true,
+    "year": "IMAGE",
+    "sub": "Log status ke liye car lete hain"
+   },
+   "tts": "सबसे बड़ी दिक़्क़त: सबसे सस्ती कार का टैग। लोग कार सिर्फ़ ज़रूरत नहीं, इज़्ज़त के लिए भी ख़रीदते हैं।",
+   "caption": "Sabse badi dikkat: sabse sasti car ka tag. Log car sirf zaroorat nahi, izzat ke liye bhi khareedte hain."
+  },
+  {
+   "type": "story",
+   "light": true,
+   "img": [
+    "commons:Tata Nano road",
+    "wiki:Tata Motors"
+   ],
+   "data": {
+    "head": "Production lagbhag band",
+    "hl": true,
+    "year": "2018",
+    "sub": "Sapna adhoora reh gaya"
+   },
+   "tts": "बिक्री कम होती गई, और कुछ सालों बाद नैनो का प्रोडक्शन लगभग बंद हो गया।",
+   "caption": "Bikri kam hoti gayi, aur kuch saalon baad Nano ka production lagbhag band ho gaya."
+  },
+  {
+   "type": "points",
+   "img": [
+    "wiki:Tata Nano",
+    "commons:Indian road traffic"
+   ],
+   "data": {
+    "title": "Sabak",
+    "items": [
+     [
+      "Sasta",
+      "Har baar nahi bikta"
+     ],
+     [
+      "Emotion",
+      "Customer ka gaurav"
+     ],
+     [
+      "Positioning",
+      "Naam hi brand hai"
+     ]
+    ]
+   },
+   "tts": "सबक़: सिर्फ़ सस्ता होना काफ़ी नहीं। ग्राहक की भावना और इज़्ज़त को समझना ज़रूरी है।",
+   "caption": "Sabak: sirf sasta hona kaafi nahi. Graahak ki bhaavna aur izzat ko samajhna zaroori hai."
+  },
+  {
+   "type": "cta",
+   "img": [
+    "commons:Tata Nano"
+   ],
+   "data": {
+    "t1": "Aisi kahaniyan",
+    "t2": "ROZ NAYI",
+    "t3": "Case Study Series",
+    "btn": "FOLLOW KARO",
+    "sub": "Comment: aapka sabak?"
+   },
+   "tts": "आपकी पहली कार कौन सी थी, या होगी? कमेंट करो, और फ़ॉलो करो।",
+   "caption": "Aapki pehli car kaun si thi, ya hogi? Comment karo, aur follow karo."
+  }
+ ]
+}

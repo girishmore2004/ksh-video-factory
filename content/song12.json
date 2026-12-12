@@ -1,0 +1,87 @@
+{
+ "title": "🎵 Song 12: Gaon Ki Galiyan (गाँव की गलियाँ)",
+ "style": "song",
+ "mood": "yaad",
+ "gender": "female",
+ "fileName": "song-12-gaon-ki-galiyan",
+ "songTitle": "गाँव की गलियाँ",
+ "songEn": "Gaon Ki Galiyan",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 78,
+ "key": "F major",
+ "duration": 60,
+ "lang": "hi",
+ "caption": "Hindi nostalgic folk lofi, soft warm female vocals, sitar touches, lofi drums, bansuri, gentle harmonium, village evening ambience, mellow, 78 BPM, F major",
+ "lyrics": "[Intro]\n\n[Chorus]\nगाँव की गलियाँ, बुलाती हैं\nकच्ची सी यादें, सताती हैं\nशहर में सब है, पर वो बात नहीं\nमिट्टी की ख़ुशबू, साथ नहीं\n\n[Verse]\nपीपल की छाँव, दादी की कहानी\nकुएँ का पानी, बारिश सुहानी\nसरसों के खेत, पीली सी धूप\nहर चेहरे में, अपना ही रूप\n\n[Chorus]\nगाँव की गलियाँ, बुलाती हैं\nकच्ची सी यादें, सताती हैं\nशहर में सब है, पर वो बात नहीं\nमिट्टी की ख़ुशबू, साथ नहीं\n\n[Outro]",
+ "lines": [
+  {
+   "hi": "गाँव की गलियाँ, बुलाती हैं",
+   "sec": "Chorus",
+   "img": 0
+  },
+  {
+   "hi": "कच्ची सी यादें, सताती हैं",
+   "sec": "Chorus",
+   "img": 0
+  },
+  {
+   "hi": "शहर में सब है, पर वो बात नहीं",
+   "sec": "Chorus",
+   "img": 0
+  },
+  {
+   "hi": "मिट्टी की ख़ुशबू, साथ नहीं",
+   "sec": "Chorus",
+   "img": 0
+  },
+  {
+   "hi": "पीपल की छाँव, दादी की कहानी",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "कुएँ का पानी, बारिश सुहानी",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "सरसों के खेत, पीली सी धूप",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "हर चेहरे में, अपना ही रूप",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "गाँव की गलियाँ, बुलाती हैं",
+   "sec": "Chorus",
+   "img": 2
+  },
+  {
+   "hi": "कच्ची सी यादें, सताती हैं",
+   "sec": "Chorus",
+   "img": 2
+  },
+  {
+   "hi": "शहर में सब है, पर वो बात नहीं",
+   "sec": "Chorus",
+   "img": 2
+  },
+  {
+   "hi": "मिट्टी की ख़ुशबू, साथ नहीं",
+   "sec": "Chorus",
+   "img": 2
+  }
+ ],
+ "hl": "गाँव",
+ "img": [
+  "commons:Indian village road",
+  "commons:Mustard field",
+  "commons:Village well India",
+  "commons:Banyan tree"
+ ],
+ "cta": "आपका गाँव कहाँ है? कमेंट करो",
+ "scenes": []
+}

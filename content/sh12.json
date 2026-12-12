@@ -1,0 +1,128 @@
+{
+ "title": "Shayari 12: Purane khat",
+ "fileName": "shayari-12-purane-khat",
+ "style": "cinematic",
+ "mood": "yaad",
+ "gender": "female",
+ "takhallus": "Kya Scene Hai?",
+ "edgeRate": -8,
+ "edgePitchM": -3,
+ "edgePitchF": 0,
+ "scenes": [
+  {
+   "type": "cHook",
+   "img": [
+    "commons:old letters",
+    "commons:vintage letters"
+   ],
+   "data": {
+    "tag": "Yaad",
+    "text": "कुछ चीज़ें फेंकी नहीं जातीं... बस छुपा दी जाती हैं।",
+    "ro": "Kuch cheezein phenki nahi jaatin... bas chhupa di jaati hain."
+   },
+   "tts": "कुछ चीज़ें फेंकी नहीं जातीं... बस छुपा दी जाती हैं।",
+   "caption": "Kuch cheezein phenki nahi jaatin... bas chhupa di jaati hain.",
+   "pause": 0.6
+  },
+  {
+   "type": "cSher",
+   "img": [
+    "commons:wooden cupboard",
+    "commons:old trunk box"
+   ],
+   "data": {
+    "lines": [
+     {
+      "hi": "अलमारी के कोने में, तेरे ख़त रखे हैं,",
+      "ro": "Almaari ke kone mein, tere khat rakhe hain,",
+      "hl": "ख़त"
+     }
+    ]
+   },
+   "tts": "अलमारी के कोने में... तेरे ख़त रखे हैं,",
+   "caption": "Almaari ke kone mein, tere khat rakhe hain,",
+   "pause": 0.9
+  },
+  {
+   "type": "cSher",
+   "img": [
+    "commons:dried rose",
+    "commons:pressed flowers book"
+   ],
+   "data": {
+    "lines": [
+     {
+      "hi": "अलमारी के कोने में, तेरे ख़त रखे हैं,",
+      "ro": "Almaari ke kone mein, tere khat rakhe hain,",
+      "hl": "ख़त"
+     },
+     {
+      "hi": "सूखे गुलाब भी, उसी हालत में रखे हैं।",
+      "ro": "Sookhe gulaab bhi, usi haalat mein rakhe hain.",
+      "hl": "गुलाब"
+     }
+    ]
+   },
+   "tts": "सूखे गुलाब भी... उसी हालत में रखे हैं।",
+   "caption": "Sookhe gulaab bhi, usi haalat mein rakhe hain.",
+   "pause": 1.3
+  },
+  {
+   "type": "cSher",
+   "img": [
+    "commons:road walking away",
+    "commons:footsteps sand"
+   ],
+   "data": {
+    "lines": [
+     {
+      "hi": "सबने कहा, अब तो आगे बढ़ जाओ,",
+      "ro": "Sabne kaha, ab toh aage badh jaao,",
+      "hl": "आगे"
+     }
+    ]
+   },
+   "tts": "सबने कहा... अब तो आगे बढ़ जाओ,",
+   "caption": "Sabne kaha, ab toh aage badh jaao,",
+   "pause": 0.9
+  },
+  {
+   "type": "cSher",
+   "img": [
+    "commons:window rain evening",
+    "commons:old letters ribbon"
+   ],
+   "data": {
+    "lines": [
+     {
+      "hi": "सबने कहा, अब तो आगे बढ़ जाओ,",
+      "ro": "Sabne kaha, ab toh aage badh jaao,",
+      "hl": "आगे"
+     },
+     {
+      "hi": "हमने कदम बढ़ाए, पर दिल वहीं रखे हैं।",
+      "ro": "Humne kadam badhaaye, par dil wahin rakhe hain.",
+      "hl": "दिल"
+     }
+    ]
+   },
+   "tts": "हमने कदम बढ़ाए... पर दिल वहीं रखे हैं।",
+   "caption": "Humne kadam badhaaye, par dil wahin rakhe hain.",
+   "pause": 1.4
+  },
+  {
+   "type": "cOutro",
+   "img": [
+    "commons:old letters"
+   ],
+   "data": {
+    "big": "आपने क्या संभाल के रखा है? 💌",
+    "sub": "Comment mein likho"
+   },
+   "tts": "आपने किसकी कौन सी चीज़ संभाल के रखी है? कमेंट में लिखो।",
+   "caption": "आपने क्या संभाल के रखा है? 💌",
+   "pause": 1.0
+  }
+ ],
+ "tag": "#yaadshayari"
+}

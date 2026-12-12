@@ -1,0 +1,131 @@
+{
+ "title": "Case Study 17: Amul: Kisanon ki Taqat",
+ "fileName": "case-study-17-amul",
+ "gapSec": 0.25,
+ "kokoroSpeed": 1.12,
+ "fx3d": true,
+ "scenes": [
+  {
+   "type": "storyTitle",
+   "light": true,
+   "img": [
+    "wiki:Amul",
+    "commons:Amul butter"
+   ],
+   "data": {
+    "ep": "CASE 17",
+    "series": "CASE STUDY ANALYSIS",
+    "l1": "Doodh bechne wale kisan",
+    "l2": "MALIK BAN GAYE!",
+    "l3": "Amul ki kahani"
+   },
+   "tts": "गुजरात के छोटे किसानों ने मिलकर, भारत का सबसे बड़ा फ़ूड ब्रांड कैसे बना दिया?",
+   "caption": "Gujarat ke chhote kisanon ne milkar, Bharat ka sabse bada food brand kaise bana diya?"
+  },
+  {
+   "type": "story",
+   "light": true,
+   "img": [
+    "wiki:Anand, Gujarat",
+    "commons:Cows India"
+   ],
+   "data": {
+    "head": "Anand, Gujarat",
+    "hl": true,
+    "year": "1946",
+    "sub": "Kisan bichauliyon se pareshaan"
+   },
+   "tts": "उन्नीस सौ छियालीस में, आनंद के किसान बिचौलियों से परेशान थे। दूध उनका, पर मुनाफ़ा किसी और का।",
+   "caption": "1946 mein, Anand ke kisan bichauliyon se pareshaan the. Doodh unka, par munaafa kisi aur ka."
+  },
+  {
+   "type": "story",
+   "light": true,
+   "img": [
+    "wiki:Verghese Kurien",
+    "commons:Dairy cooperative India"
+   ],
+   "data": {
+    "head": "Kisanon ki apni sanstha",
+    "hl": true,
+    "year": "COOPERATIVE",
+    "sub": "Verghese Kurien ne system banaya"
+   },
+   "tts": "किसानों ने अपनी सहकारी संस्था बनाई। फिर डॉक्टर वर्गीज़ कुरियन ने इसे मज़बूत सिस्टम में बदला।",
+   "caption": "Kisanon ne apni sahkari sanstha banayi. Phir Doctor Verghese Kurien ne ise mazboot system mein badla."
+  },
+  {
+   "type": "story",
+   "light": true,
+   "img": [
+    "wiki:Operation Flood",
+    "commons:Milk cans India"
+   ],
+   "data": {
+    "head": "Operation Flood",
+    "hl": true,
+    "year": "1970",
+    "sub": "Bharat duniya ka sabse bada doodh utpadak bana"
+   },
+   "tts": "ऑपरेशन फ़्लड से ये मॉडल पूरे देश में फैला, और आगे चलकर भारत दुनिया का सबसे बड़ा दूध उत्पादक बना।",
+   "caption": "Operation Flood se ye model poore desh mein phaila, aur aage chalkar Bharat duniya ka sabse bada doodh utpaadak bana."
+  },
+  {
+   "type": "story",
+   "light": true,
+   "img": [
+    "wiki:Amul girl",
+    "commons:Amul hoarding"
+   ],
+   "data": {
+    "head": "Amul girl ka janm",
+    "hl": true,
+    "year": "1966",
+    "sub": "Har khabar par ek mazedaar ad"
+   },
+   "tts": "उन्नीस सौ छियासठ में आई अमूल गर्ल। हर बड़ी ख़बर पर एक मज़ेदार ऐड, और ब्रांड हर दिल में।",
+   "caption": "1966 mein aayi Amul girl. Har badi khabar par ek mazedaar ad, aur brand har dil mein."
+  },
+  {
+   "type": "points",
+   "img": [
+    "wiki:Amul",
+    "commons:Indian dairy farmer"
+   ],
+   "data": {
+    "title": "Sabak",
+    "items": [
+     [
+      "Ekta",
+      "Chhote milkar bade"
+     ],
+     [
+      "Malik",
+      "Kisan khud"
+     ],
+     [
+      "Brand",
+      "Bharosa + mazaa"
+     ]
+    ]
+   },
+   "tts": "सबक़: छोटे लोग मिल जाएँ, तो बड़ा बदलाव ला सकते हैं। और ब्रांड सिर्फ़ प्रोडक्ट नहीं, भरोसा होता है।",
+   "caption": "Sabak: chhote log mil jaayen, toh bada badlaav la sakte hain. Aur brand sirf product nahi, bharosa hota hai."
+  },
+  {
+   "type": "cta",
+   "img": [
+    "commons:Amul butter"
+   ],
+   "data": {
+    "t1": "Aisi kahaniyan",
+    "t2": "ROZ NAYI",
+    "t3": "Case Study Series",
+    "btn": "FOLLOW KARO",
+    "sub": "Comment: aapka sabak?"
+   },
+   "tts": "अमूल का कौन सा प्रोडक्ट आपका फ़ेवरेट है? कमेंट करो, और फ़ॉलो करो।",
+   "caption": "Amul ka kaun sa product aapka favourite hai? Comment karo, aur follow karo."
+  }
+ ]
+}

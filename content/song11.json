@@ -1,0 +1,87 @@
+{
+ "title": "🎵 Song 11: Apna Time (अपना टाइम)",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "male",
+ "fileName": "song-11-apna-time",
+ "songTitle": "अपना टाइम",
+ "songEn": "Apna Time",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 96,
+ "key": "C minor",
+ "duration": 60,
+ "lang": "hi",
+ "caption": "Hindi motivational cinematic pop rock, strong confident male vocals, piano, big drums, electric guitar, rising strings, anthemic uplifting chorus, 96 BPM, C minor",
+ "lyrics": "[Intro]\n\n[Chorus]\nरुक मत, झुक मत, अपना टाइम आएगा\nजो आज हँसा, वो कल ताली बजाएगा\nपसीना बोलेगा, शोर नहीं\nमंज़िल तेरी है, कोई और नहीं\n\n[Verse]\nसुबह चार बजे, अलार्म की आवाज़\nथकी हुई आँखें, फिर भी है नाज़\nहर ना को सुन के, हाँ बनाया\nगिर-गिर के मैंने, चलना सिखाया\n\n[Chorus]\nरुक मत, झुक मत, अपना टाइम आएगा\nजो आज हँसा, वो कल ताली बजाएगा\nपसीना बोलेगा, शोर नहीं\nमंज़िल तेरी है, कोई और नहीं\n\n[Outro]",
+ "lines": [
+  {
+   "hi": "रुक मत, झुक मत, अपना टाइम आएगा",
+   "sec": "Chorus",
+   "img": 0
+  },
+  {
+   "hi": "जो आज हँसा, वो कल ताली बजाएगा",
+   "sec": "Chorus",
+   "img": 0
+  },
+  {
+   "hi": "पसीना बोलेगा, शोर नहीं",
+   "sec": "Chorus",
+   "img": 0
+  },
+  {
+   "hi": "मंज़िल तेरी है, कोई और नहीं",
+   "sec": "Chorus",
+   "img": 0
+  },
+  {
+   "hi": "सुबह चार बजे, अलार्म की आवाज़",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "थकी हुई आँखें, फिर भी है नाज़",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "हर ना को सुन के, हाँ बनाया",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "गिर-गिर के मैंने, चलना सिखाया",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "रुक मत, झुक मत, अपना टाइम आएगा",
+   "sec": "Chorus",
+   "img": 2
+  },
+  {
+   "hi": "जो आज हँसा, वो कल ताली बजाएगा",
+   "sec": "Chorus",
+   "img": 2
+  },
+  {
+   "hi": "पसीना बोलेगा, शोर नहीं",
+   "sec": "Chorus",
+   "img": 2
+  },
+  {
+   "hi": "मंज़िल तेरी है, कोई और नहीं",
+   "sec": "Chorus",
+   "img": 2
+  }
+ ],
+ "hl": "टाइम",
+ "img": [
+  "commons:Sunrise mountain",
+  "commons:Runner road",
+  "commons:Stadium lights",
+  "commons:City skyline sunrise"
+ ],
+ "cta": "आपका सपना? एक शब्द में लिखो",
+ "scenes": []
+}

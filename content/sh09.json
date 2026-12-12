@@ -1,0 +1,128 @@
+{
+ "title": "Shayari 09: Papa ki khamoshi",
+ "fileName": "shayari-09-papa",
+ "style": "cinematic",
+ "mood": "maa",
+ "gender": "male",
+ "takhallus": "Kya Scene Hai?",
+ "edgeRate": -10,
+ "edgePitchM": -3,
+ "edgePitchF": 0,
+ "scenes": [
+  {
+   "type": "cHook",
+   "img": [
+    "commons:father son silhouette",
+    "commons:old man portrait India"
+   ],
+   "data": {
+    "tag": "Papa",
+    "text": "पापा ने कभी कहा, कि वो भी डरते हैं?",
+    "ro": "Papa ne kabhi kaha, ki wo bhi darte hain?"
+   },
+   "tts": "पापा ने कभी कहा... कि वो भी डरते हैं?",
+   "caption": "Papa ne kabhi kaha, ki wo bhi darte hain?",
+   "pause": 0.6
+  },
+  {
+   "type": "cSher",
+   "img": [
+    "commons:old shoes",
+    "commons:worn leather wallet"
+   ],
+   "data": {
+    "lines": [
+     {
+      "hi": "अपनी ज़रूरतें, कल पे टालते रहे,",
+      "ro": "Apni zarooratein, kal pe taalte rahe,",
+      "hl": "कल"
+     }
+    ]
+   },
+   "tts": "अपनी ज़रूरतें... कल पे टालते रहे,",
+   "caption": "Apni zarooratein, kal pe taalte rahe,",
+   "pause": 0.9
+  },
+  {
+   "type": "cSher",
+   "img": [
+    "commons:child bicycle",
+    "commons:toy shop India"
+   ],
+   "data": {
+    "lines": [
+     {
+      "hi": "अपनी ज़रूरतें, कल पे टालते रहे,",
+      "ro": "Apni zarooratein, kal pe taalte rahe,",
+      "hl": "कल"
+     },
+     {
+      "hi": "हमारे हर शौक़ को, आज में पालते रहे।",
+      "ro": "Hamaare har shauq ko, aaj mein paalte rahe.",
+      "hl": "शौक़"
+     }
+    ]
+   },
+   "tts": "हमारे हर शौक़ को... आज में पालते रहे।",
+   "caption": "Hamaare har shauq ko, aaj mein paalte rahe.",
+   "pause": 1.3
+  },
+  {
+   "type": "cSher",
+   "img": [
+    "commons:house roof India",
+    "commons:man carrying load"
+   ],
+   "data": {
+    "lines": [
+     {
+      "hi": "घर की हर छत, उनके कंधों पे टिकी थी,",
+      "ro": "Ghar ki har chhat, unke kandhon pe tiki thi,",
+      "hl": "कंधों"
+     }
+    ]
+   },
+   "tts": "घर की हर छत... उनके कंधों पे टिकी थी,",
+   "caption": "Ghar ki har chhat, unke kandhon pe tiki thi,",
+   "pause": 0.9
+  },
+  {
+   "type": "cSher",
+   "img": [
+    "commons:old man smiling",
+    "commons:father hands child"
+   ],
+   "data": {
+    "lines": [
+     {
+      "hi": "घर की हर छत, उनके कंधों पे टिकी थी,",
+      "ro": "Ghar ki har chhat, unke kandhon pe tiki thi,",
+      "hl": "कंधों"
+     },
+     {
+      "hi": "और वो मुस्कुरा के, हर बोझ सँभालते रहे।",
+      "ro": "Aur wo muskura ke, har bojh sambhaalte rahe.",
+      "hl": "मुस्कुरा"
+     }
+    ]
+   },
+   "tts": "और वो मुस्कुरा के... हर बोझ सँभालते रहे।",
+   "caption": "Aur wo muskura ke, har bojh sambhaalte rahe.",
+   "pause": 1.4
+  },
+  {
+   "type": "cOutro",
+   "img": [
+    "commons:father son silhouette"
+   ],
+   "data": {
+    "big": "पापा के लिए एक शब्द 👇",
+    "sub": "Comment mein likho"
+   },
+   "tts": "पापा के लिए एक शब्द, कमेंट में लिखो।",
+   "caption": "पापा के लिए एक शब्द 👇",
+   "pause": 1.0
+  }
+ ],
+ "tag": "#papashayari"
+}

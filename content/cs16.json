@@ -1,0 +1,131 @@
+{
+ "title": "Case Study 16: Nokia: Raja se Rank tak",
+ "fileName": "case-study-16-nokia",
+ "gapSec": 0.25,
+ "kokoroSpeed": 1.12,
+ "fx3d": true,
+ "scenes": [
+  {
+   "type": "storyTitle",
+   "light": true,
+   "img": [
+    "wiki:Nokia",
+    "commons:Nokia 1100"
+   ],
+   "data": {
+    "ep": "CASE 16",
+    "series": "CASE STUDY ANALYSIS",
+    "l1": "Har jeb mein tha...",
+    "l2": "PHIR GAYAB!",
+    "l3": "Nokia ki kahani"
+   },
+   "tts": "एक वक़्त था, जब लगभग हर जेब में नोकिया था। फिर कुछ ही सालों में, वो रेस से बाहर हो गया। क्यों?",
+   "caption": "Ek waqt tha, jab lagbhag har jeb mein Nokia tha. Phir kuch hi saalon mein, wo race se bahar ho gaya. Kyun?"
+  },
+  {
+   "type": "story",
+   "light": true,
+   "img": [
+    "commons:Nokia 3310",
+    "commons:Nokia 1100"
+   ],
+   "data": {
+    "head": "Duniya ka No.1 phone brand",
+    "hl": true,
+    "year": "2000s",
+    "sub": "Mazboot phone, lambi battery"
+   },
+   "tts": "दो हज़ार के दशक में नोकिया दुनिया का सबसे बड़ा फ़ोन ब्रांड था। मज़बूत फ़ोन, लंबी बैटरी, और भरोसा।",
+   "caption": "2000 ke dashak mein Nokia duniya ka sabse bada phone brand tha. Mazboot phone, lambi battery, aur bharosa."
+  },
+  {
+   "type": "story",
+   "light": true,
+   "img": [
+    "wiki:IPhone (1st generation)",
+    "commons:Touchscreen smartphone"
+   ],
+   "data": {
+    "head": "iPhone aaya",
+    "hl": true,
+    "year": "2007",
+    "sub": "Phone ab computer ban gaya"
+   },
+   "tts": "दो हज़ार सात में आईफ़ोन आया। अब फ़ोन सिर्फ़ बात करने का नहीं, एक छोटा कंप्यूटर बन गया था।",
+   "caption": "2007 mein iPhone aaya. Ab phone sirf baat karne ka nahi, ek chhota computer ban gaya tha."
+  },
+  {
+   "type": "story",
+   "light": true,
+   "img": [
+    "wiki:Symbian",
+    "commons:Nokia N95"
+   ],
+   "data": {
+    "head": "Symbian par atke rahe",
+    "hl": true,
+    "year": "GALTI",
+    "sub": "Apps aur touch ko der se samjha"
+   },
+   "tts": "नोकिया अपने पुराने सिम्बियन सिस्टम पर अटका रहा। ऐप्स और टचस्क्रीन की दुनिया को उसने देर से समझा।",
+   "caption": "Nokia apne purane Symbian system par atka raha. Apps aur touchscreen ki duniya ko usne der se samjha."
+  },
+  {
+   "type": "story",
+   "light": true,
+   "img": [
+    "wiki:Microsoft",
+    "commons:Nokia Lumia"
+   ],
+   "data": {
+    "head": "Phone business Microsoft ko bika",
+    "hl": true,
+    "year": "2013",
+    "sub": "Market leader se peeche"
+   },
+   "tts": "दो हज़ार तेरह में, नोकिया ने अपना फ़ोन बिज़नेस माइक्रोसॉफ़्ट को बेच दिया।",
+   "caption": "2013 mein, Nokia ne apna phone business Microsoft ko bech diya."
+  },
+  {
+   "type": "points",
+   "img": [
+    "wiki:Nokia",
+    "commons:Smartphones"
+   ],
+   "data": {
+    "title": "Sabak",
+    "items": [
+     [
+      "Success",
+      "Aankhen band kar deti hai"
+     ],
+     [
+      "Customer",
+      "Badal raha tha"
+     ],
+     [
+      "Speed",
+      "Der = haar"
+     ]
+    ]
+   },
+   "tts": "सबक़: कामयाबी कभी-कभी आँखें बंद कर देती है। ग्राहक बदल रहा हो, तो आपको उससे पहले बदलना होगा।",
+   "caption": "Sabak: kaamyaabi kabhi-kabhi aankhen band kar deti hai. Graahak badal raha ho, toh aapko usse pehle badalna hoga."
+  },
+  {
+   "type": "cta",
+   "img": [
+    "commons:Nokia 3310"
+   ],
+   "data": {
+    "t1": "Aisi kahaniyan",
+    "t2": "ROZ NAYI",
+    "t3": "Case Study Series",
+    "btn": "FOLLOW KARO",
+    "sub": "Comment: aapka sabak?"
+   },
+   "tts": "आपका पहला फ़ोन कौन सा था? कमेंट करो, और ऐसी कहानियों के लिए फ़ॉलो करो।",
+   "caption": "Aapka pehla phone kaun sa tha? Comment karo, aur aisi kahaniyon ke liye follow karo."
+  }
+ ]
+}

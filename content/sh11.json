@@ -1,0 +1,128 @@
+{
+ "title": "Shayari 11: Safar abhi baaki",
+ "fileName": "shayari-11-safar",
+ "style": "cinematic",
+ "mood": "zindagi",
+ "gender": "male",
+ "takhallus": "Kya Scene Hai?",
+ "edgeRate": -10,
+ "edgePitchM": -3,
+ "edgePitchF": 0,
+ "scenes": [
+  {
+   "type": "cHook",
+   "img": [
+    "commons:mountain path",
+    "commons:lonely road mountains"
+   ],
+   "data": {
+    "tag": "Zindagi",
+    "text": "हार मान लूँ... या एक बार और?",
+    "ro": "Haar maan loon... ya ek baar aur?"
+   },
+   "tts": "हार मान लूँ... या एक बार और?",
+   "caption": "Haar maan loon... ya ek baar aur?",
+   "pause": 0.6
+  },
+  {
+   "type": "cSher",
+   "img": [
+    "commons:runner fallen",
+    "commons:dust road India"
+   ],
+   "data": {
+    "lines": [
+     {
+      "hi": "गिरा हूँ, पर अभी मिट्टी में मिला नहीं,",
+      "ro": "Gira hoon, par abhi mitti mein mila nahi,",
+      "hl": "मिट्टी"
+     }
+    ]
+   },
+   "tts": "गिरा हूँ... पर अभी मिट्टी में मिला नहीं,",
+   "caption": "Gira hoon, par abhi mitti mein mila nahi,",
+   "pause": 0.9
+  },
+  {
+   "type": "cSher",
+   "img": [
+    "commons:tree in storm",
+    "commons:lone tree field"
+   ],
+   "data": {
+    "lines": [
+     {
+      "hi": "गिरा हूँ, पर अभी मिट्टी में मिला नहीं,",
+      "ro": "Gira hoon, par abhi mitti mein mila nahi,",
+      "hl": "मिट्टी"
+     },
+     {
+      "hi": "थका हूँ, पर अब तक मैं हिला नहीं।",
+      "ro": "Thaka hoon, par ab tak main hila nahi.",
+      "hl": "हिला"
+     }
+    ]
+   },
+   "tts": "थका हूँ... पर अब तक मैं हिला नहीं।",
+   "caption": "Thaka hoon, par ab tak main hila nahi.",
+   "pause": 1.3
+  },
+  {
+   "type": "cSher",
+   "img": [
+    "commons:crowd street India",
+    "commons:palm reading"
+   ],
+   "data": {
+    "lines": [
+     {
+      "hi": "लोग कहते हैं, क़िस्मत में नहीं लिखा,",
+      "ro": "Log kehte hain, qismat mein nahi likha,",
+      "hl": "क़िस्मत"
+     }
+    ]
+   },
+   "tts": "लोग कहते हैं... क़िस्मत में नहीं लिखा,",
+   "caption": "Log kehte hain, qismat mein nahi likha,",
+   "pause": 0.9
+  },
+  {
+   "type": "cSher",
+   "img": [
+    "commons:fountain pen writing",
+    "commons:sunrise mountains"
+   ],
+   "data": {
+    "lines": [
+     {
+      "hi": "लोग कहते हैं, क़िस्मत में नहीं लिखा,",
+      "ro": "Log kehte hain, qismat mein nahi likha,",
+      "hl": "क़िस्मत"
+     },
+     {
+      "hi": "मैं कहता हूँ, अभी मैंने क़लम उठाया नहीं।",
+      "ro": "Main kehta hoon, abhi maine qalam uthaya nahi.",
+      "hl": "क़लम"
+     }
+    ]
+   },
+   "tts": "मैं कहता हूँ... अभी मैंने क़लम उठाया नहीं।",
+   "caption": "Main kehta hoon, abhi maine qalam uthaya nahi.",
+   "pause": 1.4
+  },
+  {
+   "type": "cOutro",
+   "img": [
+    "commons:mountain path"
+   ],
+   "data": {
+    "big": "एक शब्द में, आपकी ज़िद? 🔥",
+    "sub": "Comment karo"
+   },
+   "tts": "एक शब्द में आपकी ज़िद क्या है? कमेंट करो।",
+   "caption": "एक शब्द में, आपकी ज़िद? 🔥",
+   "pause": 1.0
+  }
+ ],
+ "tag": "#zindagishayari"
+}

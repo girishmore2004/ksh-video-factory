@@ -1,0 +1,128 @@
+{
+ "title": "Shayari 07: Khamoshi bol gayi",
+ "fileName": "shayari-07-khamoshi",
+ "style": "cinematic",
+ "mood": "sad",
+ "gender": "male",
+ "takhallus": "Kya Scene Hai?",
+ "edgeRate": -10,
+ "edgePitchM": -3,
+ "edgePitchF": 0,
+ "scenes": [
+  {
+   "type": "cHook",
+   "img": [
+    "commons:man alone window night",
+    "commons:dark room window"
+   ],
+   "data": {
+    "tag": "Dard",
+    "text": "जो कहना था, वो कभी कह ही नहीं पाए?",
+    "ro": "Jo kehna tha, wo kabhi keh hi nahi paaye?"
+   },
+   "tts": "जो कहना था... वो कभी कह ही नहीं पाए?",
+   "caption": "Jo kehna tha, wo kabhi keh hi nahi paaye?",
+   "pause": 0.6
+  },
+  {
+   "type": "cSher",
+   "img": [
+    "commons:eyes close up",
+    "commons:candle dark"
+   ],
+   "data": {
+    "lines": [
+     {
+      "hi": "लफ़्ज़ों से ज़्यादा, ख़ामोशी बोल गई,",
+      "ro": "Lafzon se zyada, khaamoshi bol gayi,",
+      "hl": "ख़ामोशी"
+     }
+    ]
+   },
+   "tts": "लफ़्ज़ों से ज़्यादा... ख़ामोशी बोल गई,",
+   "caption": "Lafzon se zyada, khaamoshi bol gayi,",
+   "pause": 0.9
+  },
+  {
+   "type": "cSher",
+   "img": [
+    "commons:empty chair",
+    "commons:rain window night"
+   ],
+   "data": {
+    "lines": [
+     {
+      "hi": "लफ़्ज़ों से ज़्यादा, ख़ामोशी बोल गई,",
+      "ro": "Lafzon se zyada, khaamoshi bol gayi,",
+      "hl": "ख़ामोशी"
+     },
+     {
+      "hi": "वो आँख मिला कर, सब कुछ तोल गई।",
+      "ro": "Wo aankh mila kar, sab kuch tol gayi.",
+      "hl": "तोल"
+     }
+    ]
+   },
+   "tts": "वो आँख मिला कर... सब कुछ तोल गई।",
+   "caption": "Wo aankh mila kar, sab kuch tol gayi.",
+   "pause": 1.3
+  },
+  {
+   "type": "cSher",
+   "img": [
+    "commons:clock wall",
+    "commons:calendar"
+   ],
+   "data": {
+    "lines": [
+     {
+      "hi": "हम सोचते रहे, कल बात कर लेंगे,",
+      "ro": "Hum sochte rahe, kal baat kar lenge,",
+      "hl": "कल"
+     }
+    ]
+   },
+   "tts": "हम सोचते रहे... कल बात कर लेंगे,",
+   "caption": "Hum sochte rahe, kal baat kar lenge,",
+   "pause": 0.9
+  },
+  {
+   "type": "cSher",
+   "img": [
+    "commons:open door light",
+    "commons:door dark corridor"
+   ],
+   "data": {
+    "lines": [
+     {
+      "hi": "हम सोचते रहे, कल बात कर लेंगे,",
+      "ro": "Hum sochte rahe, kal baat kar lenge,",
+      "hl": "कल"
+     },
+     {
+      "hi": "और ज़िंदगी, चुपचाप दरवाज़ा खोल गई।",
+      "ro": "Aur zindagi, chupchaap darwaaza khol gayi.",
+      "hl": "दरवाज़ा"
+     }
+    ]
+   },
+   "tts": "और ज़िंदगी... चुपचाप दरवाज़ा खोल गई।",
+   "caption": "Aur zindagi, chupchaap darwaaza khol gayi.",
+   "pause": 1.4
+  },
+  {
+   "type": "cOutro",
+   "img": [
+    "commons:man alone window night"
+   ],
+   "data": {
+    "big": "कौन सी बात अधूरी रह गई? 👇",
+    "sub": "Comment mein bas ek line likho"
+   },
+   "tts": "कौन सी बात अधूरी रह गई? कमेंट में बस एक लाइन लिखो।",
+   "caption": "कौन सी बात अधूरी रह गई? 👇",
+   "pause": 1.0
+  }
+ ],
+ "tag": "#dardshayari"
+}

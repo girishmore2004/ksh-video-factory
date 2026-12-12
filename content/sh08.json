@@ -1,0 +1,128 @@
+{
+ "title": "Shayari 08: Tera intezaar",
+ "fileName": "shayari-08-intezaar",
+ "style": "cinematic",
+ "mood": "love",
+ "gender": "female",
+ "takhallus": "Kya Scene Hai?",
+ "edgeRate": -8,
+ "edgePitchM": -3,
+ "edgePitchF": 0,
+ "scenes": [
+  {
+   "type": "cHook",
+   "img": [
+    "commons:woman waiting window",
+    "commons:evening window flowers"
+   ],
+   "data": {
+    "tag": "Mohabbat",
+    "text": "किसी का इंतज़ार भी, मीठा लगता है?",
+    "ro": "Kisi ka intezaar bhi, meetha lagta hai?"
+   },
+   "tts": "किसी का इंतज़ार भी... मीठा लगता है?",
+   "caption": "Kisi ka intezaar bhi, meetha lagta hai?",
+   "pause": 0.6
+  },
+  {
+   "type": "cSher",
+   "img": [
+    "commons:flowers vase home",
+    "commons:fairy lights room"
+   ],
+   "data": {
+    "lines": [
+     {
+      "hi": "तेरे आने की ख़बर से, घर सजा लेती हूँ,",
+      "ro": "Tere aane ki khabar se, ghar saja leti hoon,",
+      "hl": "सजा"
+     }
+    ]
+   },
+   "tts": "तेरे आने की ख़बर से... घर सजा लेती हूँ,",
+   "caption": "Tere aane ki khabar se, ghar saja leti hoon,",
+   "pause": 0.9
+  },
+  {
+   "type": "cSher",
+   "img": [
+    "commons:mirror vintage",
+    "commons:bangles"
+   ],
+   "data": {
+    "lines": [
+     {
+      "hi": "तेरे आने की ख़बर से, घर सजा लेती हूँ,",
+      "ro": "Tere aane ki khabar se, ghar saja leti hoon,",
+      "hl": "सजा"
+     },
+     {
+      "hi": "आईने को भी, दो बार मना लेती हूँ।",
+      "ro": "Aaine ko bhi, do baar mana leti hoon.",
+      "hl": "आईने"
+     }
+    ]
+   },
+   "tts": "आईने को भी... दो बार मना लेती हूँ।",
+   "caption": "Aaine ko bhi, do baar mana leti hoon.",
+   "pause": 1.3
+  },
+  {
+   "type": "cSher",
+   "img": [
+    "commons:wall clock",
+    "commons:door evening"
+   ],
+   "data": {
+    "lines": [
+     {
+      "hi": "तू देर से आए, तो शिकायत नहीं करती,",
+      "ro": "Tu der se aaye, toh shikaayat nahi karti,",
+      "hl": "शिकायत"
+     }
+    ]
+   },
+   "tts": "तू देर से आए... तो शिकायत नहीं करती,",
+   "caption": "Tu der se aaye, toh shikaayat nahi karti,",
+   "pause": 0.9
+  },
+  {
+   "type": "cSher",
+   "img": [
+    "commons:cup of tea",
+    "commons:kettle stove"
+   ],
+   "data": {
+    "lines": [
+     {
+      "hi": "तू देर से आए, तो शिकायत नहीं करती,",
+      "ro": "Tu der se aaye, toh shikaayat nahi karti,",
+      "hl": "शिकायत"
+     },
+     {
+      "hi": "बस चाय को, फिर से गर्म कर लेती हूँ।",
+      "ro": "Bas chai ko, phir se garam kar leti hoon.",
+      "hl": "चाय"
+     }
+    ]
+   },
+   "tts": "बस चाय को... फिर से गर्म कर लेती हूँ।",
+   "caption": "Bas chai ko, phir se garam kar leti hoon.",
+   "pause": 1.4
+  },
+  {
+   "type": "cOutro",
+   "img": [
+    "commons:woman waiting window"
+   ],
+   "data": {
+    "big": "किसका इंतज़ार है? 💌",
+    "sub": "Tag karo, jiske liye chai garam hoti hai"
+   },
+   "tts": "किसका इंतज़ार है? उसे टैग करो, जिसके लिए चाय गर्म होती है।",
+   "caption": "किसका इंतज़ार है? 💌",
+   "pause": 1.0
+  }
+ ],
+ "tag": "#mohabbatshayari"
+}

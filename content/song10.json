@@ -1,0 +1,87 @@
+{
+ "title": "🎵 Song 10: Canteen Wale Din (कैंटीन वाले दिन)",
+ "style": "song",
+ "mood": "dosti",
+ "gender": "male",
+ "fileName": "song-10-canteen-wale-din",
+ "songTitle": "कैंटीन वाले दिन",
+ "songEn": "Canteen Wale Din",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 108,
+ "key": "A major",
+ "duration": 60,
+ "lang": "hi",
+ "caption": "Hindi upbeat nostalgic college pop, cheerful male vocals, strummed acoustic guitar, claps, bright drums, ukulele, group vocals in chorus, feel-good, 108 BPM, A major",
+ "lyrics": "[Intro]\n\n[Chorus]\nवो कैंटीन वाले दिन, वो यारों की टोली\nआधी-आधी चाय, पूरी-पूरी बोली\nबंक मारी क्लासें, किस्से हज़ार\nलौटा दे कोई, वो साल यार\n\n[Verse]\nलास्ट बेंच पे, अपना राज\nप्रॉक्सी लगाना, सबसे बड़ा काज\nएग्ज़ाम की रात, एक ही किताब\nफिर भी सपने, सबके नवाब\n\n[Chorus]\nवो कैंटीन वाले दिन, वो यारों की टोली\nआधी-आधी चाय, पूरी-पूरी बोली\nबंक मारी क्लासें, किस्से हज़ार\nलौटा दे कोई, वो साल यार\n\n[Outro]",
+ "lines": [
+  {
+   "hi": "वो कैंटीन वाले दिन, वो यारों की टोली",
+   "sec": "Chorus",
+   "img": 0
+  },
+  {
+   "hi": "आधी-आधी चाय, पूरी-पूरी बोली",
+   "sec": "Chorus",
+   "img": 0
+  },
+  {
+   "hi": "बंक मारी क्लासें, किस्से हज़ार",
+   "sec": "Chorus",
+   "img": 0
+  },
+  {
+   "hi": "लौटा दे कोई, वो साल यार",
+   "sec": "Chorus",
+   "img": 0
+  },
+  {
+   "hi": "लास्ट बेंच पे, अपना राज",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "प्रॉक्सी लगाना, सबसे बड़ा काज",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "एग्ज़ाम की रात, एक ही किताब",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "फिर भी सपने, सबके नवाब",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "वो कैंटीन वाले दिन, वो यारों की टोली",
+   "sec": "Chorus",
+   "img": 2
+  },
+  {
+   "hi": "आधी-आधी चाय, पूरी-पूरी बोली",
+   "sec": "Chorus",
+   "img": 2
+  },
+  {
+   "hi": "बंक मारी क्लासें, किस्से हज़ार",
+   "sec": "Chorus",
+   "img": 2
+  },
+  {
+   "hi": "लौटा दे कोई, वो साल यार",
+   "sec": "Chorus",
+   "img": 2
+  }
+ ],
+ "hl": "यारों",
+ "img": [
+  "commons:College campus India",
+  "commons:Friends laughing",
+  "commons:Tea glasses",
+  "commons:Old motorcycle India"
+ ],
+ "cta": "अपनी कॉलेज गैंग को टैग करो",
+ "scenes": []
+}

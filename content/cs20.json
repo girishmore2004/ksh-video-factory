@@ -1,0 +1,131 @@
+{
+ "title": "Case Study 20: Maggi: Ban se Wapsi",
+ "fileName": "case-study-20-maggi-2015",
+ "gapSec": 0.25,
+ "kokoroSpeed": 1.12,
+ "fx3d": true,
+ "scenes": [
+  {
+   "type": "storyTitle",
+   "light": true,
+   "img": [
+    "wiki:Maggi",
+    "commons:Maggi noodles"
+   ],
+   "data": {
+    "ep": "CASE 20",
+    "series": "CASE STUDY ANALYSIS",
+    "l1": "Do minute ka nashta",
+    "l2": "BAN HO GAYA!",
+    "l3": "Maggi 2015"
+   },
+   "tts": "दो हज़ार पंद्रह में, भारत की सबसे पसंदीदा मैगी पर बैन लग गया। फिर ये वापस कैसे आई?",
+   "caption": "2015 mein, Bharat ki sabse pasandeeda Maggi par ban lag gaya. Phir ye wapas kaise aayi?"
+  },
+  {
+   "type": "story",
+   "light": true,
+   "img": [
+    "commons:Maggi noodles bowl",
+    "commons:Instant noodles"
+   ],
+   "data": {
+    "head": "Test mein sawaal uthe",
+    "hl": true,
+    "year": "2015",
+    "sub": "Lead aur MSG par vivaad"
+   },
+   "tts": "कुछ सरकारी टेस्ट में मैगी में लेड और एमएसजी को लेकर सवाल उठे।",
+   "caption": "Kuch sarkari test mein Maggi mein lead aur MSG ko lekar sawaal uthe."
+  },
+  {
+   "type": "story",
+   "light": true,
+   "img": [
+    "wiki:Food Safety and Standards Authority of India",
+    "commons:Supermarket shelves India"
+   ],
+   "data": {
+    "head": "FSSAI ne rok lagayi",
+    "hl": true,
+    "year": "JUNE 2015",
+    "sub": "Dukaanon se Maggi hatayi gayi"
+   },
+   "tts": "जून दो हज़ार पंद्रह में फ़ूड रेगुलेटर ने रोक लगाई, और दुकानों से मैगी हटा दी गई। हज़ारों टन मैगी नष्ट की गई।",
+   "caption": "June 2015 mein food regulator ne rok lagaayi, aur dukaanon se Maggi hata di gayi. Hazaaron ton Maggi nasht ki gayi."
+  },
+  {
+   "type": "story",
+   "light": true,
+   "img": [
+    "commons:Court India",
+    "commons:Laboratory testing"
+   ],
+   "data": {
+    "head": "Court aur naye tests",
+    "hl": true,
+    "year": "WAPSI",
+    "sub": "Nov 2015: Maggi wapas"
+   },
+   "tts": "कंपनी कोर्ट गई, नए टेस्ट हुए, और नवंबर दो हज़ार पंद्रह में मैगी फिर से बाज़ार में लौट आई।",
+   "caption": "Company court gayi, naye test hue, aur November 2015 mein Maggi phir se bazaar mein laut aayi."
+  },
+  {
+   "type": "story",
+   "light": true,
+   "img": [
+    "commons:Maggi noodles",
+    "commons:Kitchen India"
+   ],
+   "data": {
+    "head": "Brand ki asli taqat",
+    "hl": true,
+    "year": "BHAROSA",
+    "sub": "Log wapas laut aaye"
+   },
+   "tts": "सबसे बड़ी बात: लोगों का पुराना लगाव। धीरे-धीरे मैगी ने फिर से अपनी जगह बना ली।",
+   "caption": "Sabse badi baat: logon ka purana lagaav. Dheere-dheere Maggi ne phir se apni jagah bana li."
+  },
+  {
+   "type": "points",
+   "img": [
+    "wiki:Maggi",
+    "commons:Noodles"
+   ],
+   "data": {
+    "title": "Sabak",
+    "items": [
+     [
+      "Crisis",
+      "Kabhi bhi aa sakta hai"
+     ],
+     [
+      "Jawab",
+      "Saaf aur tez"
+     ],
+     [
+      "Bharosa",
+      "Asli poonji"
+     ]
+    ]
+   },
+   "tts": "सबक़: संकट किसी भी ब्रांड पर आ सकता है। साफ़ जवाब और लोगों का भरोसा ही वापसी करवाता है।",
+   "caption": "Sabak: sankat kisi bhi brand par aa sakta hai. Saaf jawaab aur logon ka bharosa hi wapsi karvaata hai."
+  },
+  {
+   "type": "cta",
+   "img": [
+    "commons:Maggi noodles bowl"
+   ],
+   "data": {
+    "t1": "Aisi kahaniyan",
+    "t2": "ROZ NAYI",
+    "t3": "Case Study Series",
+    "btn": "FOLLOW KARO",
+    "sub": "Comment: aapka sabak?"
+   },
+   "tts": "मैगी में आप क्या डालते हो? कमेंट करो, और फ़ॉलो करो।",
+   "caption": "Maggi mein aap kya daalte ho? Comment karo, aur follow karo."
+  }
+ ]
+}

@@ -2,12 +2,25 @@ name: Make videos
 on:
   workflow_dispatch:
     inputs:
-      videos:
-        description: "Kaun si videos? (jaise: ep44  |  ep39,ep40,ep41  |  song01  |  songs  |  all)"
-        required: true
-        default: "ep44"
+      type:
+        description: "Kaun si type ki video? (har baar NAYA idea)"
+        type: choice
+        options: [song, shayari, other]
+        default: song
+      count:
+        description: "Kitni videos?"
+        type: choice
+        options: ["1", "2", "3"]
+        default: "1"
+      custom:
+        description: "(Optional) koi khaas video, jaise ep44 ya song03 — khali chhodo normally"
+        required: false
+        default: ""
 permissions:
   contents: write
+concurrency:
+  group: make-videos
+  cancel-in-progress: false
 jobs:
   make:
     runs-on: ubuntu-latest
@@ -18,13 +31,18 @@ jobs:
         with: { node-version: 20 }
       - run: npm i playwright@1.49.1
       - name: Videos banao (GitHub ke server par)
-        run: node render.mjs "${{ inputs.videos }}"
+        run: node render.mjs "${{ inputs.type }}" "${{ inputs.count }}" "${{ inputs.custom }}"
+      - name: Yaad rakho kya ban chuka (agli baar naya)
+        if: always()
+        run: |
+          git config user.name "video-bot"; git config user.email "video-bot@users.noreply.github.com"
+          git add made.txt 2>/dev/null && git commit -m "made: ${{ inputs.type }}" && git push || true
       - name: Download page par daalo
         if: always()
         uses: softprops/action-gh-release@v2
         with:
           tag_name: videos-${{ github.run_number }}
-          name: "Videos #${{ github.run_number }} — ${{ inputs.videos }}"
+          name: "Videos #${{ github.run_number }} — ${{ inputs.custom || inputs.type }}"
           body: "Neeche Assets se .mp4 download karo. Credits .txt file mein hain."
           files: out/*
           fail_on_unmatched_files: false

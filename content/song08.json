@@ -1,0 +1,87 @@
+{
+ "title": "🎵 Song 8: Toote Vaade (टूटे वादे)",
+ "style": "song",
+ "mood": "sad",
+ "gender": "female",
+ "fileName": "song-08-toote-vaade",
+ "songTitle": "टूटे वादे",
+ "songEn": "Toote Vaade",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 68,
+ "key": "E minor",
+ "duration": 60,
+ "lang": "hi",
+ "caption": "Hindi sad ballad, emotional breathy female vocals, soft piano, cello, slow strings, heartbreak, intimate, cinematic reverb, 68 BPM, E minor",
+ "lyrics": "[Intro]\n\n[Chorus]\nटूटे वादे, बिखरी सी रात\nअधूरी रह गई, अपनी बात\nतू कहता था, साथ रहेंगे\nअब ये आँसू, किससे कहेंगे\n\n[Verse]\nतेरी चिट्ठी, अब भी रखी\nहर लाइन में, तेरी हँसी\nमैंने सँभाला, हर इक पल\nतूने भुलाया, कैसे कल\n\n[Chorus]\nटूटे वादे, बिखरी सी रात\nअधूरी रह गई, अपनी बात\nतू कहता था, साथ रहेंगे\nअब ये आँसू, किससे कहेंगे\n\n[Outro]",
+ "lines": [
+  {
+   "hi": "टूटे वादे, बिखरी सी रात",
+   "sec": "Chorus",
+   "img": 0
+  },
+  {
+   "hi": "अधूरी रह गई, अपनी बात",
+   "sec": "Chorus",
+   "img": 0
+  },
+  {
+   "hi": "तू कहता था, साथ रहेंगे",
+   "sec": "Chorus",
+   "img": 0
+  },
+  {
+   "hi": "अब ये आँसू, किससे कहेंगे",
+   "sec": "Chorus",
+   "img": 0
+  },
+  {
+   "hi": "तेरी चिट्ठी, अब भी रखी",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "हर लाइन में, तेरी हँसी",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "मैंने सँभाला, हर इक पल",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "तूने भुलाया, कैसे कल",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "टूटे वादे, बिखरी सी रात",
+   "sec": "Chorus",
+   "img": 2
+  },
+  {
+   "hi": "अधूरी रह गई, अपनी बात",
+   "sec": "Chorus",
+   "img": 2
+  },
+  {
+   "hi": "तू कहता था, साथ रहेंगे",
+   "sec": "Chorus",
+   "img": 2
+  },
+  {
+   "hi": "अब ये आँसू, किससे कहेंगे",
+   "sec": "Chorus",
+   "img": 2
+  }
+ ],
+ "hl": "वादे",
+ "img": [
+  "commons:Broken glass",
+  "commons:Woman window rain",
+  "commons:Empty bench park autumn",
+  "commons:Candle dark"
+ ],
+ "cta": "कोई वादा जो टूटा? एक शब्द में लिखो",
+ "scenes": []
+}

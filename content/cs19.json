@@ -1,0 +1,131 @@
+{
+ "title": "Case Study 19: Blockbuster ne Netflix ko Na kaha",
+ "fileName": "case-study-19-blockbuster-netflix",
+ "gapSec": 0.25,
+ "kokoroSpeed": 1.12,
+ "fx3d": true,
+ "scenes": [
+  {
+   "type": "storyTitle",
+   "light": true,
+   "img": [
+    "wiki:Blockbuster LLC",
+    "wiki:Netflix"
+   ],
+   "data": {
+    "ep": "CASE 19",
+    "series": "CASE STUDY ANALYSIS",
+    "l1": "50 million ka offer",
+    "l2": "NA KAHA!",
+    "l3": "Blockbuster vs Netflix"
+   },
+   "tts": "एक कंपनी को नेटफ़्लिक्स सिर्फ़ पचास मिलियन डॉलर में मिल रहा था। उसने मना कर दिया।",
+   "caption": "Ek company ko Netflix sirf 50 million dollar mein mil raha tha. Usne mana kar diya."
+  },
+  {
+   "type": "story",
+   "light": true,
+   "img": [
+    "commons:Blockbuster store",
+    "commons:VHS tapes"
+   ],
+   "data": {
+    "head": "Blockbuster: movie rental ka raja",
+    "hl": true,
+    "year": "2000",
+    "sub": "Hazaron dukaanein"
+   },
+   "tts": "दो हज़ार में ब्लॉकबस्टर मूवी किराये का राजा था, हज़ारों दुकानों के साथ।",
+   "caption": "2000 mein Blockbuster movie kiraaye ka raja tha, hazaaron dukaanon ke saath."
+  },
+  {
+   "type": "story",
+   "light": true,
+   "img": [
+    "commons:DVD mail envelope",
+    "wiki:Reed Hastings"
+   ],
+   "data": {
+    "head": "Netflix: $50 million mein bikne ko taiyaar",
+    "hl": true,
+    "year": "OFFER",
+    "sub": "Blockbuster ne mazaak samjha"
+   },
+   "tts": "नेटफ़्लिक्स तब डाक से डीवीडी भेजता था। उसके फ़ाउंडर्स ने कंपनी पचास मिलियन डॉलर में बेचने का ऑफ़र दिया, पर ब्लॉकबस्टर ने मना कर दिया।",
+   "caption": "Netflix tab daak se DVD bhejta tha. Uske founders ne company 50 million dollar mein bechne ka offer diya, par Blockbuster ne mana kar diya."
+  },
+  {
+   "type": "story",
+   "light": true,
+   "img": [
+    "commons:Streaming TV",
+    "wiki:Netflix"
+   ],
+   "data": {
+    "head": "Netflix online ho gaya",
+    "hl": true,
+    "year": "STREAMING",
+    "sub": "Ghar baithe movie"
+   },
+   "tts": "फिर नेटफ़्लिक्स ऑनलाइन स्ट्रीमिंग पर आ गया। लोग दुकान जाने के बजाय घर बैठे फ़िल्में देखने लगे।",
+   "caption": "Phir Netflix online streaming par aa gaya. Log dukaan jaane ke bajaay ghar baithe filmein dekhne lage."
+  },
+  {
+   "type": "story",
+   "light": true,
+   "img": [
+    "commons:Closed store",
+    "commons:Last Blockbuster store"
+   ],
+   "data": {
+    "head": "Blockbuster bankrupt",
+    "hl": true,
+    "year": "2010",
+    "sub": "Netflix duniya bhar mein"
+   },
+   "tts": "दो हज़ार दस में ब्लॉकबस्टर दिवालिया हो गया, और नेटफ़्लिक्स दुनिया भर में छा गया।",
+   "caption": "2010 mein Blockbuster diwaaliya ho gaya, aur Netflix duniya bhar mein chha gaya."
+  },
+  {
+   "type": "points",
+   "img": [
+    "wiki:Netflix",
+    "commons:Movie theater"
+   ],
+   "data": {
+    "title": "Sabak",
+    "items": [
+     [
+      "Chhota",
+      "Kabhi kam mat aanko"
+     ],
+     [
+      "Customer",
+      "Aaram chahta hai"
+     ],
+     [
+      "Badlaav",
+      "Pehle pakdo"
+     ]
+    ]
+   },
+   "tts": "सबक़: छोटे खिलाड़ी को कभी कम मत आँको। ग्राहक जहाँ आराम पाएगा, वहीं जाएगा।",
+   "caption": "Sabak: chhote khiladi ko kabhi kam mat aanko. Graahak jahan aaram paayega, wahin jaayega."
+  },
+  {
+   "type": "cta",
+   "img": [
+    "wiki:Netflix"
+   ],
+   "data": {
+    "t1": "Aisi kahaniyan",
+    "t2": "ROZ NAYI",
+    "t3": "Case Study Series",
+    "btn": "FOLLOW KARO",
+    "sub": "Comment: aapka sabak?"
+   },
+   "tts": "आपकी फ़ेवरेट वेब सीरीज़ कौन सी है? कमेंट करो, और फ़ॉलो करो।",
+   "caption": "Aapki favourite web series kaun si hai? Comment karo, aur follow karo."
+  }
+ ]
+}

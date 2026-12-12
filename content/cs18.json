@@ -1,0 +1,131 @@
+{
+ "title": "Case Study 18: Kodak: Apni Hi Khoj se Haara",
+ "fileName": "case-study-18-kodak",
+ "gapSec": 0.25,
+ "kokoroSpeed": 1.12,
+ "fx3d": true,
+ "scenes": [
+  {
+   "type": "storyTitle",
+   "light": true,
+   "img": [
+    "wiki:Kodak",
+    "commons:Kodak film"
+   ],
+   "data": {
+    "ep": "CASE 18",
+    "series": "CASE STUDY ANALYSIS",
+    "l1": "Digital camera banaya...",
+    "l2": "PHIR USI SE HAARA!",
+    "l3": "Kodak ki kahani"
+   },
+   "tts": "जिस कंपनी ने डिजिटल कैमरा बनाया, वही डिजिटल दौर में डूब गई। ये है कोडक की कहानी।",
+   "caption": "Jis company ne digital camera banaya, wahi digital daur mein doob gayi. Ye hai Kodak ki kahani."
+  },
+  {
+   "type": "story",
+   "light": true,
+   "img": [
+    "commons:Kodak film roll",
+    "commons:Film camera"
+   ],
+   "data": {
+    "head": "Har tasveer = Kodak ki kamai",
+    "hl": true,
+    "year": "FILM KA RAJA",
+    "sub": "Film roll se bada munaafa"
+   },
+   "tts": "दशकों तक कोडक फ़ोटो फ़िल्म का राजा था। हर फ़िल्म रोल और हर प्रिंट से कमाई होती थी।",
+   "caption": "Dashkon tak Kodak photo film ka raja tha. Har film roll aur har print se kamaai hoti thi."
+  },
+  {
+   "type": "story",
+   "light": true,
+   "img": [
+    "wiki:Steven Sasson",
+    "commons:Digital camera"
+   ],
+   "data": {
+    "head": "Kodak engineer ne digital camera banaya",
+    "hl": true,
+    "year": "1975",
+    "sub": "Steven Sasson"
+   },
+   "tts": "उन्नीस सौ पचहत्तर में, कोडक के ही इंजीनियर स्टीवन सैसन ने पहला डिजिटल कैमरा बनाया।",
+   "caption": "1975 mein, Kodak ke hi engineer Steven Sasson ne pehla digital camera banaya."
+  },
+  {
+   "type": "story",
+   "light": true,
+   "img": [
+    "commons:Kodak building",
+    "commons:Old film camera"
+   ],
+   "data": {
+    "head": "Film ka business bachane ki fikr",
+    "hl": true,
+    "year": "DAR",
+    "sub": "Naye idea ko aage nahi badhaya"
+   },
+   "tts": "पर डर था, कि डिजिटल आया तो फ़िल्म की कमाई ख़त्म हो जाएगी। इसलिए कोडक ने अपनी ही खोज को पूरी ताक़त नहीं दी।",
+   "caption": "Par darr tha, ki digital aaya toh film ki kamaai khatam ho jaayegi. Isliye Kodak ne apni hi khoj ko poori taaqat nahi di."
+  },
+  {
+   "type": "story",
+   "light": true,
+   "img": [
+    "commons:Smartphone camera",
+    "commons:Digital photography"
+   ],
+   "data": {
+    "head": "Kodak ne bankruptcy file ki",
+    "hl": true,
+    "year": "2012",
+    "sub": "Duniya digital ho chuki thi"
+   },
+   "tts": "दुनिया डिजिटल हो गई, और दो हज़ार बारह में कोडक ने बैंकरप्सी फ़ाइल की।",
+   "caption": "Duniya digital ho gayi, aur 2012 mein Kodak ne bankruptcy file ki."
+  },
+  {
+   "type": "points",
+   "img": [
+    "wiki:Kodak",
+    "commons:Camera lens"
+   ],
+   "data": {
+    "title": "Sabak",
+    "items": [
+     [
+      "Khud ko",
+      "Khud disrupt karo"
+     ],
+     [
+      "Purani kamai",
+      "Hamesha nahi chalti"
+     ],
+     [
+      "Future",
+      "Darr se nahi rukta"
+     ]
+    ]
+   },
+   "tts": "सबक़: अगर आप ख़ुद को नहीं बदलोगे, तो कोई और आपको बदल देगा।",
+   "caption": "Sabak: agar aap khud ko nahi badloge, toh koi aur aapko badal dega."
+  },
+  {
+   "type": "cta",
+   "img": [
+    "commons:Kodak film"
+   ],
+   "data": {
+    "t1": "Aisi kahaniyan",
+    "t2": "ROZ NAYI",
+    "t3": "Case Study Series",
+    "btn": "FOLLOW KARO",
+    "sub": "Comment: aapka sabak?"
+   },
+   "tts": "आपके घर में पुरानी फ़िल्म वाली फ़ोटो हैं? कमेंट करो, और फ़ॉलो करो।",
+   "caption": "Aapke ghar mein purani film waali photo hain? Comment karo, aur follow karo."
+  }
+ ]
+}

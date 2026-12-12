@@ -1,0 +1,87 @@
+{
+ "title": "🎵 Song 9: Papa (पापा)",
+ "style": "song",
+ "mood": "maa",
+ "gender": "male",
+ "fileName": "song-09-papa",
+ "songTitle": "पापा",
+ "songEn": "Papa",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 74,
+ "key": "G major",
+ "duration": 60,
+ "lang": "hi",
+ "caption": "Hindi emotional acoustic ballad about father, warm gentle male vocals, acoustic guitar, soft bansuri flute, light strings, heartfelt, tender, 74 BPM, G major",
+ "lyrics": "[Intro]\n\n[Chorus]\nपापा तू चुप है, पर सब जानता है\nमेरी हर ख़्वाहिश, पहचानता है\nअपने जूते, फटे रहने दिए\nमेरे सपने, नए कर दिए\n\n[Verse]\nकंधे पे बिठा के, मेला दिखाया\nख़ुद थका पर, मुझे ना जताया\nडाँटा भी तो, फ़िक्र छुपी थी\nतेरी हर बात में, दुआ बसी थी\n\n[Chorus]\nपापा तू चुप है, पर सब जानता है\nमेरी हर ख़्वाहिश, पहचानता है\nअपने जूते, फटे रहने दिए\nमेरे सपने, नए कर दिए\n\n[Outro]",
+ "lines": [
+  {
+   "hi": "पापा तू चुप है, पर सब जानता है",
+   "sec": "Chorus",
+   "img": 0
+  },
+  {
+   "hi": "मेरी हर ख़्वाहिश, पहचानता है",
+   "sec": "Chorus",
+   "img": 0
+  },
+  {
+   "hi": "अपने जूते, फटे रहने दिए",
+   "sec": "Chorus",
+   "img": 0
+  },
+  {
+   "hi": "मेरे सपने, नए कर दिए",
+   "sec": "Chorus",
+   "img": 0
+  },
+  {
+   "hi": "कंधे पे बिठा के, मेला दिखाया",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "ख़ुद थका पर, मुझे ना जताया",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "डाँटा भी तो, फ़िक्र छुपी थी",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "तेरी हर बात में, दुआ बसी थी",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "पापा तू चुप है, पर सब जानता है",
+   "sec": "Chorus",
+   "img": 2
+  },
+  {
+   "hi": "मेरी हर ख़्वाहिश, पहचानता है",
+   "sec": "Chorus",
+   "img": 2
+  },
+  {
+   "hi": "अपने जूते, फटे रहने दिए",
+   "sec": "Chorus",
+   "img": 2
+  },
+  {
+   "hi": "मेरे सपने, नए कर दिए",
+   "sec": "Chorus",
+   "img": 2
+  }
+ ],
+ "hl": "पापा",
+ "img": [
+  "commons:Father son walking",
+  "commons:Old bicycle India",
+  "commons:Father hands",
+  "commons:Indian village sunset"
+ ],
+ "cta": "पापा के लिए एक शब्द लिखो",
+ "scenes": []
+}

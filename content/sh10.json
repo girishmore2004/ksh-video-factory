@@ -1,0 +1,128 @@
+{
+ "title": "Shayari 10: Yaar ki daleel",
+ "fileName": "shayari-10-yaar",
+ "style": "cinematic",
+ "mood": "dosti",
+ "gender": "male",
+ "takhallus": "Kya Scene Hai?",
+ "edgeRate": -10,
+ "edgePitchM": -3,
+ "edgePitchF": 0,
+ "scenes": [
+  {
+   "type": "cHook",
+   "img": [
+    "commons:two friends laughing",
+    "commons:friends sunset"
+   ],
+   "data": {
+    "tag": "Dosti",
+    "text": "दोस्त वो, जो बिना पूछे समझ जाए?",
+    "ro": "Dost wo, jo bina pooche samajh jaaye?"
+   },
+   "tts": "दोस्त वो... जो बिना पूछे समझ जाए?",
+   "caption": "Dost wo, jo bina pooche samajh jaaye?",
+   "pause": 0.6
+  },
+  {
+   "type": "cSher",
+   "img": [
+    "commons:friends arguing",
+    "commons:college students India"
+   ],
+   "data": {
+    "lines": [
+     {
+      "hi": "हर ग़लती पे, मेरी ही वकालत की उसने,",
+      "ro": "Har galti pe, meri hi vakaalat ki usne,",
+      "hl": "वकालत"
+     }
+    ]
+   },
+   "tts": "हर ग़लती पे... मेरी ही वकालत की उसने,",
+   "caption": "Har galti pe, meri hi vakaalat ki usne,",
+   "pause": 0.9
+  },
+  {
+   "type": "cSher",
+   "img": [
+    "commons:hand on shoulder",
+    "commons:friends walking"
+   ],
+   "data": {
+    "lines": [
+     {
+      "hi": "हर ग़लती पे, मेरी ही वकालत की उसने,",
+      "ro": "Har galti pe, meri hi vakaalat ki usne,",
+      "hl": "वकालत"
+     },
+     {
+      "hi": "ज़माने से लड़ कर, मेरी हिफ़ाज़त की उसने।",
+      "ro": "Zamaane se lad kar, meri hifaazat ki usne.",
+      "hl": "हिफ़ाज़त"
+     }
+    ]
+   },
+   "tts": "ज़माने से लड़ कर... मेरी हिफ़ाज़त की उसने।",
+   "caption": "Zamaane se lad kar, meri hifaazat ki usne.",
+   "pause": 1.3
+  },
+  {
+   "type": "cSher",
+   "img": [
+    "commons:two men talking bench",
+    "commons:tea stall night"
+   ],
+   "data": {
+    "lines": [
+     {
+      "hi": "अकेले में मगर, सीधी सुनाई मुझको,",
+      "ro": "Akele mein magar, seedhi sunaai mujhko,",
+      "hl": "सुनाई"
+     }
+    ]
+   },
+   "tts": "अकेले में मगर... सीधी सुनाई मुझको,",
+   "caption": "Akele mein magar, seedhi sunaai mujhko,",
+   "pause": 0.9
+  },
+  {
+   "type": "cSher",
+   "img": [
+    "commons:friends hug",
+    "commons:temple lamps evening"
+   ],
+   "data": {
+    "lines": [
+     {
+      "hi": "अकेले में मगर, सीधी सुनाई मुझको,",
+      "ro": "Akele mein magar, seedhi sunaai mujhko,",
+      "hl": "सुनाई"
+     },
+     {
+      "hi": "यूँ दोस्ती में भी, इबादत की उसने।",
+      "ro": "Yoon dosti mein bhi, ibaadat ki usne.",
+      "hl": "इबादत"
+     }
+    ]
+   },
+   "tts": "यूँ दोस्ती में भी... इबादत की उसने।",
+   "caption": "Yoon dosti mein bhi, ibaadat ki usne.",
+   "pause": 1.4
+  },
+  {
+   "type": "cOutro",
+   "img": [
+    "commons:two friends laughing"
+   ],
+   "data": {
+    "big": "उस यार को टैग करो 🤝",
+    "sub": "Jo sabke saamne saath, akele mein seedha"
+   },
+   "tts": "उस यार को टैग करो, जो सबके सामने साथ, और अकेले में सीधा बोलता है।",
+   "caption": "उस यार को टैग करो 🤝",
+   "pause": 1.0
+  }
+ ],
+ "tag": "#dostishayari"
+}

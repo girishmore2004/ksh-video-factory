@@ -1,0 +1,87 @@
+{
+ "title": "🎵 Song 7: Pehli Baarish (पहली बारिश)",
+ "style": "song",
+ "mood": "love",
+ "gender": "male",
+ "fileName": "song-07-pehli-baarish",
+ "songTitle": "पहली बारिश",
+ "songEn": "Pehli Baarish",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 84,
+ "key": "D major",
+ "duration": 60,
+ "lang": "hi",
+ "caption": "Hindi romantic acoustic pop, warm soft male vocals, fingerpicked acoustic guitar, light shaker, soft piano, rain ambience, sweet monsoon love song, 84 BPM, D major",
+ "lyrics": "[Intro]\n\n[Chorus]\nपहली बारिश में, तू जो मिली\nभीगी सी शाम, फिर से खिली\nएक ही छतरी, दो दिल चले\nबूँदों ने कहा, अब हम मिले\n\n[Verse]\nबस स्टॉप पे, रुकी थी तू\nबालों से टपकी, हल्की सी बू\nमैंने कहा कुछ, तू मुस्काई\nबादल ने भी, ताली बजाई\n\n[Chorus]\nपहली बारिश में, तू जो मिली\nभीगी सी शाम, फिर से खिली\nएक ही छतरी, दो दिल चले\nबूँदों ने कहा, अब हम मिले\n\n[Outro]",
+ "lines": [
+  {
+   "hi": "पहली बारिश में, तू जो मिली",
+   "sec": "Chorus",
+   "img": 0
+  },
+  {
+   "hi": "भीगी सी शाम, फिर से खिली",
+   "sec": "Chorus",
+   "img": 0
+  },
+  {
+   "hi": "एक ही छतरी, दो दिल चले",
+   "sec": "Chorus",
+   "img": 0
+  },
+  {
+   "hi": "बूँदों ने कहा, अब हम मिले",
+   "sec": "Chorus",
+   "img": 0
+  },
+  {
+   "hi": "बस स्टॉप पे, रुकी थी तू",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "बालों से टपकी, हल्की सी बू",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "मैंने कहा कुछ, तू मुस्काई",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "बादल ने भी, ताली बजाई",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "पहली बारिश में, तू जो मिली",
+   "sec": "Chorus",
+   "img": 2
+  },
+  {
+   "hi": "भीगी सी शाम, फिर से खिली",
+   "sec": "Chorus",
+   "img": 2
+  },
+  {
+   "hi": "एक ही छतरी, दो दिल चले",
+   "sec": "Chorus",
+   "img": 2
+  },
+  {
+   "hi": "बूँदों ने कहा, अब हम मिले",
+   "sec": "Chorus",
+   "img": 2
+  }
+ ],
+ "hl": "बारिश",
+ "img": [
+  "commons:Monsoon rain India street",
+  "commons:Umbrella rain",
+  "commons:Rain drops leaves",
+  "commons:Couple umbrella rain"
+ ],
+ "cta": "बारिश में किसके साथ भीगना है? टैग करो",
+ "scenes": []
+}

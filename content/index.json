@@ -1,0 +1,92 @@
+[
+ {
+  "file": "song07.json",
+  "type": "song",
+  "title": "🎵 Song 7: Pehli Baarish (पहली बारिश)"
+ },
+ {
+  "file": "song08.json",
+  "type": "song",
+  "title": "🎵 Song 8: Toote Vaade (टूटे वादे)"
+ },
+ {
+  "file": "song09.json",
+  "type": "song",
+  "title": "🎵 Song 9: Papa (पापा)"
+ },
+ {
+  "file": "song10.json",
+  "type": "song",
+  "title": "🎵 Song 10: Canteen Wale Din (कैंटीन वाले दिन)"
+ },
+ {
+  "file": "song11.json",
+  "type": "song",
+  "title": "🎵 Song 11: Apna Time (अपना टाइम)"
+ },
+ {
+  "file": "song12.json",
+  "type": "song",
+  "title": "🎵 Song 12: Gaon Ki Galiyan (गाँव की गलियाँ)"
+ },
+ {
+  "file": "sh07.json",
+  "type": "shayari",
+  "title": "Shayari 07: Khamoshi bol gayi"
+ },
+ {
+  "file": "sh08.json",
+  "type": "shayari",
+  "title": "Shayari 08: Tera intezaar"
+ },
+ {
+  "file": "sh09.json",
+  "type": "shayari",
+  "title": "Shayari 09: Papa ki khamoshi"
+ },
+ {
+  "file": "sh10.json",
+  "type": "shayari",
+  "title": "Shayari 10: Yaar ki daleel"
+ },
+ {
+  "file": "sh11.json",
+  "type": "shayari",
+  "title": "Shayari 11: Safar abhi baaki"
+ },
+ {
+  "file": "sh12.json",
+  "type": "shayari",
+  "title": "Shayari 12: Purane khat"
+ },
+ {
+  "file": "cs16.json",
+  "type": "other",
+  "title": "Case Study 16: Nokia: Raja se Rank tak"
+ },
+ {
+  "file": "cs17.json",
+  "type": "other",
+  "title": "Case Study 17: Amul: Kisanon ki Taqat"
+ },
+ {
+  "file": "cs18.json",
+  "type": "other",
+  "title": "Case Study 18: Kodak: Apni Hi Khoj se Haara"
+ },
+ {
+  "file": "cs19.json",
+  "type": "other",
+  "title": "Case Study 19: Blockbuster ne Netflix ko Na kaha"
+ },
+ {
+  "file": "cs20.json",
+  "type": "other",
+  "title": "Case Study 20: Maggi: Ban se Wapsi"
+ },
+ {
+  "file": "cs21.json",
+  "type": "other",
+  "title": "Case Study 21: Tata Nano: Lakhtakia ka Sapna"
+ }
+]
