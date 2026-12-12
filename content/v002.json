@@ -1,0 +1,273 @@
+{
+ "title": "🎬 Video 2: Chaand Bibi Powada (चाँद बीबी का पोवाड़ा)",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "male",
+ "fileName": "video-002-chaand-bibi-powada-itihaas",
+ "songTitle": "चाँद बीबी का पोवाड़ा",
+ "songEn": "Chaand Bibi Powada",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 140,
+ "key": "D minor",
+ "duration": 70,
+ "lang": "hi",
+ "vibe": "fast",
+ "genre": "itihaas",
+ "caption": "fast energetic shahiri powada folk ballad, driving daf and dholki rhythm, halgi and tasha, tuntuna strumming, group chorus answering the hook, powerful fast male bard vocal singing rapid storytelling verses with breath-taking speed, rising intensity, epic heroic",
+ "captionFull": true,
+ "lyrics": "[Intro - spoken]\nसुनो रे सुनो, अहमदनगर की गाथा\nएक रानी जो बन गई किले की ढाल\n\n[Chorus - call and response]\nजी जी जी रं जी, चाँद बीबी!\nगढ़ ये बोले, चाँद बीबी!\nजी जी जी रं जी, ढाल बनी\nनगर बोले, चाँद बीबी!\n\n[Verse - storytelling]\nतंबू ही तंबू तने, नगर के चारों ओर\nदिन-रात गरजें तोपें, उठता भारी शोर\nतख़्त पे नन्हा राजा, डगमग सबकी आस\nआगे आई चाँद बीबी, जागा फिर विश्वास\n\n[Build - building energy]\nटूटा कोट का हिस्सा, खुल गई दीवार\nदुश्मन बोला कल सुबह, होगी इनकी हार\n\n[Chorus - call and response]\nजी जी जी रं जी, चाँद बीबी!\nगढ़ ये बोले, चाँद बीबी!\nजी जी जी रं जी, ढाल बनी\nनगर बोले, चाँद बीबी!\n\n[Verse - storytelling]\nरात भर वो ख़ुद डटी, जुड़ती रही दीवार\nसैनिकों के संग खड़ी, भरती रही दरार\nभोर हुई तो दुश्मन ने, देखा गढ़ तैयार\nचाँद की हिम्मत के आगे, थम गया हर वार\n\n[Break - spoken]\nकहते हैं… गोले ख़त्म हुए, तो तोपों में सिक्के भर दिए!\n\n[Bridge - powerful belting]\nबरार देकर बचाया, अपना अहमदनगर\nसदियों तक गूँजेगी, उसकी अमर ख़बर\n\n[Chorus - call and response]\nजी जी जी रं जी, चाँद बीबी!\nगढ़ ये बोले, चाँद बीबी!\nजी जी जी रं जी, ढाल बनी\nनगर बोले, चाँद बीबी!",
+ "lines": [
+  {
+   "hi": "सुनो रे सुनो, अहमदनगर की गाथा",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Suno re suno, Ahmednagar ki gaatha"
+  },
+  {
+   "hi": "एक रानी जो बन गई किले की ढाल",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Ek raani jo ban gayi kile ki dhaal"
+  },
+  {
+   "hi": "जी जी जी रं जी, चाँद बीबी!",
+   "sec": "Chorus",
+   "img": 0,
+   "ro": "Jee jee jee ra jee, Chaand Bibi!"
+  },
+  {
+   "hi": "गढ़ ये बोले, चाँद बीबी!",
+   "sec": "Chorus",
+   "img": 0,
+   "ro": "Gadh ye bole, Chaand Bibi!"
+  },
+  {
+   "hi": "जी जी जी रं जी, ढाल बनी",
+   "sec": "Chorus",
+   "img": 1,
+   "ro": "Jee jee jee ra jee, dhaal bani"
+  },
+  {
+   "hi": "नगर बोले, चाँद बीबी!",
+   "sec": "Chorus",
+   "img": 1,
+   "ro": "Nagar bole, Chaand Bibi!"
+  },
+  {
+   "hi": "तंबू ही तंबू तने, नगर के चारों ओर",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Tambu hi tambu tane, nagar ke chaaron or"
+  },
+  {
+   "hi": "दिन-रात गरजें तोपें, उठता भारी शोर",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Din-raat garjein topein, uthta bhaari shor"
+  },
+  {
+   "hi": "तख़्त पे नन्हा राजा, डगमग सबकी आस",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Takht pe nanha raja, dagmag sabki aas"
+  },
+  {
+   "hi": "आगे आई चाँद बीबी, जागा फिर विश्वास",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Aage aayi Chaand Bibi, jaaga phir vishwas"
+  },
+  {
+   "hi": "टूटा कोट का हिस्सा, खुल गई दीवार",
+   "sec": "Build-up",
+   "img": 2,
+   "ro": "Toota kot ka hissa, khul gayi deewar"
+  },
+  {
+   "hi": "दुश्मन बोला कल सुबह, होगी इनकी हार",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Dushman bola kal subah, hogi inki haar"
+  },
+  {
+   "hi": "जी जी जी रं जी, चाँद बीबी!",
+   "sec": "Chorus",
+   "img": 3,
+   "ro": "Jee jee jee ra jee, Chaand Bibi!"
+  },
+  {
+   "hi": "गढ़ ये बोले, चाँद बीबी!",
+   "sec": "Chorus",
+   "img": 3,
+   "ro": "Gadh ye bole, Chaand Bibi!"
+  },
+  {
+   "hi": "जी जी जी रं जी, ढाल बनी",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Jee jee jee ra jee, dhaal bani"
+  },
+  {
+   "hi": "नगर बोले, चाँद बीबी!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Nagar bole, Chaand Bibi!"
+  },
+  {
+   "hi": "रात भर वो ख़ुद डटी, जुड़ती रही दीवार",
+   "sec": "Verse",
+   "img": 4,
+   "ro": "Raat bhar vo khud dati, judti rahi deewar"
+  },
+  {
+   "hi": "सैनिकों के संग खड़ी, भरती रही दरार",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Sainikon ke sang khadi, bharti rahi daraar"
+  },
+  {
+   "hi": "भोर हुई तो दुश्मन ने, देखा गढ़ तैयार",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Bhor hui to dushman ne, dekha gadh taiyaar"
+  },
+  {
+   "hi": "चाँद की हिम्मत के आगे, थम गया हर वार",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Chaand ki himmat ke aage, tham gaya har vaar"
+  },
+  {
+   "hi": "कहते हैं… गोले ख़त्म हुए, तो तोपों में सिक्के भर दिए!",
+   "sec": "Break",
+   "img": 5,
+   "ro": "Kehte hain… gole khatam hue, to topon mein sikke bhar diye!"
+  },
+  {
+   "hi": "बरार देकर बचाया, अपना अहमदनगर",
+   "sec": "Bridge",
+   "img": 6,
+   "ro": "Barar dekar bachaaya, apna Ahmednagar"
+  },
+  {
+   "hi": "सदियों तक गूँजेगी, उसकी अमर ख़बर",
+   "sec": "Bridge",
+   "img": 6,
+   "ro": "Sadiyon tak goonjegi, uski amar khabar"
+  },
+  {
+   "hi": "जी जी जी रं जी, चाँद बीबी!",
+   "sec": "Chorus",
+   "img": 6,
+   "ro": "Jee jee jee ra jee, Chaand Bibi!"
+  },
+  {
+   "hi": "गढ़ ये बोले, चाँद बीबी!",
+   "sec": "Chorus",
+   "img": 7,
+   "ro": "Gadh ye bole, Chaand Bibi!"
+  },
+  {
+   "hi": "जी जी जी रं जी, ढाल बनी",
+   "sec": "Chorus",
+   "img": 7,
+   "ro": "Jee jee jee ra jee, dhaal bani"
+  },
+  {
+   "hi": "नगर बोले, चाँद बीबी!",
+   "sec": "Chorus",
+   "img": 7,
+   "ro": "Nagar bole, Chaand Bibi!"
+  }
+ ],
+ "hl": "चाँद बीबी",
+ "pov": "POV: किले की दीवार टूट गई… और एक रानी डटी रही",
+ "img": [
+  "commons:Ahmednagar fort at dusk, 16th-century Deccan stone walls and round bastions, torches being lit on the ramparts, a huge army camp of tents spread across the plain outside, dust in the air, epic wide shot",
+  "commons:a dignified Deccan queen in fully covering dark green robes with a dupatta over her head, standing on the fort rampart holding a sword pointed down, torchlight, low-angle heroic shot, banners in the wind",
+  "commons:siege cannons firing at night toward a stone fort wall, fire flashes and thick smoke, distant soldiers, wide dramatic shot",
+  "commons:inside a 16th-century Deccan palace hall, a small boy prince on a large throne, worried courtiers in turbans, lamplight, the fully covered queen standing protectively beside him",
+  "commons:a section of the stone fort wall collapsed after cannon fire, rubble and a huge dust cloud at night, torches, dramatic low angle",
+  "commons:night repair of a broken fort wall by torchlight, soldiers carrying stones and mortar in baskets, the queen in fully covering robes and dupatta directing them, urgency",
+  "commons:symbolic close-up of an old bronze cannon with silver and gold coins spilling near its mouth, smoke and torchlight, painterly",
+  "commons:sunrise over the repaired Ahmednagar fort, a lone queen silhouette on the rampart beside a waving flag, golden light, peaceful triumphant wide shot"
+ ],
+ "hero": "Chand Bibi: dignified 16th-century Deccan queen, fully covering dark green and gold robes, dupatta over head and shoulders, calm fierce eyes",
+ "heroName": "चाँद बीबी",
+ "depictSymbols": false,
+ "eraLook": "16th-century Deccan: Ahmednagar fort walls, dignified queen in fully covering armour/robes, cannons, breached wall repaired at night",
+ "facts": {
+  "subject": "Chand Bibi",
+  "mode": "war",
+  "confirmed": [
+   "चाँद बीबी का जन्म 1550 में हुआ और निधन 18 अप्रैल 1600 को हुआ।",
+   "वह अरबी, फ़ारसी, तुर्की, मराठी और कन्नड़ भाषाएँ जानती थीं; सितार बजाती थीं और फूलों की चित्रकारी उनका शौक था।",
+   "1580–1590 में वह बीजापुर में इब्राहिम आदिल शाह द्वितीय की संरक्षिका रहीं।",
+   "1595 में उन्होंने बहादुर शाह को अहमदनगर का राजा घोषित किया और संरक्षिका बनीं।",
+   "नवंबर 1595 में मुग़ल सेना ने अहमदनगर पर चढ़ाई की; चाँद बीबी ने किले की रक्षा का नेतृत्व किया।",
+   "घेराबंदी के दौरान उनकी सेना अकाल से जूझ रही थी।",
+   "23 फ़रवरी 1596 को उन्होंने बरार सौंपकर शांति की; मुराद पीछे हट गया।",
+   "उन्होंने बीजापुर और गोलकोंडा से मुग़लों के विरुद्ध सहायता माँगी।",
+   "8–9 फ़रवरी 1597 को सोनपेट के पास संयुक्त दक्कनी सेना और मुग़लों के बीच युद्ध हुआ; मुग़ल सेना जीती।"
+  ],
+  "legends": [],
+  "avoid": [
+   "चाँद बीबी के अंतिम क्षणों या मृत्यु का कारण—दिए गए स्रोत में विवरण नहीं है।",
+   "उनके मुँह से कहे गए कोई संवाद, भाषण, प्रतिज्ञा या उद्धरण।",
+   "किले की रक्षा में उनके निजी युद्ध-कौशल, किसी विशेष हथियार या किसी निश्चित युद्ध-दृश्य का दावा।",
+   "1595 के घेरे में तोप चलाने या दीवार टूटने जैसी घटना—इस स्रोत में वर्णित नहीं है।",
+   "सोनपेट युद्ध में उनकी प्रत्यक्ष उपस्थिति या युद्ध का नतीजा बदलने का दावा।",
+   "उनके रूप-रंग, आयु-विशिष्ट पहनावे, प्रिय रंग या निजी संबंधों के असमर्थित विवरण।",
+   "लोकप्रिय कथाओं या किंवदंतियों को प्रमाणित इतिहास की तरह प्रस्तुत करना।"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Chand_Bibi"
+ },
+ "sceneTitles": [
+  "अहमदनगर, 1595",
+  "चाँद बीबी",
+  "मुग़ल घेरा",
+  "नन्हा राजा",
+  "दीवार टूटी",
+  "रात भर मरम्मत",
+  "किंवदंती",
+  "अमर गाथा"
+ ],
+ "imgLook": "epic ancient Indian battlefield and royal forts, painterly cinematic realism, dust storms, burning torches, golden hour and fire glow, armour, chariots, flags, low-angle heroic framing, dramatic clouds",
+ "fx": {
+  "grade": "#ff6a00",
+  "gradeA": 0.22,
+  "gradeMode": "color",
+  "sat": 0.9,
+  "bright": 0.9,
+  "grain": 0.12,
+  "chroma": true,
+  "particles": "embers",
+  "text": "slam",
+  "fonts": [
+   "'Rozha One'",
+   "'Khand'"
+  ],
+  "acc": "#FF8A00",
+  "ink": "#FFF3DC",
+  "cut": 4,
+  "punch": 0.06
+ },
+ "cta": "अगला पोवाड़ा किस योद्धा पर? 👇",
+ "theme": 2,
+ "category": "itihaas",
+ "scenes": [],
+ "yt": {
+  "title": "जी जी जी रं जी, चाँद बीबी! ⚔️ | Powada Style Epic Song | Itihaas",
+  "playlist": "Itihaas Ki Kahaniyan (Epic Songs)",
+  "description": "1595, अहमदनगर: मुग़ल घेरे में टूटी दीवार को चाँद बीबी ने रातों-रात फिर खड़ा कर दिया। पोवाड़ा अंदाज़ में उनकी गाथा।\n\n📜 Historical note: ये गाना इतिहास पर आधारित रचनात्मक प्रस्तुति है। तोपों में सिक्के भरने वाली बात एक लोककथा (legend) है, ऐतिहासिक प्रमाण नहीं। Source: Wikipedia – Chand Bibi",
+  "hashtags": [
+   "#ChandBibi",
+   "#Powada",
+   "#Itihaas",
+   "#Ahmednagar",
+   "#EpicSong",
+   "#HindiSong",
+   "#shorts"
+  ]
+ }
+}
