@@ -291,5 +291,12 @@
   "title": "🎵 Song 400: Man Jhuka Nahin (मन झुका नहीं)",
   "vibe": "normal",
   "ai": true
+ },
+ {
+  "file": "song420.json",
+  "type": "song",
+  "title": "🎵 Song 420: Haathi Badha (हाथी बढ़ा)",
+  "vibe": "fast",
+  "ai": true
  }
 ]

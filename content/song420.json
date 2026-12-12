@@ -1,0 +1,192 @@
+{
+ "title": "🎵 Song 420: Haathi Badha (हाथी बढ़ा)",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "female",
+ "fileName": "song-420-haathi-badha-itihaas",
+ "songTitle": "हाथी बढ़ा",
+ "songEn": "Haathi Badha",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 133,
+ "key": "C minor",
+ "duration": 60,
+ "lang": "hi",
+ "vibe": "fast",
+ "genre": "itihaas",
+ "caption": "epic Indian war anthem, cinematic orchestral hybrid, thundering dhol and nagada, taiko, conch shell blasts, shehnai, deep male choir chants, powerful aggressive male lead vocal with storytelling rap-singing, rising intensity, battle energy",
+ "captionFull": true,
+ "lyrics": "[Intro - spoken]\nनर्रई में दोपहर का रण\nधूल, रणभेरी, तीरों की सनसन\n\n[Verse - storytelling]\nगढ़ा-कटंगा की रानी दुर्गावती\nखुद देखतीं हाथी और सेना\nढालों पर धूप चमक रही\nहाथी के पाँवों से धूल उड़ी\n\n[Build - building energy]\nपीछे हटें, तो मान भी जाए\nधनुष थामें, रण में डट जाएँ\n\n[Chorus - anthemic]\nहाथी बढ़ा, हौसला नहीं झुका\nदुर्गावती का मान नहीं झुका\nहार से मिटता नाम नहीं\nझुककर भी मिलता मान नहीं\n\n[Bridge - powerful belting]\nघाव के पास नज़र थी स्थिर\nबंदी होना नहीं था मंज़ूर\n\n[Chorus - anthemic]\nहाथी बढ़ा, हौसला नहीं झुका\nदुर्गावती का मान नहीं झुका\nहार से मिटता नाम नहीं\nझुककर भी मिलता मान नहीं",
+ "lines": [
+  {
+   "hi": "नर्रई में दोपहर का रण",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Narrrhai mein dopahar ka ran"
+  },
+  {
+   "hi": "धूल, रणभेरी, तीरों की सनसन",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Dhool, ranbheri, teeron ki sansan"
+  },
+  {
+   "hi": "गढ़ा-कटंगा की रानी दुर्गावती",
+   "sec": "Verse",
+   "img": 0,
+   "ro": "Garha-Katanga ki Rani Durgavati"
+  },
+  {
+   "hi": "खुद देखतीं हाथी और सेना",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Khud dekhti haathi aur sena"
+  },
+  {
+   "hi": "ढालों पर धूप चमक रही",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Dhaalon par dhoop chamak rahi"
+  },
+  {
+   "hi": "हाथी के पाँवों से धूल उड़ी",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Haathi ke paon se dhool udi"
+  },
+  {
+   "hi": "पीछे हटें, तो मान भी जाए",
+   "sec": "Build-up",
+   "img": 2,
+   "ro": "Peechhe haten, to maan bhi jaaye"
+  },
+  {
+   "hi": "धनुष थामें, रण में डट जाएँ",
+   "sec": "Build-up",
+   "img": 2,
+   "ro": "Dhanush thaamein, ran mein dat jaayein"
+  },
+  {
+   "hi": "हाथी बढ़ा, हौसला नहीं झुका",
+   "sec": "Chorus",
+   "img": 2,
+   "ro": "Haathi badha, hausla nahi jhuka"
+  },
+  {
+   "hi": "दुर्गावती का मान नहीं झुका",
+   "sec": "Chorus",
+   "img": 3,
+   "ro": "Durgavati ka maan nahi jhuka"
+  },
+  {
+   "hi": "हार से मिटता नाम नहीं",
+   "sec": "Chorus",
+   "img": 3,
+   "ro": "Haar se mitta naam nahi"
+  },
+  {
+   "hi": "झुककर भी मिलता मान नहीं",
+   "sec": "Chorus",
+   "img": 3,
+   "ro": "Jhukkar bhi milta maan nahi"
+  },
+  {
+   "hi": "घाव के पास नज़र थी स्थिर",
+   "sec": "Bridge",
+   "img": 4,
+   "ro": "Ghaav ke paas nazar thi sthir"
+  },
+  {
+   "hi": "बंदी होना नहीं था मंज़ूर",
+   "sec": "Bridge",
+   "img": 4,
+   "ro": "Bandi hona nahi tha manzoor"
+  },
+  {
+   "hi": "हाथी बढ़ा, हौसला नहीं झुका",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Haathi badha, hausla nahi jhuka"
+  },
+  {
+   "hi": "दुर्गावती का मान नहीं झुका",
+   "sec": "Chorus",
+   "img": 5,
+   "ro": "Durgavati ka maan nahi jhuka"
+  },
+  {
+   "hi": "हार से मिटता नाम नहीं",
+   "sec": "Chorus",
+   "img": 5,
+   "ro": "Haar se mitta naam nahi"
+  },
+  {
+   "hi": "झुककर भी मिलता मान नहीं",
+   "sec": "Chorus",
+   "img": 5,
+   "ro": "Jhukkar bhi milta maan nahi"
+  }
+ ],
+ "hl": "हाथी बढ़ा",
+ "pov": "POV: जब हार सामने हो, मान नहीं",
+ "img": [
+  "commons:Wide view of the narrow Narrai pass in Gondwana, an armoured elephant carrying the same red-clad warrior queen silhouette forward, dusty afternoon light, defiant mood, no text",
+  "commons:Wide view of a Gondwana fort in the distance as the same warrior silhouette checks her elephant's gear and bow before battle, warm daylight, focused mood, no text",
+  "commons:Detail shot of bright bronze shields catching the afternoon sun, the same warrior queen and elephant small in the background, tense mood, no text",
+  "commons:Low wide shot of elephant feet lifting dust in the Narrai pass, the same warrior silhouette above, arrows streaking across the sky, battle energy, no text",
+  "commons:Over-shoulder view from behind the same warrior queen holding her bow as a distant opposing army presses into the pass, arrows flying, resolute mood, no text",
+  "commons:Close detail of the same warrior queen's steady eyes beneath her helmet, only a small wound visible near her brow, respectful framing, sunlight on bronze, no text",
+  "commons:Wide silhouette of the same warrior queen seated on her elephant, bow in hand, choosing her final stand in the narrow pass, deep afternoon light, solemn courage, no text",
+  "commons:Epic landscape of the Narrai pass at sunset, the same warrior and elephant rendered as a small enduring silhouette beside a raised flag, legacy and reverence, no text"
+ ],
+ "hero": "Respectful silhouette of a roughly 40-year-old Indian woman warrior queen, medium-brown skin, long black hair mostly covered, wearing a deep red traditional Gondwana battle sari with bronze armour and a bronze helmet, carrying a bow while seated on an armoured elephant; keep her face unseen and this exact look consistent in every image, fully dressed in traditional upper-body garment and armour",
+ "heroName": "रानी दुर्गावती",
+ "sceneTitles": [
+  "नर्रई का रण",
+  "गढ़ा-कटंगा",
+  "चमकती ढालें",
+  "धूल और तीर",
+  "बढ़ता दबाव",
+  "अडिग नज़र",
+  "अंतिम फैसला",
+  "अमर साहस"
+ ],
+ "imgLook": "epic ancient Indian battlefield and royal forts, painterly cinematic realism, dust storms, burning torches, golden hour and fire glow, armour, chariots, flags, low-angle heroic framing, dramatic clouds",
+ "fx": {
+  "grade": "#ff6a00",
+  "gradeA": 0.22,
+  "gradeMode": "color",
+  "sat": 0.9,
+  "bright": 0.9,
+  "grain": 0.12,
+  "chroma": true,
+  "particles": "embers",
+  "text": "slam",
+  "fonts": [
+   "'Rozha One'",
+   "'Khand'"
+  ],
+  "acc": "#FF8A00",
+  "ink": "#FFF3DC",
+  "cut": 4,
+  "punch": 0.06
+ },
+ "cta": "आपका सबसे हिम्मती फैसला क्या था? लिखो।",
+ "theme": 0,
+ "category": "itihaas",
+ "scenes": [],
+ "yt": {
+  "title": "हाथी बढ़ा, हौसला नहीं झुका 🔥 | रानी दुर्गावती की वीरगाथा",
+  "description": "नर्रई के रण में रानी दुर्गावती का अडिग साहस।\nहार के बाद भी उनका नाम अमर रहा।\nआपके लिए सम्मान बचाने का सबसे हिम्मती फैसला कौन-सा रहा?\nAgla gaana kis veer par chahiye? Comment karo ⚔️",
+  "hashtags": [
+   "#Itihaas",
+   "#Mahabharat",
+   "#IndianHistory",
+   "#shorts",
+   "#hindisong",
+   "#RaniDurgavati",
+   "#Veergatha",
+   "#HindiShorts"
+  ],
+  "playlist": "Kya Scene Hai? · Itihaas Ki Kahaniyan (Epic Songs)"
+ }
+}
