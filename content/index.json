@@ -284,5 +284,12 @@
   "title": "🎵 Song 390: Jaago (जागो)",
   "vibe": "fast",
   "ai": true
+ },
+ {
+  "file": "song400.json",
+  "type": "song",
+  "title": "🎵 Song 400: Man Jhuka Nahin (मन झुका नहीं)",
+  "vibe": "normal",
+  "ai": true
  }
 ]

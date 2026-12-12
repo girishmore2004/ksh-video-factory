@@ -1,0 +1,192 @@
+{
+ "title": "🎵 Song 400: Man Jhuka Nahin (मन झुका नहीं)",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "male",
+ "fileName": "song-400-man-jhuka-nahin-itihaas",
+ "songTitle": "मन झुका नहीं",
+ "songEn": "Man Jhuka Nahin",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 96,
+ "key": "D minor",
+ "duration": 60,
+ "lang": "hi",
+ "vibe": "normal",
+ "genre": "itihaas",
+ "caption": "epic Indian war anthem, cinematic orchestral hybrid, thundering dhol and nagada, taiko, conch shell blasts, shehnai, deep male choir chants, powerful aggressive male lead vocal with storytelling rap-singing, rising intensity, battle energy",
+ "captionFull": true,
+ "lyrics": "[Intro - spoken]\nरायगढ़ के विद्वान राजा, रण में आगे आए।\nनौ बरस स्वराज्य सँभाला, फिर कैद की रात आई।\n\n[Verse - storytelling]\nसंस्कृत में शब्द सँवारे\nस्वराज्य के रण में उतरे\nपत्थर की ठंडी दीवार\nछोटी मशाल, कदमों की पुकार\n\n[Build - building energy]\nहथकड़ियों की धीमी खनक\nपहरेदारों के कदमों की धमक\n\n[Chorus - anthemic]\nमन झुका नहीं\nसंभाजी का प्रण यही\nमन झुका नहीं\nदेह रुकी, मान नहीं\n\n[Bridge - powerful belting]\nतन कैद हुआ, लेख न मिटे\nउनके प्रण के दीप न बुझे\n\n[Chorus - anthemic]\nमन झुका नहीं\nसंभाजी का प्रण यही\nमन झुका नहीं\nदेह रुकी, मान नहीं",
+ "lines": [
+  {
+   "hi": "रायगढ़ के विद्वान राजा, रण में आगे आए।",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Raigarh ke vidwan raja, ran mein aage aaye."
+  },
+  {
+   "hi": "नौ बरस स्वराज्य सँभाला, फिर कैद की रात आई।",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Nau baras swarajya sambhala, phir kaid ki raat aayi."
+  },
+  {
+   "hi": "संस्कृत में शब्द सँवारे",
+   "sec": "Verse",
+   "img": 0,
+   "ro": "Sanskrit mein shabd sanware"
+  },
+  {
+   "hi": "स्वराज्य के रण में उतरे",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Swarajya ke ran mein utre"
+  },
+  {
+   "hi": "पत्थर की ठंडी दीवार",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Patthar ki thandi deewar"
+  },
+  {
+   "hi": "छोटी मशाल, कदमों की पुकार",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Chhoti mashaal, kadmon ki pukaar"
+  },
+  {
+   "hi": "हथकड़ियों की धीमी खनक",
+   "sec": "Build-up",
+   "img": 2,
+   "ro": "Hathkadiyon ki dheemi khanak"
+  },
+  {
+   "hi": "पहरेदारों के कदमों की धमक",
+   "sec": "Build-up",
+   "img": 2,
+   "ro": "Pehredaaron ke kadmon ki dhamak"
+  },
+  {
+   "hi": "मन झुका नहीं",
+   "sec": "Chorus",
+   "img": 2,
+   "ro": "Man jhuka nahi"
+  },
+  {
+   "hi": "संभाजी का प्रण यही",
+   "sec": "Chorus",
+   "img": 3,
+   "ro": "Sambhaji ka pran yahi"
+  },
+  {
+   "hi": "मन झुका नहीं",
+   "sec": "Chorus",
+   "img": 3,
+   "ro": "Man jhuka nahi"
+  },
+  {
+   "hi": "देह रुकी, मान नहीं",
+   "sec": "Chorus",
+   "img": 3,
+   "ro": "Deh ruki, maan nahi"
+  },
+  {
+   "hi": "तन कैद हुआ, लेख न मिटे",
+   "sec": "Bridge",
+   "img": 4,
+   "ro": "Tan kaid hua, lekh na mite"
+  },
+  {
+   "hi": "उनके प्रण के दीप न बुझे",
+   "sec": "Bridge",
+   "img": 4,
+   "ro": "Unke pran ke deep na bujhe"
+  },
+  {
+   "hi": "मन झुका नहीं",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Man jhuka nahi"
+  },
+  {
+   "hi": "संभाजी का प्रण यही",
+   "sec": "Chorus",
+   "img": 5,
+   "ro": "Sambhaji ka pran yahi"
+  },
+  {
+   "hi": "मन झुका नहीं",
+   "sec": "Chorus",
+   "img": 5,
+   "ro": "Man jhuka nahi"
+  },
+  {
+   "hi": "देह रुकी, मान नहीं",
+   "sec": "Chorus",
+   "img": 5,
+   "ro": "Deh ruki, maan nahi"
+  }
+ ],
+ "hl": "मन झुका नहीं",
+ "pov": "POV: जब मुश्किल हो, पर मन अडिग",
+ "img": [
+  "commons:Wide shot of the same warrior silhouette on Raigad Fort at dusk, a manuscript held beside him, saffron flag stirring, resolute mood.",
+  "commons:Over-shoulder view of the warrior writing Sanskrit on a palm-leaf manuscript in a quiet fort chamber, oil lamp glow, focused mood.",
+  "commons:Wide night shot inside a stone prison cell, the warrior seated upright against a cold wall, tiny torch burning, solemn mood.",
+  "commons:Detail shot of iron cuffs resting near the warrior's still hands, torchlight flickering over stone, restrained but unbroken mood.",
+  "commons:Long view down a dark stone passage as distant guards pass as small silhouettes, the warrior visible beyond the bars, tense mood.",
+  "commons:Close detail of the small torch and palm-leaf manuscript, the warrior's cuffed silhouette steady in the background, warm light, defiant mood.",
+  "commons:Wide symbolic shot of the fort flag above the prison walls at first light, the warrior's silhouette framed below, hopeful mood.",
+  "commons:Epic wide shot of the warrior's silhouette beside the manuscript as many small silhouettes gather beyond the fort, sunrise glow, legacy and courage."
+ ],
+ "hero": "A respectful silhouette of a 32-year-old Indian man, medium-brown skin, long dark hair tied back, neat moustache and short beard, wearing a deep saffron angarkha, dark maroon turban, bronze chainmail and simple iron cuffs; same fixed look in every image, never a face close-up., fully dressed in traditional upper-body garment and armour",
+ "heroName": "छत्रपति संभाजी महाराज",
+ "sceneTitles": [
+  "रायगढ़",
+  "शब्दों का बल",
+  "कैद की रात",
+  "ठंडी दीवार",
+  "दूर कदम",
+  "अडिग प्रण",
+  "स्वराज्य की याद",
+  "मन में अमर"
+ ],
+ "imgLook": "epic ancient Indian battlefield and royal forts, painterly cinematic realism, dust storms, burning torches, golden hour and fire glow, armour, chariots, flags, low-angle heroic framing, dramatic clouds",
+ "fx": {
+  "grade": "#ff6a00",
+  "gradeA": 0.22,
+  "gradeMode": "color",
+  "sat": 0.9,
+  "bright": 0.9,
+  "grain": 0.12,
+  "chroma": true,
+  "particles": "embers",
+  "text": "slam",
+  "fonts": [
+   "'Rozha One'",
+   "'Khand'"
+  ],
+  "acc": "#FF8A00",
+  "ink": "#FFF3DC",
+  "cut": 4,
+  "punch": 0.06
+ },
+ "cta": "कब आपने मुश्किल में स्वाभिमान बचाया? बताइए।",
+ "theme": 4,
+ "category": "itihaas",
+ "scenes": [],
+ "yt": {
+  "title": "मन झुका नहीं 🔥 | संभाजी महाराज की वीरगाथा | Epic Hindi Song",
+  "description": "कैद की रात, पर संकल्प अडिग।\nछत्रपति संभाजी महाराज की शौर्यगाथा।\nमन झुके नहीं—यही विरासत है।\nAgla gaana kis veer par chahiye? Comment karo ⚔️",
+  "hashtags": [
+   "#Itihaas",
+   "#Mahabharat",
+   "#IndianHistory",
+   "#shorts",
+   "#hindisong",
+   "#SambhajiMaharaj",
+   "#VeerGatha",
+   "#EpicSong"
+  ],
+  "playlist": "Kya Scene Hai? · Itihaas Ki Kahaniyan (Epic Songs)"
+ }
+}
