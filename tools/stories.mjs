@@ -10,6 +10,13 @@ export const STORY_WORLDS = {
     "Rani Lakshmibai of Jhansi (1857): with her infant son tied to her back, rides into battle refusing to give up her Jhansi",
     "Maharana Pratap and his horse Chetak at Haldighati: outnumbered, refuses to bow, the wounded horse leaps a stream to save its rider",
     "Chhatrapati Shivaji Maharaj: escapes from Agra hidden in a sweets basket and builds a swarajya fort by fort",
+    "Chhatrapati Sambhaji Maharaj: a scholar-warrior king who wrote books in Sanskrit, fought for nine years to protect swarajya, and refused to bow even in captivity — his courage and self-respect (tell it with dignity; no hatred towards any religion or community)",
+    "Tanaji Malusare at Kondhana (Sinhagad): leaves his son's wedding preparations to climb the cliff at night with a rope, wins the fort but gives his life",
+    "Baji Prabhu Deshpande at Pavan Khind: holds a narrow mountain pass with a few hundred men until the cannon signal tells him his king reached safety",
+    "Rana Sanga: the Mewar warrior who kept fighting with one eye, one arm and dozens of wounds",
+    "Lachit Borphukan at Saraighat: sick and weak, he is carried to the Brahmaputra battlefield and turns the river battle around",
+    "Rani Durgavati of Gondwana: rides elephants into battle to defend her kingdom and chooses honour over surrender",
+    "Shaheed Bhagat Singh: a 23-year-old who smiles and sings on his last morning, his courage for a free India",
     "Chandragupta and Chanakya: an insulted teacher and a boy with nothing build an empire from scratch",
     "Prithviraj Chauhan and Sanyogita: the bold swayamvar ride that became legend",
     "Emperor Ashoka after Kalinga: the conqueror who saw the battlefield and chose peace",
@@ -44,10 +51,22 @@ export const STORY_WORLDS = {
     "a son seeing his father's cracked phone screen while his own phone is the latest model",
   ],
   love: [
+    "two neighbours on opposite balconies who talk only through the songs they play loudly every evening",
+    "a long-distance couple who watch the same moon at the same time every night from two cities",
+    "a girl who sends a voice note at 12:01 a.m. on his birthday every year even after they stopped talking",
+    "an arranged-marriage couple meeting for the first time on a rooftop, too shy to talk, until the power cut",
     "a love that started over borrowed earphones on a bus and ended because of two different cities",
     "writing a message at 2 a.m., deleting it, and the 'typing…' on her side that also disappears",
     "a couple from two different states whose parents say no, and the small daily ways they still choose each other",
     "meeting your first love years later at a railway station, both married, one smile, train leaves",
+  ],
+  sports: [
+    "a village girl wrestler who practises on a mud akhada at 4 a.m. while relatives tell her father to stop her",
+    "a kabaddi raider holding his breath for the last raid with his team one point behind, the whole village on the boundary",
+    "a cricketer from a chawl who practised on a cement pitch with a tennis ball and taped bat until the stadium lights",
+    "a hockey goalkeeper from a small town stopping the final penalty stroke",
+    "a para-athlete running on a borrowed blade, finishing the race to a standing ovation",
+    "a 40-year-old dad who starts running at 5 a.m. to keep up with his kid and finishes his first marathon",
   ],
   struggle: [
     "a Kota/coaching student calling home before the result and pretending everything is fine",
@@ -78,8 +97,8 @@ export const STORY_WORLDS = {
 };
 // which worlds fit which genre
 export const WORLDS_FOR = {
-  itihaas: ["history"], horror: ["horror"], rap: ["city", "struggle", "dosti", "college"], dj: ["fun", "college", "dosti", "city"], romance: ["love", "city", "college"],
-  motivational: ["struggle", "city", "college"], funny: ["fun", "family", "college"], sports: ["struggle", "dosti"],
+  itihaas: ["history"], horror: ["horror"], rap: ["city", "struggle", "dosti", "college"], dj: ["fun", "college", "dosti", "city"], romance: ["love", "college", "city"],
+  motivational: ["struggle", "city", "college"], funny: ["fun", "family", "college"], sports: ["sports", "struggle"],
   heartbreak: ["love", "dosti", "city"], family: ["family", "college", "city"],
 };
 // extra rules for comedy songs (observational, deadpan, original — never copy any comedian's song or catchphrase)

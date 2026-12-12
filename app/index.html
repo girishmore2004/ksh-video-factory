@@ -1410,6 +1410,15 @@ async function songMain() {
   let bi = 0;
   const beatS = 60 / (CFG.bpm || 90), per = Math.max(2, Math.min((CFG.fx && CFG.fx.cut) || (CFG.vibe === "fast" ? 4 : 8), 2 * Math.floor(4.2 / beatS / 2) || 2)), bt = A.beats.filter(b => b > 1.0), CUTS = [];
   if (bt.length > per * 2) for (let k = per; k < bt.length; k += per) CUTS.push(bt[k]); else for (let t = 4; t < total; t += 240 / (CFG.bpm || 90) * (per / 4)) CUTS.push(t);
+  const goodI = imgs.map((x, k) => x ? k : -1).filter(k => k >= 0), SHOTS = [];
+  if (goodI.length) {
+    const pick = (k) => goodI[Math.min(goodI.length - 1, Math.floor(k * goodI.length / Math.max(1, L.length)))];
+    SHOTS.push({ t: 0, img: pick(0) });
+    L.forEach((l, k) => { const im = pick(k); if (k > 0 && im !== SHOTS[SHOTS.length - 1].img) SHOTS.push({ t: T[k] - 0.08, img: im }); });
+    // very long shots (instrumental gaps) get one extra cut to the next picture so the screen never freezes
+    for (let k = 0; k < SHOTS.length; k++) { const end = k < SHOTS.length - 1 ? SHOTS[k + 1].t : total; if (end - SHOTS[k].t > 9 && goodI.length > 1) { const nx = goodI[(goodI.indexOf(SHOTS[k].img) + 1) % goodI.length]; SHOTS.splice(k + 1, 0, { t: SHOTS[k].t + (end - SHOTS[k].t) / 2, img: nx }); } }
+  }
+  const sceneTitle = (im) => (CFG.sceneTitles || [])[im] || "";
   const lineAt = (t) => { let i = -1; for (let k = 0; k < T.length; k++) if (t >= T[k] - 0.05) i = k; return i; };
   // a line stays only while it is being sung (+1.8 s); in long music gaps the screen breathes (only the next line is previewed)
   const LEND = T.map((t0, k) => { const nx = k < T.length - 1 ? T[k + 1] : total; const lw = WT && WT[k] && WT[k].length ? WT[k][WT[k].length - 1] : t0 + Math.min(4, (nx - t0) * 0.8); return Math.min(nx, lw + 1.8); });
@@ -1449,9 +1458,9 @@ async function songMain() {
   const drawFrame = (now) => {
     const i = lineAt(now), Ln = i >= 0 ? L[i] : null, M = mood();
     // background: image follows section, crossfades on section change
-    const good = imgs.map((x, k) => x ? k : -1).filter(k => k >= 0);
-    let cIdx = 0; for (let k = 0; k < CUTS.length; k++) if (now >= CUTS[k]) cIdx = k + 1;
-    const sec = good.length ? good[cIdx % good.length] : 0, prevImg = cIdx > 0 && good.length > 1 ? good[(cIdx - 1) % good.length] : null, s0 = cIdx > 0 ? CUTS[cIdx - 1] : 0;
+    // the picture follows the STORY: each sung line shows the shot written for that moment (images are in story order)
+    let cIdx = 0; for (let k = 0; k < SHOTS.length; k++) if (now >= SHOTS[k].t) cIdx = k;
+    const sec = SHOTS.length ? SHOTS[cIdx].img : 0, prevImg = cIdx > 0 ? SHOTS[cIdx - 1].img : null, s0 = cIdx > 0 ? SHOTS[cIdx].t : 0;
     FOCUS = 0.3;
     while (bi < A.beats.length - 1 && A.beats[bi + 1] <= now) bi++; while (bi > 0 && A.beats[bi] > now) bi--;
     const bp0 = A.beats.length && now >= A.beats[bi] ? Math.exp(-(now - A.beats[bi]) * 7) : 0, punch = 1 + (FX.punch != null ? FX.punch : CFG.vibe === "fast" ? 0.05 : CFG.vibe === "slow" ? 0.012 : 0.03) * bp0;
@@ -1463,6 +1472,12 @@ async function songMain() {
     if (i > 0 && L[i].sec !== L[i - 1].sec && now - T[i] < 0.25 && now >= T[i]) { ctx.fillStyle = `rgba(255,255,255,${0.35 * (1 - (now - T[i]) / 0.25)})`; ctx.fillRect(0, 0, W, H); }
     const bp = bp0;
     if (CFG.fx) genreFx(now, i, bp0, now - s0);
+    { const st = sceneTitle(sec), age = now - s0; if (st && age < 2.6 && now > 0.5) { const a = clamp(age / 0.25) * clamp((2.6 - age) / 0.4); ctx.save(); ctx.globalAlpha = a; ctx.font = "700 44px Khand, Poppins"; const tw = ctx.measureText(st).width;
+        ctx.fillStyle = "rgba(0,0,0,0.6)"; ctx.fillRect(60, 560, tw + 60, 72); ctx.fillStyle = M.acc; ctx.fillRect(60, 560, 8, 72); ctx.fillStyle = "#FFF3DC"; ctx.textBaseline = "middle"; ctx.textAlign = "left"; ctx.fillText(st, 90 - 6 * (1 - clamp(age / 0.3)), 597); ctx.restore(); } }
+    if (CFG.heroName && FX.reveal !== false && CFG.genre === "itihaas") { const rt = now - firstChorus; if (rt > -0.05 && rt < 2.4) { const a = clamp((rt + 0.05) / 0.12) * clamp((2.4 - rt) / 0.5), z = 1.35 - 0.35 * easeOut(clamp(rt / 0.5));
+        ctx.save(); ctx.globalAlpha = a; ctx.translate(W / 2 + (rt < 0.4 ? (hash(Math.floor(now * 60)) - 0.5) * 26 : 0), 470); ctx.scale(z, z); let fpx = 150; ctx.font = `${fpx}px ${TH.f1}`; while (ctx.measureText(CFG.heroName).width > 980 && fpx > 60) { fpx -= 8; ctx.font = `${fpx}px ${TH.f1}`; }
+        ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.shadowColor = "#FF6A00"; ctx.shadowBlur = 60; ctx.lineWidth = 10; ctx.strokeStyle = "rgba(0,0,0,0.8)"; ctx.strokeText(CFG.heroName, 0, 0); ctx.fillStyle = "#FFD27A"; ctx.fillText(CFG.heroName, 0, 0); ctx.restore();
+        if (rt < 0.18) { ctx.fillStyle = `rgba(255,240,200,${0.6 * (1 - rt / 0.18)})`; ctx.fillRect(0, 0, W, H); } } }
     if (bp > 0.01) { ctx.save(); ctx.globalCompositeOperation = "screen"; const g = ctx.createRadialGradient(W / 2, 820, 50, W / 2, 820, 900); g.addColorStop(0, M.glow + (0.22 * bp) + ")"); g.addColorStop(1, M.glow + "0)"); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H); ctx.restore(); }
     // first frame: POV / situation line (stops the swipe)
     if (CFG.pov && now < 3.4) { const a = clamp(now / 0.15) * clamp((3.4 - now) / 0.4); ctx.save(); ctx.globalAlpha = a; ctx.font = "700 46px Poppins"; const tw = Math.min(980, ctx.measureText(CFG.pov).width + 60);
