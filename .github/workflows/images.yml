@@ -37,4 +37,5 @@ jobs:
             c.img=c.img.map((x,k)=>fs.existsSync(`content/img/${b}/${k}.jpg`)?`file:content/img/${b}/${k}.jpg`:x.replace(/^file:/,"commons:"));
             fs.writeFileSync(f,JSON.stringify(c,null,1)); console.log(c.img.map(x=>x.slice(0,40)).join("\n"));' "$F" "$B"
           git config user.name "video-bot"; git config user.email "video-bot@users.noreply.github.com"
-          for i in 1 2 3 4 5; do git add content && git commit -qm "HQ images for $F" && git push -q && break; git pull -q --rebase; done
+          git add content; git commit -qm "HQ images for $F" || true
+          for i in 1 2 3 4 5 6; do git pull -q --rebase && git push -q && break; sleep 5; done

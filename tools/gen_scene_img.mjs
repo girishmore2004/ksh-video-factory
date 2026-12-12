@@ -4,6 +4,7 @@ import fs from "fs"; import { spawnSync } from "child_process";
 const [file, kStr] = process.argv.slice(2), k = +kStr;
 const c = JSON.parse(fs.readFileSync("content/" + file, "utf8")), item = (c.img || [])[k];
 if (!item) { console.log("no image", k); process.exit(0); }
+if (item.startsWith("file:")) { console.log("scene", k, "already has an HQ image"); process.exit(0); }
 const shot = item.slice(item.indexOf(":") + 1);
 const fem = /\b(queen|woman|girl|lady|mother|wife|princess|rani|she|her)\b/i.test(shot);
 const prompt = `Cinematic historical film still, ${c.eraLook || "India"}. ${shot}. ${c.hero && !/king|queen|cliff|fort in|dawn over|cannon/i.test(shot.slice(0, 40)) ? "" : ""}Realistic faces and natural proportions, everyone fully clothed in era-correct attire${fem ? ", women in high-neck long-sleeve garments with dupatta over head and shoulders" : ""}, 35mm film look, dramatic lighting, highly detailed, no text, no watermark`;
