@@ -29,6 +29,16 @@ const OWN = IDEA.split(/\s*(?:\/|\n|\|)\s*/).filter(Boolean), ownLines = OWN.len
 const ANGLES = ["college / hostel life", "family and ghar", "first love and crushes", "office hustle and Monday mood", "festivals and shaadi season", "travel, trains and bus journeys",
   "friendship and yaari", "small-town dreams", "monsoon and chai", "phone, social media and modern love", "mother and father", "self-belief and comeback"];
 const angle = process.env.ANGLE ? ANGLES[+process.env.ANGLE % ANGLES.length] : pickR(ANGLES);
+// what India is searching TODAY (Google Trends RSS) + season — so ideas feel current, not generic
+let TRENDS = [];
+try { const x = await (await fetch("https://trends.google.com/trending/rss?geo=IN", { signal: AbortSignal.timeout(15000) })).text(); TRENDS = [...x.matchAll(/<item>\s*<title>([^<]+)<\/title>/g)].map(m => m[1]).slice(0, 20); } catch {}
+const MONTH = new Date().toLocaleString("en-IN", { month: "long", timeZone: "Asia/Kolkata" });
+const SEASON = { December: "winter, shaadi season, New Year countdown, Christmas, foggy mornings, exam prep", January: "winter, Makar Sankranti kites, new-year resolutions, board exam pressure",
+  February: "Valentine week, spring, exam season", March: "Holi, exams ending, summer starting", April: "summer heat, results, IPL", May: "summer vacation, mango season, IPL finals",
+  June: "first monsoon rain, college admissions", July: "monsoon, chai and pakode", August: "Independence Day, Raksha Bandhan, monsoon", September: "Ganesh Chaturthi, teachers day",
+  October: "Navratri garba, Dussehra, festive shopping", November: "Diwali, chhath, wedding season starts" }[MONTH] || "";
+const TREND_NOTE = `It is ${MONTH} in India (${SEASON}). Today's top Google searches in India: ${TRENDS.join(", ") || "n/a"}. Make it feel like THIS week: borrow the mood/moment of one trend or the season, but NEVER use real people's names, brands, team names, or news claims.`;
+if (TRENDS.length) console.error("📈 Trending aaj:", TRENDS.slice(0, 8).join(" | "));
 const userAsk = ownLines ? `IMPORTANT: the user wrote their own lines — use them EXACTLY, word for word, in this order: ${ownLines.join(" / ")}`
   : IDEA ? `IMPORTANT: the user asked for this topic/idea — the whole piece must be about it: "${IDEA}"` : "";
 if (IDEA) console.error(ownLines ? `✍ Aapki apni ${ownLines.length} lines use hongi` : `✍ Aapka topic: ${IDEA}`);
@@ -74,11 +84,11 @@ async function makeSong() {
   const mood = speed === "fast" ? pickR(["love", "dosti", "zindagi"]) : pickR(MOODS);
   const j = await ask(SYS, `Write a NEW original Hindi song for a 60-second YouTube Short.
 Mood/theme: ${mood}. Music: ${style}, ${bpm} BPM (${speed} pace). The singer starts at second 0 with the chorus, so the chorus must be an instant, catchy hook.
-Avoid these already-used titles/themes: ${used.join(" | ") || "none"}. Pick a fresh, specific everyday Indian situation from this world: ${angle}.
+Avoid these already-used titles/themes: ${used.join(" | ") || "none"}. ${TREND_NOTE}\nPick a fresh, specific everyday Indian situation from this world: ${angle}.
 ${userAsk} (chorus = user lines 1-4, verse = lines 5-8 if given)
 Return JSON: {"title_hi": "2-3 word Hindi title", "title_en": "same in Roman", "gender": "male|female", "chorus": [4 short lines, 5-8 words each, rhyming, singable],
 "verse": [4 short lines, vivid images], "hl": "one key word from the chorus", "cta": "short Hindi call-to-action for comments",
-"img": [6 concrete English photo search phrases for Wikimedia Commons matching the lyrics (places, objects, nature, Indian life; no celebrity names)]}`);
+"img": [6 vivid English scene descriptions for cinematic AI images matching each part of the lyrics (setting, light, emotion; Indian everyday life; no real people, no text)]}`);
   if (ownLines) { j.chorus = ownLines.slice(0, 4); j.verse = ownLines.length >= 8 ? ownLines.slice(4, 8) : j.chorus; }
   const n = nextNum("song", 13), parts = [["Chorus", j.chorus], ["Verse", j.verse], ["Chorus", j.chorus]];
   const lyrics = parts.map(([p, ls]) => `[${p}]\n` + ls.join("\n")).join("\n\n") + "\n\n[Outro]";
@@ -93,7 +103,7 @@ const tts = (hi) => hi.includes(",") ? hi.replace(/,\s*/, "... ") : hi.split(" "
 async function makeShayari() {
   const mood = pickR(MOODS.filter(m => m !== "sufi")), gender = pickR(["male", "female"]);
   const j = await ask(SYS, `Write a NEW original 2-sher Hindi/Urdu shayari for a 40-second YouTube Short. Mood: ${mood}. Pace: ${speed}.
-Avoid these already-used ideas: ${used.join(" | ") || "none"}. Use a fresh, specific, relatable image (not generic) from this world: ${angle}.
+Avoid these already-used ideas: ${used.join(" | ") || "none"}. ${TREND_NOTE}\nUse a fresh, specific, relatable image (not generic) from this world: ${angle}.
 ${userAsk} (sher1 = user lines 1-2, sher2 = lines 3-4 if given)
 Return JSON: {"title_en": "3-4 word Roman title", "tag": "one word Roman tag like dard/mohabbat/maa/dosti/zindagi/yaad",
 "hook": {"hi": "one curious question line in Devanagari", "ro": "Roman"},

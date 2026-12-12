@@ -1,5 +1,7 @@
 name: Make videos
 on:
+  schedule:
+    - cron: "37 0 * * *"   # roz subah ~6:07 IST: 5 naye gaane apne aap
   workflow_dispatch:
     inputs:
       type:
@@ -36,7 +38,7 @@ jobs:
     steps:
       - id: p
         run: |
-          N=${{ inputs.count }}; [ -n "${{ inputs.custom }}" ] && N=1
+          N=${{ inputs.count || '5' }}; [ -n "${{ inputs.custom }}" ] && N=1
           echo "slots=[$(seq -s, 0 $((N-1)))]" >> "$GITHUB_OUTPUT"
   make:
     needs: plan
@@ -48,9 +50,9 @@ jobs:
         slot: ${{ fromJSON(needs.plan.outputs.slots) }}
     env:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      VIBE: ${{ inputs.vibe }}
+      VIBE: ${{ inputs.vibe || 'random' }}
       IDEA: ${{ inputs.idea }}
-      SLOT: ${{ inputs.custom == '' && format('{0}', matrix.slot) || '' }}
+      SLOT: ${{ !inputs.custom && format('{0}', matrix.slot) || '' }}
       RUN_NO: ${{ github.run_number }}
     steps:
       - uses: actions/checkout@v4
@@ -65,7 +67,7 @@ jobs:
           key: whisper-medium-v1
       - run: npm i playwright@1.49.1 && pip install -q faster-whisper==1.1.1 requests edge-tts
       - name: Naya idea + video banao (apne alag server par)
-        run: node render.mjs "${{ inputs.type }}" 1 "${{ inputs.custom }}"
+        run: node render.mjs "${{ inputs.type || 'song' }}" 1 "${{ inputs.custom }}"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -98,12 +100,12 @@ jobs:
             fs.writeFileSync("content/index.json",JSON.stringify(idx,null,1));'
           ls -la out
           git config user.name "video-bot"; git config user.email "video-bot@users.noreply.github.com"
-          git add made.txt content; git commit -m "made: ${{ inputs.type }} (${{ inputs.vibe }})" && (git pull --rebase -q; git push) || true
+          git add made.txt content; git commit -m "made: ${{ inputs.type || 'song' }} (${{ inputs.vibe || 'random' }})" && (git pull --rebase -q; git push) || true
       - name: Download page par daalo
         uses: softprops/action-gh-release@v2
         with:
           tag_name: videos-${{ github.run_number }}
-          name: "Videos #${{ github.run_number }} — ${{ inputs.custom || inputs.type }} (${{ inputs.vibe }})"
+          name: "Videos #${{ github.run_number }} — ${{ inputs.custom || inputs.type || 'song' }} (${{ inputs.vibe || 'random' }})"
           body: "Neeche Assets se .mp4 download karo. Credits .txt file mein hain."
           files: out/*
           fail_on_unmatched_files: false

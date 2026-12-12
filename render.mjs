@@ -28,7 +28,7 @@ async function makeOne(file) {
   const browser = await chromium.launch({ channel: "chrome", headless: true, args: ["--autoplay-policy=no-user-gesture-required", "--js-flags=--max-old-space-size=6144"] });
   try {
     const ctx = await browser.newContext({ acceptDownloads: true, viewport: { width: 1280, height: 900 } });
-    await ctx.addInitScript(() => { window.__gpuSlow = true; }); // GitHub servers have no GPU: skip the in-browser song engine
+    await ctx.addInitScript(() => { window.__gpuSlow = true; window.__strictImages = true; }); // + only legally free images // GitHub servers have no GPU: skip the in-browser song engine
     // latest video-maker code lives in this repo (app/index.html) — served in place of the Space page
     await ctx.route(/static\.hf\.space\/(index\.html)?(\?.*)?$/, route => route.fulfill({ status: 200, contentType: "text/html; charset=utf-8", body: fs.readFileSync("app/index.html", "utf8") }));
     await ctx.route(/static\.hf\.space\/[^/?]+\.json/, async route => {
@@ -42,6 +42,17 @@ async function makeOne(file) {
       return route.continue();
     });
     const page = await ctx.newPage();
+    await page.exposeFunction("aiImage", async (prompt, seed) => {
+      for (let k = 0; k < 4; k++) {
+        try {
+          const u = `https://image.pollinations.ai/prompt/${encodeURIComponent(prompt)}?width=1080&height=1920&seed=${seed + k}&nologo=true&model=flux&private=true`;
+          const r = await fetch(u, { signal: AbortSignal.timeout(120000) }); const ct = r.headers.get("content-type") || "";
+          if (r.ok && ct.startsWith("image/")) { const b = Buffer.from(await r.arrayBuffer()); if (b.length > 20000) return b.toString("base64"); }
+          console.error("ai image", r.status, ct); await new Promise(z => setTimeout(z, 8000 * (k + 1)));
+        } catch (e) { console.error("ai image", e.message); await new Promise(z => setTimeout(z, 8000)); }
+      }
+      throw new Error("AI image server busy");
+    });
     await page.exposeFunction("serverTTS", async (text, voice, rate, pitch) => {
       const f = `/tmp/tts-${Date.now()}-${Math.random().toString(36).slice(2)}.mp3`;
       execFileSync("python3", ["tools/tts.py", text, voice, String(rate), String(pitch), f], { stdio: ["ignore", "ignore", "inherit"], timeout: 120000 });

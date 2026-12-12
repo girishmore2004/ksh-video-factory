@@ -301,6 +301,14 @@ function grainTiles() {
 let FOCUS = 0;
 function cineImg(pic, t, d, alpha) {
   const img = pic.img || pic, p = clamp(t / Math.max(d, 0.1));
+  if (CFG && CFG.style === "song") { // 3D dolly + slow yaw: perspective slices
+    const dir = (img.width + img.height) % 2 ? 1 : -1, ang = dir * (-7 + 14 * easeOut(p)) * Math.PI / 180, zoom = 1.22 + 0.1 * p, sc = Math.max(W / img.width, H / img.height) * zoom;
+    const cw = img.width * sc, ch = img.height * sc, F = 2400, N = 36, cs = Math.cos(ang), sn = Math.sin(ang), dy = -30 * p;
+    ctx.save(); ctx.globalAlpha = alpha; ctx.filter = `saturate(0.92) contrast(1.1) brightness(0.8)${FOCUS > 0.02 ? ` blur(${(FOCUS * 4).toFixed(1)}px)` : ""}`;
+    for (let k = 0; k < N; k++) { const xa = -cw / 2 + cw * k / N, xb = xa + cw / N, s0 = F / (F + xa * sn), s1 = F / (F + xb * sn), x0 = W / 2 + xa * cs * s0, x1 = W / 2 + xb * cs * s1, h = ch * (s0 + s1) / 2;
+      ctx.drawImage(img, img.width * k / N, 0, img.width / N + 0.5, img.height, Math.min(x0, x1), H / 2 - h / 2 + dy, Math.abs(x1 - x0) + 1.5, h); }
+    ctx.filter = "none"; ctx.restore(); return;
+  }
   const z = 1.0 + 0.08 * p, sc = Math.max(W / img.width, H / img.height) * z;
   const iw = img.width * sc, ih = img.height * sc;
   ctx.save(); ctx.globalAlpha = alpha; ctx.filter = `saturate(0.8) contrast(1.05) brightness(0.8)${FOCUS > 0.02 ? ` blur(${(FOCUS * 5).toFixed(1)}px)` : ""}`;
@@ -331,6 +339,10 @@ function cineBg(list, lt, d, prevList, now) {
     }
   }
   ctx.restore();
+  if (CFG && CFG.style === "song") { ctx.save(); ctx.globalCompositeOperation = "screen";
+    for (let k = 0; k < 14; k++) { const r = 40 + hash(k + 70) * 70, x = (hash(k + 11) * W + now * (30 + 40 * hash(k)) ) % (W + 200) - 100, y = (hash(k + 33) * H + Math.sin(now * 0.5 + k) * 60);
+      ctx.globalAlpha = 0.07 + 0.05 * Math.sin(now * 1.7 + k); ctx.fillStyle = M.acc; ctx.filter = "blur(14px)"; ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fill(); }
+    ctx.filter = "none"; ctx.restore(); }
   // light leak at scene start
   if (lt < 0.6) { ctx.save(); ctx.globalCompositeOperation = "screen"; const a = (1 - lt / 0.6) * 0.4;
     const lg = ctx.createRadialGradient(W * 0.15, H * 0.2, 10, W * 0.15, H * 0.2, 900); lg.addColorStop(0, M.glow + a + ")"); lg.addColorStop(1, M.glow + "0)");
@@ -385,6 +397,20 @@ function revealLine(text, y, px, prog, hlWord, done, fam = TH.f2) {
     }
   });
   return y0 + (lines.length - 1) * lh + lh * 0.75;
+}
+function kineticLine(text, y, px, wt, now, hlWord, fam) {
+  const words = text.split(/\s+/).filter(Boolean), M = mood(), { lines, sp } = layoutWords(words, px, 960, fam), lh = px * 1.38, y0 = y - (lines.length - 1) * lh / 2; let idx = 0;
+  lines.forEach((ln, li) => { let x = (W - ln.w) / 2;
+    for (const wd of ln.ws) { const t0 = wt[idx], tn = wt[idx + 1]; idx++; const p = clamp((now - t0) / 0.32);
+      if (p > 0) { const e = easeBack(p), z = 1 + (1 - Math.min(1, e)) * 1.4, cur = now >= t0 - 0.02 && (tn == null || now < tn), clean = wd.t.replace(/[,।!?…]/g, ""), hot = cur || (hlWord && clean === hlWord);
+        ctx.save(); ctx.translate(x + wd.w / 2, y0 + li * lh + (1 - Math.min(1, e)) * 50); ctx.scale(z, z * (0.55 + 0.45 * Math.min(1, e)));
+        ctx.globalAlpha = clamp(p * 1.8); if (p < 1) ctx.filter = `blur(${((1 - p) * 9).toFixed(1)}px)`;
+        ctx.font = `${px}px ${fam}`; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.lineJoin = "round";
+        ctx.shadowColor = hot ? M.acc : "rgba(0,0,0,0.9)"; ctx.shadowBlur = hot ? 46 : 24; ctx.lineWidth = px / 11; ctx.strokeStyle = "rgba(0,0,0,0.65)"; ctx.strokeText(wd.t, 0, 0);
+        ctx.fillStyle = cur ? M.acc : "#FFF8EC"; ctx.fillText(wd.t, 0, 0);
+        if (cur) { ctx.shadowBlur = 0; ctx.fillStyle = M.acc; ctx.fillRect(-wd.w / 2, px * 0.6, wd.w * clamp((now - t0) / Math.max(0.15, (tn || t0 + 0.5) - t0)), 7); }
+        ctx.restore(); }
+      x += wd.w + sp; } });
 }
 const CR = {
   cHook(t, d, D) {
@@ -854,6 +880,7 @@ async function loadBmp(url) {
   return await createImageBitmap(await r.blob());
 }
 async function wiki(title) {
+  if (window.__strictImages) return await anyPhoto(title);
   const api = "https://en.wikipedia.org/w/api.php?action=query&format=json&origin=*&redirects=1&prop=pageimages&piprop=thumbnail|name&pithumbsize=1280&titles=" + encodeURIComponent(title);
   const j = await (await fetch(api)).json();
   const pg = Object.values((j.query && j.query.pages) || {})[0];
@@ -882,7 +909,9 @@ async function commons(query) {
     for (const p of list) {
       const ii = p.imageinfo && p.imageinfo[0]; if (!ii) { why = "no image details"; continue; }
       if (usedImg.has(ii.url)) continue;
-      if (ii.width < 500 || ii.height < 350) { why = "too small"; continue; }
+      if (ii.width < (window.__strictImages ? 900 : 500) || ii.height < 350) { why = "too small"; continue; }
+      if (window.__strictImages) { const m0 = ii.extmetadata || {}, lic = strip(m0.LicenseShortName && m0.LicenseShortName.value) + " " + strip(m0.UsageTerms && m0.UsageTerms.value);
+        if (!/public domain|\bpd\b|cc0|cc[ -]by(?![ -]?sa)/i.test(lic) || /sa\b|share|gfdl|fair use|non-free|copyright/i.test(lic.replace(/public domain/i, ""))) { why = "licence " + lic.trim(); continue; } }
       try {
         const bmp = await loadBmp(ii.thumburl || ii.url);
         usedImg.add(ii.url);
@@ -896,6 +925,7 @@ async function commons(query) {
 }
 // backup: search Wikipedia articles and use their (free) lead photo
 async function wikiSearch(query) {
+  if (window.__strictImages) throw new Error("strict licence mode");
   const api = "https://en.wikipedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrlimit=8&prop=pageimages&piprop=thumbnail|name&pithumbsize=1280&gsrsearch=" + encodeURIComponent(query);
   const j = await (await fetch(api)).json();
   const pages = Object.values((j.query && j.query.pages) || {}).sort((a, b) => a.index - b.index);
@@ -911,7 +941,16 @@ async function wikiSearch(query) {
   }
   throw new Error("no Wikipedia photo for '" + query + "'");
 }
+// AI image (free, no copyright owner): Pollinations FLUX, fetched by the server
+const AI_LOOK = { sad: "cold blue moody night light, rain", love: "warm golden hour glow, soft pink tones", maa: "warm diya light, soft homely tones", dosti: "vibrant sunny colours, joyful",
+  zindagi: "dramatic sunrise light, epic", yaad: "nostalgic faded film tones, soft haze", sufi: "golden spiritual light, dust in sunbeams" };
+async function aiPic(q) {
+  const look = AI_LOOK[(CFG && CFG.mood) || "sad"] || "", prompt = `${q}, India, cinematic film still, ${look}, shallow depth of field, 35mm anamorphic, volumetric light, highly detailed, photorealistic, vertical 9:16 composition, no text, no watermark, no logos, no celebrities`;
+  const b64 = await window.aiImage(prompt, Math.floor(Math.random() * 1e9)), bin = atob(b64), u = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i);
+  const bmp = await createImageBitmap(new Blob([u])); credits.push(`AI-generated image (Pollinations / FLUX) — "${q}" — no third-party copyright`); return bmp;
+}
 async function anyPhoto(q) {
+  if (window.aiImage) { try { return await aiPic(q); } catch (e) { log("  AI image failed (" + em(e).slice(0, 80) + ") — free-licence photo try"); } }
   try { return await commons(q); } catch (e1) { try { return await wikiSearch(q); } catch (e2) { throw new Error(em(e1) + " / " + em(e2)); } }
 }
 function mkPic(bmp) {
@@ -1172,7 +1211,7 @@ function engineSong() {
     } catch (e) { reject(e); }
   });
 }
-const HOOK_CAP = ", vocals start immediately at 0:00 with the chorus hook, no instrumental intro, catchy vocal hook first";
+const HOOK_CAP = ", vocals start immediately at 0:00 with the chorus hook, no instrumental intro, catchy vocal hook first, natural expressive human lead vocals with emotion and breaths, clear Hindi pronunciation, professional studio mix, radio-ready, wide stereo, polished master";
 const songLyrics = () => (CFG.lyrics || "").replace(/^\s*\[Intro\]\s*/i, "");
 async function aiSong() {
   const b = $("autosong"); b.disabled = true;
@@ -1337,7 +1376,8 @@ async function songMain() {
     ctx.save(); ctx.translate(W / 2, H / 2); ctx.scale(punch, punch); ctx.translate(-W / 2, -H / 2);
     cineBg(imgs[sec] ? [imgs[sec]] : null, Math.max(0, now - s0), 6, prevImg != null && imgs[prevImg] ? [imgs[prevImg]] : null, now);
     ctx.restore();
-    if (now - s0 < 0.12 && cIdx > 0 && CFG.vibe !== "slow") { ctx.fillStyle = `rgba(255,255,255,${0.25 * (1 - (now - s0) / 0.12)})`; ctx.fillRect(0, 0, W, H); }
+    if (now - s0 < 0.45 && cIdx > 0) { const a = (1 - (now - s0) / 0.45) * (CFG.vibe === "slow" ? 0.35 : 0.6), cx = (cIdx % 2) ? W * 0.9 : W * 0.1;
+      ctx.save(); ctx.globalCompositeOperation = "screen"; const g = ctx.createRadialGradient(cx, H * 0.15, 20, cx, H * 0.15, H * 0.9); g.addColorStop(0, `rgba(255,170,80,${a})`); g.addColorStop(0.4, `rgba(255,90,40,${a * 0.5})`); g.addColorStop(1, "rgba(0,0,0,0)"); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H); ctx.restore(); }
     if (i > 0 && L[i].sec !== L[i - 1].sec && now - T[i] < 0.25 && now >= T[i]) { ctx.fillStyle = `rgba(255,255,255,${0.35 * (1 - (now - T[i]) / 0.25)})`; ctx.fillRect(0, 0, W, H); }
     const bp = bp0;
     if (bp > 0.01) { ctx.save(); ctx.globalCompositeOperation = "screen"; const g = ctx.createRadialGradient(W / 2, 820, 50, W / 2, 820, 900); g.addColorStop(0, M.glow + (0.22 * bp) + ")"); g.addColorStop(1, M.glow + "0)"); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H); ctx.restore(); }
@@ -1352,9 +1392,10 @@ async function songMain() {
         for (let q = 0; q < Math.min(ws.length, WT[i].length); q++) if (now >= WT[i][q] - 0.05) j = q;
         if (j < 0) prog = 0; else { const t1 = WT[i][j + 1] ?? (WT[i][j] + 0.5), fr = clamp((now - WT[i][j]) / Math.max(0.12, t1 - WT[i][j])); prog = cs[j] + 0.09 + (cs[j + 1] - cs[j]) * fr * 0.9; } }
       const LYY = TH.ly;
-      if (i > 0 && now - T[i] < dur) { ctx.save(); ctx.globalAlpha = 0.55 * clamp(1 - (now - T[i]) / 1.2); revealLine(L[i - 1].hi, LYY - 190, 60, 1, null, true); ctx.restore(); }
+      if (i > 0 && now - T[i] < dur) { ctx.save(); ctx.globalAlpha = 0.55 * clamp(1 - (now - T[i]) / 1.2); const up = clamp((now - T[i]) / 0.6); ctx.translate(0, -60 * easeOut(up)); revealLine(L[i - 1].hi, LYY - 200, 58, 1, null, true); ctx.restore(); }
       ctx.save(); const sc = 1 + 0.025 * bp; ctx.translate(W / 2, LYY); ctx.scale(sc, sc); ctx.translate(-W / 2, -LYY);
-      revealLine(L[i].hi, LYY, 84, prog, CFG.hl, false, TH.f1); ctx.restore();
+      const wsN = L[i].hi.split(/\s+/).filter(Boolean), wt = (WT && WT[i] && WT[i].length >= wsN.length) ? WT[i] : (() => { const tot = wsN.reduce((a, w) => a + w.length + 2, 0); let acc = 0; return wsN.map(w => { const v = T[i] + Math.max(0.6, dur * 0.8) * acc / tot; acc += w.length + 2; return v; }); })();
+      kineticLine(L[i].hi, LYY, 88, wt, now, CFG.hl, TH.f1); ctx.restore();
       if (i < L.length - 1) { ctx.save(); ctx.globalAlpha = 0.32 * clamp((now - T[i]) / 0.8); ctx.font = "50px " + TH.f2; ctx.textAlign = "center"; ctx.fillStyle = "#EDE6DA"; ctx.fillText(L[i + 1].hi, W / 2, LYY + 190); ctx.restore(); }
       ctx.save(); ctx.globalAlpha = 0.7; ctx.font = "600 28px Poppins"; ctx.textAlign = "center"; ctx.fillStyle = M.acc; ctx.fillText(L[i].sec.toUpperCase(), W / 2, LYY - 290); ctx.restore();
     }
@@ -1367,6 +1408,7 @@ async function songMain() {
     if (now > total - 5) { const a = clamp((now - (total - 5)) / 0.6); ctx.save(); ctx.globalAlpha = a; ctx.textAlign = "center"; ctx.font = "600 44px Poppins"; ctx.fillStyle = "#FFF8EC"; ctx.shadowColor = "#000"; ctx.shadowBlur = 20; ctx.fillText(CFG.cta || "", W / 2, 1180); ctx.restore(); }
     if (now > total - 0.8) { ctx.fillStyle = `rgba(0,0,0,${clamp((now - (total - 0.8)) / 0.8)})`; ctx.fillRect(0, 0, W, H); }
     cineOverlay(now, total);
+    ctx.fillStyle = "#000"; ctx.fillRect(0, 0, W, 70); ctx.fillRect(0, H - 70, W, 70); // cinematic bars
   };
   setProg(45, "Rendering lyric video…");
   try {
