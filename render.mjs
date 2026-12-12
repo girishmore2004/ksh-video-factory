@@ -43,12 +43,12 @@ async function makeOne(file) {
     });
     const page = await ctx.newPage();
     await page.exposeFunction("aiImage", async (prompt, seed) => {
-      for (let k = 0; k < 4; k++) {
+      for (let k = 0; k < 6; k++) {
         try {
           const u = `https://image.pollinations.ai/prompt/${encodeURIComponent(prompt)}?width=1080&height=1920&seed=${seed + k}&nologo=true&model=flux&private=true`;
           const r = await fetch(u, { signal: AbortSignal.timeout(120000) }); const ct = r.headers.get("content-type") || "";
           if (r.ok && ct.startsWith("image/")) { const b = Buffer.from(await r.arrayBuffer()); if (b.length > 20000) return b.toString("base64"); }
-          console.error("ai image", r.status, ct); await new Promise(z => setTimeout(z, 8000 * (k + 1)));
+          const txt = r.ok ? "" : await r.text().catch(() => ""), w = +((txt.match(/after (\d+)/i) || [])[1] || 20) + 3; console.error("ai image", r.status, `— ${w}s ruk ke dobara`); await new Promise(z => setTimeout(z, w * 1000));
         } catch (e) { console.error("ai image", e.message); await new Promise(z => setTimeout(z, 8000)); }
       }
       throw new Error("AI image server busy");

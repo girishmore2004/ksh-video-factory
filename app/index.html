@@ -302,12 +302,13 @@ let FOCUS = 0;
 function cineImg(pic, t, d, alpha) {
   const img = pic.img || pic, p = clamp(t / Math.max(d, 0.1));
   if (CFG && CFG.style === "song") { // 3D dolly + slow yaw: perspective slices
+    let src = pic.graded; if (!src) { const k = Math.min(1, 2400 / img.height), gw = Math.round(img.width * k), gh = Math.round(img.height * k); src = new OffscreenCanvas(gw, gh); const o = src.getContext("2d"); o.filter = "saturate(0.92) contrast(1.1) brightness(0.8)"; o.drawImage(img, 0, 0, gw, gh); if (pic.img) pic.graded = src; }
     const dir = (img.width + img.height) % 2 ? 1 : -1, ang = dir * (-7 + 14 * easeOut(p)) * Math.PI / 180, zoom = 1.22 + 0.1 * p, sc = Math.max(W / img.width, H / img.height) * zoom;
     const cw = img.width * sc, ch = img.height * sc, F = 2400, N = 36, cs = Math.cos(ang), sn = Math.sin(ang), dy = -30 * p;
-    ctx.save(); ctx.globalAlpha = alpha; ctx.filter = `saturate(0.92) contrast(1.1) brightness(0.8)${FOCUS > 0.02 ? ` blur(${(FOCUS * 4).toFixed(1)}px)` : ""}`;
+    ctx.save(); ctx.globalAlpha = alpha;
     for (let k = 0; k < N; k++) { const xa = -cw / 2 + cw * k / N, xb = xa + cw / N, s0 = F / (F + xa * sn), s1 = F / (F + xb * sn), x0 = W / 2 + xa * cs * s0, x1 = W / 2 + xb * cs * s1, h = ch * (s0 + s1) / 2;
-      ctx.drawImage(img, img.width * k / N, 0, img.width / N + 0.5, img.height, Math.min(x0, x1), H / 2 - h / 2 + dy, Math.abs(x1 - x0) + 1.5, h); }
-    ctx.filter = "none"; ctx.restore(); return;
+      ctx.drawImage(src, src.width * k / N, 0, src.width / N + 0.5, src.height, Math.min(x0, x1), H / 2 - h / 2 + dy, Math.abs(x1 - x0) + 1.5, h); }
+    ctx.restore(); return;
   }
   const z = 1.0 + 0.08 * p, sc = Math.max(W / img.width, H / img.height) * z;
   const iw = img.width * sc, ih = img.height * sc;
@@ -340,9 +341,10 @@ function cineBg(list, lt, d, prevList, now) {
   }
   ctx.restore();
   if (CFG && CFG.style === "song") { ctx.save(); ctx.globalCompositeOperation = "screen";
-    for (let k = 0; k < 14; k++) { const r = 40 + hash(k + 70) * 70, x = (hash(k + 11) * W + now * (30 + 40 * hash(k)) ) % (W + 200) - 100, y = (hash(k + 33) * H + Math.sin(now * 0.5 + k) * 60);
-      ctx.globalAlpha = 0.07 + 0.05 * Math.sin(now * 1.7 + k); ctx.fillStyle = M.acc; ctx.filter = "blur(14px)"; ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fill(); }
-    ctx.filter = "none"; ctx.restore(); }
+    if (!window.__bok || window.__bok.c !== M.acc) { const c = new OffscreenCanvas(256, 256), o = c.getContext("2d"), g = o.createRadialGradient(128, 128, 0, 128, 128, 128); g.addColorStop(0, M.acc); g.addColorStop(0.5, M.acc + "88"); g.addColorStop(1, M.acc + "00"); o.fillStyle = g; o.fillRect(0, 0, 256, 256); window.__bok = { c: M.acc, img: c }; }
+    for (let k = 0; k < 14; k++) { const r = 60 + hash(k + 70) * 90, x = (hash(k + 11) * W + now * (30 + 40 * hash(k))) % (W + 200) - 100, y = (hash(k + 33) * H + Math.sin(now * 0.5 + k) * 60);
+      ctx.globalAlpha = 0.08 + 0.05 * Math.sin(now * 1.7 + k); ctx.drawImage(window.__bok.img, x - r, y - r, r * 2, r * 2); }
+    ctx.restore(); }
   // light leak at scene start
   if (lt < 0.6) { ctx.save(); ctx.globalCompositeOperation = "screen"; const a = (1 - lt / 0.6) * 0.4;
     const lg = ctx.createRadialGradient(W * 0.15, H * 0.2, 10, W * 0.15, H * 0.2, 900); lg.addColorStop(0, M.glow + a + ")"); lg.addColorStop(1, M.glow + "0)");
@@ -404,7 +406,7 @@ function kineticLine(text, y, px, wt, now, hlWord, fam) {
     for (const wd of ln.ws) { const t0 = wt[idx], tn = wt[idx + 1]; idx++; const p = clamp((now - t0) / 0.32);
       if (p > 0) { const e = easeBack(p), z = 1 + (1 - Math.min(1, e)) * 1.4, cur = now >= t0 - 0.02 && (tn == null || now < tn), clean = wd.t.replace(/[,।!?…]/g, ""), hot = cur || (hlWord && clean === hlWord);
         ctx.save(); ctx.translate(x + wd.w / 2, y0 + li * lh + (1 - Math.min(1, e)) * 50); ctx.scale(z, z * (0.55 + 0.45 * Math.min(1, e)));
-        ctx.globalAlpha = clamp(p * 1.8); if (p < 1) ctx.filter = `blur(${((1 - p) * 9).toFixed(1)}px)`;
+        ctx.globalAlpha = clamp(p * 1.8);
         ctx.font = `${px}px ${fam}`; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.lineJoin = "round";
         ctx.shadowColor = hot ? M.acc : "rgba(0,0,0,0.9)"; ctx.shadowBlur = hot ? 46 : 24; ctx.lineWidth = px / 11; ctx.strokeStyle = "rgba(0,0,0,0.65)"; ctx.strokeText(wd.t, 0, 0);
         ctx.fillStyle = cur ? M.acc : "#FFF8EC"; ctx.fillText(wd.t, 0, 0);
