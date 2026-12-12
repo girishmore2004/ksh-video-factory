@@ -66,14 +66,15 @@ let ask = async function (system, user) {
     } catch (e) { console.error(model, url, e.message); }
   }
   // free public fallback (no key): Pollinations OpenAI-compatible endpoint (limit: 1 reply / 45 s per server)
-  for (let k = 0; k < 4; k++) {
+  for (let k = 0; k < 7; k++) {
     try {
       const r = await fetch("https://text.pollinations.ai/openai", { method: "POST", headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ model: "openai", seed: Math.floor(Math.random() * 1e9), response_format: { type: "json_object" }, messages: [{ role: "system", content: system }, { role: "user", content: user }] }) });
       const txt = await r.text();
       if (!r.ok) { const w = +((txt.match(/after (\d+)s/) || [])[1] || 30) + 3; console.error(`pollinations ${r.status} — ${w}s ruk ke dobara`); await new Promise(z => setTimeout(z, w * 1000)); continue; }
       const j = JSON.parse(txt); const c = j.choices[0].message.content.trim().replace(/^```(json)?|```$/g, "");
-      console.error("idea by pollinations"); return JSON.parse(c);
+      const o = JSON.parse(c.slice(c.indexOf("{"), c.lastIndexOf("}") + 1)); // the model sometimes adds a sentence around the JSON
+      console.error("idea by pollinations"); return o;
     } catch (e) { console.error("pollinations", e.message); await new Promise(z => setTimeout(z, 20000)); }
   }
   throw new Error("AI writer not reachable");
