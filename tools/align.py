@@ -99,5 +99,11 @@ out = []
 for g in groups:
     text = " ".join(x[0] for x in g)
     li = max(range(len(lines)), key=lambda q: sim(norm(text), norm(lines[q])))
-    out.append({"text": text, "t": round(g[0][1], 3), "w": [round(x[1], 3) for x in g], "li": li})
+    ws = [round(x[1], 3) for x in g]
+    L = lines[li].split()
+    if sim(norm(text), norm(lines[li])) >= 0.62 and abs(len(L) - len(g)) <= 2:
+        # clearly this lyric line, just misheard -> show our clean words, spread over the sung time
+        a0, a1 = g[0][1], g[-1][1] if len(g) > 1 else g[0][2]
+        text = lines[li]; ws = [round(a0 + (a1 - a0) * q / max(1, len(L) - 1), 3) for q in range(len(L))]
+    out.append({"text": text, "t": ws[0], "w": ws, "li": li})
 print(json.dumps({"mode": "heard", "matched": round(matched, 3), "lines": out}))
