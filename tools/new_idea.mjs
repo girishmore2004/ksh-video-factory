@@ -79,25 +79,52 @@ const MOODS = ["love", "sad", "maa", "dosti", "zindagi", "yaad", "sufi"];
 const slug = (s) => s.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 30) || "naya";
 const nextNum = (prefix, start) => { if (process.env.SLOT && process.env.RUN_NO) return +process.env.RUN_NO * 10 + +process.env.SLOT; let n = start; while (fs.existsSync(`content/${prefix}${String(n).padStart(2, "0")}.json`)) n++; return n; };
 
+// song categories: every day 5 different ones (rotates daily), or the one the user picked
+const CATS = {
+  motivational: { mood: "zindagi", speed: ["normal", "fast"], playlist: "Motivational Songs", styles: [["Hindi cinematic motivational anthem, powerful emotional vocals, piano build, huge drums, choir, strings, goosebumps chorus", 90, 104]],
+    brief: "a motivational journey song inspired by the REAL struggle-to-success journeys of famous Indians (sport, science, business, army, small-town heroes) — tell the journey universally (poverty, rejection, night study, first win) WITHOUT naming any real person" },
+  sports: { mood: "zindagi", speed: ["fast"], playlist: "Sports Anthems", styles: [["Hindi stadium sports anthem, chanting crowd vocals, stomps and claps, dhol, big drums, electric guitar riff, victory energy", 116, 128]],
+    brief: "a sports anthem for the team spirit of Indian fans and players (cricket, kabaddi, hockey, athletics) — last over, comeback, tiranga in the stands; no real team or player names" },
+  romance: { mood: "love", speed: ["slow", "normal"], playlist: "Romantic Songs", styles: [["Hindi romantic Bollywood ballad, tender male and female duet vocals, acoustic guitar, strings, soft piano, dreamy", 80, 94]],
+    brief: "a fresh romantic song about a very specific modern Indian love moment" },
+  horror: { mood: "sad", speed: ["slow", "normal"], playlist: "Horror Songs", styles: [["Hindi dark horror folk, eerie whispery female vocals, haunting lullaby melody, creaking strings, low drones, ghostly choir, suspense hits", 70, 84]],
+    brief: "a spooky, goosebumps horror song (haunted haveli, midnight highway, old well, purani doll) — scary but fun, no gore" },
+  funny: { mood: "dosti", speed: ["fast", "normal"], playlist: "Funny Songs", styles: [["Hindi comedy desi pop, playful expressive vocals, quirky brass, ukulele, bouncy drums, funny sound effects feel", 100, 116]],
+    brief: "a hilarious desi comedy song about a super-relatable situation (mummy ki chappal, slow WiFi, Monday office, shaadi ke rishtedaar, exam night) — clean family humour" },
+  dj: { mood: "dosti", speed: ["fast"], playlist: "DJ Night & Party", styles: [["Hindi Punjabi DJ party anthem, rockstar energetic vocals, heavy bass drops, EDM synths, dhol, hype crowd shouts, club banger", 122, 128],
+                                                                    ["Hindi rockstar party rock, raspy powerful vocals, distorted guitars, live drums, crowd chant, stage energy", 124, 136]],
+    brief: "a DJ-night / rockstar party anthem everyone dances to at weddings and college fests" },
+  heartbreak: { mood: "sad", speed: ["slow"], playlist: "Sad Songs", styles: [["Hindi sad heartbreak ballad, raw emotional vocals, piano, cello, slow strings, rain", 64, 74]], brief: "a heartbreak song about a specific modern situation" },
+  family: { mood: "maa", speed: ["slow", "normal"], playlist: "Family Songs", styles: [["Hindi emotional family song, warm vocals, acoustic guitar, bansuri, soft strings", 74, 88]], brief: "an emotional song about maa, papa, bhai-behen or dadi" },
+};
+const CAT_ORDER = ["motivational", "romance", "dj", "funny", "horror", "sports", "heartbreak", "family"];
+const DAY = Math.floor(Date.now() / 86400000), SLOTN = +(process.env.SLOT || Math.floor(Math.random() * 8));
+let catKey = CATS[process.env.CATEGORY] ? process.env.CATEGORY : CAT_ORDER[(DAY * 5 + SLOTN) % CAT_ORDER.length];
+if (!CATS[process.env.CATEGORY] && vibeIn !== "random") for (let k = 0; k < CAT_ORDER.length && !CATS[catKey].speed.includes(vibeIn); k++) catKey = CAT_ORDER[(DAY * 5 + SLOTN + k + 1) % CAT_ORDER.length];
 async function makeSong() {
-  const [style, lo, hi] = pickR(SONG_VIBES[speed]), bpm = rnd(lo, hi), key = pickR(KEYS);
-  const mood = speed === "fast" ? pickR(["love", "dosti", "zindagi"]) : pickR(MOODS);
+  const CAT = CATS[catKey]; const sp = vibeIn === "random" ? pickR(CAT.speed) : speed;
+  const [style, lo, hi] = pickR(CAT.styles), bpm = rnd(lo, hi), key = pickR(KEYS), mood = CAT.mood;
+  console.error(`🎼 Category: ${catKey} · ${sp}`);
   const j = await ask(SYS, `Write a NEW original Hindi song for a 60-second YouTube Short.
-Mood/theme: ${mood}. Music: ${style}, ${bpm} BPM (${speed} pace). The singer starts at second 0 with the chorus, so the chorus must be an instant, catchy hook.
+Category: ${CAT.brief}. Music: ${style}, ${bpm} BPM (${sp} pace). The singer starts at second 0 with the chorus, so the chorus must be an instant, catchy hook.
 Avoid these already-used titles/themes: ${used.join(" | ") || "none"}. ${TREND_NOTE}\nPick a fresh, specific everyday Indian situation from this world: ${angle}.
 ${userAsk} (chorus = user lines 1-4, verse = lines 5-8 if given)
 Return JSON: {"title_hi": "2-3 word Hindi title", "title_en": "same in Roman", "gender": "male|female", "chorus": [4 short lines, 5-8 words each, rhyming, singable],
 "verse": [4 short lines, vivid images], "hl": "one key word from the chorus", "cta": "short Hindi call-to-action for comments",
-"img": [6 vivid English scene descriptions for cinematic AI images matching each part of the lyrics (setting, light, emotion; Indian everyday life; no real people, no text)]}`);
+"img": [6 vivid English scene descriptions for cinematic AI images matching each part of the lyrics (setting, light, emotion; Indian everyday life; no real people, no text)],
+"yt_title": "YouTube Shorts title, max 80 chars, Hinglish hook + 1-2 emoji, curiosity, no clickbait lies",
+"yt_description": "3 short lines in Hinglish about the song + a question for comments",
+"hashtags": [10 relevant high-reach hashtags without spaces, include #shorts #hindisong]}`);
   if (ownLines) { j.chorus = ownLines.slice(0, 4); j.verse = ownLines.length >= 8 ? ownLines.slice(4, 8) : j.chorus; }
   const n = nextNum("song", 13), parts = [["Chorus", j.chorus], ["Verse", j.verse], ["Chorus", j.chorus]];
   const lyrics = parts.map(([p, ls]) => `[${p}]\n` + ls.join("\n")).join("\n\n") + "\n\n[Outro]";
   const imgs = (j.img || []).slice(0, 8);
   const lines = parts.flatMap(([p, ls], si) => ls.map((l, k) => ({ hi: l, sec: p, img: (si * 2 + Math.floor(k / 2)) % Math.max(1, imgs.length) })));
   return [`song${n}.json`, { title: `🎵 Song ${n}: ${j.title_en} (${j.title_hi})`, style: "song", mood, gender: j.gender === "female" ? "female" : "male",
-    fileName: `song-${n}-${slug(j.title_en)}-${speed}`, songTitle: j.title_hi, songEn: j.title_en, takhallus: "Kya Scene Hai? · Original Song",
-    bpm, key, duration: 60, lang: "hi", vibe: speed, caption: `${style}, ${bpm} BPM, ${key}`, lyrics, lines, hl: j.hl, img: imgs.map(q => "commons:" + q),
-    cta: j.cta, theme, scenes: [] }];
+    fileName: `song-${n}-${slug(j.title_en)}-${catKey}`, songTitle: j.title_hi, songEn: j.title_en, takhallus: "Kya Scene Hai? · Original Song",
+    bpm, key, duration: 60, lang: "hi", vibe: sp, caption: `${style}, ${bpm} BPM, ${key}`, lyrics, lines, hl: j.hl, img: imgs.map(q => "commons:" + q),
+    cta: j.cta, theme, category: catKey, scenes: [],
+    yt: { title: j.yt_title, description: j.yt_description, hashtags: j.hashtags, playlist: "Kya Scene Hai? · " + CAT.playlist } }];
 }
 const tts = (hi) => hi.includes(",") ? hi.replace(/,\s*/, "... ") : hi.split(" ").map((w, i) => i === 2 ? w + "..." : w).join(" ");
 async function makeShayari() {

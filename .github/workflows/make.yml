@@ -13,6 +13,11 @@ on:
         description: "(Optional) Aapka topic (jaise: college ki dosti) YA apni lines '/' se alag karke (line1 / line2 / line3 / line4)"
         required: false
         default: ""
+      category:
+        description: "Gaane ki category (auto = har din 5 alag)"
+        type: choice
+        options: [auto, motivational, sports, romance, horror, funny, dj, heartbreak, family]
+        default: auto
       vibe:
         description: "Vibe / speed"
         type: choice
@@ -30,6 +35,7 @@ on:
 permissions:
   contents: write
   models: read
+  issues: write
 jobs:
   plan:
     runs-on: ubuntu-latest
@@ -52,6 +58,7 @@ jobs:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       VIBE: ${{ inputs.vibe || 'random' }}
       IDEA: ${{ inputs.idea }}
+      CATEGORY: ${{ inputs.category || 'auto' }}
       SLOT: ${{ !inputs.custom && format('{0}', matrix.slot) || '' }}
       RUN_NO: ${{ github.run_number }}
     steps:
@@ -109,3 +116,8 @@ jobs:
           body: "Neeche Assets se .mp4 download karo. Credits .txt file mein hain."
           files: out/*
           fail_on_unmatched_files: false
+      - name: Approval card banao (har video ke liye ek issue)
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node tools/make_issues.mjs "videos-${{ github.run_number }}" || true

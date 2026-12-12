@@ -1,0 +1,51 @@
+name: Approve and publish
+on:
+  issue_comment:
+    types: [created]
+permissions:
+  contents: write
+  issues: write
+jobs:
+  decide:
+    if: contains(github.event.issue.labels.*.name, 'review') && github.event.comment.user.login == github.repository_owner && (startsWith(github.event.comment.body, '/approve') || startsWith(github.event.comment.body, '/reject'))
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      N: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reject
+        if: startsWith(github.event.comment.body, '/reject')
+        run: |
+          gh issue edit $N --add-label rejected --remove-label review
+          gh issue comment $N --body "❌ Reject kar diya — ye video publish nahi hogi."
+          gh issue close $N
+      - name: Approve → YouTube
+        if: startsWith(github.event.comment.body, '/approve')
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          gh issue view $N --json body -q .body | sed -n 's/.*<!--META \(.*\) META-->.*/\1/p' > meta.json
+          URL=$(node -e 'console.log(require("./meta.json").asset)')
+          if [ -z "$YT_REFRESH_TOKEN" ]; then
+            gh issue comment $N --body "✅ Approved! Par YouTube abhi connect nahi hai (secrets YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN missing). Connect hote hi dobara \`/approve\` likhna. Tab tak video yahan se download karke khud upload kar sakte ho: $URL"
+            gh issue edit $N --add-label approved; exit 0
+          fi
+          pip install -q google-api-python-client google-auth
+          gh api -H "Accept: application/octet-stream" "$(node -e 'console.log(require("./meta.json").asset_api)')" > video.mp4
+          # next free 6 PM IST slot (18:00, 18:30, 19:00 ... then next day)
+          touch schedule.txt
+          AT=$(node -e '
+            const used=require("fs").readFileSync("schedule.txt","utf8").split(/\s+/).filter(Boolean);
+            const now=Date.now(); for(let d=0;d<60;d++){ const day=new Date(now+5.5*3600e3+d*86400e3); const ymd=day.toISOString().slice(0,10);
+              for(const hm of ["12:30","13:00","13:30","14:00","14:30"]){ const t=new Date(ymd+"T"+hm+":00Z"); if(t.getTime()>now+20*60e3 && !used.includes(t.toISOString())){console.log(t.toISOString());process.exit(0)} } }')
+          OUT=$(python3 tools/yt_upload.py video.mp4 meta.json "$AT")
+          echo "$AT" >> schedule.txt
+          git config user.name "video-bot"; git config user.email "video-bot@users.noreply.github.com"
+          git add schedule.txt && git commit -m "scheduled $AT" && (git pull --rebase -q; git push) || true
+          LINK=$(echo "$OUT" | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{const j=JSON.parse(s.trim().split("\n").pop());console.log(j.url+" (playlist: "+j.playlist+")")})')
+          gh issue comment $N --body "🚀 YouTube par upload ho gaya! Publish hoga: $(TZ=Asia/Kolkata date -d "$AT" '+%d %b, %I:%M %p IST') — $LINK"
+          gh issue edit $N --add-label published --remove-label review
+          gh issue close $N
