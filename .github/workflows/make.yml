@@ -16,7 +16,7 @@ on:
       category:
         description: "Gaane ki category (auto = har din 5 alag)"
         type: choice
-        options: [auto, motivational, sports, romance, horror, funny, dj, heartbreak, family]
+        options: [auto, horror, dj, romance, motivational, funny, sports, heartbreak, family]
         default: auto
       vibe:
         description: "Vibe / speed"

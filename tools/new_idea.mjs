@@ -1,6 +1,7 @@
 // Writes a brand-new video idea with GitHub Models (free with the workflow's GITHUB_TOKEN). Falls back to the content bank.
 // usage: node tools/new_idea.mjs <song|shayari|other> <random|slow|normal|fast>  -> prints the new content file name
 import fs from "fs";
+import { GENRES, ORDER } from "./genres.mjs";
 const [type = "song", vibeIn = "random", themeArg = ""] = process.argv.slice(2);
 const theme = themeArg === "" ? Math.floor(Math.random() * 6) : +themeArg;
 const pickR = (a) => a[Math.floor(Math.random() * a.length)], rnd = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
@@ -97,34 +98,50 @@ const CATS = {
   heartbreak: { mood: "sad", speed: ["slow"], playlist: "Sad Songs", styles: [["Hindi sad heartbreak ballad, raw emotional vocals, piano, cello, slow strings, rain", 64, 74]], brief: "a heartbreak song about a specific modern situation" },
   family: { mood: "maa", speed: ["slow", "normal"], playlist: "Family Songs", styles: [["Hindi emotional family song, warm vocals, acoustic guitar, bansuri, soft strings", 74, 88]], brief: "an emotional song about maa, papa, bhai-behen or dadi" },
 };
-const CAT_ORDER = ["motivational", "romance", "dj", "funny", "horror", "sports", "heartbreak", "family"];
+
 const DAY = Math.floor(Date.now() / 86400000), SLOTN = +(process.env.SLOT || Math.floor(Math.random() * 8));
-let catKey = CATS[process.env.CATEGORY] ? process.env.CATEGORY : CAT_ORDER[(DAY * 5 + SLOTN) % CAT_ORDER.length];
-if (!CATS[process.env.CATEGORY] && vibeIn !== "random") for (let k = 0; k < CAT_ORDER.length && !CATS[catKey].speed.includes(vibeIn); k++) catKey = CAT_ORDER[(DAY * 5 + SLOTN + k + 1) % CAT_ORDER.length];
+let catKey = GENRES[process.env.CATEGORY] ? process.env.CATEGORY : ORDER[(DAY * 5 + SLOTN) % ORDER.length];
 async function makeSong() {
-  const CAT = CATS[catKey]; const sp = vibeIn === "random" ? pickR(CAT.speed) : speed;
-  const [style, lo, hi] = pickR(CAT.styles), bpm = rnd(lo, hi), key = pickR(KEYS), mood = CAT.mood;
-  console.error(`🎼 Category: ${catKey} · ${sp}`);
-  const j = await ask(SYS, `Write a NEW original Hindi song for a 60-second YouTube Short.
-Category: ${CAT.brief}. Music: ${style}, ${bpm} BPM (${sp} pace). The singer starts at second 0 with the chorus, so the chorus must be an instant, catchy hook.
-Avoid these already-used titles/themes: ${used.join(" | ") || "none"}. ${TREND_NOTE}\nPick a fresh, specific everyday Indian situation from this world: ${angle}.
+  const G = GENRES[catKey], ranges = G.bpm;
+  const range = vibeIn === "slow" ? ranges[0] : vibeIn === "fast" ? ranges[ranges.length - 1] : pickR(ranges);
+  const bpm = rnd(range[0], range[1]), key = pickR(G.keys), style = pickR(G.captions), mood = G.mood;
+  const sp = bpm < 90 ? "slow" : bpm < 115 ? "normal" : "fast";
+  console.error(`🎼 Genre: ${catKey} · ${bpm} BPM · ${key}`);
+  const j = await ask(SYS, `Write a NEW original Hindi song for a 60-second YouTube Short in the genre: ${catKey.toUpperCase()}.
+Genre brief: ${G.brief}
+Music: ${style}, ${bpm} BPM, ${key}. Song sections in order: ${G.scaffold.join(" → ")}. The first 3 seconds must already carry the hook / genre signature.
+Avoid these already-used titles/themes: ${used.join(" | ") || "none"}. ${TREND_NOTE}
+Pick ONE fresh, hyper-specific real-life Indian situation (from this world if it fits the genre: ${angle}). Every line should feel like the viewer's own life.
 ${userAsk} (chorus = user lines 1-4, verse = lines 5-8 if given)
-Return JSON: {"title_hi": "2-3 word Hindi title", "title_en": "same in Roman", "gender": "male|female", "chorus": [4 short lines, 5-8 words each, rhyming, singable],
-"verse": [4 short lines, vivid images], "hl": "one key word from the chorus", "cta": "short Hindi call-to-action for comments",
-"img": [6 vivid English scene descriptions for cinematic AI images matching each part of the lyrics (setting, light, emotion; Indian everyday life; no real people, no text)],
-"yt_title": "YouTube Shorts title, max 80 chars, Hinglish hook + 1-2 emoji, curiosity, no clickbait lies",
-"yt_description": "3 short lines in Hinglish about the song + a question for comments",
-"hashtags": [10 relevant high-reach hashtags without spaces, include #shorts #hindisong]}`);
+Return JSON: {"title_hi": "1-3 word Hindi title (the hook word)", "title_en": "same in Roman", "gender": "male|female",
+"intro": [1-2 very short opening lines for the first section (whisper / spoken / chant / hook teaser as the section tag says)],
+"verse": [4 short lines, 5-8 words, vivid specific details], "chorus": [4 short rhyming singable lines, the hook repeated], "buildup": [2 short hype lines],
+"bridge": [2 short lines, a twist or realisation], "break_line": "one short spoken/whispered line for the break (or empty)",
+"pov": "first-frame text in Hinglish, max 9 words, starting with 'POV:' or 'Jab' or a time like 'Raat 3 baje…'",
+"hl": "the hook word from the chorus", "cta": "short Hindi call-to-action for comments",
+"img": [6 vivid English scene descriptions for cinematic AI images, one per section, matching the lyrics (setting, light, emotion; Indian everyday life; no real people, no text)],
+"yt_title": "YouTube Shorts title max 80 chars in this style: ${G.titleFormat}", "yt_description": "3 short Hinglish lines + this comment question: ${G.bait}",
+"hashtags": [8 hashtags without spaces; must include ${G.tags.slice(0, 3).join(" ")} #shorts #hindisong]}`);
   if (ownLines) { j.chorus = ownLines.slice(0, 4); j.verse = ownLines.length >= 8 ? ownLines.slice(4, 8) : j.chorus; }
-  const n = nextNum("song", 13), parts = [["Chorus", j.chorus], ["Verse", j.verse], ["Chorus", j.chorus]];
-  const lyrics = parts.map(([p, ls]) => `[${p}]\n` + ls.join("\n")).join("\n\n") + "\n\n[Outro]";
-  const imgs = (j.img || []).slice(0, 8);
-  const lines = parts.flatMap(([p, ls], si) => ls.map((l, k) => ({ hi: l, sec: p, img: (si * 2 + Math.floor(k / 2)) % Math.max(1, imgs.length) })));
+  const sec = (tag) => {
+    const t = tag.toLowerCase();
+    if (t.startsWith("[intro]")) return ["Intro", (j.intro || []).slice(0, 2)];
+    if (t.startsWith("[verse]")) return ["Verse", j.verse];
+    if (t.startsWith("[chorus]") || t.startsWith("[drop]")) return [t.startsWith("[drop]") ? "Drop" : "Chorus", j.chorus];
+    if (t.startsWith("[build-up]")) return ["Build-up", (j.buildup || []).slice(0, 2)];
+    if (t.startsWith("[bridge]")) return ["Bridge", (j.bridge || []).slice(0, 2)];
+    if (t.startsWith("[break]")) return ["Break", /silence/.test(t) || !j.break_line ? [] : [j.break_line]];
+    return ["Outro", []];
+  };
+  const parts = G.scaffold.map(tag => [tag, ...sec(tag)]);
+  const lyrics = parts.map(([tag, , ls]) => tag + (ls.length ? "\n" + ls.join("\n") : "")).join("\n\n");
+  const imgs = (j.img || []).slice(0, 8), n = nextNum("song", 13);
+  let li = 0; const lines = parts.flatMap(([, name, ls]) => ls.map(l => ({ hi: l, sec: name, img: Math.min(imgs.length - 1, Math.floor((li++) / 3)) })));
   return [`song${n}.json`, { title: `🎵 Song ${n}: ${j.title_en} (${j.title_hi})`, style: "song", mood, gender: j.gender === "female" ? "female" : "male",
     fileName: `song-${n}-${slug(j.title_en)}-${catKey}`, songTitle: j.title_hi, songEn: j.title_en, takhallus: "Kya Scene Hai? · Original Song",
-    bpm, key, duration: 60, lang: "hi", vibe: sp, caption: `${style}, ${bpm} BPM, ${key}`, lyrics, lines, hl: j.hl, img: imgs.map(q => "commons:" + q),
-    cta: j.cta, theme, category: catKey, scenes: [],
-    yt: { title: j.yt_title, description: j.yt_description, hashtags: j.hashtags, playlist: "Kya Scene Hai? · " + CAT.playlist } }];
+    bpm, key, duration: 60, lang: "hi", vibe: sp, genre: catKey, caption: `${style}, ${bpm} BPM, ${key}`, captionFull: true, lyrics, lines, hl: j.hl, pov: j.pov,
+    img: imgs.map(q => "commons:" + q), imgLook: G.look, fx: G.fx, cta: j.cta, theme, category: catKey, scenes: [],
+    yt: { title: j.yt_title, description: j.yt_description, hashtags: j.hashtags, playlist: "Kya Scene Hai? · " + G.playlist } }];
 }
 const tts = (hi) => hi.includes(",") ? hi.replace(/,\s*/, "... ") : hi.split(" ").map((w, i) => i === 2 ? w + "..." : w).join(" ");
 async function makeShayari() {
