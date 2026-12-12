@@ -1,0 +1,24 @@
+name: "Save HQ images from an earlier images run"
+on:
+  workflow_dispatch:
+    inputs:
+      file: { description: "content file, e.g. v003.json", required: true }
+      run_id: { description: "images run id", required: true }
+permissions: { contents: write, actions: read }
+jobs:
+  save:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: got, run-id: "${{ inputs.run_id }}", github-token: "${{ secrets.GITHUB_TOKEN }}" }
+      - run: |
+          F="${{ inputs.file }}"; B="${F%.json}"; mkdir -p "content/img/$B"
+          for d in got/img-*; do [ -d "$d" ] && cp "$d"/*.jpg "content/img/$B/" 2>/dev/null; done; ls -la "content/img/$B"
+          node -e '
+            const fs=require("fs"), f="content/"+process.argv[1], b=process.argv[2], c=JSON.parse(fs.readFileSync(f,"utf8"));
+            c.img=c.img.map((x,k)=>fs.existsSync(`content/img/${b}/${k}.jpg`)?`file:content/img/${b}/${k}.jpg`:x.replace(/^file:/,"commons:"));
+            fs.writeFileSync(f,JSON.stringify(c,null,1));' "$F" "$B"
+          git config user.name "video-bot"; git config user.email "video-bot@users.noreply.github.com"
+          git add content; git commit -qm "HQ images for $F" || true
+          for i in 1 2 3 4 5 6; do git pull -q --rebase && git push -q && break; sleep 5; done
