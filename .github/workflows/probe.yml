@@ -1,0 +1,24 @@
+name: Probe song AI spaces (research)
+on: workflow_dispatch
+permissions: { contents: read }
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: npm i @gradio/client@1 && pip install -q faster-whisper==1.1.1
+      - run: node tools/probe_spaces.mjs
+      - name: what did the singer actually sing?
+        run: |
+          for f in probe/*.wav; do [ -f "$f" ] || continue; python3 -c "
+          from faster_whisper import WhisperModel; import sys
+          m=WhisperModel('medium',device='cpu',compute_type='int8')
+          s,_=m.transcribe(sys.argv[1],language='hi',word_timestamps=False)
+          [print(f'{x.start:5.1f} {x.text}') for x in s]" "$f"; done
+      - uses: actions/upload-artifact@v4
+        with: { name: probe, path: probe/ }
