@@ -1,0 +1,161 @@
+{
+ "title": "🎬 Video 7: Dil Ka Darwaza (दिल का दरवाज़ा)",
+ "style": "song",
+ "mood": "love",
+ "gender": "male",
+ "fileName": "video-007-dil-ka-darwaza-romance",
+ "songTitle": "दिल का दरवाज़ा",
+ "songEn": "Dil Ka Darwaza",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 84,
+ "key": "G♯ minor",
+ "duration": 60,
+ "lang": "hi",
+ "vibe": "slow",
+ "genre": "romance",
+ "caption": "romantic Hindi pop ballad, tender, warm, intimate, acoustic guitar, felt piano, soft strings, light tabla groove, breathy male vocal, female duet harmony, Bollywood indie, lush, emotional chorus",
+ "captionFull": true,
+ "lyrics": "[Chorus - tender]\nदिल का दरवाज़ा खोल\nआज तो सच बोल\nजेब भले हो छोटी-सी\nदिल की जगह है बड़ी\n\n[Verse]\nरात के दस, मॉल हुआ ख़ाली\nचाबी, बोतल हाथ सँभाली\nजूते चमके बंद दुकानों में\nधूल थी उसकी बाँहों में\n\n[Chorus - tender]\nदिल का दरवाज़ा खोल\nआज तो सच बोल\nजेब भले हो छोटी-सी\nदिल की जगह है बड़ी\n\n[Bridge - soft]\nदो सूखी रोटियाँ थीं\nमाँ को भेजे रुपये थे",
+ "lines": [
+  {
+   "hi": "दिल का दरवाज़ा खोल",
+   "sec": "Chorus",
+   "img": 0,
+   "ro": "Dil ka darwaza khol"
+  },
+  {
+   "hi": "आज तो सच बोल",
+   "sec": "Chorus",
+   "img": 0,
+   "ro": "Aaj toh sach bol"
+  },
+  {
+   "hi": "जेब भले हो छोटी-सी",
+   "sec": "Chorus",
+   "img": 0,
+   "ro": "Jeb bhale ho chhoti si"
+  },
+  {
+   "hi": "दिल की जगह है बड़ी",
+   "sec": "Chorus",
+   "img": 1,
+   "ro": "Dil ki jagah hai badi"
+  },
+  {
+   "hi": "रात के दस, मॉल हुआ ख़ाली",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Raat ke das, mall hua khaali"
+  },
+  {
+   "hi": "चाबी, बोतल हाथ सँभाली",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Chaabi, bottle haath sambhaali"
+  },
+  {
+   "hi": "जूते चमके बंद दुकानों में",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Jootey chamke band dukaanon mein"
+  },
+  {
+   "hi": "धूल थी उसकी बाँहों में",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Dhool thi uski baahon mein"
+  },
+  {
+   "hi": "दिल का दरवाज़ा खोल",
+   "sec": "Chorus",
+   "img": 2,
+   "ro": "Dil ka darwaza khol"
+  },
+  {
+   "hi": "आज तो सच बोल",
+   "sec": "Chorus",
+   "img": 3,
+   "ro": "Aaj toh sach bol"
+  },
+  {
+   "hi": "जेब भले हो छोटी-सी",
+   "sec": "Chorus",
+   "img": 3,
+   "ro": "Jeb bhale ho chhoti si"
+  },
+  {
+   "hi": "दिल की जगह है बड़ी",
+   "sec": "Chorus",
+   "img": 3,
+   "ro": "Dil ki jagah hai badi"
+  },
+  {
+   "hi": "दो सूखी रोटियाँ थीं",
+   "sec": "Bridge",
+   "img": 4,
+   "ro": "Do sookhi rotiyan thi"
+  },
+  {
+   "hi": "माँ को भेजे रुपये थे",
+   "sec": "Bridge",
+   "img": 4,
+   "ro": "Maa ko bheje rupaye the"
+  }
+ ],
+ "hl": "दिल का दरवाज़ा खोल",
+ "pov": "POV: आख़िरी शिफ़्ट में दिल की बात",
+ "img": [
+  "file:content/img/v007/0.jpg",
+  "file:content/img/v007/1.jpg",
+  "file:content/img/v007/2.jpg",
+  "file:content/img/v007/3.jpg",
+  "file:content/img/v007/4.jpg",
+  "file:content/img/v007/5.jpg",
+  "file:content/img/v007/6.jpg",
+  "commons:Wide final shot of the two standing together just inside the open glass entrance, the guard's keys lowered at his side, soft golden mall light, quiet mutual warmth"
+ ],
+ "hero": "31-year-old Indian man, medium-brown skin, short black hair, light stubble, navy security uniform with a dusty sleeve, black trousers, simple black shoes, fully clothed",
+ "heroName": "",
+ "depictSymbols": false,
+ "eraLook": "",
+ "facts": null,
+ "sceneTitles": [],
+ "imgLook": "golden hour, warm peach light, soft bloom, bokeh, intimate everyday Indian romance (metro, chai stall, scooty, terrace), shallow depth of field",
+ "fx": {
+  "grade": "#ffb38a",
+  "gradeA": 0.28,
+  "gradeMode": "soft-light",
+  "sat": 1.05,
+  "bright": 0.95,
+  "grain": 0.05,
+  "bloom": true,
+  "particles": "petals",
+  "text": "fade",
+  "fonts": [
+   "'Amita'",
+   "'Laila'"
+  ],
+  "acc": "#FF8FAB",
+  "ink": "#FFF5EE",
+  "cut": 8
+ },
+ "cta": "कभी कह न पाए? अपनी कहानी बताइए।",
+ "theme": 2,
+ "category": "romance",
+ "scenes": [],
+ "yt": {
+  "title": "POV: मॉल की आख़िरी शिफ़्ट में दिल की बात ❤️",
+  "description": "रात के दस बजे, मॉल का आख़िरी दरवाज़ा।\nकहने को बस एक सच्ची बात थी।\nप्यार को महँगा तोहफ़ा नहीं, सच्चा साथ चाहिए।\nIs line ne kisko yaad dilaya? Tag karo 💌",
+  "hashtags": [
+   "#RomanticSong",
+   "#LoveSong",
+   "#HindiLoveSong",
+   "#shorts",
+   "#hindisong",
+   "#HindiRomance",
+   "#OriginalSong",
+   "#KyaSceneHai"
+  ],
+  "playlist": "Kya Scene Hai? · Romantic Songs"
+ }
+}

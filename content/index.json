@@ -319,5 +319,26 @@
   "title": "🎬 Video 3: Singh Gadh Pe Singh Chadha (सिंह गढ़ पे, सिंह चढ़ा)",
   "vibe": "fast",
   "ai": false
+ },
+ {
+  "file": "v005.json",
+  "type": "song",
+  "title": "🎬 Video 5: Hold at Ghod Khind (घोड़खिंड पर ठहरो)",
+  "vibe": "fast",
+  "ai": true
+ },
+ {
+  "file": "v006.json",
+  "type": "song",
+  "title": "🎬 Video 6: Shok Se Shaasan (शोक से शासन)",
+  "vibe": "slow",
+  "ai": true
+ },
+ {
+  "file": "v007.json",
+  "type": "song",
+  "title": "🎬 Video 7: Dil Ka Darwaza (दिल का दरवाज़ा)",
+  "vibe": "slow",
+  "ai": true
  }
 ]

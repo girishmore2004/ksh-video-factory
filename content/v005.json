@@ -1,0 +1,201 @@
+{
+ "title": "🎬 Video 5: Hold at Ghod Khind (घोड़खिंड पर ठहरो)",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "male",
+ "fileName": "video-005-hold-at-ghod-khind-itihaas",
+ "songTitle": "घोड़खिंड पर ठहरो",
+ "songEn": "Hold at Ghod Khind",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 132,
+ "key": "E minor",
+ "duration": 60,
+ "lang": "hi",
+ "vibe": "fast",
+ "genre": "itihaas",
+ "caption": "veer ras epic, bansuri and strings intro, pakhawaj and nagada build, choir swells, intense expressive male vocal declaiming like a bard, tragic yet proud",
+ "captionFull": true,
+ "lyrics": "[Hook - powerful]\nबाजी प्रभु, डटे रहो।\nअपनों की राह बने रहो।\n\n[Intro - soft]\nघोड़खिंड, बरसती रात।\nदूर किले से तोप की बात।\n\n[Verse - storytelling]\nबाजी प्रभु, दंडपट्टा थामे।\nतंग दर्रे में डटकर सामने।\nपीछे स्वराज्य की राह बचानी।\nसामने शत्रु की चाल पुरानी।\n\n[Build - building energy]\nपीछे अपने, आगे वार।\nबाजी ने थामा दर्रे का द्वार।\n\n[Chorus - powerful belting]\nबाजी प्रभु, डटे रहो।\nअपनों की राह बने रहो।\nबाजी प्रभु, डटे रहो।\nएक रुके, सब आगे हों।\n\n[Break - spoken]\nउनका प्रण बना सबकी राह।\n\n[Chorus - powerful belting]\nबाजी प्रभु, डटे रहो।\nअपनों की राह बने रहो।\nबाजी प्रभु, डटे रहो।\nएक रुके, सब आगे हों।",
+ "lines": [
+  {
+   "hi": "बाजी प्रभु, डटे रहो।",
+   "sec": "Chorus",
+   "img": 0,
+   "ro": "Baaji Prabhu, date raho."
+  },
+  {
+   "hi": "अपनों की राह बने रहो।",
+   "sec": "Chorus",
+   "img": 0,
+   "ro": "Apnon ki raah bane raho."
+  },
+  {
+   "hi": "घोड़खिंड, बरसती रात।",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Ghodkhind, barasti raat."
+  },
+  {
+   "hi": "दूर किले से तोप की बात।",
+   "sec": "Intro",
+   "img": 1,
+   "ro": "Door kile se top ki baat."
+  },
+  {
+   "hi": "बाजी प्रभु, दंडपट्टा थामे।",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Baaji Prabhu, dandpatta thaame."
+  },
+  {
+   "hi": "तंग दर्रे में डटकर सामने।",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Tang darre mein datkar saamne."
+  },
+  {
+   "hi": "पीछे स्वराज्य की राह बचानी।",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Peeche swarajya ki raah bachani."
+  },
+  {
+   "hi": "सामने शत्रु की चाल पुरानी।",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Saamne shatru ki chaal purani."
+  },
+  {
+   "hi": "पीछे अपने, आगे वार।",
+   "sec": "Build-up",
+   "img": 2,
+   "ro": "Peeche apne, aage vaar."
+  },
+  {
+   "hi": "बाजी ने थामा दर्रे का द्वार।",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Baaji ne thaama darre ka dwaar."
+  },
+  {
+   "hi": "बाजी प्रभु, डटे रहो।",
+   "sec": "Chorus",
+   "img": 3,
+   "ro": "Baaji Prabhu, date raho."
+  },
+  {
+   "hi": "अपनों की राह बने रहो।",
+   "sec": "Chorus",
+   "img": 3,
+   "ro": "Apnon ki raah bane raho."
+  },
+  {
+   "hi": "बाजी प्रभु, डटे रहो।",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Baaji Prabhu, date raho."
+  },
+  {
+   "hi": "एक रुके, सब आगे हों।",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Ek ruke, sab aage hon."
+  },
+  {
+   "hi": "उनका प्रण बना सबकी राह।",
+   "sec": "Break",
+   "img": 4,
+   "ro": "Unka pran bana sabki raah."
+  },
+  {
+   "hi": "बाजी प्रभु, डटे रहो।",
+   "sec": "Chorus",
+   "img": 5,
+   "ro": "Baaji Prabhu, date raho."
+  },
+  {
+   "hi": "अपनों की राह बने रहो।",
+   "sec": "Chorus",
+   "img": 5,
+   "ro": "Apnon ki raah bane raho."
+  },
+  {
+   "hi": "बाजी प्रभु, डटे रहो।",
+   "sec": "Chorus",
+   "img": 5,
+   "ro": "Baaji Prabhu, date raho."
+  },
+  {
+   "hi": "एक रुके, सब आगे हों।",
+   "sec": "Chorus",
+   "img": 6,
+   "ro": "Ek ruke, sab aage hon."
+  }
+ ],
+ "hl": "बाजी प्रभु, डटे रहो",
+ "pov": "POV: जब एक मोर्चा सबको राह दे",
+ "img": [
+  "file:content/img/v005/0.jpg",
+  "file:content/img/v005/1.jpg",
+  "file:content/img/v005/2.jpg",
+  "file:content/img/v005/3.jpg",
+  "file:content/img/v005/4.jpg",
+  "file:content/img/v005/5.jpg",
+  "file:content/img/v005/6.jpg",
+  "file:content/img/v005/7.jpg"
+ ],
+ "hero": "Maratha infantry warrior silhouette, adult Indian man with medium-brown skin and shoulder-length dark hair, wearing a saffron turban, saffron tunic, dark trousers and simple period-appropriate protective armor, holding a dandpatta sword; same fixed appearance in every shot, no face close-up, fully dressed in traditional upper-body garment and armour",
+ "heroName": "बाजी प्रभु देशपांडे",
+ "depictSymbols": false,
+ "eraLook": "17th-century Maratha infantry, dandpatta swords, narrow rainy mountain pass (Ghod Khind), cannon smoke on a distant fort",
+ "facts": null,
+ "sceneTitles": [
+  "घोड़खिंड",
+  "दूर का धुआँ",
+  "दंडपट्टा",
+  "मोर्चा",
+  "संकरी राह",
+  "अडिग",
+  "त्याग",
+  "याद"
+ ],
+ "imgLook": "epic ancient Indian battlefield and royal forts, painterly cinematic realism, dust storms, burning torches, golden hour and fire glow, armour, chariots, flags, low-angle heroic framing, dramatic clouds",
+ "fx": {
+  "grade": "#ff6a00",
+  "gradeA": 0.22,
+  "gradeMode": "color",
+  "sat": 0.9,
+  "bright": 0.9,
+  "grain": 0.12,
+  "chroma": true,
+  "particles": "embers",
+  "text": "slam",
+  "fonts": [
+   "'Rozha One'",
+   "'Khand'"
+  ],
+  "acc": "#FF8A00",
+  "ink": "#FFF3DC",
+  "cut": 4,
+  "punch": 0.06
+ },
+ "cta": "आप किस वीर की कहानी सुनना चाहेंगे?",
+ "theme": 0,
+ "category": "itihaas",
+ "scenes": [],
+ "yt": {
+  "title": "घोड़खिंड में अडिग रहे बाजी प्रभु | वीरगाथा | Epic Hindi Song",
+  "description": "घोड़खिंड में बाजी प्रभु देशपांडे की वीरगाथा।\nएक कठिन मोर्चा, एक अमर त्याग।\nसुनिए यह इतिहास-प्रेरित वीर रस गीत।\nAgla gaana kis veer par chahiye? Comment karo ⚔️\n\n📜 Historical note: ye gaana Baji Prabhu Deshpande ki itihaas-par-aadharit kalpanatmak (creative) prastuti hai.  Source: Wikipedia – Baji Prabhu Deshpande",
+  "hashtags": [
+   "#Itihaas",
+   "#Mahabharat",
+   "#IndianHistory",
+   "#shorts",
+   "#hindisong",
+   "#BajiPrabhu",
+   "#VeerGatha",
+   "#MarathaHistory"
+  ],
+  "playlist": "Kya Scene Hai? · Itihaas Ki Kahaniyan (Epic Songs)"
+ }
+}
