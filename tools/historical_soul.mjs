@@ -33,19 +33,19 @@ export const HISTORY = [
 ];
 
 export const MODE = {
-  war: { scaffold: ["[Intro - spoken]", "[Verse - storytelling]", "[Build - building energy]", "[Chorus - anthemic]", "[Bridge - powerful belting]", "[Chorus - anthemic]"],
+  war: { scaffold: ["[Hook - anthemic]", "[Intro - spoken]", "[Verse - storytelling]", "[Build - building energy]", "[Chorus - anthemic]", "[Bridge - powerful belting]", "[Chorus - anthemic]"],
     captions: ["epic Indian war anthem, cinematic orchestral hybrid, dhol-tasha and nagada, deep cinematic bass, brass and strings, conch blasts, male choir chants, powerful aggressive male lead with fast storytelling rap-singing in the verse, dramatic pauses, strong beat drop into the chorus",
       "modern bass-heavy cinematic anthem, war drums, distorted 808, sitar riff, gang chants, gritty powerful male vocal, triumphant chorus, explosive drop"] },
-  sacrifice: { scaffold: ["[Intro - soft]", "[Verse - storytelling]", "[Build - building energy]", "[Chorus - powerful belting]", "[Break - spoken]", "[Chorus - powerful belting]"],
+  sacrifice: { scaffold: ["[Hook - powerful]", "[Intro - soft]", "[Verse - storytelling]", "[Build - building energy]", "[Chorus - powerful belting]", "[Break - spoken]", "[Chorus - powerful belting]"],
     captions: ["emotional cinematic Indian ballad that builds from restrained piano and sarangi to massive drums and choir, expressive heartfelt male vocal, goosebumps climax, soft emotional outro",
       "veer ras epic, bansuri and strings intro, pakhawaj and nagada build, choir swells, intense expressive male vocal declaiming like a bard, tragic yet proud"] },
   romance: { scaffold: ["[Chorus - tender]", "[Verse]", "[Chorus - tender]", "[Bridge - soft]", "[Chorus - tender]"],
     captions: ["romantic Sufi fusion, harmonium, rubab, soft tabla, warm strings, soulful expressive male and female duet vocals, gentle percussion, beautiful melodic build",
       "soft cinematic Indian love ballad, piano, bansuri, santoor, strings, intimate breathy female vocal answered by a warm male vocal, emotional chorus"] },
-  devotion: { scaffold: ["[Intro - spoken]", "[Verse - soft]", "[Chorus - devotional]", "[Bridge - powerful]", "[Chorus - devotional]"],
+  devotion: { scaffold: ["[Hook - devotional]", "[Intro - spoken]", "[Verse - soft]", "[Chorus - devotional]", "[Bridge - powerful]", "[Chorus - devotional]"],
     captions: ["devotional Indian folk fusion, ektara, harmonium, manjira, tanpura drone, soulful female vocal, rising choir, peaceful yet powerful",
       "spiritual cinematic anthem, tanpura, deep drums, strings, choir, strong reverent male vocal, uplifting climax"] },
-  legacy: { scaffold: ["[Intro - spoken]", "[Verse]", "[Chorus - anthemic]", "[Bridge - soft]", "[Chorus - anthemic]"],
+  legacy: { scaffold: ["[Hook - anthemic]", "[Intro - spoken]", "[Verse]", "[Chorus - anthemic]", "[Bridge - soft]", "[Chorus - anthemic]"],
     captions: ["inspiring Indian folk-orchestral anthem, shehnai, dholak, strings, warm powerful female vocal, uplifting chorus, grand ending"] },
 };
 

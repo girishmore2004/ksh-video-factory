@@ -202,6 +202,7 @@ Return JSON: {"scores": {...scores of YOUR final version...}, "notes": "one line
     const t = tag.toLowerCase();
     const k = kind(tag);
     if (k === "intro") return ["Intro", (j.intro || []).slice(0, 2)];
+    if (k === "hook") return ["Chorus", (j.chorus || []).slice(0, 2)];
     if (k === "verse") { vn = (vn || 0) + 1; return ["Verse", vn === 2 && j.verse2 && j.verse2.length ? j.verse2 : j.verse]; }
     if (k === "chorus" || k === "drop") return [k === "drop" ? "Drop" : "Chorus", j.chorus];
     if (k === "build" || k === "build-up") return ["Build-up", (j.buildup || []).slice(0, 2)];
@@ -214,7 +215,7 @@ Return JSON: {"scores": {...scores of YOUR final version...}, "notes": "one line
   let parts = (HM ? HM.scaffold : G.scaffold).map(tag => [tag, ...sec(tag)]);
   const count = () => parts.reduce((a, p) => a + p[2].length, 0);
   const drop = (re) => { for (let k = parts.length - 1; k > 0; k--) if (re.test(parts[k][0])) { parts.splice(k, 1); return true; } return false; };
-  while (count() > budget + 1) {
+  while (catKey !== "itihaas" && count() > budget + 1) {
     const choruses = parts.filter(p => /^\[(chorus|drop)/i.test(p[0])).length;
     if (drop(/^\[build/i) || drop(/^\[break/i)) continue;
     if (catKey === "rap") { const v6 = parts.find(p => /^\[verse/i.test(p[0]) && p[2].length > 6); if (v6) { v6[2] = v6[2].slice(0, 6); continue; } }
@@ -237,7 +238,7 @@ Return JSON: {"scores": {...scores of YOUR final version...}, "notes": "one line
   } catch (e) { console.error("hinglish step skipped:", e.message); }
   return [V ? `v${V}.json` : `song${n}.json`, { title: V ? `🎬 Video ${n}: ${j.title_en} (${j.title_hi})` : `🎵 Song ${n}: ${j.title_en} (${j.title_hi})`, style: "song", mood, gender: j.gender === "female" ? "female" : "male",
     fileName: V ? `video-${V}-${slug(j.title_en)}-${catKey}` : `song-${n}-${slug(j.title_en)}-${catKey}`, songTitle: j.title_hi, songEn: j.title_en, takhallus: "Kya Scene Hai? · Original Song",
-    bpm, key, duration: 60, lang: "hi", vibe: sp, genre: catKey, caption: style, captionFull: true, lyrics, lines, hl: j.hl, pov: j.pov,
+    bpm, key, duration: catKey === "itihaas" ? Math.max(60, Math.min(110, Math.round(lines.length * (240 / bpm) * (bpm < 95 ? 1.6 : 1.3) + 8))) : 60, lang: "hi", vibe: sp, genre: catKey, caption: style, captionFull: true, lyrics, lines, hl: j.hl, pov: j.pov,
     img: imgs.map(q => "commons:" + q), hero: facts && facts.characters && facts.characters.length && !(HSUB && HSUB.depict) ? facts.characters.slice(0, 2).map(c => `${c.name}: ${c.look}`).join("; ") + ", fully clothed in era-correct attire" : j.hero ? j.hero + (catKey === "itihaas" ? ", fully dressed in traditional upper-body garment and armour" : ", fully clothed") : "", heroName: j.hero_name || "", depictSymbols: !!(HSUB && HSUB.depict), eraLook: HSUB ? HSUB.look : "", facts: facts ? { subject: HSUB.name, mode: HSUB.mode, confirmed: facts.confirmed || [], legends: facts.legends || [], avoid: facts.do_not_use || [], source: "https://en.wikipedia.org/wiki/" + HSUB.wiki } : null, sceneTitles: Array.isArray(j.scene_titles) ? j.scene_titles.slice(0, 8).map(x => String(x).slice(0, 24)) : [], imgLook: G.look, fx: G.fx.scoreboard && !/cricket|क्रिकेट|ओवर|छक्का|विकेट|गेंद|बल्ला|over|wicket|six/i.test(JSON.stringify(j) + lyrics) ? Object.assign({}, G.fx, { scoreboard: false }) : G.fx, cta: j.cta, theme, category: catKey, scenes: [],
     yt: { title: j.yt_title, description: (j.yt_description || "") + (HSUB ? `\n\n📜 Historical note: ye gaana ${HSUB.name} ki itihaas-par-aadharit kalpanatmak (creative) prastuti hai. ${HSUB.legend ? "Ye mahakavya/paramparik katha par aadharit hai." : ""}${HSUB.note ? " " + HSUB.note.replace(/^./, c => c.toUpperCase()) + "." : ""} Source: Wikipedia – ${HSUB.wiki.replace(/_/g, " ")}` : ""), hashtags: j.hashtags, playlist: "Kya Scene Hai? · " + G.playlist } }];
 }
