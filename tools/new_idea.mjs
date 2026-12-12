@@ -43,15 +43,16 @@ async function ask(system, user) {
       console.error("idea by", model); return JSON.parse(c);
     } catch (e) { console.error(model, url, e.message); }
   }
-  // free public fallback (no key): Pollinations OpenAI-compatible endpoint
-  for (const model of ["openai-large", "openai"]) {
+  // free public fallback (no key): Pollinations OpenAI-compatible endpoint (limit: 1 reply / 45 s per server)
+  for (let k = 0; k < 4; k++) {
     try {
       const r = await fetch("https://text.pollinations.ai/openai", { method: "POST", headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ model, seed: Math.floor(Math.random() * 1e9), response_format: { type: "json_object" }, messages: [{ role: "system", content: system }, { role: "user", content: user }] }) });
-      const txt = await r.text(); if (!r.ok) { console.error("pollinations", model, r.status, txt.slice(0, 150)); continue; }
+        body: JSON.stringify({ model: "openai", seed: Math.floor(Math.random() * 1e9), response_format: { type: "json_object" }, messages: [{ role: "system", content: system }, { role: "user", content: user }] }) });
+      const txt = await r.text();
+      if (!r.ok) { const w = +((txt.match(/after (\d+)s/) || [])[1] || 30) + 3; console.error(`pollinations ${r.status} — ${w}s ruk ke dobara`); await new Promise(z => setTimeout(z, w * 1000)); continue; }
       const j = JSON.parse(txt); const c = j.choices[0].message.content.trim().replace(/^```(json)?|```$/g, "");
-      console.error("idea by pollinations/" + model); return JSON.parse(c);
-    } catch (e) { console.error("pollinations", model, e.message); }
+      console.error("idea by pollinations"); return JSON.parse(c);
+    } catch (e) { console.error("pollinations", e.message); await new Promise(z => setTimeout(z, 20000)); }
   }
   throw new Error("AI writer not reachable");
 }
@@ -122,6 +123,8 @@ try {
 } catch (e) {
   console.error("⚠ Naya idea nahi likh paya (" + e.message + ") — content bank se agla idea");
   const made = fs.existsSync("made.txt") ? fs.readFileSync("made.txt", "utf8").split(/\s+/) : [];
-  const f = index.filter(x => x.type === type && !made.includes(x.file))[0] || index.filter(x => x.type === type)[0];
+  const taken = (process.env.PICKED || "").split(",");
+  const pool = index.filter(x => x.type === type && !taken.includes(x.file));
+  const f = pool.filter(x => !made.includes(x.file))[0] || pool.sort((a, b) => made.lastIndexOf(a.file) - made.lastIndexOf(b.file))[0] || index.filter(x => x.type === type)[0];
   console.log(f.file);
 }

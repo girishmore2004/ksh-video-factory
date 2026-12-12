@@ -15,7 +15,7 @@ else {
   const order = ["fast", "normal", "slow"].sort(() => Math.random() - 0.5);
   for (let k = 0; k < N; k++) {
     const v = vibe === "random" ? order[k % 3] : vibe, th = String((seed + k) % 6);   // every video: different vibe + different look
-    try { pick.push(execFileSync("node", ["tools/new_idea.mjs", type, v, th], { encoding: "utf8", stdio: ["ignore", "pipe", "inherit"] }).trim().split("\n").pop()); }
+    try { pick.push(execFileSync("node", ["tools/new_idea.mjs", type, v, th], { encoding: "utf8", stdio: ["ignore", "pipe", "inherit"], env: { ...process.env, PICKED: pick.join(",") } }).trim().split("\n").pop()); }
     catch (e) { console.error("idea error", e.message); }
   }
   bank.length = 0; bank.push(...JSON.parse(fs.readFileSync("content/index.json", "utf8")));
