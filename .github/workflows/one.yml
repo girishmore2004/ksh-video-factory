@@ -30,7 +30,6 @@ jobs:
       CATEGORY: ${{ inputs.category }}
       SLOT: ${{ !inputs.custom && format('{0}', matrix.slot) || '' }}
       RUN_NO: ${{ github.run_number }}
-      VIDEO_NO: ${{ !inputs.custom && format('{0}', fromJSON(inputs.base) + matrix.slot + 1) || '' }}
       FAST_FAIL: ${{ inputs.fast && '1' || '' }}
     steps:
       - name: Ye video pehle ban chuki?
@@ -59,7 +58,9 @@ jobs:
         run: (command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)) && npm i playwright@1.49.1 && pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu && pip install -q faster-whisper==1.1.1 requests edge-tts demucs transformers pillow
       - name: Naya idea + video banao (apne alag server par)
         if: steps.chk.outputs.done != '1'
-        run: node render.mjs "${{ inputs.type }}" 1 "${{ inputs.custom }}"
+        run: |
+          [ -z "${{ inputs.custom }}" ] && export VIDEO_NO=$(( ${{ inputs.base }} + ${{ matrix.slot }} + 1 ))
+          node render.mjs "${{ inputs.type }}" 1 "${{ inputs.custom }}"
       - uses: actions/upload-artifact@v4
         if: steps.chk.outputs.done != '1' && success()
         with:

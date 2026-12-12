@@ -43,11 +43,12 @@ jobs:
     outputs:
       slots: ${{ steps.p.outputs.slots }}
       base: ${{ steps.p.outputs.base }}
+      first: ${{ steps.p.outputs.first }}
     steps:
       - uses: actions/checkout@v4
       - id: p
         run: |
-          echo "base=$(cat numbering.txt 2>/dev/null || echo 0)" >> "$GITHUB_OUTPUT"
+          B=$(cat numbering.txt 2>/dev/null || echo 0); echo "base=$B" >> "$GITHUB_OUTPUT"; echo "first=$((B+1))" >> "$GITHUB_OUTPUT"
           N=${{ inputs.count || '5' }}; [ -n "${{ inputs.custom }}" ] && N=1
           echo "slots=[$(seq -s, 0 $((N-1)))]" >> "$GITHUB_OUTPUT"
   # Har video alag server par. Agar us server ka free GPU quota khatam ho, to naye server par (naya IP) dobara — 4 tak try.
@@ -132,7 +133,7 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           tag_name: videos-${{ github.run_number }}
-          name: "Video ${{ needs.plan.outputs.base && fromJSON(needs.plan.outputs.base) + 1 || 1 }} se aage — ${{ inputs.category || 'auto' }} (${{ inputs.vibe || 'random' }})"
+          name: "Video ${{ needs.plan.outputs.first }} se aage — ${{ inputs.category || 'auto' }} (${{ inputs.vibe || 'random' }})"
           body: "Neeche Assets se .mp4 download karo. Credits .txt file mein hain."
           files: out/*
           fail_on_unmatched_files: false
