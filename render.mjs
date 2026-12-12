@@ -24,6 +24,32 @@ else {
 console.log("Is baar banegi:", pick.join(", "));
 fs.mkdirSync("out", { recursive: true });
 // one fresh browser per video: a crash in one video never stops the others
+// ---- high-quality images: Z-Image-Turbo on Hugging Face (free ZeroGPU, anonymous per-server quota) ----
+let HFI = null, HFI_DEAD = false;
+async function hfImage(prompt, seed) {
+  if (HFI_DEAD) return null;
+  try {
+    const { Client } = await import("@gradio/client");
+    if (!HFI) for (const sp of ["Tongyi-MAI/Z-Image-Turbo", "mrfakename/Z-Image-Turbo"]) {
+      try { const c = await Client.connect(sp); const api = await c.view_api();
+        const ep = Object.entries(api.named_endpoints || {}).find(([, v]) => (v.parameters || []).some(p => /prompt/i.test(p.parameter_name)));
+        if (ep) { HFI = { c, name: ep[0], params: ep[1].parameters, sp }; console.log(`  🎨 image model: ${sp} ${ep[0]} (${ep[1].parameters.map(p => p.parameter_name).join(", ")})`); break; } } catch (e) { console.log("  image space " + sp + ": " + String(e.message || e).slice(0, 120)); }
+    }
+    if (!HFI) { HFI_DEAD = true; return null; }
+    const args = {};
+    for (const p of HFI.params) { const n = p.parameter_name;
+      if (/prompt/i.test(n) && !/neg/i.test(n)) args[n] = prompt;
+      else if (/resolution/i.test(n)) args[n] = "864x1536 ( 9:16 )";
+      else if (/^width$/i.test(n)) args[n] = 864; else if (/^height$/i.test(n)) args[n] = 1536;
+      else if (/^seed$/i.test(n)) args[n] = seed % 2147483647;
+      else if (/random/i.test(n)) args[n] = false;
+      else if (/enhance|expand/i.test(n)) args[n] = false;
+      else if (p.parameter_has_default) args[n] = p.parameter_default; }
+    const res = await Promise.race([HFI.c.predict(HFI.name, args), new Promise((_, rej) => setTimeout(() => rej(new Error("timeout")), 180000))]);
+    const url = (JSON.stringify(res.data).match(/"url":"([^"]+)"/) || [])[1]; if (!url) return null;
+    const b = Buffer.from(await (await fetch(url)).arrayBuffer()); console.log(`  🎨 HQ image from ${HFI.sp}`); return b.length > 20000 ? b : null;
+  } catch (e) { const m = String(e.message || e); console.log("  HQ image skipped: " + m.slice(0, 140)); if (/quota|exceeded/i.test(m)) HFI_DEAD = true; return null; }
+}
 // ---- image inspector (python, CLIP + NSFW model) kept running for the whole job ----
 let CHK = null; const chkQ = []; let chkBuf = "";
 function startChecker() {
@@ -60,20 +86,28 @@ async function makeOne(file) {
       return route.continue();
     });
     const page = await ctx.newPage();
+    await page.exposeFunction("depthMap", async (b64) => {
+      try { await startChecker(); if (!CHK) return null; const f = `/tmp/dep-${Date.now()}.jpg`; fs.writeFileSync(f, Buffer.from(b64, "base64"));
+        const r = await Promise.race([new Promise((res) => { chkQ.push(res); CHK.p.stdin.write(JSON.stringify({ depth: f }) + "\n"); }), new Promise(res => setTimeout(() => res({}), 120000))]);
+        fs.unlinkSync(f); return r.depth_b64 || null; } catch { return null; }
+    });
     await page.exposeFunction("aiImage", async (prompt0, seed, shot) => {
       // every picture is generated, then INSPECTED (nudity / revealing / shirtless / does-not-match-the-shot) before it may enter the video
       let prompt = prompt0, best = null, fails = 0;
       for (let k = 0; k < 8 && fails < 4; k++) {
         try {
-          const u = `https://image.pollinations.ai/prompt/${encodeURIComponent(prompt)}?width=1080&height=1920&seed=${seed + k * 7}&nologo=true&model=flux&private=true&safe=true`;
-          const r = await fetch(u, { signal: AbortSignal.timeout(120000) }); const ct = r.headers.get("content-type") || "";
-          if (r.ok && ct.startsWith("image/")) { const b = Buffer.from(await r.arrayBuffer()); if (b.length > 20000) {
+          let b = k < 3 ? await hfImage(prompt, seed + k * 7) : null, okFetch = !!b;
+          if (!b) { const u = `https://image.pollinations.ai/prompt/${encodeURIComponent(prompt)}?width=1080&height=1920&seed=${seed + k * 7}&nologo=true&model=flux&private=true&safe=true`;
+            const r = await fetch(u, { signal: AbortSignal.timeout(120000) }); const ct = r.headers.get("content-type") || "";
+            if (r.ok && ct.startsWith("image/")) { b = Buffer.from(await r.arrayBuffer()); okFetch = true; } else { var rFail = r; } }
+          if (okFetch) { if (b.length > 20000) {
             const f = `/tmp/img-${Date.now()}.jpg`; fs.writeFileSync(f, b); const v = await checkImage(f, prompt, shot || prompt0); fs.unlinkSync(f);
             if (v.ok) { console.log(`  🔍 image check ✓ (safe, matches shot ${v.match ?? "?"})`); return b.toString("base64"); }
             fails++; console.log(`  🔍 image REJECTED: ${v.why}`);
             if (v.bad < 0.4 && v.nsfw < 0.25 && (!best || v.match > best.match)) best = { b, match: v.match };
             if (fails >= 2 && !/no people/.test(prompt)) prompt = "No people at all, only the place and objects, wide cinematic shot. " + (shot || prompt0).replace(/\b(man|woman|girl|boy|hero|he|she|his|her|warrior|scholar|person|people)\b/gi, "") + ". Indian setting, highly detailed, no text";
             continue; } }
+          const r = rFail || { ok: true, status: 0, text: async () => "" }; rFail = null;
           const txt = r.ok ? "" : await r.text().catch(() => ""), w = +((txt.match(/after (\d+)/i) || [])[1] || 20) + 3; console.error("ai image", r.status, `— ${w}s ruk ke dobara`); await new Promise(z => setTimeout(z, w * 1000));
         } catch (e) { console.error("ai image", e.message); await new Promise(z => setTimeout(z, 8000)); }
       }

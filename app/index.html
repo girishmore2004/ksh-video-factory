@@ -301,6 +301,7 @@ function grainTiles() {
 let FOCUS = 0;
 function cineImg(pic, t, d, alpha) {
   const img = pic.img || pic, p = clamp(t / Math.max(d, 0.1));
+  if (CFG && CFG.style === "song" && pic.layers) return parallax3D(pic, p, alpha);
   if (CFG && CFG.style === "song") { // 3D dolly + slow yaw: perspective slices
     let src = pic.graded; if (!src) { const k = Math.min(1, 2400 / img.height), gw = Math.round(img.width * k), gh = Math.round(img.height * k); src = new OffscreenCanvas(gw, gh); const o = src.getContext("2d"); o.filter = `saturate(${(CFG.fx && CFG.fx.sat) || 0.92}) contrast(1.1) brightness(${(CFG.fx && CFG.fx.bright) || 0.8})`; o.drawImage(img, 0, 0, gw, gh); if (pic.img) pic.graded = src; }
     const dir = (img.width + img.height) % 2 ? 1 : -1, ang = dir * (-7 + 14 * easeOut(p)) * Math.PI / 180, zoom = 1.22 + 0.1 * p, sc = Math.max(W / img.width, H / img.height) * zoom;
@@ -314,6 +315,32 @@ function cineImg(pic, t, d, alpha) {
   const iw = img.width * sc, ih = img.height * sc;
   ctx.save(); ctx.globalAlpha = alpha; ctx.filter = `saturate(0.8) contrast(1.05) brightness(0.8)${FOCUS > 0.02 ? ` blur(${(FOCUS * 5).toFixed(1)}px)` : ""}`;
   ctx.drawImage(img, (W - iw) / 2 - 20 * p, (H - ih) / 2 - 10 * p, iw, ih); ctx.filter = "none"; ctx.restore();
+}
+// ---- 2.5D "3D photo" camera: the picture is split into depth layers (AI depth map), near layers move & grow more than far ones ----
+const easeInOut = (x) => x < 0.5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2;
+async function withDepth(pc) { if (!window.depthMap || !pc) return; try { const c = new OffscreenCanvas(pc.img.width, pc.img.height); c.getContext("2d").drawImage(pc.img, 0, 0); const b = await c.convertToBlob({ type: "image/jpeg", quality: 0.92 }); const u8 = new Uint8Array(await b.arrayBuffer()); let bin = ""; for (let i = 0; i < u8.length; i += 32768) bin += String.fromCharCode.apply(null, u8.subarray(i, i + 32768)); const dm = await window.depthMap(btoa(bin)); if (dm) { await addDepth(pc, dm); log("    🧊 3D depth ✓"); } } catch (e) { log("    3D depth skipped: " + em(e)); } }
+function gradeOf(img) { const k = Math.min(1, 2000 / img.height), gw = Math.round(img.width * k), gh = Math.round(img.height * k), c = new OffscreenCanvas(gw, gh), o = c.getContext("2d");
+  o.filter = `saturate(${(CFG.fx && CFG.fx.sat) || 0.92}) contrast(1.1) brightness(${(CFG.fx && CFG.fx.bright) || 0.8})`; o.drawImage(img, 0, 0, gw, gh); return c; }
+async function addDepth(pic, depthB64) {
+  const db = await createImageBitmap(await (await fetch("data:image/png;base64," + depthB64)).blob());
+  const base = gradeOf(pic.img), w = base.width, h = base.height, dc = new OffscreenCanvas(w, h), dx = dc.getContext("2d"); dx.filter = "blur(6px)"; dx.drawImage(db, 0, 0, w, h);
+  const dd = dx.getImageData(0, 0, w, h).data, src = base.getContext("2d").getImageData(0, 0, w, h), N = 4, layers = [];
+  for (let L = 0; L < N; L++) { // L=0 far … N-1 near (depth map: bright = near)
+    const lo = L / N, c = new OffscreenCanvas(w, h), o = c.getContext("2d"), im = o.createImageData(w, h), a = im.data, sd = src.data;
+    for (let i = 0; i < a.length; i += 4) { const z = dd[i] / 255, m = L === 0 ? 1 : Math.max(0, Math.min(1, (z - lo) * N * 2.2 + 0.5)); a[i] = sd[i]; a[i + 1] = sd[i + 1]; a[i + 2] = sd[i + 2]; a[i + 3] = 255 * m; }
+    o.putImageData(im, 0, 0); layers.push({ c, z: (L + 0.5) / N }); }
+  pic.layers = layers; pic.graded = base; return pic;
+}
+function parallax3D(pic, p, alpha) {
+  const img = pic.img, dir = (img.width + img.height) % 2 ? 1 : -1, mode = (img.width * 7 + img.height) % 3; // push-in / orbit / rise, varies per shot
+  const e = easeInOut(p), base = Math.max(W / pic.layers[0].c.width, H / pic.layers[0].c.height);
+  ctx.save(); ctx.globalAlpha = alpha;
+  for (const L of pic.layers) {
+    const z = L.z, zoom = 1.12 + (mode === 0 ? 0.10 + 0.22 * z : 0.06) * e, sc = base * zoom;
+    const ox = mode === 1 ? dir * (-60 + 120 * e) * (0.3 + 1.4 * z) : dir * 18 * z * e, oy = mode === 2 ? (40 - 80 * e) * (0.3 + 1.2 * z) : -14 * z * e;
+    const cw = L.c.width * sc, ch = L.c.height * sc; ctx.drawImage(L.c, W / 2 - cw / 2 + ox, H / 2 - ch / 2 + oy, cw, ch);
+  }
+  ctx.restore();
 }
 function cineBg(list, lt, d, prevList, now) {
   const M = mood();
@@ -1406,16 +1433,16 @@ async function songMain() {
   log(`Beats found: ${A.beats.length} (~${A.beats.length > 4 ? Math.round(60 * (A.beats.length - 1) / (A.beats[A.beats.length - 1] - A.beats[0])) : "?"} per min)`);
   if (AL) log(AL.mode === "heard" ? `🎯 Lyrics sync: singer ne jo gaaya, wahi screen par — ${AL.lines.length} lines, har shabd sahi waqt par` : `🎯 Lyrics sync: singer ke shabdon se (${Math.round(AL.matched * 100)}% shabd mile) — har shabd sahi waqt par`);
   const T = AL ? AL.lines.map(l => l.t - cut) : songTiming(A, total, vAt), WT = AL ? AL.lines.map(l => l.w.map(x => x - cut)) : null,
-    L = AL && AL.mode === "heard" ? AL.lines.map(l => ({ hi: l.text, sec: ((CFG.lines[l.li] || {}).sec) || "", ro: (CFG.lines[l.li] && CFG.lines[l.li].hi === l.text) ? CFG.lines[l.li].ro : "", img: 0 })) : CFG.lines, TC = hookFirst ? 2.2 : 3.2, LY = hookFirst ? 0 : 2.6;
+    L = AL && AL.mode === "heard" ? AL.lines.map(l => ({ hi: l.text, sec: ((CFG.lines[l.li] || {}).sec) || "", ro: (CFG.lines[l.li] && CFG.lines[l.li].hi === l.text) ? CFG.lines[l.li].ro : "", img: (CFG.lines[l.li] || {}).img || 0 })) : CFG.lines, TC = hookFirst ? 2.2 : 3.2, LY = hookFirst ? 0 : 2.6;
   setProg(30, "Photos…"); const imgs = [];
-  for (let k = 0; k < (CFG.img || []).length; k++) { const q = CFG.img[k].slice(CFG.img[k].indexOf(":") + 1); try { if (CFG.img[k].startsWith("file:")) { const r = await fetch("repo/" + q); if (!r.ok) throw new Error("missing " + q); imgs.push(mkPic(await createImageBitmap(await r.blob()))); log(`  photo ${k + 1}: ${q} ✓ (hand-picked image)`); continue; } imgs.push(mkPic(await anyPhoto(q))); log(`  photo ${k + 1}: ${q} ✓`); } catch (e) { imgs.push(null); log(`  photo ${k + 1}: ${q} ✗`); } }
+  for (let k = 0; k < (CFG.img || []).length; k++) { const q = CFG.img[k].slice(CFG.img[k].indexOf(":") + 1); try { if (CFG.img[k].startsWith("file:")) { const r = await fetch("repo/" + q); if (!r.ok) throw new Error("missing " + q); imgs.push(mkPic(await createImageBitmap(await r.blob()))); log(`  photo ${k + 1}: ${q} ✓ (hand-picked image)`); await withDepth(imgs[imgs.length - 1]); continue; } imgs.push(mkPic(await anyPhoto(q))); log(`  photo ${k + 1}: ${q} ✓`); await withDepth(imgs[imgs.length - 1]); } catch (e) { imgs.push(null); log(`  photo ${k + 1}: ${q} ✗`); } }
   const env30 = (t) => { const h = Math.min(A.env.length - 1, Math.max(0, Math.round(t * 100))); return A.env[h] / (A.pk || 1); };
   let bi = 0;
   const beatS = 60 / (CFG.bpm || 90), per = Math.max(2, Math.min((CFG.fx && CFG.fx.cut) || (CFG.vibe === "fast" ? 4 : 8), 2 * Math.floor(4.2 / beatS / 2) || 2)), bt = A.beats.filter(b => b > 1.0), CUTS = [];
   if (bt.length > per * 2) for (let k = per; k < bt.length; k += per) CUTS.push(bt[k]); else for (let t = 4; t < total; t += 240 / (CFG.bpm || 90) * (per / 4)) CUTS.push(t);
   const goodI = imgs.map((x, k) => x ? k : -1).filter(k => k >= 0), SHOTS = [];
   if (goodI.length) {
-    const pick = (k) => goodI[Math.min(goodI.length - 1, Math.floor(k * goodI.length / Math.max(1, L.length)))];
+    const pick = (k) => CFG.imgExplicit && L[k] && imgs[L[k].img] ? L[k].img : goodI[Math.min(goodI.length - 1, Math.floor(k * goodI.length / Math.max(1, L.length)))];
     SHOTS.push({ t: 0, img: pick(0) });
     L.forEach((l, k) => { const im = pick(k); if (k > 0 && im !== SHOTS[SHOTS.length - 1].img) SHOTS.push({ t: T[k] - 0.08, img: im }); });
     // very long shots (instrumental gaps) get one extra cut to the next picture so the screen never freezes

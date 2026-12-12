@@ -312,5 +312,12 @@
   "title": "🎬 Video 2: Chaand Bibi Powada (चाँद बीबी का पोवाड़ा)",
   "vibe": "fast",
   "ai": false
+ },
+ {
+  "file": "v003.json",
+  "type": "song",
+  "title": "🎬 Video 3: Singh Gadh Pe Singh Chadha (सिंह गढ़ पे, सिंह चढ़ा)",
+  "vibe": "fast",
+  "ai": false
  }
 ]

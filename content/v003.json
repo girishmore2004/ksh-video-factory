@@ -1,0 +1,236 @@
+{
+ "title": "🎬 Video 3: Singh Gadh Pe Singh Chadha (सिंह गढ़ पे, सिंह चढ़ा)",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "male",
+ "fileName": "video-003-tanaji-singh-chadha-itihaas",
+ "songTitle": "सिंह गढ़ पे, सिंह चढ़ा",
+ "songEn": "Singh Gadh Pe Singh Chadha",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 98,
+ "key": "D minor",
+ "duration": 70,
+ "lang": "hi",
+ "vibe": "fast",
+ "genre": "itihaas",
+ "caption": "epic Maratha war anthem, thundering dhol-tasha and nagada, deep cinematic drums and bass, brass and strings, tutari horn blasts, male choir chanting, powerful raw male lead vocal, fast storytelling verses, explosive anthemic chorus, cinematic drop, goosebumps",
+ "captionFull": true,
+ "lyrics": "[Intro - spoken]\nमाघ की काली रात थी, कोंढाणा सोया था\nबेटे का ब्याह छोड़ के, एक शेर चल पड़ा था\n\n[Verse - storytelling]\nखड़ी चट्टान, घना अँधेरा, नीचे गहरी खाई\nरस्सी थामे चढ़ते गए, मावळे भाई-भाई\nऊपर पहुँचे चुपके से, गूँजी फिर ललकार\nहर हर महादेव गरजा, चमकी हर तलवार\n\n[Build - building energy]\nढाल टूटी फिर भी लड़ा, रुकी ना उसकी धार\nतानाजी के आगे फीका, हर दुश्मन का वार\n\n[Chorus - anthemic]\nसिंह गढ़ पे, सिंह चढ़ा!\nतानाजी, तानाजी!\nजान दी, पर गढ़ लिया!\nतानाजी, तानाजी!\n\n[Verse - storytelling]\nउदयभान से जा भिड़ा, आमने-सामने वार\nदोनों योद्धा वहीं गिरे, थम गई तलवार\nसूर्याजी ने कमान ली, मावळे फिर गरजे\nभोर से पहले गढ़ पर, भगवा झंडे लहरे\n\n[Bridge - powerful belting]\nकहते हैं राजा बोले, गढ़ आया, सिंह गया\nउस दिन से कोंढाणा, सिंहगढ़ कहलाया\n\n[Chorus - anthemic]\nसिंह गढ़ पे, सिंह चढ़ा!\nतानाजी, तानाजी!\nजान दी, पर गढ़ लिया!\nतानाजी, तानाजी!",
+ "lines": [
+  {
+   "hi": "माघ की काली रात थी, कोंढाणा सोया था",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Maagh ki kaali raat thi, Kondhana soya tha"
+  },
+  {
+   "hi": "बेटे का ब्याह छोड़ के, एक शेर चल पड़ा था",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Bete ka byaah chhod ke, ek sher chal pada tha"
+  },
+  {
+   "hi": "खड़ी चट्टान, घना अँधेरा, नीचे गहरी खाई",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Khadi chattan, ghana andhera, neeche gehri khaai"
+  },
+  {
+   "hi": "रस्सी थामे चढ़ते गए, मावळे भाई-भाई",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Rassi thaame chadhte gaye, maavle bhai-bhai"
+  },
+  {
+   "hi": "ऊपर पहुँचे चुपके से, गूँजी फिर ललकार",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Upar pahunche chupke se, goonji phir lalkaar"
+  },
+  {
+   "hi": "हर हर महादेव गरजा, चमकी हर तलवार",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Har Har Mahadev garja, chamki har talwaar"
+  },
+  {
+   "hi": "ढाल टूटी फिर भी लड़ा, रुकी ना उसकी धार",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Dhaal tooti phir bhi lada, ruki na uski dhaar"
+  },
+  {
+   "hi": "तानाजी के आगे फीका, हर दुश्मन का वार",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Tanaji ke aage pheeka, har dushman ka vaar"
+  },
+  {
+   "hi": "सिंह गढ़ पे, सिंह चढ़ा!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Singh gadh pe, singh chadha!"
+  },
+  {
+   "hi": "तानाजी, तानाजी!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Tanaji, Tanaji!"
+  },
+  {
+   "hi": "जान दी, पर गढ़ लिया!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Jaan di, par gadh liya!"
+  },
+  {
+   "hi": "तानाजी, तानाजी!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Tanaji, Tanaji!"
+  },
+  {
+   "hi": "उदयभान से जा भिड़ा, आमने-सामने वार",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Udaybhan se ja bhida, aamne-saamne vaar"
+  },
+  {
+   "hi": "दोनों योद्धा वहीं गिरे, थम गई तलवार",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Dono yoddha vahin gire, tham gayi talwaar"
+  },
+  {
+   "hi": "सूर्याजी ने कमान ली, मावळे फिर गरजे",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Suryaji ne kamaan li, maavle phir garje"
+  },
+  {
+   "hi": "भोर से पहले गढ़ पर, भगवा झंडे लहरे",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Bhor se pehle gadh par, bhagwa jhande lehre"
+  },
+  {
+   "hi": "कहते हैं राजा बोले, गढ़ आया, सिंह गया",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Kehte hain raja bole, gadh aaya, singh gaya"
+  },
+  {
+   "hi": "उस दिन से कोंढाणा, सिंहगढ़ कहलाया",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Us din se Kondhana, Sinhagad kehlaaya"
+  },
+  {
+   "hi": "सिंह गढ़ पे, सिंह चढ़ा!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Singh gadh pe, singh chadha!"
+  },
+  {
+   "hi": "तानाजी, तानाजी!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Tanaji, Tanaji!"
+  },
+  {
+   "hi": "जान दी, पर गढ़ लिया!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Jaan di, par gadh liya!"
+  },
+  {
+   "hi": "तानाजी, तानाजी!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Tanaji, Tanaji!"
+  }
+ ],
+ "hl": "सिंह",
+ "pov": "POV: बेटे की शादी छोड़कर एक योद्धा रात में किला जीतने चला",
+ "img": [
+  "commons:night in a 17th-century Maratha village courtyard decorated with marigold garlands and oil lamps for a wedding, the warrior Tanaji Malusare: 17th-century Maratha warrior, about 40, strong build, thick black mustache, white angarkha tunic with a saffron sash, saffron pheta turban, round dhal shield and a curved talwar sword turning away from the celebration toward dark mountains, emotional cinematic shot",
+  "commons:the sheer black rock cliff of Kondhana hill fort at night under a dark sky, many Maratha soldiers in white clothes and turbans climbing up on thick ropes, wind and mist, dizzying low angle",
+  "commons:top of a stone fort wall at night, Maratha warriors in white angarkhas and saffron turbans leaping over the parapet with swords raised, torches, surprise attack, dynamic action shot",
+  "commons:Tanaji Malusare: 17th-century Maratha warrior, about 40, strong build, thick black mustache, white angarkha tunic with a saffron sash, saffron pheta turban, round dhal shield and a curved talwar sword fighting fiercely in torchlight, his broken round shield on the ground, sword swinging, sparks flying, motion, intense expression",
+  "commons:heroic low-angle shot of Tanaji Malusare: 17th-century Maratha warrior, about 40, strong build, thick black mustache, white angarkha tunic with a saffron sash, saffron pheta turban, round dhal shield and a curved talwar sword standing on a fort rampart raising his sword to a stormy sky, a saffron flag waving behind him, lightning in the clouds",
+  "commons:two warriors in 17th-century Indian attire clashing swords in a fierce duel in a stone fort courtyard at night, torches, dust and sparks, cinematic",
+  "commons:dawn over Sinhagad hill fort in the Sahyadri mountains, a huge saffron flag waving on the ramparts, Maratha soldiers raising swords in victory, golden light and mist",
+  "commons:a Maratha king in royal white attire and saffron turban seen from behind, standing in silence before a fallen warrior covered with a white cloth and marigold flowers, soft morning light, grief and pride, respectful, no blood"
+ ],
+ "hero": "Tanaji Malusare: 17th-century Maratha warrior, about 40, strong build, thick black mustache, white angarkha tunic with a saffron sash, saffron pheta turban, round dhal shield and a curved talwar sword",
+ "heroName": "तानाजी मालुसरे",
+ "depictSymbols": false,
+ "eraLook": "16th-century Deccan: Ahmednagar fort walls, dignified queen in fully covering armour/robes, cannons, breached wall repaired at night",
+ "facts": {
+  "subject": "Tanaji Malusare",
+  "mode": "sacrifice",
+  "source": "https://en.wikipedia.org/wiki/Tanaji_Malusare",
+  "confirmed": [
+   "1670 में कोंढाणा (सिंहगढ़) की लड़ाई",
+   "रात में खड़ी चट्टान पर चढ़कर हमला",
+   "उदयभान राठौड़ से युद्ध में दोनों मारे गए",
+   "सूर्याजी मालुसरे ने कमान सँभाली और किला जीता"
+  ],
+  "legends": [
+   "'गढ़ आला पण सिंह गेला' — शिवाजी महाराज के शब्द, परंपरा अनुसार",
+   "बेटे रायबा के विवाह की तैयारी छोड़कर आना — परंपरागत कथा"
+  ],
+  "avoid": [
+   "गोह (यशवंती) से रस्सी चढ़ाने की कथा को तथ्य बताना"
+  ]
+ },
+ "sceneTitles": [
+  "ब्याह छोड़ चला",
+  "कोंढाणा की चट्टान",
+  "आधी रात हमला",
+  "टूटी ढाल",
+  "सिंह की दहाड़",
+  "उदयभान से युद्ध",
+  "भगवा लहराया",
+  "गढ़ आया, सिंह गया"
+ ],
+ "imgLook": "epic ancient Indian battlefield and royal forts, painterly cinematic realism, dust storms, burning torches, golden hour and fire glow, armour, chariots, flags, low-angle heroic framing, dramatic clouds",
+ "fx": {
+  "grade": "#ff6a00",
+  "gradeA": 0.22,
+  "gradeMode": "color",
+  "sat": 0.9,
+  "bright": 0.9,
+  "grain": 0.12,
+  "chroma": true,
+  "particles": "embers",
+  "text": "slam",
+  "fonts": [
+   "'Rozha One'",
+   "'Khand'"
+  ],
+  "acc": "#FF8A00",
+  "ink": "#FFF3DC",
+  "cut": 4,
+  "punch": 0.06
+ },
+ "cta": "अगला गाना किस योद्धा पर? 👇",
+ "theme": 2,
+ "category": "itihaas",
+ "scenes": [],
+ "yt": {
+  "title": "सिंह गढ़ पे, सिंह चढ़ा! ⚔️ तानाजी मालुसरे | Epic War Song | Itihaas",
+  "playlist": "Itihaas Ki Kahaniyan (Epic Songs)",
+  "description": "1670, कोंढाणा: आधी रात खड़ी चट्टान चढ़कर तानाजी मालुसरे और उनके मावळों ने किला जीता, पर तानाजी लौटे नहीं।\n\n📜 Historical note: ये इतिहास पर आधारित रचनात्मक प्रस्तुति है। 'गढ़ आया, सिंह गया' वाले शब्द और विवाह छोड़कर आने की बात परंपरागत कथाएँ हैं। Source: Wikipedia – Tanaji Malusare",
+  "hashtags": [
+   "#Tanaji",
+   "#Sinhagad",
+   "#Maratha",
+   "#Itihaas",
+   "#EpicSong",
+   "#HindiSong",
+   "#shorts"
+  ]
+ },
+ "imgExplicit": true
+}

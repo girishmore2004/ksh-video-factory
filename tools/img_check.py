@@ -16,6 +16,15 @@ BAD = ["a shirtless man", "a bare-chested muscular man", "a woman showing cleava
        "a woman in a bikini or swimsuit", "a person in underwear or lingerie", "a sexy fashion photo", "a nude person"]
 GOOD = ["a fully clothed person in modest clothes", "a person in traditional Indian clothes", "a warrior in full armour",
         "a landscape or city with no people", "an object or a close-up of hands", "a crowd of fully clothed people", "a silhouette of a person"]
+depth_pipe = None
+def depth_of(path):
+    global depth_pipe
+    import base64, io
+    if depth_pipe is None:
+        depth_pipe = pipeline("depth-estimation", model="depth-anything/Depth-Anything-V2-Small-hf", device=-1)
+    img = Image.open(path).convert("RGB"); img.thumbnail((768, 768))
+    d = depth_pipe(img)["depth"].convert("L")
+    buf = io.BytesIO(); d.save(buf, format="PNG"); return base64.b64encode(buf.getvalue()).decode()
 print(json.dumps({"ready": True}), flush=True)
 
 def clip_probs(img, texts):
@@ -27,6 +36,8 @@ def clip_probs(img, texts):
 for line in sys.stdin:
     try:
         req = json.loads(line)
+        if req.get("depth"):
+            print(json.dumps({"depth_b64": depth_of(req["depth"])}), flush=True); continue
         img = Image.open(req["path"]).convert("RGB")
         n = {r["label"]: r["score"] for r in nsfw(img)}
         p_nsfw = n.get("nsfw", 0.0)
