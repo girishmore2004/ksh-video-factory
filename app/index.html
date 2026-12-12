@@ -1198,6 +1198,7 @@ async function aiSong() {
   if (await trySpace(SONG_SPACES[0])) return done();
   // 2) your own GPU (WebGPU) — skipped automatically if the GPU is too slow / crashes
   let gpuBad = window.__gpuSlow; try { gpuBad = gpuBad || localStorage.getItem("ksh_gpu_bad") === "1"; } catch (_) {}
+  if (!gpuBad) { try { if (!navigator.gpu || !(await navigator.gpu.requestAdapter())) { gpuBad = true; log("  (Is computer par GPU nahi mila — seedha online servers)"); } } catch (_) { gpuBad = true; } }
   if (!gpuBad) {
     try {
       b.textContent = "…aapke GPU par gaana ban raha hai (ye tab khula rakho)";

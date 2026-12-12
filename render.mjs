@@ -22,37 +22,44 @@ else {
 }
 console.log("Is baar banegi:", pick.join(", "));
 fs.mkdirSync("out", { recursive: true });
-const browser = await chromium.launch({ channel: "chrome", headless: true, args: ["--autoplay-policy=no-user-gesture-required"] });
-const ctx = await browser.newContext({ acceptDownloads: true, viewport: { width: 1280, height: 900 } });
-// latest video-maker code lives in this repo (app/index.html) — served in place of the Space page
-await ctx.route(/static\.hf\.space\/(index\.html)?(\?.*)?$/, route => route.fulfill({ status: 200, contentType: "text/html; charset=utf-8", body: fs.readFileSync("app/index.html", "utf8") }));
-await ctx.route(/static\.hf\.space\/[^/?]+\.json/, async route => {
-  const name = new URL(route.request().url()).pathname.split("/").pop();
-  const local = "content/" + name;
-  if (name === "videos.json") {
-    const res = await route.fetch(); const list = await res.json();
-    const extra = bank.filter(b => pick.includes(b.file)).map(b => ({ file: b.file, title: b.title }));
-    return route.fulfill({ response: res, json: [...extra, ...list] });
-  }
-  if (fs.existsSync(local)) return route.fulfill({ status: 200, contentType: "application/json", body: fs.readFileSync(local, "utf8") });
-  return route.continue();
-});
-const page = await ctx.newPage();
-await page.exposeFunction("alignSong", async (b64, linesJson) => {
+// one fresh browser per video: a crash in one video never stops the others
+async function makeOne(file) {
+  const browser = await chromium.launch({ channel: "chrome", headless: true, args: ["--autoplay-policy=no-user-gesture-required", "--js-flags=--max-old-space-size=6144"] });
   try {
-    fs.writeFileSync("/tmp/song.wav", Buffer.from(b64, "base64")); fs.writeFileSync("/tmp/lines.json", linesJson);
-    const out = execFileSync("python3", ["tools/align.py", "/tmp/song.wav", "/tmp/lines.json"], { encoding: "utf8", stdio: ["ignore", "pipe", "inherit"], timeout: 15 * 60 * 1000 }).trim().split("\n").pop();
-    return out === "null" ? null : JSON.parse(out);
-  } catch (e) { console.error("align error", e.message); return null; }
-});
-let finished = false; const saving = [];
-page.on("console", m => { const t = m.text(); console.log(t); if (/One-link mode done/.test(t)) finished = true; });
-page.on("download", d => { const n = d.suggestedFilename(); console.log("⬇ saving " + n); saving.push(d.saveAs("out/" + n)); });
-await page.goto(BASE + "?make=" + encodeURIComponent(pick.join(",")), { waitUntil: "load", timeout: 120000 });
-const deadline = Date.now() + 320 * 60 * 1000;
-while (!finished && Date.now() < deadline) await page.waitForTimeout(5000);
-await Promise.allSettled(saving);
-await browser.close();
+    const ctx = await browser.newContext({ acceptDownloads: true, viewport: { width: 1280, height: 900 } });
+    await ctx.addInitScript(() => { window.__gpuSlow = true; }); // GitHub servers have no GPU: skip the in-browser song engine
+    // latest video-maker code lives in this repo (app/index.html) — served in place of the Space page
+    await ctx.route(/static\.hf\.space\/(index\.html)?(\?.*)?$/, route => route.fulfill({ status: 200, contentType: "text/html; charset=utf-8", body: fs.readFileSync("app/index.html", "utf8") }));
+    await ctx.route(/static\.hf\.space\/[^/?]+\.json/, async route => {
+      const name = new URL(route.request().url()).pathname.split("/").pop(), local = "content/" + name;
+      if (name === "videos.json") {
+        const res = await route.fetch(); const list = await res.json();
+        const extra = bank.filter(b => b.file === file).map(b => ({ file: b.file, title: b.title }));
+        return route.fulfill({ response: res, json: [...extra, ...list] });
+      }
+      if (fs.existsSync(local)) return route.fulfill({ status: 200, contentType: "application/json", body: fs.readFileSync(local, "utf8") });
+      return route.continue();
+    });
+    const page = await ctx.newPage();
+    await page.exposeFunction("alignSong", async (b64, linesJson) => {
+      try {
+        fs.writeFileSync("/tmp/song.wav", Buffer.from(b64, "base64")); fs.writeFileSync("/tmp/lines.json", linesJson);
+        const out = execFileSync("python3", ["tools/align.py", "/tmp/song.wav", "/tmp/lines.json"], { encoding: "utf8", stdio: ["ignore", "pipe", "inherit"], timeout: 15 * 60 * 1000 }).trim().split("\n").pop();
+        return out === "null" ? null : JSON.parse(out);
+      } catch (e) { console.error("align error", e.message); return null; }
+    });
+    let finished = false, crashed = false; const saving = [];
+    page.on("console", m => { const t = m.text(); console.log(t); if (/One-link mode done/.test(t)) finished = true; });
+    page.on("crash", () => { crashed = true; console.error("💥 page crashed: " + file); });
+    page.on("download", d => { const n = d.suggestedFilename(); console.log("⬇ saving " + n); saving.push(d.saveAs("out/" + n)); });
+    await page.goto(BASE + "?make=" + encodeURIComponent(file), { waitUntil: "load", timeout: 120000 });
+    const deadline = Date.now() + 75 * 60 * 1000;
+    while (!finished && !crashed && Date.now() < deadline) { try { await page.waitForTimeout(5000); } catch { crashed = true; } }
+    await Promise.allSettled(saving);
+  } catch (e) { console.error("⚠ " + file + ": " + e.message); }
+  finally { try { await browser.close(); } catch {} }
+}
+for (const [k, f] of pick.entries()) { console.log(`\n######## Video ${k + 1}/${pick.length}: ${f} ########`); await makeOne(f); }
 const outs = fs.readdirSync("out"); console.log("Files:", outs);
 // remember what was made, so next run picks NEW ideas
 const done = pick.filter(f => { try { const c = JSON.parse(fs.readFileSync("content/" + f, "utf8")); return outs.includes(c.fileName + ".mp4"); } catch { return false; } });
