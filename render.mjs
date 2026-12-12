@@ -46,6 +46,9 @@ async function makeOne(file) {
     await ctx.addInitScript(ff => { window.__gpuSlow = true; window.__strictImages = true; window.__fastFail = ff; }, !!process.env.FAST_FAIL); // + only legally free images // GitHub servers have no GPU: skip the in-browser song engine
     // latest video-maker code lives in this repo (app/index.html) — served in place of the Space page
     await ctx.route(/static\.hf\.space\/(index\.html)?(\?.*)?$/, route => route.fulfill({ status: 200, contentType: "text/html; charset=utf-8", body: fs.readFileSync("app/index.html", "utf8") }));
+    // hand-picked images stored in the repo (e.g. Canva images): content/img/...
+    await ctx.route(/static\.hf\.space\/repo\/(.+)$/, route => { const f = decodeURIComponent(new URL(route.request().url()).pathname.replace(/^\/repo\//, "")); const ok = /^content\/img\/[\w.\-\/]+$/.test(f) && fs.existsSync(f);
+      route.fulfill(ok ? { status: 200, contentType: f.endsWith(".png") ? "image/png" : "image/jpeg", body: fs.readFileSync(f) } : { status: 404, body: "" }); });
     await ctx.route(/static\.hf\.space\/[^/?]+\.json/, async route => {
       const name = new URL(route.request().url()).pathname.split("/").pop(), local = "content/" + name;
       if (name === "videos.json") {

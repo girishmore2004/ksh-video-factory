@@ -1408,7 +1408,7 @@ async function songMain() {
   const T = AL ? AL.lines.map(l => l.t - cut) : songTiming(A, total, vAt), WT = AL ? AL.lines.map(l => l.w.map(x => x - cut)) : null,
     L = AL && AL.mode === "heard" ? AL.lines.map(l => ({ hi: l.text, sec: ((CFG.lines[l.li] || {}).sec) || "", ro: (CFG.lines[l.li] && CFG.lines[l.li].hi === l.text) ? CFG.lines[l.li].ro : "", img: 0 })) : CFG.lines, TC = hookFirst ? 2.2 : 3.2, LY = hookFirst ? 0 : 2.6;
   setProg(30, "Photos…"); const imgs = [];
-  for (let k = 0; k < (CFG.img || []).length; k++) { const q = CFG.img[k].slice(CFG.img[k].indexOf(":") + 1); try { imgs.push(mkPic(await anyPhoto(q))); log(`  photo ${k + 1}: ${q} ✓`); } catch (e) { imgs.push(null); log(`  photo ${k + 1}: ${q} ✗`); } }
+  for (let k = 0; k < (CFG.img || []).length; k++) { const q = CFG.img[k].slice(CFG.img[k].indexOf(":") + 1); try { if (CFG.img[k].startsWith("file:")) { const r = await fetch("repo/" + q); if (!r.ok) throw new Error("missing " + q); imgs.push(mkPic(await createImageBitmap(await r.blob()))); log(`  photo ${k + 1}: ${q} ✓ (hand-picked image)`); continue; } imgs.push(mkPic(await anyPhoto(q))); log(`  photo ${k + 1}: ${q} ✓`); } catch (e) { imgs.push(null); log(`  photo ${k + 1}: ${q} ✗`); } }
   const env30 = (t) => { const h = Math.min(A.env.length - 1, Math.max(0, Math.round(t * 100))); return A.env[h] / (A.pk || 1); };
   let bi = 0;
   const beatS = 60 / (CFG.bpm || 90), per = Math.max(2, Math.min((CFG.fx && CFG.fx.cut) || (CFG.vibe === "fast" ? 4 : 8), 2 * Math.floor(4.2 / beatS / 2) || 2)), bt = A.beats.filter(b => b > 1.0), CUTS = [];
