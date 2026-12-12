@@ -186,5 +186,40 @@
   "title": "🎵 Song 280: Kaun Hai? (कौन है?)",
   "vibe": "normal",
   "ai": true
+ },
+ {
+  "file": "song290.json",
+  "type": "song",
+  "title": "🎵 Song 290: Dahad (दहाड़)",
+  "vibe": "slow",
+  "ai": true
+ },
+ {
+  "file": "song291.json",
+  "type": "song",
+  "title": "🎵 Song 291: Ek Minute (एक मिनट)",
+  "vibe": "fast",
+  "ai": true
+ },
+ {
+  "file": "song292.json",
+  "type": "song",
+  "title": "🎵 Song 292: Maro Chhakka (मारो छक्का)",
+  "vibe": "normal",
+  "ai": true
+ },
+ {
+  "file": "song293.json",
+  "type": "song",
+  "title": "🎵 Song 293: Kyun Nahi (क्यों नहीं)",
+  "vibe": "slow",
+  "ai": true
+ },
+ {
+  "file": "song294.json",
+  "type": "song",
+  "title": "🎵 Song 294: Ghar Ki Awaaz (घर की आवाज़)",
+  "vibe": "fast",
+  "ai": true
  }
 ]

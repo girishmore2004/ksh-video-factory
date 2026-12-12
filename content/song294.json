@@ -1,0 +1,149 @@
+{
+ "title": "🎵 Song 294: Ghar Ki Awaaz (घर की आवाज़)",
+ "style": "song",
+ "mood": "maa",
+ "gender": "female",
+ "fileName": "song-294-ghar-ki-awaaz-family",
+ "songTitle": "घर की आवाज़",
+ "songEn": "Ghar Ki Awaaz",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 93,
+ "key": "A major",
+ "duration": 60,
+ "lang": "hi",
+ "vibe": "normal",
+ "genre": "family",
+ "caption": "tender Hindi lori-style ballad, warm female vocal, in-tune music box, acoustic guitar, soft strings, home ambience, bittersweet, 93 BPM, A major",
+ "captionFull": true,
+ "lyrics": "[intro] [spoken]\nमाँ, तेरी आवाज़… धुंध में भी घर।\n[spoken voice note] “खाना खा लिया?”\n\n[verse]\nधुंधली सुबह, नौकरी का बैग\nहोस्टल के डिब्बे में पराँठे\nपापा ने टंकी भर दी चुपचाप\nपहली तनख़्वाह, माँ की शॉल\n\n[chorus]\nमाँ, तेरी आवाज़—मेरा घर\nमाँ, तेरी आवाज़—मेरा घर\nपापा, कहा नहीं, पर साथ रहे\nमेरी हर राह में हाथ रहे\n\n[bridge]\nफ़ोन पे हँसी, आँखें थीं नम\nपापा के बालों में चाँदी दिखी कम?\n\n[chorus]\nमाँ, तेरी आवाज़—मेरा घर\nमाँ, तेरी आवाज़—मेरा घर\nपापा, कहा नहीं, पर साथ रहे\nमेरी हर राह में हाथ रहे",
+ "lines": [
+  {
+   "hi": "माँ, तेरी आवाज़… धुंध में भी घर।",
+   "sec": "Intro",
+   "img": 0
+  },
+  {
+   "hi": "[spoken voice note] “खाना खा लिया?”",
+   "sec": "Intro",
+   "img": 0
+  },
+  {
+   "hi": "धुंधली सुबह, नौकरी का बैग",
+   "sec": "Verse",
+   "img": 0
+  },
+  {
+   "hi": "होस्टल के डिब्बे में पराँठे",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "पापा ने टंकी भर दी चुपचाप",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "पहली तनख़्वाह, माँ की शॉल",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "माँ, तेरी आवाज़—मेरा घर",
+   "sec": "Chorus",
+   "img": 2
+  },
+  {
+   "hi": "माँ, तेरी आवाज़—मेरा घर",
+   "sec": "Chorus",
+   "img": 2
+  },
+  {
+   "hi": "पापा, कहा नहीं, पर साथ रहे",
+   "sec": "Chorus",
+   "img": 2
+  },
+  {
+   "hi": "मेरी हर राह में हाथ रहे",
+   "sec": "Chorus",
+   "img": 3
+  },
+  {
+   "hi": "फ़ोन पे हँसी, आँखें थीं नम",
+   "sec": "Bridge",
+   "img": 3
+  },
+  {
+   "hi": "पापा के बालों में चाँदी दिखी कम?",
+   "sec": "Bridge",
+   "img": 3
+  },
+  {
+   "hi": "माँ, तेरी आवाज़—मेरा घर",
+   "sec": "Chorus",
+   "img": 4
+  },
+  {
+   "hi": "माँ, तेरी आवाज़—मेरा घर",
+   "sec": "Chorus",
+   "img": 4
+  },
+  {
+   "hi": "पापा, कहा नहीं, पर साथ रहे",
+   "sec": "Chorus",
+   "img": 4
+  },
+  {
+   "hi": "मेरी हर राह में हाथ रहे",
+   "sec": "Chorus",
+   "img": 5
+  }
+ ],
+ "hl": "मेरा घर",
+ "pov": "POV: पहली नौकरी, घर से आख़िरी सुबह",
+ "img": [
+  "commons:A young woman packing a work bag beside a fogged window at dawn, warm bedroom lamp, tender winter mood, Indian home, no text",
+  "commons:A close view of a phone glowing with an incoming family call beside a steel lunchbox, soft morning light, intimate Indian hostel room, no text",
+  "commons:Fresh parathas wrapped in cloth inside a hostel tiffin, a handwritten-feeling homely arrangement without visible writing, warm nostalgic light, no text",
+  "commons:A father's hand quietly refilling an old scooter at a small Indian petrol pump in winter fog, muted dawn light, loving restraint, no text",
+  "commons:A daughter offering her mother a simple shawl bought with her first salary, cozy home light, emotional smiles, no text",
+  "commons:A daughter leaving home with a suitcase as her father watches from the doorway, silver strands visible in his hair, foggy winter morning, bittersweet cinematic frame, no text"
+ ],
+ "imgLook": "warm tungsten sepia Indian home, old scooter, kitchen with tiffin, family photo album, nostalgic Kodak tones",
+ "fx": {
+  "grade": "#c8913f",
+  "gradeA": 0.32,
+  "gradeMode": "color",
+  "sat": 0.85,
+  "bright": 0.92,
+  "grain": 0.1,
+  "particles": "dust",
+  "polaroid": true,
+  "text": "write",
+  "fonts": [
+   "'Kalam'",
+   "'Laila'"
+  ],
+  "acc": "#FFCF7A",
+  "ink": "#FFF6E6",
+  "cut": 8
+ },
+ "cta": "आपके घर की कौन-सी बात याद आई?",
+ "theme": 3,
+ "category": "family",
+ "scenes": [],
+ "yt": {
+  "title": "माँ की एक कॉल… और घर याद आ गया ❤️",
+  "description": "पहली नौकरी, सर्द सुबह और घर से दूर जाने का पल।\nमाँ का खाना पूछना, पापा का चुपचाप साथ निभाना।\nये गाना अपने घरवालों को भेजो ❤️\nPapa/Maa ki ek baat batao jo kabhi kahi nahi ❤️",
+  "hashtags": [
+   "#MaaPapa",
+   "#FamilySong",
+   "#MothersLove",
+   "#shorts",
+   "#hindisong",
+   "#Papa",
+   "#GharKiYaad",
+   "#HindiReels"
+  ],
+  "playlist": "Kya Scene Hai? · Family Songs"
+ }
+}

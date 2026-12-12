@@ -1,0 +1,154 @@
+{
+ "title": "🎵 Song 291: Ek Minute (एक मिनट)",
+ "style": "song",
+ "mood": "dosti",
+ "gender": "male",
+ "fileName": "song-291-ek-minute-funny",
+ "songTitle": "एक मिनट",
+ "songEn": "Ek Minute",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 126,
+ "key": "F major",
+ "duration": 60,
+ "lang": "hi",
+ "vibe": "fast",
+ "genre": "funny",
+ "caption": "retro 80s Bollywood disco comedy, funky bass, synth brass, clap, over-the-top dramatic vocals, spoken punchlines, record scratch stop, 126 BPM, F major",
+ "captionFull": true,
+ "lyrics": "[chorus]\nएक मिनट, एक मिनट, मम्मी का हुक्म!\nएक मिनट, एक मिनट, कामों का जुलूस!\nएक मिनट, एक मिनट, किताब हुई गुम!\nएक मिनट, एक मिनट, पढ़ाई गई घूम!\n\n[verse]\nस्वेटर में लिपटा, मैं पढ़ने बैठा\nमम्मी बोलीं, पहले कमरा समेटा\nफिर दूध गरम, फिर ढूँढो चम्मच\nधुंधली सुबह में बजा अलार्म पंच\n\n[chorus]\nएक मिनट, एक मिनट, मम्मी का हुक्म!\nएक मिनट, एक मिनट, कामों का जुलूस!\nएक मिनट, एक मिनट, किताब हुई गुम!\nएक मिनट, एक मिनट, पढ़ाई गई घूम!\n\n[break] [spoken]\nडेडपैन: पढ़ाई ने मुझे ढूँढा ही नहीं।\n\n[chorus]\nएक मिनट, एक मिनट, मम्मी का हुक्म!\nएक मिनट, एक मिनट, कामों का जुलूस!\nएक मिनट, एक मिनट, किताब हुई गुम!\nएक मिनट, एक मिनट, पढ़ाई गई घूम!",
+ "lines": [
+  {
+   "hi": "एक मिनट, एक मिनट, मम्मी का हुक्म!",
+   "sec": "Chorus",
+   "img": 0
+  },
+  {
+   "hi": "एक मिनट, एक मिनट, कामों का जुलूस!",
+   "sec": "Chorus",
+   "img": 0
+  },
+  {
+   "hi": "एक मिनट, एक मिनट, किताब हुई गुम!",
+   "sec": "Chorus",
+   "img": 0
+  },
+  {
+   "hi": "एक मिनट, एक मिनट, पढ़ाई गई घूम!",
+   "sec": "Chorus",
+   "img": 1
+  },
+  {
+   "hi": "स्वेटर में लिपटा, मैं पढ़ने बैठा",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "मम्मी बोलीं, पहले कमरा समेटा",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "फिर दूध गरम, फिर ढूँढो चम्मच",
+   "sec": "Verse",
+   "img": 2
+  },
+  {
+   "hi": "धुंधली सुबह में बजा अलार्म पंच",
+   "sec": "Verse",
+   "img": 2
+  },
+  {
+   "hi": "एक मिनट, एक मिनट, मम्मी का हुक्म!",
+   "sec": "Chorus",
+   "img": 2
+  },
+  {
+   "hi": "एक मिनट, एक मिनट, कामों का जुलूस!",
+   "sec": "Chorus",
+   "img": 3
+  },
+  {
+   "hi": "एक मिनट, एक मिनट, किताब हुई गुम!",
+   "sec": "Chorus",
+   "img": 3
+  },
+  {
+   "hi": "एक मिनट, एक मिनट, पढ़ाई गई घूम!",
+   "sec": "Chorus",
+   "img": 3
+  },
+  {
+   "hi": "डेडपैन: पढ़ाई ने मुझे ढूँढा ही नहीं।",
+   "sec": "Break",
+   "img": 4
+  },
+  {
+   "hi": "एक मिनट, एक मिनट, मम्मी का हुक्म!",
+   "sec": "Chorus",
+   "img": 4
+  },
+  {
+   "hi": "एक मिनट, एक मिनट, कामों का जुलूस!",
+   "sec": "Chorus",
+   "img": 4
+  },
+  {
+   "hi": "एक मिनट, एक मिनट, किताब हुई गुम!",
+   "sec": "Chorus",
+   "img": 5
+  },
+  {
+   "hi": "एक मिनट, एक मिनट, पढ़ाई गई घूम!",
+   "sec": "Chorus",
+   "img": 5
+  }
+ ],
+ "hl": "एक मिनट",
+ "pov": "POV: धुंधली सुबह, मम्मी का एक काम",
+ "img": [
+  "commons:A sleepy Indian student wrapped in a thick sweater at a desk before sunrise, fogged window, warm retro disco lighting, comic determination, no text",
+  "commons:A busy mother gesturing toward a messy room while the bundled-up student holds an open textbook, cozy winter home, playful expressions, no text",
+  "commons:The student carrying a milk pan and searching for a spoon among everyday kitchen things, dramatic 1980s Bollywood comedy colors, no text",
+  "commons:A foggy Indian morning outside the window as an alarm clock rings beside scattered exam notes, exaggerated comic urgency, no text",
+  "commons:A sweater spins through the air under imaginary disco lights while the student faces a growing chore list, lively family-friendly comedy, no text",
+  "commons:A student finally opens a textbook at a tidy desk, then daydreams about a holiday, warm winter sunlight, humorous expression, no text"
+ ],
+ "imgLook": "bright oversaturated sitcom-style Indian home or office, exaggerated cartoonish expressions, non-photorealistic caricature style, funny everyday chaos",
+ "fx": {
+  "grade": "#ffe14d",
+  "gradeA": 0.16,
+  "gradeMode": "soft-light",
+  "sat": 1.35,
+  "bright": 1,
+  "grain": 0.03,
+  "punch": 0.1,
+  "particles": "emoji",
+  "text": "bouncy",
+  "fonts": [
+   "'Yatra One'",
+   "'Hind'"
+  ],
+  "acc": "#FF5DA2",
+  "ink": "#FFFFFF",
+  "cut": 4
+ },
+ "cta": "तुम्हारे घर कितने काम निकलते हैं?",
+ "theme": 0,
+ "category": "funny",
+ "scenes": [],
+ "yt": {
+  "title": "Har ghar ka winter scene: “Ek minute!” 😂 | Funny Song",
+  "description": "Padhai shuru… aur mummy ke kaam bhi shuru! 😂\nSardi ki subah, ghar ka full disco scene.\nTumhari mummy ka favourite dialogue kya hai? 😂",
+  "hashtags": [
+   "#FunnySong",
+   "#DesiComedy",
+   "#RelatableIndia",
+   "#shorts",
+   "#hindisong",
+   "#WinterVibes",
+   "#MummyKeKaam",
+   "#FamilyComedy"
+  ],
+  "playlist": "Kya Scene Hai? · Funny Songs"
+ }
+}

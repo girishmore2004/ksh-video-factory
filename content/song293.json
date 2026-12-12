@@ -1,0 +1,153 @@
+{
+ "title": "🎵 Song 293: Kyun Nahi (क्यों नहीं)",
+ "style": "song",
+ "mood": "sad",
+ "gender": "female",
+ "fileName": "song-293-kyun-nahi-heartbreak",
+ "songTitle": "क्यों नहीं",
+ "songEn": "Kyun Nahi",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 75,
+ "key": "B minor",
+ "duration": 60,
+ "lang": "hi",
+ "vibe": "slow",
+ "genre": "heartbreak",
+ "caption": "sad lofi Hindi, vinyl crackle, reverb guitar, soft sidechained drums, bansuri, breathy female vocal, late night, intimate, 75 BPM, B minor",
+ "captionFull": true,
+ "lyrics": "[chorus]\nक्यों नहीं तू मेरा हुआ?\nक्यों नहीं ये दिल जुदा?\nमैंने तुझको चाहा था\nअब भी तुझको चाहा… ज़रा\n\n[verse]\nसर्द धुंध में फोन चमकता\nतेरी शादी वाला फोटो खुलता\nलाल जोड़े में तू मुस्काई\nमेरी उँगली स्क्रीन पे ठहराई\n\n[chorus]\nक्यों नहीं तू मेरा हुआ?\nक्यों नहीं ये दिल जुदा?\nमैंने तुझको चाहा था\nअब भी तुझको चाहा… ज़रा\n\n[break] [vocals only]\nमैं ठीक हूँ… शायद।\n\n[chorus]\nक्यों नहीं तू मेरा हुआ?\nक्यों नहीं ये दिल जुदा?\nमैंने तुझको चाहा था\nअब भी तुझको चाहा… ज़रा",
+ "lines": [
+  {
+   "hi": "क्यों नहीं तू मेरा हुआ?",
+   "sec": "Chorus",
+   "img": 0
+  },
+  {
+   "hi": "क्यों नहीं ये दिल जुदा?",
+   "sec": "Chorus",
+   "img": 0
+  },
+  {
+   "hi": "मैंने तुझको चाहा था",
+   "sec": "Chorus",
+   "img": 0
+  },
+  {
+   "hi": "अब भी तुझको चाहा… ज़रा",
+   "sec": "Chorus",
+   "img": 1
+  },
+  {
+   "hi": "सर्द धुंध में फोन चमकता",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "तेरी शादी वाला फोटो खुलता",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "लाल जोड़े में तू मुस्काई",
+   "sec": "Verse",
+   "img": 2
+  },
+  {
+   "hi": "मेरी उँगली स्क्रीन पे ठहराई",
+   "sec": "Verse",
+   "img": 2
+  },
+  {
+   "hi": "क्यों नहीं तू मेरा हुआ?",
+   "sec": "Chorus",
+   "img": 2
+  },
+  {
+   "hi": "क्यों नहीं ये दिल जुदा?",
+   "sec": "Chorus",
+   "img": 3
+  },
+  {
+   "hi": "मैंने तुझको चाहा था",
+   "sec": "Chorus",
+   "img": 3
+  },
+  {
+   "hi": "अब भी तुझको चाहा… ज़रा",
+   "sec": "Chorus",
+   "img": 3
+  },
+  {
+   "hi": "मैं ठीक हूँ… शायद।",
+   "sec": "Break",
+   "img": 4
+  },
+  {
+   "hi": "क्यों नहीं तू मेरा हुआ?",
+   "sec": "Chorus",
+   "img": 4
+  },
+  {
+   "hi": "क्यों नहीं ये दिल जुदा?",
+   "sec": "Chorus",
+   "img": 4
+  },
+  {
+   "hi": "मैंने तुझको चाहा था",
+   "sec": "Chorus",
+   "img": 5
+  },
+  {
+   "hi": "अब भी तुझको चाहा… ज़रा",
+   "sec": "Chorus",
+   "img": 5
+  }
+ ],
+ "hl": "क्यों नहीं",
+ "pov": "POV: रात 2 बजे चैट मिटाई",
+ "img": [
+  "commons:A young woman alone beside a bedroom window at 2 a.m., phone glow on her face, cold December blue light, intimate lofi mood, no text",
+  "commons:Close-up of a hand hovering over a chat deletion screen, soft bedside lamp, quiet winter night, cinematic grain, no readable text",
+  "commons:A wedding photo glowing on a phone in a dim room, red bridal outfit visible but no identifiable faces, lonely reflection in the glass, no text",
+  "commons:A young woman sitting on the edge of a bed, phone in hand, foggy window and distant wedding lights outside, muted colors, no text",
+  "commons:Phone recording a voice note beside untouched tea, breath mist near a cold window, soft shadows, vulnerable late-night mood, no text",
+  "commons:The woman standing by a foggy balcony at dawn, phone lowered, faint warm sunrise meeting cool winter air, gentle acceptance, no text"
+ ],
+ "imgLook": "blue-grey rainy night, wet window glass, city bokeh, phone screen glow in a dark room, lonely, cinematic",
+ "fx": {
+  "grade": "#5b7fa6",
+  "gradeA": 0.35,
+  "gradeMode": "color",
+  "sat": 0.6,
+  "bright": 0.8,
+  "grain": 0.08,
+  "particles": "rainglass",
+  "text": "fade",
+  "fonts": [
+   "'Kalam'",
+   "'Hind'"
+  ],
+  "acc": "#9EC5FF",
+  "ink": "#EAF2FF",
+  "cut": 8
+ },
+ "cta": "अपना अधूरा किस्सा लिखो।",
+ "theme": 2,
+ "category": "heartbreak",
+ "scenes": [],
+ "yt": {
+  "title": "POV: Raat 2 baje uski chat mita di 💔",
+  "description": "Sardi ki raat, phone ki roshni aur ek purani chat.\n“Main theek hoon… shayad” bas itna hi keh paayi.\nEk word mein apna breakup describe karo 💔",
+  "hashtags": [
+   "#SadSong",
+   "#Heartbreak",
+   "#BrokenHeart",
+   "#shorts",
+   "#hindisong",
+   "#HindiReels",
+   "#BreakupSong",
+   "#LateNightFeels"
+  ],
+  "playlist": "Kya Scene Hai? · Sad Songs"
+ }
+}

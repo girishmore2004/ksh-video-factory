@@ -1,0 +1,154 @@
+{
+ "title": "🎵 Song 290: Dahad (दहाड़)",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "male",
+ "fileName": "song-290-dahad-motivational",
+ "songTitle": "दहाड़",
+ "songEn": "Dahad",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 87,
+ "key": "E minor",
+ "duration": 60,
+ "lang": "hi",
+ "vibe": "slow",
+ "genre": "motivational",
+ "caption": "beast mode phonk motivation, cowbell melody, distorted 808, aggressive chants, gritty Hindi male rap, half-time, gym energy, 87 BPM, E minor",
+ "captionFull": true,
+ "lyrics": "[intro] [spoken]\nउठ! धुंध में भी रास्ता दिखता है!\nउठ! उठ!\n\n[verse]\nछोटे शहर की छत, कोहरा घना\nपापा का कर्ज़, हिसाब अधूरा\nतीन बार फेल, फिर किताब खुली\nनाइट शिफ्ट बाद, आँख न झुकी\n\n[build-up]\nफॉर्म पे मुहर नहीं, हौसला सही\nतीन, दो, एक—अब वार सही\n\n[chorus]\nदहाड़, दहाड़, थकना नहीं\nदहाड़, दहाड़, रुकना नहीं\nकल जो हँसे, अब देखेंगे\nअपने दम पर दिन बदलेंगे\n\n[break] [spoken]\nआज भी डर है—पर कदम आगे है।\n\n[chorus]\nदहाड़, दहाड़, थकना नहीं\nदहाड़, दहाड़, रुकना नहीं\nकल जो हँसे, अब देखेंगे\nअपने दम पर दिन बदलेंगे",
+ "lines": [
+  {
+   "hi": "उठ! धुंध में भी रास्ता दिखता है!",
+   "sec": "Intro",
+   "img": 0
+  },
+  {
+   "hi": "उठ! उठ!",
+   "sec": "Intro",
+   "img": 0
+  },
+  {
+   "hi": "छोटे शहर की छत, कोहरा घना",
+   "sec": "Verse",
+   "img": 0
+  },
+  {
+   "hi": "पापा का कर्ज़, हिसाब अधूरा",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "तीन बार फेल, फिर किताब खुली",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "नाइट शिफ्ट बाद, आँख न झुकी",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "फॉर्म पे मुहर नहीं, हौसला सही",
+   "sec": "Build-up",
+   "img": 2
+  },
+  {
+   "hi": "तीन, दो, एक—अब वार सही",
+   "sec": "Build-up",
+   "img": 2
+  },
+  {
+   "hi": "दहाड़, दहाड़, थकना नहीं",
+   "sec": "Chorus",
+   "img": 2
+  },
+  {
+   "hi": "दहाड़, दहाड़, रुकना नहीं",
+   "sec": "Chorus",
+   "img": 3
+  },
+  {
+   "hi": "कल जो हँसे, अब देखेंगे",
+   "sec": "Chorus",
+   "img": 3
+  },
+  {
+   "hi": "अपने दम पर दिन बदलेंगे",
+   "sec": "Chorus",
+   "img": 3
+  },
+  {
+   "hi": "आज भी डर है—पर कदम आगे है।",
+   "sec": "Break",
+   "img": 4
+  },
+  {
+   "hi": "दहाड़, दहाड़, थकना नहीं",
+   "sec": "Chorus",
+   "img": 4
+  },
+  {
+   "hi": "दहाड़, दहाड़, रुकना नहीं",
+   "sec": "Chorus",
+   "img": 4
+  },
+  {
+   "hi": "कल जो हँसे, अब देखेंगे",
+   "sec": "Chorus",
+   "img": 5
+  },
+  {
+   "hi": "अपने दम पर दिन बदलेंगे",
+   "sec": "Chorus",
+   "img": 5
+  }
+ ],
+ "hl": "दहाड़",
+ "pov": "POV: कोहरे में पढ़ाई, आँखों में आग",
+ "img": [
+  "commons:A cramped small-town rooftop before dawn in December fog, lone young man gripping a notebook, gritty cinematic shadows, no text",
+  "commons:A modest Indian home with an unpaid loan ledger beside a steel cup, anxious but determined mood, warm dim bulb, no text",
+  "commons:A tiny exam-prep room with worn books and a marked calendar, young man studying under a harsh desk lamp, no text",
+  "commons:A night-shift worker in a simple uniform revising on a bus ride home at dawn, fogged window, tired determined eyes, no text",
+  "commons:A dim gym with a heavy bag and dramatic cowbell-inspired metallic lights, lone figure training through exhaustion, gritty half-time energy, no text",
+  "commons:A winter sunrise over a small Indian town as the young man walks forward with books, quiet triumph and golden fog, no text"
+ ],
+ "imgLook": "small room at 2 AM with a desk lamp, rain on window, early morning run, train platform at dawn; cold blue struggle turning golden sunrise triumph; volumetric light",
+ "fx": {
+  "grade": "#3b6ea8",
+  "gradeA": 0.3,
+  "gradeMode": "color",
+  "sat": 0.85,
+  "bright": 0.85,
+  "grain": 0.1,
+  "coldToWarm": true,
+  "particles": "dust",
+  "text": "slam",
+  "fonts": [
+   "'Teko'",
+   "'Khand'"
+  ],
+  "acc": "#FFC233",
+  "ink": "#FFFFFF",
+  "cut": 4
+ },
+ "cta": "अपनी जंग लिखो—एक लाइन में!",
+ "theme": 5,
+ "category": "motivational",
+ "scenes": [],
+ "yt": {
+  "title": "Teen baar fail, phir bhi nahi ruka 🔥 | Motivational Song Hindi",
+  "description": "कोहरे वाली सुबह, किताबें और अधूरा हिसाब।\nथकान के बाद भी एक कदम आगे।\nअपनी जंग लिखो—Apni struggle ek line mein likho 💪",
+  "hashtags": [
+   "#Motivation",
+   "#StudyMotivation",
+   "#GymMotivation",
+   "#shorts",
+   "#hindisong",
+   "#HindiRap",
+   "#Comeback",
+   "#DesiMotivation"
+  ],
+  "playlist": "Kya Scene Hai? · Motivational Songs"
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "title": "🎵 Song 292: Maro Chhakka (मारो छक्का)",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "male",
+ "fileName": "song-292-maro-chhakka-sports",
+ "songTitle": "मारो छक्का",
+ "songEn": "Maro Chhakka",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 104,
+ "key": "G major",
+ "duration": 60,
+ "lang": "hi",
+ "vibe": "normal",
+ "genre": "sports",
+ "caption": "stadium sports anthem, Hindi, triumphant, patriotic, stomp clap, dhol, nagada, brass fanfare, power chords, crowd chants, gang vocals, powerful male lead, call and response hook, arena reverb, 104 BPM, G major",
+ "captionFull": true,
+ "lyrics": "[intro] [chant]\nधम-धम! ताली!\nमारो छक्का!\n\n[verse]\nकोहरे में गली का मैच जम गया\nदादी का हाथ दुआ में थम गया\nलड़कियों ने सबका शक पलट दिया\nआख़िरी गेंद ने शोर उठा दिया\n\n[chorus]\nमारो छक्का, मारो छक्का!\nगली से गूँजे—मारो छक्का!\nदम से खेलो, दिल से छक्का!\nजीत का नगाड़ा—मारो छक्का!\n\n[break] [spoken]\nये आख़िरी गेंद नहीं—हमारी आवाज़ है!\n\n[chorus]\nमारो छक्का, मारो छक्का!\nगली से गूँजे—मारो छक्का!\nदम से खेलो, दिल से छक्का!\nजीत का नगाड़ा—मारो छक्का!",
+ "lines": [
+  {
+   "hi": "धम-धम! ताली!",
+   "sec": "Intro",
+   "img": 0
+  },
+  {
+   "hi": "मारो छक्का!",
+   "sec": "Intro",
+   "img": 0
+  },
+  {
+   "hi": "कोहरे में गली का मैच जम गया",
+   "sec": "Verse",
+   "img": 0
+  },
+  {
+   "hi": "दादी का हाथ दुआ में थम गया",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "लड़कियों ने सबका शक पलट दिया",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "आख़िरी गेंद ने शोर उठा दिया",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "मारो छक्का, मारो छक्का!",
+   "sec": "Chorus",
+   "img": 2
+  },
+  {
+   "hi": "गली से गूँजे—मारो छक्का!",
+   "sec": "Chorus",
+   "img": 2
+  },
+  {
+   "hi": "दम से खेलो, दिल से छक्का!",
+   "sec": "Chorus",
+   "img": 2
+  },
+  {
+   "hi": "जीत का नगाड़ा—मारो छक्का!",
+   "sec": "Chorus",
+   "img": 3
+  },
+  {
+   "hi": "ये आख़िरी गेंद नहीं—हमारी आवाज़ है!",
+   "sec": "Break",
+   "img": 3
+  },
+  {
+   "hi": "मारो छक्का, मारो छक्का!",
+   "sec": "Chorus",
+   "img": 3
+  },
+  {
+   "hi": "गली से गूँजे—मारो छक्का!",
+   "sec": "Chorus",
+   "img": 4
+  },
+  {
+   "hi": "दम से खेलो, दिल से छक्का!",
+   "sec": "Chorus",
+   "img": 4
+  },
+  {
+   "hi": "जीत का नगाड़ा—मारो छक्का!",
+   "sec": "Chorus",
+   "img": 4
+  }
+ ],
+ "hl": "मारो छक्का",
+ "pov": "POV: कोहरे में गली का आख़िरी ओवर",
+ "img": [
+  "commons:Foggy winter evening in a narrow Indian neighborhood lane turned into a cricket pitch, children stomp-clapping beside a glowing bulb, energetic cinematic wide shot, no text",
+  "commons:Close-up of a grandmother praying with clasped hands at a doorway while a family watches a tiny cricket match, warm home light against cold December mist, no text",
+  "commons:A girls' neighborhood cricket team at the crease, focused faces and scuffed bats, skeptical onlookers turning into excited supporters, dynamic low angle, no text",
+  "commons:The final batter swings at the last ball as friends leap and clap, dusty lane, dramatic floodlight glow and flying chalk dust, no text",
+  "commons:A homemade drum and metal plates beat like a stadium dhol while neighbors shout together, winter shawls and joyful faces, vivid motion, no text",
+  "commons:The girls' team celebrates a winning hit with family and neighbors, grandmother smiling proudly, brass-like golden light and confetti made from paper scraps, no text"
+ ],
+ "imgLook": "floodlit stadium at night, dust and confetti, gully cricket street, village kabaddi ground, crowd with tricolour colours (no logos, no real players), motion blur",
+ "fx": {
+  "grade": "#ff9f1c",
+  "gradeA": 0.18,
+  "gradeMode": "soft-light",
+  "sat": 1.3,
+  "bright": 0.95,
+  "grain": 0.05,
+  "punch": 0.08,
+  "particles": "confetti",
+  "scoreboard": true,
+  "text": "slam",
+  "fonts": [
+   "'Khand'",
+   "'Teko'"
+  ],
+  "acc": "#FFD60A",
+  "ink": "#FFFFFF",
+  "cut": 4
+ },
+ "cta": "तुम्हारा सबसे यादगार आख़िरी ओवर कौन-सा?",
+ "theme": 1,
+ "category": "sports",
+ "scenes": [],
+ "yt": {
+  "title": "Ye gaana gully cricket ke last over ke liye bana hai 🏏🔥",
+  "description": "कोहरे वाली शाम, गली का आख़िरी ओवर! 🏏\nदादी की दुआ और सबकी एक ही आवाज़—मारो छक्का!\nअपनी टोली को टैग करो और गाओ साथ!\nTumhara favourite last-over moment? 👇",
+  "hashtags": [
+   "#CricketSong",
+   "#SportsAnthem",
+   "#GullyCricket",
+   "#shorts",
+   "#hindisong",
+   "#LastOver",
+   "#StadiumChant",
+   "#DesiCricket"
+  ],
+  "playlist": "Kya Scene Hai? · Sports Anthems"
+ }
+}
