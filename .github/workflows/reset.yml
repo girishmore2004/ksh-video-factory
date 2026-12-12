@@ -1,0 +1,19 @@
+name: "Reset: delete ALL old releases + tags (start fresh from Video 1)"
+on:
+  workflow_dispatch:
+    inputs:
+      confirm:
+        description: 'Type DELETE to permanently delete every release (videos) and tag'
+        required: true
+permissions: { contents: write, issues: write }
+jobs:
+  reset:
+    runs-on: ubuntu-latest
+    if: inputs.confirm == 'DELETE'
+    env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}", R: "${{ github.repository }}" }
+    steps:
+      - run: |
+          for id in $(gh api "repos/$R/releases?per_page=100" --paginate --jq '.[].id'); do gh api -X DELETE repos/$R/releases/$id && echo "release $id deleted"; done
+          for t in $(gh api "repos/$R/tags?per_page=100" --paginate --jq '.[].name'); do gh api -X DELETE "repos/$R/git/refs/tags/$t" && echo "tag $t deleted"; done
+          for n in $(gh api "repos/$R/issues?state=open&per_page=100" --jq '.[]|select(.pull_request|not)|.number'); do gh api -X PATCH repos/$R/issues/$n -f state=closed >/dev/null; done
+          echo "✅ Saaf. Agli video 'Video 1' se shuru hogi."

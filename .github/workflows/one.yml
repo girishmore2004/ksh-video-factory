@@ -3,6 +3,7 @@ on:
   workflow_call:
     inputs:
       slots: { type: string, required: true }
+      base: { type: string, default: "0" }
       fast: { type: boolean, default: true }
       type: { type: string, default: song }
       idea: { type: string, default: "" }
@@ -29,6 +30,7 @@ jobs:
       CATEGORY: ${{ inputs.category }}
       SLOT: ${{ !inputs.custom && format('{0}', matrix.slot) || '' }}
       RUN_NO: ${{ github.run_number }}
+      VIDEO_NO: ${{ !inputs.custom && format('{0}', fromJSON(inputs.base) + matrix.slot + 1) || '' }}
       FAST_FAIL: ${{ inputs.fast && '1' || '' }}
     steps:
       - name: Ye video pehle ban chuki?

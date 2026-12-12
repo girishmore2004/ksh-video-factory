@@ -42,9 +42,12 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       slots: ${{ steps.p.outputs.slots }}
+      base: ${{ steps.p.outputs.base }}
     steps:
+      - uses: actions/checkout@v4
       - id: p
         run: |
+          echo "base=$(cat numbering.txt 2>/dev/null || echo 0)" >> "$GITHUB_OUTPUT"
           N=${{ inputs.count || '5' }}; [ -n "${{ inputs.custom }}" ] && N=1
           echo "slots=[$(seq -s, 0 $((N-1)))]" >> "$GITHUB_OUTPUT"
   # Har video alag server par. Agar us server ka free GPU quota khatam ho, to naye server par (naya IP) dobara — 4 tak try.
@@ -53,6 +56,7 @@ jobs:
     uses: ./.github/workflows/one.yml
     with:
       slots: ${{ needs.plan.outputs.slots }}
+      base: ${{ needs.plan.outputs.base }}
       fast: true
       type: ${{ inputs.type || 'song' }}
       idea: ${{ inputs.idea }}
@@ -65,6 +69,7 @@ jobs:
     uses: ./.github/workflows/one.yml
     with:
       slots: ${{ needs.plan.outputs.slots }}
+      base: ${{ needs.plan.outputs.base }}
       fast: true
       type: ${{ inputs.type || 'song' }}
       idea: ${{ inputs.idea }}
@@ -77,6 +82,7 @@ jobs:
     uses: ./.github/workflows/one.yml
     with:
       slots: ${{ needs.plan.outputs.slots }}
+      base: ${{ needs.plan.outputs.base }}
       fast: true
       type: ${{ inputs.type || 'song' }}
       idea: ${{ inputs.idea }}
@@ -89,6 +95,7 @@ jobs:
     uses: ./.github/workflows/one.yml
     with:
       slots: ${{ needs.plan.outputs.slots }}
+      base: ${{ needs.plan.outputs.base }}
       fast: false
       type: ${{ inputs.type || 'song' }}
       idea: ${{ inputs.idea }}
@@ -96,7 +103,7 @@ jobs:
       vibe: ${{ inputs.vibe || 'random' }}
       custom: ${{ inputs.custom }}
   publish:
-    needs: [try1, try2, try3, try4]
+    needs: [plan, try1, try2, try3, try4]
     if: always()
     runs-on: ubuntu-latest
     steps:
@@ -115,7 +122,8 @@ jobs:
           for i in 1 2 3 4 5 6; do
             git fetch -q origin main && git reset -q --hard origin/main
             node tools/merge_meta.js parts
-            git add made.txt content
+            echo $(( ${{ needs.plan.outputs.base || 0 }} + $(echo '${{ needs.plan.outputs.slots }}' | tr -cd ',' | wc -c) + 1 )) > numbering.txt
+            git add made.txt content numbering.txt
             git diff --cached --quiet && break
             git commit -qm "made: ${{ inputs.type || 'song' }} (${{ inputs.vibe || 'random' }})" && git push -q origin HEAD:main && break
             sleep $((RANDOM % 15 + 5))
@@ -124,7 +132,7 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           tag_name: videos-${{ github.run_number }}
-          name: "Videos #${{ github.run_number }} — ${{ inputs.custom || inputs.type || 'song' }} (${{ inputs.vibe || 'random' }})"
+          name: "Video ${{ needs.plan.outputs.base && fromJSON(needs.plan.outputs.base) + 1 || 1 }} se aage — ${{ inputs.category || 'auto' }} (${{ inputs.vibe || 'random' }})"
           body: "Neeche Assets se .mp4 download karo. Credits .txt file mein hain."
           files: out/*
           fail_on_unmatched_files: false

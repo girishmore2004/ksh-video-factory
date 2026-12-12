@@ -3,6 +3,7 @@
 import fs from "fs";
 import { GENRES, ORDER } from "./genres.mjs";
 import { pickStory, CRAFT, COMEDY, RAP, EPIC } from "./stories.mjs";
+import { HS_SYSTEM, HS_STEPS, MODE, pickSubject, research } from "./historical_soul.mjs";
 const [type = "song", vibeIn = "random", themeArg = ""] = process.argv.slice(2);
 const theme = themeArg === "" ? Math.floor(Math.random() * 6) : +themeArg;
 const pickR = (a) => a[Math.floor(Math.random() * a.length)], rnd = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
@@ -107,16 +108,26 @@ const CATS = {
 const DAY = Math.floor(Date.now() / 86400000), SLOTN = +(process.env.SLOT || Math.floor(Math.random() * 8));
 let catKey = GENRES[process.env.CATEGORY] ? process.env.CATEGORY : ORDER[(DAY * 5 + SLOTN) % ORDER.length];
 async function makeSong() {
-  const G = GENRES[catKey], ranges = G.bpm;
+  const G = GENRES[catKey];
+  // ---- Historical Soul: choose a real subject, research it live, decide its story MODE (war / sacrifice / romance / devotion / legacy) ----
+  const HSUB = catKey === "itihaas" ? pickSubject(used, DAY * 7 + SLOTN * 3) : null, HM = HSUB ? MODE[HSUB.mode] : null;
+  const ranges = HSUB && /romance|devotion/.test(HSUB.mode) ? [[72, 88]] : HSUB && HSUB.mode === "legacy" ? [[88, 100]] : G.bpm;
   const range = vibeIn === "slow" ? ranges[0] : vibeIn === "fast" ? ranges[ranges.length - 1] : pickR(ranges);
-  const bpm = rnd(range[0], range[1]), key = pickR(G.keys), style = pickR(G.captions), mood = G.mood;
+  const bpm = rnd(range[0], range[1]), key = pickR(G.keys), style = HM ? pickR(HM.captions) : pickR(G.captions), mood = G.mood;
+  if (HSUB) console.error(`🏛 Historical Soul: ${HSUB.name} · mode ${HSUB.mode}`);
   const sp = bpm < 90 ? "slow" : bpm < 115 ? "normal" : "fast";
   console.error(`🎼 Genre: ${catKey} · ${bpm} BPM · ${key}`);
   const singer = /female/i.test(style) && !/male vocal/i.test(style.replace(/female/gi, '')) ? 'female' : /male/i.test(style) ? 'male' : 'any';
   // ---- writers' room, step 1: a real-feeling story with a meaning (not a topic) ----
   const [world, seed] = pickStory(catKey, DAY * 7 + SLOTN * 3 + Math.floor(Math.random() * 50));
-  let brief = null;
-  try {
+  let brief = null, facts = null;
+  if (HSUB) { // research → fact sheet → emotional map (replaces the generic story step)
+    const text = await research(HSUB); console.error(`📚 Research: ${text.length} chars from Wikipedia`);
+    try { facts = await ask(HS_SYSTEM, HS_STEPS.factSheet(HSUB, text)); console.error(`🧾 Fact sheet: ${(facts.confirmed || []).length} facts, ${(facts.legends || []).length} legends, ${(facts.do_not_use || []).length} avoid · emotion: ${facts.emotion_map && facts.emotion_map.main_emotion}`); }
+    catch (e) { console.error("fact sheet skipped:", e.message); }
+    brief = facts ? { subject: HSUB.name, mode: HSUB.mode, depict: HSUB.depict || "", era_look_hint: HSUB.look, ...facts } : { subject: HSUB.name, mode: HSUB.mode, era_look_hint: HSUB.look, note: HSUB.note || "" };
+  }
+  if (!HSUB) try {
     brief = await ask(SYS, `You are developing the STORY for an original Hindi ${catKey} song (60-second YouTube Short). Singer: ${singer}.
 ${IDEA ? `The user's topic (must be the story): "${IDEA}"` : `Story seed from the "${world}" world (use it as inspiration, invent your own people and details): ${seed}`}
 Avoid these already-used ideas: ${used.slice(-40).join(" | ") || "none"}.
@@ -127,15 +138,15 @@ Return JSON: {"who": "the main person (age, work/study, where they live, one hab
 "comment_question": "a question that makes viewers share their own version in comments"}`);
     console.error(`📖 Story: ${brief.who} | ${brief.moment} | truth: ${brief.truth} | hook: ${brief.hook}`);
   } catch (e) { console.error("story step skipped:", e.message); }
-  const BRIEF = brief ? `STORY BRIEF (write the song from this; keep the hook): ${JSON.stringify(brief)}` : `Story seed: ${IDEA || seed}`;
+  const BRIEF = HSUB ? `HISTORICAL FACT SHEET + EMOTION MAP (the song must follow it; do_not_use items are forbidden): ${JSON.stringify(brief)}` : brief ? `STORY BRIEF (write the song from this; keep the hook): ${JSON.stringify(brief)}` : `Story seed: ${IDEA || seed}`;
   // ---- step 2: the song ----
-  const j = await ask(SYS, `Write a NEW original Hindi song for a 60-second YouTube Short in the genre: ${catKey.toUpperCase()}.
+  const j = await ask(HSUB ? HS_SYSTEM : SYS, `Write a NEW original Hindi song for a 60-second YouTube Short in the genre: ${catKey.toUpperCase()}.
 Genre brief: ${G.brief}
 Music: ${style}, ${bpm} BPM, ${key}. Singer voice: ${/female/i.test(style) && !/male vocal/i.test(style.replace(/female/gi, '')) ? 'female' : /male/i.test(style) ? 'male' : 'any'} (write the lyrics from this singer's point of view; the hero in the images must be the same gender). Song sections in order: ${G.scaffold.join(" → ")}. The first 3 seconds must already carry the hook / genre signature.
 Avoid these already-used titles/themes: ${used.join(" | ") || "none"}. ${TREND_NOTE}
 ${BRIEF}
 ${CRAFT}
-${catKey === "funny" ? COMEDY : catKey === "rap" ? RAP : catKey === "itihaas" ? EPIC : ""}
+${catKey === "funny" ? COMEDY : catKey === "rap" ? RAP : catKey === "itihaas" ? (HSUB ? HS_STEPS.rules + (HSUB.depict ? "\nIMAGES: " + HSUB.depict : "") + "\nStory mode: " + HSUB.mode + " — do not force romance into war/devotion stories." : EPIC) : ""}
 LYRIC RULES (very important — an AI singer will sing this, it skips lines that are long or awkward):
 - simple everyday spoken Hindi (light Hinglish ok), grammatically correct, natural word order, every line makes sense on its own
 - every line 6-10 syllables (rap bars 10-14), lines in the same position of a section have the SAME syllable count (±1) so the melody repeats; AABB rhyme ending on an open vowel (aa, ee, oo, e, o) that is nice to hold
@@ -151,7 +162,7 @@ Return JSON: {"title_hi": "1-3 word Hindi title (the hook word)", "title_en": "s
 "pov": "first-frame text in Hinglish, max 9 words, starting with 'POV:' or 'Jab' or a time like 'Raat 3 baje…'",
 "hl": "the hook word from the chorus", "cta": "short Hindi call-to-action for comments",
 "hero": "${catKey === "itihaas" ? "the hero as a respectful SILHOUETTE in traditional ancient Indian attire/armour, e.g. young warrior silhouette, saffron dhoti, bronze armour, long hair, holding a bow — never a face close-up. " : ""}ONE main character in English, fixed look for every image: age, gender (match the singer), skin tone, hair, exact clothing colours — e.g. '22-year-old Indian man, short curly hair, light stubble, mustard hoodie, black jeans'",
-"img": [8 different English shots${catKey === "itihaas" ? " (EPIC & RESPECTFUL: wide battlefield/landscape/fort/ocean shots, symbolic objects like a broken chariot wheel, bow, flag, torch, a ring; warriors only as small silhouettes or from behind in full traditional armour (angarkha, chainmail, turban/helmet); never a close-up face or body; never depict goddesses, queens or women as figures — show them through symbols (a flag, a shield, a horse, a fort); everyone fully clothed)" : ""} ${catKey === "sports" ? " (ACTION: real sports action at the peak moment — mid-swing, mid-air, sweat, motion blur, mud/dust flying, floodlights, crowd behind; correct kit and equipment for the sport; low angles)" : catKey === "romance" ? " (ROMANCE: soft natural light, two people framed with space between them, small gestures — hands almost touching, a shared earphone, a glance; consistent two characters; tasteful, fully clothed)" : ""} that tell the story line by line in order (what the hero is DOING + where + light + emotion; vary framing: wide, close-up, over-shoulder, detail of an object; keep the same hero; no real people, no text)],
+"img": [8 different English shots${catKey === "itihaas" ? " (EPIC & RESPECTFUL: wide battlefield/landscape/fort/ocean shots, symbolic objects like a broken chariot wheel, bow, flag, torch, a ring; historical film stills with era-correct costume & architecture from the fact sheet; consistent characters; women only in fully covering era-correct attire, dignified poses; never depict gods or gurus as figures (use symbols); no gore; everyone fully clothed)" : ""} ${catKey === "sports" ? " (ACTION: real sports action at the peak moment — mid-swing, mid-air, sweat, motion blur, mud/dust flying, floodlights, crowd behind; correct kit and equipment for the sport; low angles)" : catKey === "romance" ? " (ROMANCE: soft natural light, two people framed with space between them, small gestures — hands almost touching, a shared earphone, a glance; consistent two characters; tasteful, fully clothed)" : ""} that tell the story line by line in order (what the hero is DOING + where + light + emotion; vary framing: wide, close-up, over-shoulder, detail of an object; keep the same hero; no real people, no text)],
 ${catKey === "itihaas" ? '"hero_name": "the hero\'s name in Devanagari, 1-3 words, as shown big on screen (e.g. संभाजी महाराज)", "scene_titles": [8 very short Hindi captions (1-3 words) one per image, e.g. place/moment like "चक्रव्यूह", "13वाँ दिन", "आख़िरी वार"; NO dates or numbers unless they are famous and certain],' : ""}
 "yt_title": "YouTube Shorts title max 80 chars in this style: ${G.titleFormat}", "yt_description": "3 short Hinglish lines + this comment question: ${G.bait}",
 "hashtags": [8 hashtags without spaces; must include ${G.tags.slice(0, 3).join(" ")} #shorts #hindisong]}`);
@@ -163,15 +174,15 @@ ${BRIEF}
 ${CRAFT}
 LYRICS JSON: ${JSON.stringify(pick(j))}
 ${catKey === "funny" ? COMEDY : catKey === "rap" ? RAP : catKey === "itihaas" ? EPIC : ""}
-Score 1-10 each: story (concrete & real), depth (meaning that stays), hook (catchy & fresh), singability (4-7 words, rhyme, flow), language (correct, natural), originality (not like any existing song).
+${HSUB ? HS_STEPS.qc + "\n" : ""}Score 1-10 each: story (concrete & real), depth (meaning that stays), hook (catchy & fresh), singability (6-10 syllables, rhyme, flow), language (correct, natural), originality (not like any existing song).
 Then REWRITE every line that is generic, clichéd, grammatically wrong, too long, or does not move the story — keep the same JSON keys and the same number of lines per key. Keep the hook as the first chorus line.
 Return JSON: {"scores": {...}, "notes": "one line", "lyrics": {same keys as LYRICS JSON}}`);
     const apply = (ed, tag) => { if (ed && ed.lyrics && Array.isArray(ed.lyrics.chorus) && ed.lyrics.chorus.length >= 2) {
       for (const k of ["title_hi", "title_en", "intro", "verse", "verse2", "chorus", "buildup", "bridge", "break_line", "hl"]) if (ed.lyrics[k] != null && (typeof ed.lyrics[k] === "string" ? ed.lyrics[k] : ed.lyrics[k].length)) j[k] = ed.lyrics[k];
       console.error(`✍ ${tag} scores: ${JSON.stringify(ed.scores || {})} — ${ed.notes || ""}`); return true; } return false; };
-    if (apply(ed, "Editor draft-1") && Math.min(...Object.values(ed.scores || { a: 0 }).map(Number).filter(x => !isNaN(x))) < 7) {
+    if (apply(ed, "Editor draft-1") && Math.min(...Object.values(ed.scores || { a: 0 }).map(Number).filter(x => !isNaN(x))) < 8) {
       // second polish round on the rewritten lyrics
-      try { const ed2 = await ask(SYS, `Second round. You are the same strict editor. These lyrics were already rewritten once; make them truly great (target 8+/10 on every score) while keeping the story, the hook and the same JSON keys/line counts.
+      try { const ed2 = await ask(SYS, `Second round. You are the same strict editor. These lyrics were already rewritten once; make them truly great (target 9/10 on every score; anything below 8 must change) while keeping the story, the hook and the same JSON keys/line counts.
 ${BRIEF}
 ${CRAFT}
 ${catKey === "funny" ? COMEDY : catKey === "rap" ? RAP : catKey === "itihaas" ? EPIC : ""}
@@ -200,7 +211,7 @@ Return JSON: {"scores": {...scores of YOUR final version...}, "notes": "one line
   };
   // line budget: an AI singer needs ~1.6 bars per line on slow songs, ~1.2 bars on fast ones — too many lines and it skips/rushes them
   const bar = 240 / bpm, budget = Math.round(60 / (bar * (catKey === "rap" ? (bpm > 120 ? 2 : 1) : bpm < 95 ? 1.6 : bpm < 115 ? 1.35 : 1.2)));
-  let parts = G.scaffold.map(tag => [tag, ...sec(tag)]);
+  let parts = (HM ? HM.scaffold : G.scaffold).map(tag => [tag, ...sec(tag)]);
   const count = () => parts.reduce((a, p) => a + p[2].length, 0);
   const drop = (re) => { for (let k = parts.length - 1; k > 0; k--) if (re.test(parts[k][0])) { parts.splice(k, 1); return true; } return false; };
   while (count() > budget + 1) {
@@ -214,7 +225,7 @@ Return JSON: {"scores": {...scores of YOUR final version...}, "notes": "one line
   }
   console.error(`📏 Line budget ${budget} for ${bpm} BPM → ${count()} lines`);
   const lyrics = parts.map(([tag, , ls]) => tag + (ls.length ? "\n" + ls.join("\n") : "")).join("\n\n");
-  const imgs = (j.img || []).slice(0, 8), n = nextNum("song", 13);
+  const imgs = (j.img || []).slice(0, 8), n = process.env.VIDEO_NO ? +process.env.VIDEO_NO : nextNum("song", 13), V = process.env.VIDEO_NO ? String(n).padStart(3, "0") : null;
   let li = 0; const lines = parts.flatMap(([, name, ls]) => ls.map(l => ({ hi: l, sec: name, img: Math.min(imgs.length - 1, Math.floor((li++) / 3)) })));
   console.error(`📝 ${lines.length} sung lines · hero: ${j.hero || '-'}`);
   // Hinglish (Roman) version of every line, shown under the Hindi so every viewer can read & sing along
@@ -224,11 +235,11 @@ Return JSON: {"scores": {...scores of YOUR final version...}, "notes": "one line
       `Transliterate each line. Return JSON: {"ro": [same number of items, same order]}\nLINES: ${JSON.stringify(uniq)}`);
     if (tr && Array.isArray(tr.ro) && tr.ro.length === uniq.length) { const m = new Map(uniq.map((h, k) => [h, String(tr.ro[k] || "").trim()])); lines.forEach(l => l.ro = m.get(l.hi) || ""); console.error("🔤 Hinglish lines ✓ e.g. " + lines[0].ro); }
   } catch (e) { console.error("hinglish step skipped:", e.message); }
-  return [`song${n}.json`, { title: `🎵 Song ${n}: ${j.title_en} (${j.title_hi})`, style: "song", mood, gender: j.gender === "female" ? "female" : "male",
-    fileName: `song-${n}-${slug(j.title_en)}-${catKey}`, songTitle: j.title_hi, songEn: j.title_en, takhallus: "Kya Scene Hai? · Original Song",
+  return [V ? `v${V}.json` : `song${n}.json`, { title: V ? `🎬 Video ${n}: ${j.title_en} (${j.title_hi})` : `🎵 Song ${n}: ${j.title_en} (${j.title_hi})`, style: "song", mood, gender: j.gender === "female" ? "female" : "male",
+    fileName: V ? `video-${V}-${slug(j.title_en)}-${catKey}` : `song-${n}-${slug(j.title_en)}-${catKey}`, songTitle: j.title_hi, songEn: j.title_en, takhallus: "Kya Scene Hai? · Original Song",
     bpm, key, duration: 60, lang: "hi", vibe: sp, genre: catKey, caption: style, captionFull: true, lyrics, lines, hl: j.hl, pov: j.pov,
-    img: imgs.map(q => "commons:" + q), hero: j.hero ? j.hero + (catKey === "itihaas" ? ", fully dressed in traditional upper-body garment and armour" : ", fully clothed") : "", heroName: j.hero_name || "", sceneTitles: Array.isArray(j.scene_titles) ? j.scene_titles.slice(0, 8).map(x => String(x).slice(0, 24)) : [], imgLook: G.look, fx: G.fx.scoreboard && !/cricket|क्रिकेट|ओवर|छक्का|विकेट|गेंद|बल्ला|over|wicket|six/i.test(JSON.stringify(j) + lyrics) ? Object.assign({}, G.fx, { scoreboard: false }) : G.fx, cta: j.cta, theme, category: catKey, scenes: [],
-    yt: { title: j.yt_title, description: j.yt_description, hashtags: j.hashtags, playlist: "Kya Scene Hai? · " + G.playlist } }];
+    img: imgs.map(q => "commons:" + q), hero: facts && facts.characters && facts.characters.length && !(HSUB && HSUB.depict) ? facts.characters.slice(0, 2).map(c => `${c.name}: ${c.look}`).join("; ") + ", fully clothed in era-correct attire" : j.hero ? j.hero + (catKey === "itihaas" ? ", fully dressed in traditional upper-body garment and armour" : ", fully clothed") : "", heroName: j.hero_name || "", depictSymbols: !!(HSUB && HSUB.depict), eraLook: HSUB ? HSUB.look : "", facts: facts ? { subject: HSUB.name, mode: HSUB.mode, confirmed: facts.confirmed || [], legends: facts.legends || [], avoid: facts.do_not_use || [], source: "https://en.wikipedia.org/wiki/" + HSUB.wiki } : null, sceneTitles: Array.isArray(j.scene_titles) ? j.scene_titles.slice(0, 8).map(x => String(x).slice(0, 24)) : [], imgLook: G.look, fx: G.fx.scoreboard && !/cricket|क्रिकेट|ओवर|छक्का|विकेट|गेंद|बल्ला|over|wicket|six/i.test(JSON.stringify(j) + lyrics) ? Object.assign({}, G.fx, { scoreboard: false }) : G.fx, cta: j.cta, theme, category: catKey, scenes: [],
+    yt: { title: j.yt_title, description: (j.yt_description || "") + (HSUB ? `\n\n📜 Historical note: ye gaana ${HSUB.name} ki itihaas-par-aadharit kalpanatmak (creative) prastuti hai. ${HSUB.legend ? "Ye mahakavya/paramparik katha par aadharit hai." : ""}${HSUB.note ? " " + HSUB.note.replace(/^./, c => c.toUpperCase()) + "." : ""} Source: Wikipedia – ${HSUB.wiki.replace(/_/g, " ")}` : ""), hashtags: j.hashtags, playlist: "Kya Scene Hai? · " + G.playlist } }];
 }
 const tts = (hi) => hi.includes(",") ? hi.replace(/,\s*/, "... ") : hi.split(" ").map((w, i) => i === 2 ? w + "..." : w).join(" ");
 async function makeShayari() {
