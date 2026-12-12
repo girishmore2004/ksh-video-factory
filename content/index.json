@@ -109,5 +109,12 @@
   "title": "Shayari 15: Ticket Wala Mod",
   "vibe": "slow",
   "ai": true
+ },
+ {
+  "file": "sh16.json",
+  "type": "shayari",
+  "title": "Shayari 16: Mom On The Screen",
+  "vibe": "fast",
+  "ai": true
  }
 ]

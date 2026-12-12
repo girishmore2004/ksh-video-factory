@@ -1,0 +1,132 @@
+{
+ "title": "Shayari 16: Mom On The Screen",
+ "fileName": "shayari-16-mom-on-the-screen-fast",
+ "style": "cinematic",
+ "mood": "yaad",
+ "gender": "male",
+ "takhallus": "Kya Scene Hai?",
+ "theme": 0,
+ "reciteRate": 3,
+ "scoreBpm": 80,
+ "vibe": "fast",
+ "edgePitchM": -3,
+ "edgePitchF": 0,
+ "tag": "#yaadshayari",
+ "scenes": [
+  {
+   "type": "cHook",
+   "img": [
+    "commons:Indian young adult checking mother's missed call on phone",
+    "commons:warm emotional close up smartphone family contact"
+   ],
+   "data": {
+    "tag": "yaad",
+    "text": "माँ की याद सबसे ज़्यादा कब आती है?",
+    "ro": "Maa ki yaad sabse zyada kab aati hai?"
+   },
+   "tts": "माँ की याद... सबसे ज़्यादा कब आती है?",
+   "caption": "Maa ki yaad sabse zyada kab aati hai?",
+   "pause": 0.6
+  },
+  {
+   "type": "cSher",
+   "img": [
+    "commons:phone screen showing mother calling Indian home",
+    "commons:young person smiling at incoming call"
+   ],
+   "data": {
+    "lines": [
+     {
+      "hi": "फोन की स्क्रीन पर माँ का नाम चमका,",
+      "ro": "Phone ki screen par maa ka naam chamka,",
+      "hl": "नाम"
+     }
+    ]
+   },
+   "tts": "फोन की स्क्रीन पर माँ का नाम चमका... ",
+   "caption": "Phone ki screen par maa ka naam chamka,",
+   "pause": 0.9
+  },
+  {
+   "type": "cSher",
+   "img": [
+    "commons:Indian commuter talking on phone while heading home",
+    "commons:emotional person on bus looking toward home"
+   ],
+   "data": {
+    "lines": [
+     {
+      "hi": "फोन की स्क्रीन पर माँ का नाम चमका,",
+      "ro": "Phone ki screen par maa ka naam chamka,",
+      "hl": "नाम"
+     },
+     {
+      "hi": "मैंने कहा, “बस पहुँच गया”—दिल घर की तरफ़ लपका।",
+      "ro": "Maine kaha, “bas pahunch gaya”—dil ghar ki taraf lapka.",
+      "hl": "घर"
+     }
+    ]
+   },
+   "tts": "मैंने कहा... “बस पहुँच गया”—दिल घर की तरफ़ लपका।",
+   "caption": "Maine kaha, “bas pahunch gaya”—dil ghar ki taraf lapka.",
+   "pause": 1.3
+  },
+  {
+   "type": "cSher",
+   "img": [
+    "commons:young adult scrolling reels late at night in bedroom",
+    "commons:phone light on face quiet night"
+   ],
+   "data": {
+    "lines": [
+     {
+      "hi": "रात को रीलें देखते-देखते उँगली थम गई,",
+      "ro": "Raat ko reels dekhte-dekhte ungli tham gayi,",
+      "hl": "रीलें"
+     }
+    ]
+   },
+   "tts": "रात को रीलें देखते-देखते उँगली थम गई... ",
+   "caption": "Raat ko reels dekhte-dekhte ungli tham gayi,",
+   "pause": 0.9
+  },
+  {
+   "type": "cSher",
+   "img": [
+    "commons:Indian mother voice message on smartphone",
+    "commons:adult child listening to mother's voice at night"
+   ],
+   "data": {
+    "lines": [
+     {
+      "hi": "रात को रीलें देखते-देखते उँगली थम गई,",
+      "ro": "Raat ko reels dekhte-dekhte ungli tham gayi,",
+      "hl": "रीलें"
+     },
+     {
+      "hi": "माँ की पुरानी आवाज़ सुनी—नींद से पहले घर याद आ गई।",
+      "ro": "Maa ki purani awaaz suni—neend se pehle ghar yaad aa gayi.",
+      "hl": "आवाज़"
+     }
+    ]
+   },
+   "tts": "माँ की पुरानी... आवाज़ सुनी—नींद से पहले घर याद आ गई।",
+   "caption": "Maa ki purani awaaz suni—neend se pehle ghar yaad aa gayi.",
+   "pause": 1.4
+  },
+  {
+   "type": "cOutro",
+   "img": [
+    "commons:Indian family talking on video call from home",
+    "commons:emotional mother and child phone conversation"
+   ],
+   "data": {
+    "big": "आपकी माँ का कौन-सा फोन याद आता है? 💛",
+    "sub": "Aapki maa ka kaun-sa phone yaad aata hai?"
+   },
+   "tts": "कमेंट में बताओ—माँ का कौन-सा फोन आज भी याद है?",
+   "caption": "आपकी माँ का कौन-सा फोन याद आता है? 💛",
+   "pause": 1
+  }
+ ]
+}
