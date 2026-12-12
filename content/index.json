@@ -179,5 +179,12 @@
   "title": "🎵 Song 270: Teesri Ghanti (तीसरी घंटी)",
   "vibe": "fast",
   "ai": true
+ },
+ {
+  "file": "song280.json",
+  "type": "song",
+  "title": "🎵 Song 280: Kaun Hai? (कौन है?)",
+  "vibe": "normal",
+  "ai": true
  }
 ]

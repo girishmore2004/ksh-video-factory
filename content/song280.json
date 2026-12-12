@@ -1,0 +1,142 @@
+{
+ "title": "🎵 Song 280: Kaun Hai? (कौन है?)",
+ "style": "song",
+ "mood": "sad",
+ "gender": "female",
+ "fileName": "song-280-kaun-hai-horror",
+ "songTitle": "कौन है?",
+ "songEn": "Kaun Hai?",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 123,
+ "key": "C minor",
+ "duration": 60,
+ "lang": "hi",
+ "vibe": "fast",
+ "genre": "horror",
+ "caption": "horror folk trap, haunted haveli, sarangi glissando, damaru roll, payal jingles, dark 808, reversed vocal swells, eerie female lead with ghost echo harmony, Hindi, minor key, suspense hits, 123 BPM, C minor",
+ "captionFull": true,
+ "lyrics": "[intro] [whispered]\n[intro] [whispered] कोई है?\nपीछे मत देखना…\n\n[verse]\nशादी से लौटी, धुंधली रात\nपीजी की लाइट करे टिमटिम\nतीन बजकर तैंतीस, फोन चमका\nमरे कॉन्टैक्ट पर “टाइपिंग…”\n\n[chorus]\nकौन है? कौन है? — पीछे मत देखना\nकौन है? कौन है? — साँस रोक लेना\nपायल बोले छत पे — पीछे मत देखना\nदरवाज़ा खुद खुले — साँस रोक लेना\n\n[break] [silence]\n\n[chorus] [reversed vocal]\nकौन है? कौन है? — पीछे मत देखना\nकौन है? कौन है? — साँस रोक लेना\nपायल बोले छत पे — पीछे मत देखना\nदरवाज़ा खुद खुले — साँस रोक लेना\n\n[outro] [music box]",
+ "lines": [
+  {
+   "hi": "[intro] [whispered] कोई है?",
+   "sec": "Intro",
+   "img": 0
+  },
+  {
+   "hi": "पीछे मत देखना…",
+   "sec": "Intro",
+   "img": 0
+  },
+  {
+   "hi": "शादी से लौटी, धुंधली रात",
+   "sec": "Verse",
+   "img": 0
+  },
+  {
+   "hi": "पीजी की लाइट करे टिमटिम",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "तीन बजकर तैंतीस, फोन चमका",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "मरे कॉन्टैक्ट पर “टाइपिंग…”",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "कौन है? कौन है? — पीछे मत देखना",
+   "sec": "Chorus",
+   "img": 2
+  },
+  {
+   "hi": "कौन है? कौन है? — साँस रोक लेना",
+   "sec": "Chorus",
+   "img": 2
+  },
+  {
+   "hi": "पायल बोले छत पे — पीछे मत देखना",
+   "sec": "Chorus",
+   "img": 2
+  },
+  {
+   "hi": "दरवाज़ा खुद खुले — साँस रोक लेना",
+   "sec": "Chorus",
+   "img": 3
+  },
+  {
+   "hi": "कौन है? कौन है? — पीछे मत देखना",
+   "sec": "Chorus",
+   "img": 3
+  },
+  {
+   "hi": "कौन है? कौन है? — साँस रोक लेना",
+   "sec": "Chorus",
+   "img": 3
+  },
+  {
+   "hi": "पायल बोले छत पे — पीछे मत देखना",
+   "sec": "Chorus",
+   "img": 4
+  },
+  {
+   "hi": "दरवाज़ा खुद खुले — साँस रोक लेना",
+   "sec": "Chorus",
+   "img": 4
+  }
+ ],
+ "hl": "कौन है?",
+ "pov": "POV: शादी से लौटे, PG में 3:33 बजे",
+ "img": [
+  "commons:A foggy Indian wedding lane at 3:33 AM, a young woman returning with a shawl, distant lights fading, cinematic horror folk mood",
+  "commons:A PG corridor with a flickering tube light, damp floor, one closed bathroom door, uneasy silence",
+  "commons:Close-up of a phone glowing in darkness with an unreadable chat screen, a cold blue reflection, no visible text",
+  "commons:A shadowy rooftop with silver anklets near the stairwell, winter fog and a faint moon, suspenseful atmosphere",
+  "commons:A young woman frozen before a doorway as two shadows fall behind her, dim amber bulb, fear mixed with disbelief",
+  "commons:An old music box on a bedside table in a dark PG room, tiny moving shadow on the wall, eerie final frame"
+ ],
+ "imgLook": "eerie horror film still, dark teal-green night, single practical light (diya, phone torch, flickering tube light), mist, empty doorway in background, unsettling, crushed blacks",
+ "fx": {
+  "grade": "#1f6b5a",
+  "gradeA": 0.42,
+  "gradeMode": "color",
+  "sat": 0.55,
+  "bright": 0.7,
+  "grain": 0.18,
+  "vhs": true,
+  "flicker": true,
+  "chroma": true,
+  "jump": true,
+  "particles": "fog",
+  "text": "typewriter",
+  "fonts": [
+   "'Kalam'",
+   "'Kalam'"
+  ],
+  "acc": "#FF2E2E",
+  "ink": "#E8E2D0",
+  "cut": 8
+ },
+ "cta": "तुमने कभी ऐसा नोटिफ़िकेशन देखा? बताओ!",
+ "theme": 4,
+ "category": "horror",
+ "scenes": [],
+ "yt": {
+  "title": "POV: Shaadi se lauti, PG mein 3:33 baje… 😨 | Horror Song Hindi",
+  "description": "Shaadi ki raat, PG ka sunsaan corridor… 👻\nPhone par dead contact ki typing, aur chhat se payal ki aahat.\nHeadphones laga ke suno… Kis second pe darr lag gaya? 👇 Apni real bhoot story comment karo",
+  "hashtags": [
+   "#HorrorSong",
+   "#BhootiyaGaana",
+   "#HindiHorror",
+   "#shorts",
+   "#hindisong",
+   "#HorrorReels",
+   "#Bhootiyagaana",
+   "#RaatKiKahani"
+  ],
+  "playlist": "Kya Scene Hai? · Horror Songs"
+ }
+}
