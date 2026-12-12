@@ -305,5 +305,12 @@
   "title": "🎬 Video 1: Kile Ki Chandni (किले की चाँदनी)",
   "vibe": "slow",
   "ai": true
+ },
+ {
+  "file": "v002.json",
+  "type": "song",
+  "title": "🎬 Video 2: Chaand Bibi Powada (चाँद बीबी का पोवाड़ा)",
+  "vibe": "fast",
+  "ai": false
  }
 ]
