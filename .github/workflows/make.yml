@@ -7,6 +7,10 @@ on:
         type: choice
         options: [song, shayari, other]
         default: song
+      idea:
+        description: "(Optional) Aapka topic (jaise: college ki dosti) YA apni lines '/' se alag karke (jaise: line1 / line2 / line3 / line4)"
+        required: false
+        default: ""
       vibe:
         description: "Vibe / speed"
         type: choice
@@ -34,6 +38,7 @@ jobs:
     env:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       VIBE: ${{ inputs.vibe }}
+      IDEA: ${{ inputs.idea }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

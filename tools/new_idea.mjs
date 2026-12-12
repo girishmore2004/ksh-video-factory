@@ -24,9 +24,14 @@ const SONG_VIBES = {
          ["Gujarati garba dance pop, festive vocals, dhol, shehnai, fast claps, celebratory", 112, 124],
          ["Hindi rock anthem, powerful vocals, electric guitars, live drums, stadium energy", 118, 132]],
 };
+const IDEA = (process.env.IDEA || "").trim();
+const OWN = IDEA.split(/\s*(?:\/|\n|\|)\s*/).filter(Boolean), ownLines = OWN.length >= 4 ? OWN : null;
+const userAsk = ownLines ? `IMPORTANT: the user wrote their own lines — use them EXACTLY, word for word, in this order: ${ownLines.join(" / ")}`
+  : IDEA ? `IMPORTANT: the user asked for this topic/idea — the whole piece must be about it: "${IDEA}"` : "";
+if (IDEA) console.error(ownLines ? `✍ Aapki apni ${ownLines.length} lines use hongi` : `✍ Aapka topic: ${IDEA}`);
 const KEYS = ["C major", "D major", "E minor", "A minor", "G major", "F major", "B minor", "D minor"];
 
-async function ask(system, user) {
+let ask = async function (system, user) {
   const tok = process.env.GITHUB_TOKEN; if (!tok) throw new Error("no GITHUB_TOKEN");
   const tries = [["https://models.github.ai/inference/chat/completions", "openai/gpt-4.1"], ["https://models.github.ai/inference/chat/completions", "openai/gpt-4o"],
     ["https://models.inference.ai.azure.com/chat/completions", "gpt-4o"], ["https://models.github.ai/inference/chat/completions", "openai/gpt-4o-mini"],
@@ -67,9 +72,11 @@ async function makeSong() {
   const j = await ask(SYS, `Write a NEW original Hindi song for a 60-second YouTube Short.
 Mood/theme: ${mood}. Music: ${style}, ${bpm} BPM (${speed} pace). The singer starts at second 0 with the chorus, so the chorus must be an instant, catchy hook.
 Avoid these already-used titles/themes: ${used.join(" | ") || "none"}. Pick a fresh, specific everyday Indian situation.
+${userAsk} (chorus = user lines 1-4, verse = lines 5-8 if given)
 Return JSON: {"title_hi": "2-3 word Hindi title", "title_en": "same in Roman", "gender": "male|female", "chorus": [4 short lines, 5-8 words each, rhyming, singable],
 "verse": [4 short lines, vivid images], "hl": "one key word from the chorus", "cta": "short Hindi call-to-action for comments",
 "img": [6 concrete English photo search phrases for Wikimedia Commons matching the lyrics (places, objects, nature, Indian life; no celebrity names)]}`);
+  if (ownLines) { j.chorus = ownLines.slice(0, 4); j.verse = ownLines.length >= 8 ? ownLines.slice(4, 8) : j.chorus; }
   const n = nextNum("song", 13), parts = [["Chorus", j.chorus], ["Verse", j.verse], ["Chorus", j.chorus]];
   const lyrics = parts.map(([p, ls]) => `[${p}]\n` + ls.join("\n")).join("\n\n") + "\n\n[Outro]";
   const imgs = (j.img || []).slice(0, 8);
@@ -84,6 +91,7 @@ async function makeShayari() {
   const mood = pickR(MOODS.filter(m => m !== "sufi")), gender = pickR(["male", "female"]);
   const j = await ask(SYS, `Write a NEW original 2-sher Hindi/Urdu shayari for a 40-second YouTube Short. Mood: ${mood}. Pace: ${speed}.
 Avoid these already-used ideas: ${used.join(" | ") || "none"}. Use a fresh, specific, relatable image (not generic).
+${userAsk} (sher1 = user lines 1-2, sher2 = lines 3-4 if given)
 Return JSON: {"title_en": "3-4 word Roman title", "tag": "one word Roman tag like dard/mohabbat/maa/dosti/zindagi/yaad",
 "hook": {"hi": "one curious question line in Devanagari", "ro": "Roman"},
 "sher1": [{"hi": "misra 1", "ro": "Roman", "hl": "key word from misra"}, {"hi": "misra 2 (rhymes)", "ro": "Roman", "hl": "key word"}],
@@ -92,6 +100,7 @@ Return JSON: {"title_en": "3-4 word Roman title", "tag": "one word Roman tag lik
   const I = j.img || [], g = (k) => (I[k] && I[k].length ? I[k] : I[0] || ["night sky"]).slice(0, 2).map(q => "commons:" + q);
   const H = { type: "cHook", img: g(0), data: { tag: j.tag, text: j.hook.hi, ro: j.hook.ro }, tts: tts(j.hook.hi), caption: j.hook.ro, pause: 0.6 };
   const M = (img, ls, p) => ({ type: "cSher", img, data: { lines: ls.map(l => ({ hi: l.hi, ro: l.ro, hl: l.hl })) }, tts: tts(ls[ls.length - 1].hi), caption: ls[ls.length - 1].ro, pause: p });
+  if (ownLines) { const own = (k, x) => Object.assign({}, x || {}, { hi: ownLines[k], ro: (x && x.ro) || ownLines[k], hl: (x && x.hl) || ownLines[k].split(" ")[0] }); j.sher1 = [own(0, j.sher1[0]), own(1, j.sher1[1])]; j.sher2 = [own(2, j.sher2[0]), own(3, j.sher2[1])]; }
   const [a, b] = j.sher1, [c, d] = j.sher2, n = nextNum("sh", 13);
   const rate = { slow: -9, normal: -3, fast: 3 }[speed], sbpm = { slow: 54, normal: 66, fast: 80 }[speed];
   return [`sh${n}.json`, { title: `Shayari ${n}: ${j.title_en}`, fileName: `shayari-${n}-${slug(j.title_en)}-${speed}`, style: "cinematic", mood, gender,
@@ -103,6 +112,7 @@ async function makeOther() {
   const j = await ask(SYS + " For business case studies use ONLY well-established, widely reported facts; avoid exact numbers unless you are certain; no rumours.",
 `Write a NEW 60-second Hindi YouTube Short "Case Study" about a famous, well-documented business success or failure (India or world). Pace: ${speed}.
 Do not repeat these: ${used.join(" | ")}.
+${userAsk}
 Return JSON: {"title": "Roman title", "hook": {"l1": "Roman 3-5 words", "l2": "BIG Roman 2-4 words", "l3": "Roman subtitle", "tts": "Devanagari spoken hook (curiosity)", "ro": "Roman of tts"},
 "scenes": [5 items: {"year": "year or short label", "head": "Roman headline 3-6 words", "sub": "Roman sub-line", "tts": "Devanagari narration 1-2 sentences", "ro": "Roman of tts", "img": [2 English photo search phrases]}],
 "lesson": {"items": [[ "Roman word", "Roman 2-4 words"] x3], "tts": "Devanagari lesson", "ro": "Roman"}, "cta": {"tts": "Devanagari question + follow ask", "ro": "Roman"},
@@ -121,6 +131,12 @@ try {
   index.push({ file, type, title: cfg.title, vibe: speed, ai: true }); fs.writeFileSync("content/index.json", JSON.stringify(index, null, 1));
   console.error(`✨ Naya idea (${speed}): ${cfg.title}`); console.log(file);
 } catch (e) {
+  if (ownLines && (type === "song" || type === "shayari")) {
+    const asJ = type === "song" ? { title_hi: ownLines[0].split(/[ ,]/).slice(0, 2).join(" "), title_en: "Meri Kahani", gender: "male", chorus: ownLines.slice(0, 4), verse: ownLines.length >= 8 ? ownLines.slice(4, 8) : ownLines.slice(0, 4), hl: ownLines[0].split(" ")[0], cta: "कमेंट में बताओ, कैसा लगा?", img: ["Indian city night", "sunset India", "rain window", "village road India", "tea cup", "sky clouds"] }
+      : { title_en: "Meri Shayari", tag: "dil", hook: { hi: ownLines[0], ro: ownLines[0] }, sher1: [{ hi: ownLines[0] }, { hi: ownLines[1] }], sher2: [{ hi: ownLines[2] }, { hi: ownLines[3] }], outro: { big: "कैसी लगी? 👇", sub: "Comment karo", tts: "कैसी लगी? कमेंट करो।" }, img: [["night sky"], ["rain window"], ["empty road"], ["city lights"], ["sunset"], ["night sky"]] };
+    globalThis.__offline = asJ;
+  }
+  if (globalThis.__offline) { try { ask = async () => globalThis.__offline; const [file, cfg] = await (type === "song" ? makeSong() : makeShayari()); fs.writeFileSync("content/" + file, JSON.stringify(cfg, null, 1)); index.push({ file, type, title: cfg.title, vibe: speed }); fs.writeFileSync("content/index.json", JSON.stringify(index, null, 1)); console.error("✍ Aapki lines se video (AI ke bina)"); console.log(file); process.exit(0); } catch (e2) { console.error(e2.message); } }
   console.error("⚠ Naya idea nahi likh paya (" + e.message + ") — content bank se agla idea");
   const made = fs.existsSync("made.txt") ? fs.readFileSync("made.txt", "utf8").split(/\s+/) : [];
   const taken = (process.env.PICKED || "").split(",");
