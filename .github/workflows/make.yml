@@ -61,7 +61,7 @@ jobs:
       custom: ${{ inputs.custom }}
   try2:
     needs: [plan, try1]
-    if: always() && needs.plan.result == 'success'
+    if: always() && needs.plan.result == 'success' && needs.try1.result != 'success' && needs.try1.result != 'skipped'
     uses: ./.github/workflows/one.yml
     with:
       slots: ${{ needs.plan.outputs.slots }}
@@ -73,7 +73,7 @@ jobs:
       custom: ${{ inputs.custom }}
   try3:
     needs: [plan, try2]
-    if: always() && needs.plan.result == 'success'
+    if: always() && needs.plan.result == 'success' && needs.try2.result != 'success' && needs.try2.result != 'skipped'
     uses: ./.github/workflows/one.yml
     with:
       slots: ${{ needs.plan.outputs.slots }}
@@ -85,7 +85,7 @@ jobs:
       custom: ${{ inputs.custom }}
   try4:
     needs: [plan, try3]
-    if: always() && needs.plan.result == 'success'
+    if: always() && needs.plan.result == 'success' && needs.try3.result != 'success' && needs.try3.result != 'skipped'
     uses: ./.github/workflows/one.yml
     with:
       slots: ${{ needs.plan.outputs.slots }}
