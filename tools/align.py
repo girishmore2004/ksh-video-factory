@@ -1,22 +1,47 @@
-# Lyrics <-> singing sync: Whisper (on this GitHub server's CPU) hears the song, then each lyric word is matched to the heard word.
-# usage: python align.py song.wav lines.json  -> prints {"matched": 0..1, "lines": [{"t": start, "w": [word starts]}]} or null
-import sys, json, re, difflib, os
-from faster_whisper import WhisperModel
+# Lyrics <-> singing sync.
+# 1) separate the singer's voice from the music (Demucs, if available) so Whisper hears the words clearly
+# 2) Whisper (on this server's CPU) writes down every sung word with its time
+# 3a) if the singer sang (almost) our exact lyrics -> our lyric lines, each word at its sung time        (mode "lyrics")
+# 3b) otherwise -> show EXACTLY what was sung, when it was sung, spelled like our lyrics where possible  (mode "heard")
+# usage: python align.py song.wav lines.json  -> prints JSON or null
+import sys, json, re, difflib, os, subprocess, shutil
 wav, lf = sys.argv[1], sys.argv[2]
 lines = json.load(open(lf))["lines"]
+
 def norm(w):
     w = re.sub(r"[^ऀ-ॿ]", "", w).replace("़", "")
-    return w.replace("ं", "न").replace("ँ", "न")
-model = WhisperModel(os.environ.get("WHISPER", "medium"), device="cpu", compute_type="int8", cpu_threads=4)
-segs, info = model.transcribe(wav, language="hi", word_timestamps=True, beam_size=5, vad_filter=False,
-                              condition_on_previous_text=False, initial_prompt=" ".join(lines[:4]))
-heard = [(norm(w.word), w.start) for s in segs for w in (s.words or []) if norm(w.word)]
-print("heard:", " ".join(h for h, _ in heard), file=sys.stderr)
-toks = [(li, norm(w)) for li, l in enumerate(lines) for w in l.split()]
-n, m = len(toks), len(heard)
-if n == 0 or m < 4: print("null"); sys.exit()
+    for a, b in (("ं", "न"), ("ँ", "न"), ("ॉ", "ो"), ("ॅ", "े")): w = w.replace(a, b)
+    return w
 sim = lambda a, b: difflib.SequenceMatcher(None, a, b).ratio() if a and b else 0
-G1, G2 = -0.25, -0.12  # skip lyric word / skip heard word
+
+# ---- 1) vocals only ----
+src = wav
+try:
+    out = "/tmp/sep"; shutil.rmtree(out, ignore_errors=True)
+    subprocess.run([sys.executable, "-m", "demucs", "--two-stems=vocals", "-n", "htdemucs", "-o", out, wav], check=True, timeout=900,
+                   stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    v = os.path.join(out, "htdemucs", os.path.splitext(os.path.basename(wav))[0], "vocals.wav")
+    if os.path.exists(v): src = v; print("vocals separated ✓", file=sys.stderr)
+except Exception as e:
+    print("demucs skipped:", e, file=sys.stderr)
+
+# ---- 2) Whisper ----
+from faster_whisper import WhisperModel
+model = None
+for name in (os.environ.get("WHISPER", "large-v3-turbo"), "medium"):
+    try: model = WhisperModel(name, device="cpu", compute_type="int8", cpu_threads=4); print("whisper:", name, file=sys.stderr); break
+    except Exception as e: print("whisper load failed", name, e, file=sys.stderr)
+segs, info = model.transcribe(src, language="hi", word_timestamps=True, beam_size=5, vad_filter=False,
+                              condition_on_previous_text=False, initial_prompt=" ".join(lines[:6]))
+raw = [(w.word.strip(), w.start, w.end) for s in segs for w in (s.words or []) if norm(w.word)]
+print("heard:", " ".join(r[0] for r in raw), file=sys.stderr)
+if len(raw) < 4: print("null"); sys.exit()
+
+# ---- 3a) does it follow our lyrics? (global alignment) ----
+toks = [(li, norm(w)) for li, l in enumerate(lines) for w in l.split()]
+heard = [(norm(w), s) for w, s, e in raw]
+n, m = len(toks), len(heard)
+G1, G2 = -0.25, -0.12
 D = [[0.0] * (m + 1) for _ in range(n + 1)]; P = [[0] * (m + 1) for _ in range(n + 1)]
 for i in range(1, n + 1): D[i][0] = D[i - 1][0] + G1; P[i][0] = 1
 for j in range(1, m + 1): D[0][j] = D[0][j - 1] + G2; P[0][j] = 2
@@ -37,16 +62,42 @@ while i > 0 and j > 0:
 known = [k for k in range(n) if t[k] is not None]
 matched = len(known) / n
 print(f"matched {len(known)}/{n}", file=sys.stderr)
-if matched < 0.3: print("null"); sys.exit()
-# fill gaps by interpolation (0.35 s/word outside the known range), keep it increasing
-for k in range(n):
-    if t[k] is not None: continue
-    a = max([q for q in known if q < k], default=None); b = min([q for q in known if q > k], default=None)
-    if a is not None and b is not None: t[k] = t[a] + (t[b] - t[a]) * (k - a) / (b - a)
-    elif a is not None: t[k] = t[a] + 0.35 * (k - a)
-    else: t[k] = max(0, t[b] - 0.35 * (b - k))
-for k in range(1, n): t[k] = max(t[k], t[k - 1] + 0.05)
-out = []; k = 0
-for li, l in enumerate(lines):
-    w = [round(t[k + q], 3) for q in range(len(l.split()))]; k += len(w); out.append({"t": w[0] if w else (out[-1]["t"] + 2 if out else 0), "w": w})
-print(json.dumps({"matched": round(matched, 3), "lines": out}))
+
+if matched >= 0.85:
+    for k in range(n):
+        if t[k] is not None: continue
+        a = max([q for q in known if q < k], default=None); b = min([q for q in known if q > k], default=None)
+        if a is not None and b is not None: t[k] = t[a] + (t[b] - t[a]) * (k - a) / (b - a)
+        elif a is not None: t[k] = t[a] + 0.35 * (k - a)
+        else: t[k] = max(0, t[b] - 0.35 * (b - k))
+    for k in range(1, n): t[k] = max(t[k], t[k - 1] + 0.05)
+    out = []; k = 0
+    for li, l in enumerate(lines):
+        w = [round(t[k + q], 3) for q in range(len(l.split()))]; k += len(w)
+        out.append({"t": w[0] if w else (out[-1]["t"] + 2 if out else 0), "w": w})
+    print(json.dumps({"mode": "lyrics", "matched": round(matched, 3), "lines": out})); sys.exit()
+
+# ---- 3b) show what was actually sung ----
+vocab = {}
+for l in lines:
+    for w in l.split():
+        c = re.sub(r"[,।!?…\.—–\-\"']+$", "", w)
+        if norm(c): vocab.setdefault(norm(c), c)
+def snap(w):
+    nw = norm(w); best, bv = None, 0
+    for k, v in vocab.items():
+        r = sim(nw, k)
+        if r > bv: best, bv = v, r
+    return best if bv >= 0.6 else re.sub(r"[^ऀ-ॿ।?!,]", "", w)
+words = [(snap(w), s, e) for w, s, e in raw]
+groups, cur = [], []
+for k, (w, s, e) in enumerate(words):
+    if cur and (s - cur[-1][2] > 0.55 or len(cur) >= 6): groups.append(cur); cur = []
+    cur.append((w, s, e))
+if cur: groups.append(cur)
+out = []
+for g in groups:
+    text = " ".join(x[0] for x in g)
+    li = max(range(len(lines)), key=lambda q: sim(norm(text), norm(lines[q])))
+    out.append({"text": text, "t": round(g[0][1], 3), "w": [round(x[1], 3) for x in g], "li": li})
+print(json.dumps({"mode": "heard", "matched": round(matched, 3), "lines": out}))

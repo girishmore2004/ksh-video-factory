@@ -70,9 +70,11 @@ jobs:
       - name: Whisper model cache (lyrics sync)
         uses: actions/cache@v4
         with:
-          path: ~/.cache/huggingface
-          key: whisper-medium-v1
-      - run: npm i playwright@1.49.1 && pip install -q faster-whisper==1.1.1 requests edge-tts
+          path: |
+            ~/.cache/huggingface
+            ~/.cache/torch
+          key: whisper-turbo-demucs-v1
+      - run: npm i playwright@1.49.1 && pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu && pip install -q faster-whisper==1.1.1 requests edge-tts demucs
       - name: Naya idea + video banao (apne alag server par)
         run: node render.mjs "${{ inputs.type || 'song' }}" 1 "${{ inputs.custom }}"
       - uses: actions/upload-artifact@v4
