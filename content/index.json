@@ -256,5 +256,12 @@
   "title": "🎵 Song 350: Yaad Jaga (याद जगा)",
   "vibe": "slow",
   "ai": true
+ },
+ {
+  "file": "song360.json",
+  "type": "song",
+  "title": "🎵 Song 360: Chaar Gadde (चार गद्दे)",
+  "vibe": "fast",
+  "ai": true
  }
 ]
