@@ -31,9 +31,20 @@ model = None
 for name in (os.environ.get("WHISPER", "large-v3-turbo"), "medium"):
     try: model = WhisperModel(name, device="cpu", compute_type="int8", cpu_threads=4); print("whisper:", name, file=sys.stderr); break
     except Exception as e: print("whisper load failed", name, e, file=sys.stderr)
-segs, info = model.transcribe(src, language="hi", word_timestamps=True, beam_size=5, vad_filter=False,
-                              condition_on_previous_text=False, initial_prompt=" ".join(lines[:6]))
-raw = [(w.word.strip(), w.start, w.end) for s in segs for w in (s.words or []) if norm(w.word)]
+raw = []
+# faster-whisper sometimes crashes on an empty segment while timing words -> retry with other settings / the full mix
+for audio, vad, beam in ((src, False, 5), (src, True, 5), (wav, True, 1), (wav, False, 1)):
+    got = []
+    try:
+        segs, info = model.transcribe(audio, language="hi", word_timestamps=True, beam_size=beam, vad_filter=vad,
+                                      condition_on_previous_text=False, initial_prompt=" ".join(lines[:6]))
+        for sg in segs:
+            for w in (sg.words or []):
+                if norm(w.word): got.append((w.word.strip(), w.start, w.end))
+        raw = got; break
+    except Exception as e:
+        print(f"whisper pass failed ({'vocals' if audio == src else 'mix'}, vad={vad}): {str(e)[:120]}", file=sys.stderr)
+        if len(got) > len(raw): raw = got
 print("heard:", " ".join(r[0] for r in raw), file=sys.stderr)
 if len(raw) < 4: print("null"); sys.exit()
 

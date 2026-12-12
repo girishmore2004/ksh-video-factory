@@ -162,9 +162,17 @@ ${catKey === "funny" ? COMEDY : catKey === "rap" ? RAP : ""}
 Score 1-10 each: story (concrete & real), depth (meaning that stays), hook (catchy & fresh), singability (4-7 words, rhyme, flow), language (correct, natural), originality (not like any existing song).
 Then REWRITE every line that is generic, clichéd, grammatically wrong, too long, or does not move the story — keep the same JSON keys and the same number of lines per key. Keep the hook as the first chorus line.
 Return JSON: {"scores": {...}, "notes": "one line", "lyrics": {same keys as LYRICS JSON}}`);
-    if (ed && ed.lyrics && Array.isArray(ed.lyrics.chorus) && ed.lyrics.chorus.length >= 2) {
+    const apply = (ed, tag) => { if (ed && ed.lyrics && Array.isArray(ed.lyrics.chorus) && ed.lyrics.chorus.length >= 2) {
       for (const k of ["title_hi", "title_en", "intro", "verse", "verse2", "chorus", "buildup", "bridge", "break_line", "hl"]) if (ed.lyrics[k] != null && (typeof ed.lyrics[k] === "string" ? ed.lyrics[k] : ed.lyrics[k].length)) j[k] = ed.lyrics[k];
-      console.error(`✍ Editor scores: ${JSON.stringify(ed.scores || {})} — ${ed.notes || ""}`);
+      console.error(`✍ ${tag} scores: ${JSON.stringify(ed.scores || {})} — ${ed.notes || ""}`); return true; } return false; };
+    if (apply(ed, "Editor draft-1") && Math.min(...Object.values(ed.scores || { a: 0 }).map(Number).filter(x => !isNaN(x))) < 7) {
+      // second polish round on the rewritten lyrics
+      try { const ed2 = await ask(SYS, `Second round. You are the same strict editor. These lyrics were already rewritten once; make them truly great (target 8+/10 on every score) while keeping the story, the hook and the same JSON keys/line counts.
+${BRIEF}
+${CRAFT}
+${catKey === "funny" ? COMEDY : catKey === "rap" ? RAP : ""}
+LYRICS JSON: ${JSON.stringify(pick(j))}
+Return JSON: {"scores": {...scores of YOUR final version...}, "notes": "one line", "lyrics": {same keys}}`); apply(ed2, "Editor final"); } catch (e) { console.error("editor round 2 skipped:", e.message); }
     }
   } catch (e) { console.error("editor step skipped:", e.message); }
   if (brief && brief.comment_question && !j.cta) j.cta = brief.comment_question;
