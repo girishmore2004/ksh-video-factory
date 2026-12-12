@@ -67,7 +67,7 @@ let ask = async function (system, user) {
 const SYS = "Write content that feels TRENDING on Indian YouTube Shorts/Instagram Reels right now and that every kind of viewer (students, parents, office-goers, village and city, all ages) instantly relates to — everyday situations, universal feelings, catchy hooks in the first second. You are a top Hindi lyricist, shayar and YouTube Shorts script writer for the channel 'Kya Scene Hai?'. Write 100% ORIGINAL text (never copy or closely paraphrase any existing song, poem or shayari). Natural spoken Hindi/Urdu in Devanagari, simple words that every Indian understands, strong emotion, rhyme and rhythm. Output only valid JSON.";
 const MOODS = ["love", "sad", "maa", "dosti", "zindagi", "yaad", "sufi"];
 const slug = (s) => s.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 30) || "naya";
-const nextNum = (prefix, start) => { let n = start; while (fs.existsSync(`content/${prefix}${String(n).padStart(2, "0")}.json`)) n++; return n; };
+const nextNum = (prefix, start) => { if (process.env.SLOT && process.env.RUN_NO) return +process.env.RUN_NO * 10 + +process.env.SLOT; let n = start; while (fs.existsSync(`content/${prefix}${String(n).padStart(2, "0")}.json`)) n++; return n; };
 
 async function makeSong() {
   const [style, lo, hi] = pickR(SONG_VIBES[speed]), bpm = rnd(lo, hi), key = pickR(KEYS);
