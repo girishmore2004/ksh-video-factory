@@ -47,6 +47,13 @@ export const STORY_WORLDS = {
     "the Indian mother's 'bas ek minute' that turns into a full day of chores",
     "the friend who says 'paanch minute mein aa raha hoon' and is still at home",
     "a wedding where the DJ only knows three songs and every uncle wants the mic",
+    "friends at a roadside tea stall solving India's economy, cricket team selection and each other's love life with one cutting chai and zero money",
+    "the hostel friend who 'just checks the fridge' and every snack in the room disappears",
+    "a 'quick' family photo that takes 45 minutes because one aunty's eyes are always closed",
+    "the engineering friend who explains crypto, stocks and startups but borrows 20 rupees for the auto",
+    "a gym that is full on 1st January and empty by the 10th, the narrator being one of them",
+    "the online class where your mic was ON while you complained about the teacher",
+    "the relative who asks marks, salary and shaadi date in one breath at every function",
   ],
   horror: [
     "an old PG building where the lift stops at a floor that does not exist on the board",
@@ -61,6 +68,13 @@ export const WORLDS_FOR = {
   motivational: ["struggle", "city", "college"], funny: ["fun", "family", "college"], sports: ["struggle", "dosti"],
   heartbreak: ["love", "dosti", "city"], family: ["family", "college", "city"],
 };
+// extra rules for comedy songs (observational, deadpan, original — never copy any comedian's song or catchphrase)
+export const COMEDY = `COMEDY SONG RULES:
+- observational humour from ordinary desi life: the funnier because it is TRUE; the singer roasts himself and his friends, never a community, gender, religion, body or caste.
+- structure: setup in plain words → escalate with 3 absurd-but-real details (rule of three, the third is the funniest) → deadpan spoken punchline in the break that flips it.
+- the hook is a silly repeatable chant of 2-4 words that friends would shout together (invent a NEW one), repeated 2-3 times in the chorus.
+- dry, sarcastic, sing-talk delivery; short lines; at least one line that people will quote in comments.
+- never reuse any existing viral comedy song, comedian's catchphrase or show name.`;
 export function pickStory(genre, n) {
   const ws = WORLDS_FOR[genre] || Object.keys(STORY_WORLDS), all = ws.flatMap(w => STORY_WORLDS[w].map(s => [w, s]));
   return all[((n % all.length) + all.length) % all.length];

@@ -82,6 +82,8 @@ export const GENRES = {
     captions: [
       "quirky desi comedy song, playful, bouncy, tapori Bollywood, brass band, tuba bass, dholki, banjo, kazoo, cartoon sound effects, exaggerated dramatic male vocal, spoken comedic asides, catchy nonsense chorus",
       "retro 80s Bollywood disco comedy, funky bass, synth brass, clap, over-the-top dramatic vocals, spoken punchlines, record scratch stop",
+  "deadpan stand-up comedy song, simple acoustic guitar strum, ukulele, finger snaps, light cajon, monotone sing-talk male vocal, dry sarcastic delivery, live open-mic room feel, crowd-chant style repeated hook, spoken punchlines between lines",
+  "desi street chant comedy song, tea-stall vibe, steel glass clinks and table thumps as percussion, harmonium stabs, dholak, group of friends chanting the hook, playful sarcastic lead vocal, spoken roast lines",
     ],
     bpm: [[100, 116], [118, 130]], keys: ["C major", "G major", "F major"],
     scaffold: ["[chorus]", "[verse]", "[chorus]", "[break] [spoken]", "[chorus]"],

@@ -2,7 +2,7 @@
 // usage: node tools/new_idea.mjs <song|shayari|other> <random|slow|normal|fast>  -> prints the new content file name
 import fs from "fs";
 import { GENRES, ORDER } from "./genres.mjs";
-import { pickStory, CRAFT } from "./stories.mjs";
+import { pickStory, CRAFT, COMEDY } from "./stories.mjs";
 const [type = "song", vibeIn = "random", themeArg = ""] = process.argv.slice(2);
 const theme = themeArg === "" ? Math.floor(Math.random() * 6) : +themeArg;
 const pickR = (a) => a[Math.floor(Math.random() * a.length)], rnd = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
@@ -135,6 +135,7 @@ Music: ${style}, ${bpm} BPM, ${key}. Singer voice: ${/female/i.test(style) && !/
 Avoid these already-used titles/themes: ${used.join(" | ") || "none"}. ${TREND_NOTE}
 ${BRIEF}
 ${CRAFT}
+${catKey === "funny" ? COMEDY : ""}
 LYRIC RULES (very important — an AI singer will sing this, it skips lines that are long or awkward):
 - simple everyday spoken Hindi (light Hinglish ok), grammatically correct, natural word order, every line makes sense on its own
 - each line 4-7 words, easy to sing, AABB rhyme in verse and chorus; the chorus first line = the hook and starts with the hook word
@@ -157,6 +158,7 @@ Return JSON: {"title_hi": "1-3 word Hindi title (the hook word)", "title_en": "s
 ${BRIEF}
 ${CRAFT}
 LYRICS JSON: ${JSON.stringify(pick(j))}
+${catKey === "funny" ? COMEDY : ""}
 Score 1-10 each: story (concrete & real), depth (meaning that stays), hook (catchy & fresh), singability (4-7 words, rhyme, flow), language (correct, natural), originality (not like any existing song).
 Then REWRITE every line that is generic, clichéd, grammatically wrong, too long, or does not move the story — keep the same JSON keys and the same number of lines per key. Keep the hook as the first chorus line.
 Return JSON: {"scores": {...}, "notes": "one line", "lyrics": {same keys as LYRICS JSON}}`);
