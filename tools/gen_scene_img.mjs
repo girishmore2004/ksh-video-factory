@@ -16,17 +16,8 @@ for (const sp of ["Tongyi-MAI/Z-Image-Turbo", "mrfakename/Z-Image-Turbo"]) {
       const urls = [...JSON.stringify(r.data).matchAll(/"url":"([^"]+)"/g)].map(m => m[1]); const url = urls[urls.length - 1];
       if (!url) throw new Error("no image in result");
       const b = Buffer.from(await (await fetch(url)).arrayBuffer()); const out = `imgout/${k}.jpg`; fs.writeFileSync(out, b);
-      const v = spawnSync("python3", ["-c", `
-import json,sys
-sys.argv=['x']
-exec(open('tools/img_check.py').read().split('print(json.dumps({"ready": True}), flush=True)')[0])
-import io
-req={"path":"${out}","shot":${JSON.stringify(JSON.stringify(shot.slice(0, 280)))}}
-img=Image.open(req["path"]).convert("RGB")
-n={r["label"]:r["score"] for r in nsfw(img)}
-probs,_=clip_probs(img,BAD+GOOD); pb=sum(probs[:len(BAD)])
-mp,_=clip_probs(img,[req["shot"],"a portrait of a model posing for a fashion shoot","an abstract pattern","a blurry empty image"])
-print(json.dumps({"nsfw":n.get("nsfw",0),"bad":pb,"match":mp[0]}))`], { encoding: "utf8" });
+      const v = spawnSync("python3", ["tools/img_check.py"], { input: JSON.stringify({ path: out, prompt, shot: shot.slice(0, 280) }) + "\n", encoding: "utf8", timeout: 600000 });
+      if (v.status !== 0 && !v.stdout) console.log("checker error:", (v.stderr || "").slice(-400));
       const j = JSON.parse((v.stdout || "{}").trim().split("\n").pop() || "{}");
       console.log(`image ${k} from ${sp}: nsfw ${(j.nsfw ?? -1).toFixed?.(2)} bad ${(j.bad ?? -1).toFixed?.(2)} match ${(j.match ?? -1).toFixed?.(2)}`);
       if (j.nsfw < 0.25 && j.bad < 0.4 && j.match > 0.25) { console.log("✓ accepted"); process.exit(0); }
