@@ -1,0 +1,91 @@
+{
+ "title": "🎵 Song 161: Safar Ka Yaar (सफ़र का यार)",
+ "style": "song",
+ "mood": "dosti",
+ "gender": "male",
+ "fileName": "song-161-safar-ka-yaar-slow",
+ "songTitle": "सफ़र का यार",
+ "songEn": "Safar Ka Yaar",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 81,
+ "key": "F major",
+ "duration": 60,
+ "lang": "hi",
+ "vibe": "slow",
+ "caption": "Hindi sufi soul, soulful vocals, harmonium, tabla, soft strings, spiritual, slow build, 81 BPM, F major",
+ "lyrics": "[Chorus]\nचल मेरे यार, सफ़र सँवार\nखिड़की के पार, सपने हज़ार\nआधी सी सीट, दिल का संसार\nतू साथ रहे, क्या कहना यार\n\n[Verse]\nबस छूटी, धूल उड़ी राहों में\nतेरी हँसी घुली चाय की आहों में\nरेल की सीटी ने रात जगाई\nकंधे पे सिर रख, मंज़िल मुस्काई\n\n[Chorus]\nचल मेरे यार, सफ़र सँवार\nखिड़की के पार, सपने हज़ार\nआधी सी सीट, दिल का संसार\nतू साथ रहे, क्या कहना यार\n\n[Outro]",
+ "lines": [
+  {
+   "hi": "चल मेरे यार, सफ़र सँवार",
+   "sec": "Chorus",
+   "img": 0
+  },
+  {
+   "hi": "खिड़की के पार, सपने हज़ार",
+   "sec": "Chorus",
+   "img": 0
+  },
+  {
+   "hi": "आधी सी सीट, दिल का संसार",
+   "sec": "Chorus",
+   "img": 1
+  },
+  {
+   "hi": "तू साथ रहे, क्या कहना यार",
+   "sec": "Chorus",
+   "img": 1
+  },
+  {
+   "hi": "बस छूटी, धूल उड़ी राहों में",
+   "sec": "Verse",
+   "img": 2
+  },
+  {
+   "hi": "तेरी हँसी घुली चाय की आहों में",
+   "sec": "Verse",
+   "img": 2
+  },
+  {
+   "hi": "रेल की सीटी ने रात जगाई",
+   "sec": "Verse",
+   "img": 3
+  },
+  {
+   "hi": "कंधे पे सिर रख, मंज़िल मुस्काई",
+   "sec": "Verse",
+   "img": 3
+  },
+  {
+   "hi": "चल मेरे यार, सफ़र सँवार",
+   "sec": "Chorus",
+   "img": 4
+  },
+  {
+   "hi": "खिड़की के पार, सपने हज़ार",
+   "sec": "Chorus",
+   "img": 4
+  },
+  {
+   "hi": "आधी सी सीट, दिल का संसार",
+   "sec": "Chorus",
+   "img": 5
+  },
+  {
+   "hi": "तू साथ रहे, क्या कहना यार",
+   "sec": "Chorus",
+   "img": 5
+  }
+ ],
+ "hl": "यार",
+ "img": [
+  "commons:Indian friends sitting by a bus window",
+  "commons:Rural Indian bus journey through dusty road",
+  "commons:Indian railway platform at dusk",
+  "commons:Tea in clay cups at Indian train station",
+  "commons:Train window showing Indian countryside",
+  "commons:Friends sharing a seat on an Indian bus"
+ ],
+ "cta": "अपना सफ़र वाला यार कमेंट में बताओ।",
+ "theme": 5,
+ "scenes": []
+}

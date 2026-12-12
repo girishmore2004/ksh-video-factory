@@ -1,0 +1,91 @@
+{
+ "title": "🎵 Song 160: Sehra Sajda (सेहरा सजदा)",
+ "style": "song",
+ "mood": "sufi",
+ "gender": "female",
+ "fileName": "song-160-sehra-sajda-normal",
+ "songTitle": "सेहरा सजदा",
+ "songEn": "Sehra Sajda",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 96,
+ "key": "A minor",
+ "duration": 60,
+ "lang": "hi",
+ "vibe": "normal",
+ "caption": "Hindi indie folk pop, warm vocals, strummed guitar, claps, ukulele, light percussion, feel-good, 96 BPM, A minor",
+ "lyrics": "[Chorus]\nढोल बजे, दिल रब को पाए\nमेहंदी वाली रात रंग लाए\nहाथ उठे, सब ग़म मिट जाएँ\nसेहरे तले दो रूहें गाएँ\n\n[Verse]\nआँगन में झालर तारे टाँके\nचूड़ी छनके, हँसते काके\nहल्दी की खुशबू घर भर जाए\nदादी की दुआ चाँद बन जाए\n\n[Chorus]\nढोल बजे, दिल रब को पाए\nमेहंदी वाली रात रंग लाए\nहाथ उठे, सब ग़म मिट जाएँ\nसेहरे तले दो रूहें गाएँ\n\n[Outro]",
+ "lines": [
+  {
+   "hi": "ढोल बजे, दिल रब को पाए",
+   "sec": "Chorus",
+   "img": 0
+  },
+  {
+   "hi": "मेहंदी वाली रात रंग लाए",
+   "sec": "Chorus",
+   "img": 0
+  },
+  {
+   "hi": "हाथ उठे, सब ग़म मिट जाएँ",
+   "sec": "Chorus",
+   "img": 1
+  },
+  {
+   "hi": "सेहरे तले दो रूहें गाएँ",
+   "sec": "Chorus",
+   "img": 1
+  },
+  {
+   "hi": "आँगन में झालर तारे टाँके",
+   "sec": "Verse",
+   "img": 2
+  },
+  {
+   "hi": "चूड़ी छनके, हँसते काके",
+   "sec": "Verse",
+   "img": 2
+  },
+  {
+   "hi": "हल्दी की खुशबू घर भर जाए",
+   "sec": "Verse",
+   "img": 3
+  },
+  {
+   "hi": "दादी की दुआ चाँद बन जाए",
+   "sec": "Verse",
+   "img": 3
+  },
+  {
+   "hi": "ढोल बजे, दिल रब को पाए",
+   "sec": "Chorus",
+   "img": 4
+  },
+  {
+   "hi": "मेहंदी वाली रात रंग लाए",
+   "sec": "Chorus",
+   "img": 4
+  },
+  {
+   "hi": "हाथ उठे, सब ग़म मिट जाएँ",
+   "sec": "Chorus",
+   "img": 5
+  },
+  {
+   "hi": "सेहरे तले दो रूहें गाएँ",
+   "sec": "Chorus",
+   "img": 5
+  }
+ ],
+ "hl": "रब",
+ "img": [
+  "commons:Indian wedding courtyard with colorful lights",
+  "commons:henna decorated hands at Indian wedding",
+  "commons:Indian wedding dhol musicians",
+  "commons:Indian wedding sehra floral headpiece",
+  "commons:Indian family celebrating wedding in courtyard",
+  "commons:marigold garlands and wedding decorations India"
+ ],
+ "cta": "आपकी शादी की सबसे प्यारी याद कौन-सी है?",
+ "theme": 4,
+ "scenes": []
+}

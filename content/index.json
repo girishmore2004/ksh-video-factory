@@ -123,5 +123,40 @@
   "title": "🎵 Song 13: Online Dil (ऑनलाइन दिल)",
   "vibe": "fast",
   "ai": true
+ },
+ {
+  "file": "song160.json",
+  "type": "song",
+  "title": "🎵 Song 160: Sehra Sajda (सेहरा सजदा)",
+  "vibe": "normal",
+  "ai": true
+ },
+ {
+  "file": "song161.json",
+  "type": "song",
+  "title": "🎵 Song 161: Safar Ka Yaar (सफ़र का यार)",
+  "vibe": "slow",
+  "ai": true
+ },
+ {
+  "file": "song162.json",
+  "type": "song",
+  "title": "🎵 Song 162: Aakhri Local (आख़िरी लोकल)",
+  "vibe": "fast",
+  "ai": true
+ },
+ {
+  "file": "song163.json",
+  "type": "song",
+  "title": "🎵 Song 163: Bus Adday Ki Yaad (बस अड्डे की याद)",
+  "vibe": "normal",
+  "ai": true
+ },
+ {
+  "file": "song164.json",
+  "type": "song",
+  "title": "🎵 Song 164: Thandi Chai (ठंडी चाय)",
+  "vibe": "slow",
+  "ai": true
  }
 ]

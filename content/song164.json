@@ -1,0 +1,91 @@
+{
+ "title": "🎵 Song 164: Thandi Chai (ठंडी चाय)",
+ "style": "song",
+ "mood": "sad",
+ "gender": "male",
+ "fileName": "song-164-thandi-chai-slow",
+ "songTitle": "ठंडी चाय",
+ "songEn": "Thandi Chai",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 65,
+ "key": "C major",
+ "duration": 60,
+ "lang": "hi",
+ "vibe": "slow",
+ "caption": "Hindi sad piano ballad, emotional vocals, grand piano, cello, soft strings, cinematic reverb, 65 BPM, C major",
+ "lyrics": "[Chorus]\nभीगी खिड़की, ठंडी चाय\nतेरी याद फिर लौट के आई\nएक प्याली अब भी रखी है\nमेरी शाम वहीं पर अटकी है\n\n[Verse]\nछत पर बूँदें गिनता रहा\nकप से उठता धुआँ थम गया\nबस की खिड़की धुँधली हुई\nतेरी सीट खाली ही रही\n\n[Chorus]\nभीगी खिड़की, ठंडी चाय\nतेरी याद फिर लौट के आई\nएक प्याली अब भी रखी है\nमेरी शाम वहीं पर अटकी है\n\n[Outro]",
+ "lines": [
+  {
+   "hi": "भीगी खिड़की, ठंडी चाय",
+   "sec": "Chorus",
+   "img": 0
+  },
+  {
+   "hi": "तेरी याद फिर लौट के आई",
+   "sec": "Chorus",
+   "img": 0
+  },
+  {
+   "hi": "एक प्याली अब भी रखी है",
+   "sec": "Chorus",
+   "img": 1
+  },
+  {
+   "hi": "मेरी शाम वहीं पर अटकी है",
+   "sec": "Chorus",
+   "img": 1
+  },
+  {
+   "hi": "छत पर बूँदें गिनता रहा",
+   "sec": "Verse",
+   "img": 2
+  },
+  {
+   "hi": "कप से उठता धुआँ थम गया",
+   "sec": "Verse",
+   "img": 2
+  },
+  {
+   "hi": "बस की खिड़की धुँधली हुई",
+   "sec": "Verse",
+   "img": 3
+  },
+  {
+   "hi": "तेरी सीट खाली ही रही",
+   "sec": "Verse",
+   "img": 3
+  },
+  {
+   "hi": "भीगी खिड़की, ठंडी चाय",
+   "sec": "Chorus",
+   "img": 4
+  },
+  {
+   "hi": "तेरी याद फिर लौट के आई",
+   "sec": "Chorus",
+   "img": 4
+  },
+  {
+   "hi": "एक प्याली अब भी रखी है",
+   "sec": "Chorus",
+   "img": 5
+  },
+  {
+   "hi": "मेरी शाम वहीं पर अटकी है",
+   "sec": "Chorus",
+   "img": 5
+  }
+ ],
+ "hl": "चाय",
+ "img": [
+  "commons:monsoon rain on Indian window",
+  "commons:steaming glass cup of chai",
+  "commons:rainy evening Indian bus window",
+  "commons:empty bus seat India",
+  "commons:raindrops on rooftop India",
+  "commons:lonely person drinking tea by window"
+ ],
+ "cta": "तुम्हारी बारिश वाली याद कौन-सी है?",
+ "theme": 2,
+ "scenes": []
+}

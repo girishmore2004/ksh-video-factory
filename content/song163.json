@@ -1,0 +1,91 @@
+{
+ "title": "🎵 Song 163: Bus Adday Ki Yaad (बस अड्डे की याद)",
+ "style": "song",
+ "mood": "yaad",
+ "gender": "male",
+ "fileName": "song-163-bus-adday-ki-yaad-normal",
+ "songTitle": "बस अड्डे की याद",
+ "songEn": "Bus Adday Ki Yaad",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 94,
+ "key": "A minor",
+ "duration": 60,
+ "lang": "hi",
+ "vibe": "normal",
+ "caption": "Hindi R&B pop, smooth vocals, groovy bass, finger snaps, modern drums, warm pads, 94 BPM, A minor",
+ "lyrics": "[Chorus]\nतेरी याद, बस अड्डे वाली शाम\nधूल भरी राह, होंठों पे नाम\nछोटे शहर से निकले अरमान\nदूर सही, दिल में तू मेहमान\n\n[Verse]\nआख़िरी बस ने धुआँ उड़ाया\nछत पर माँ ने हाथ हिलाया\nजेब में सिक्के, आँखों में शहर\nतेरी हँसी चली मेरे संग-संग\n\n[Chorus]\nतेरी याद, बस अड्डे वाली शाम\nधूल भरी राह, होंठों पे नाम\nछोटे शहर से निकले अरमान\nदूर सही, दिल में तू मेहमान\n\n[Outro]",
+ "lines": [
+  {
+   "hi": "तेरी याद, बस अड्डे वाली शाम",
+   "sec": "Chorus",
+   "img": 0
+  },
+  {
+   "hi": "धूल भरी राह, होंठों पे नाम",
+   "sec": "Chorus",
+   "img": 0
+  },
+  {
+   "hi": "छोटे शहर से निकले अरमान",
+   "sec": "Chorus",
+   "img": 1
+  },
+  {
+   "hi": "दूर सही, दिल में तू मेहमान",
+   "sec": "Chorus",
+   "img": 1
+  },
+  {
+   "hi": "आख़िरी बस ने धुआँ उड़ाया",
+   "sec": "Verse",
+   "img": 2
+  },
+  {
+   "hi": "छत पर माँ ने हाथ हिलाया",
+   "sec": "Verse",
+   "img": 2
+  },
+  {
+   "hi": "जेब में सिक्के, आँखों में शहर",
+   "sec": "Verse",
+   "img": 3
+  },
+  {
+   "hi": "तेरी हँसी चली मेरे संग-संग",
+   "sec": "Verse",
+   "img": 3
+  },
+  {
+   "hi": "तेरी याद, बस अड्डे वाली शाम",
+   "sec": "Chorus",
+   "img": 4
+  },
+  {
+   "hi": "धूल भरी राह, होंठों पे नाम",
+   "sec": "Chorus",
+   "img": 4
+  },
+  {
+   "hi": "छोटे शहर से निकले अरमान",
+   "sec": "Chorus",
+   "img": 5
+  },
+  {
+   "hi": "दूर सही, दिल में तू मेहमान",
+   "sec": "Chorus",
+   "img": 5
+  }
+ ],
+ "hl": "याद",
+ "img": [
+  "commons:Indian small town bus station at dusk",
+  "commons:rural India bus leaving dusty road",
+  "commons:Indian mother waving from rooftop",
+  "commons:coins in a young man's hand India",
+  "commons:small town rooftop evening India",
+  "commons:Indian bus window sunset countryside"
+ ],
+ "cta": "तुम्हारा छोटा शहर कौन-सा है?",
+ "theme": 1,
+ "scenes": []
+}
