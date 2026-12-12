@@ -52,9 +52,9 @@ jobs:
           path: |
             ~/.cache/huggingface
             ~/.cache/torch
-          key: whisper-turbo-demucs-v1
+          key: whisper-turbo-demucs-clip-v2
       - if: steps.chk.outputs.done != '1'
-        run: (command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)) && npm i playwright@1.49.1 && pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu && pip install -q faster-whisper==1.1.1 requests edge-tts demucs
+        run: (command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)) && npm i playwright@1.49.1 && pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu && pip install -q faster-whisper==1.1.1 requests edge-tts demucs transformers pillow
       - name: Naya idea + video banao (apne alag server par)
         if: steps.chk.outputs.done != '1'
         run: node render.mjs "${{ inputs.type }}" 1 "${{ inputs.custom }}"

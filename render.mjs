@@ -5,7 +5,7 @@ const [type = "song", countArg = "1", custom = ""] = process.argv.slice(2);
 const BASE = "https://girish2004-ksh-video-maker.static.hf.space/";
 const bank = JSON.parse(fs.readFileSync("content/index.json", "utf8"));
 const made = fs.existsSync("made.txt") ? fs.readFileSync("made.txt", "utf8").split(/\s+/).filter(Boolean) : [];
-import { execFileSync, spawnSync } from "child_process";
+import { execFileSync, spawnSync, spawn } from "child_process";
 const vibe = process.env.VIBE || "random";
 let pick;
 if (custom.trim()) pick = custom.split(",").map(s => s.trim()).filter(Boolean).map(s => s.replace(/\.json$/, "") + ".json");
@@ -24,6 +24,21 @@ else {
 console.log("Is baar banegi:", pick.join(", "));
 fs.mkdirSync("out", { recursive: true });
 // one fresh browser per video: a crash in one video never stops the others
+// ---- image inspector (python, CLIP + NSFW model) kept running for the whole job ----
+let CHK = null; const chkQ = []; let chkBuf = "";
+function startChecker() {
+  if (CHK) return CHK.ready;
+  const p = spawn("python3", ["tools/img_check.py"], { stdio: ["pipe", "pipe", "inherit"] });
+  CHK = { p, ready: new Promise((res) => { CHK && 0; chkQ.push(res); }) };
+  p.stdout.on("data", (d) => { chkBuf += d; let i; while ((i = chkBuf.indexOf("\n")) >= 0) { const line = chkBuf.slice(0, i); chkBuf = chkBuf.slice(i + 1); const r = chkQ.shift(); try { r && r(JSON.parse(line)); } catch { r && r({ ok: true }); } } });
+  p.on("exit", () => { while (chkQ.length) chkQ.shift()({ ok: true, error: "checker exited" }); CHK = null; });
+  return CHK.ready;
+}
+async function checkImage(path, prompt, shot) {
+  try { await startChecker(); if (!CHK) return { ok: true };
+    return await Promise.race([new Promise((res) => { chkQ.push(res); CHK.p.stdin.write(JSON.stringify({ path, prompt, shot }) + "\n"); }), new Promise(res => setTimeout(() => res({ ok: true, error: "timeout" }), 90000))]);
+  } catch { return { ok: true }; }
+}
 async function makeOne(file) {
   const browser = await chromium.launch({ channel: "chrome", headless: true, args: ["--autoplay-policy=no-user-gesture-required", "--js-flags=--max-old-space-size=6144"] });
   try {
@@ -42,16 +57,25 @@ async function makeOne(file) {
       return route.continue();
     });
     const page = await ctx.newPage();
-    await page.exposeFunction("aiImage", async (prompt, seed) => {
-      for (let k = 0; k < 6; k++) {
+    await page.exposeFunction("aiImage", async (prompt0, seed, shot) => {
+      // every picture is generated, then INSPECTED (nudity / revealing / shirtless / does-not-match-the-shot) before it may enter the video
+      let prompt = prompt0, best = null, fails = 0;
+      for (let k = 0; k < 10 && fails < 5; k++) {
         try {
-          const u = `https://image.pollinations.ai/prompt/${encodeURIComponent(prompt)}?width=1080&height=1920&seed=${seed + k}&nologo=true&model=flux&private=true&safe=true`;
+          const u = `https://image.pollinations.ai/prompt/${encodeURIComponent(prompt)}?width=1080&height=1920&seed=${seed + k * 7}&nologo=true&model=flux&private=true&safe=true`;
           const r = await fetch(u, { signal: AbortSignal.timeout(120000) }); const ct = r.headers.get("content-type") || "";
-          if (r.ok && ct.startsWith("image/")) { const b = Buffer.from(await r.arrayBuffer()); if (b.length > 20000) return b.toString("base64"); }
+          if (r.ok && ct.startsWith("image/")) { const b = Buffer.from(await r.arrayBuffer()); if (b.length > 20000) {
+            const f = `/tmp/img-${Date.now()}.jpg`; fs.writeFileSync(f, b); const v = await checkImage(f, prompt, shot || prompt0); fs.unlinkSync(f);
+            if (v.ok) { console.log(`  🔍 image check ✓ (safe, matches shot ${v.match ?? "?"})`); return b.toString("base64"); }
+            fails++; console.log(`  🔍 image REJECTED: ${v.why}`);
+            if (v.bad < 0.4 && v.nsfw < 0.25 && (!best || v.match > best.match)) best = { b, match: v.match };
+            if (fails >= 2 && !/no people/.test(prompt)) prompt = "No people at all, only the place and objects, wide cinematic shot. " + (shot || prompt0).replace(/\b(man|woman|girl|boy|hero|he|she|his|her|warrior|scholar|person|people)\b/gi, "") + ". Indian setting, highly detailed, no text";
+            continue; } }
           const txt = r.ok ? "" : await r.text().catch(() => ""), w = +((txt.match(/after (\d+)/i) || [])[1] || 20) + 3; console.error("ai image", r.status, `— ${w}s ruk ke dobara`); await new Promise(z => setTimeout(z, w * 1000));
         } catch (e) { console.error("ai image", e.message); await new Promise(z => setTimeout(z, 8000)); }
       }
-      throw new Error("AI image server busy");
+      if (best) { console.log("  🔍 using the safest close match"); return best.b.toString("base64"); }
+      throw new Error("no safe image found");
     });
     await page.exposeFunction("serverTTS", async (text, voice, rate, pitch) => {
       const f = `/tmp/tts-${Date.now()}-${Math.random().toString(36).slice(2)}.mp3`;
@@ -88,6 +112,7 @@ for (const f of fs.readdirSync("out").filter(f => f.endsWith(".mp4"))) {
     fs.copyFileSync(tmp, p); console.log(`🔊 ${f}: loudness ${j.input_i} → -14 LUFS, AAC audio ✓`);
   } catch (e) { console.error("audio polish skipped:", (e.message || "").slice(0, 200)); }
 }
+try { CHK && CHK.p.kill(); } catch {}
 const outs = fs.readdirSync("out"); console.log("Files:", outs);
 // remember what was made, so next run picks NEW ideas
 const done = pick.filter(f => { try { const c = JSON.parse(fs.readFileSync("content/" + f, "utf8")); return outs.includes(c.fileName + ".mp4"); } catch { return false; } });

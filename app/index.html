@@ -960,7 +960,7 @@ async function aiPic(q) {
   const hero = CFG && CFG.hero && !epic && !/no people|empty|object|hands only/i.test(q) ? ` Main character (same person in every shot): ${CFG.hero}.` : "";
   const prompt = `${epic ? "Epic wide cinematic matte painting, figures small in the frame or seen from behind as armoured silhouettes, no close-up bodies. " : ""}Fully clothed, modest, family-friendly image. ${q}.${hero} Indian setting. ${look}. ${toon ? "stylised illustration, bold clean shapes" : "cinematic film still, 35mm, shallow depth of field, photorealistic"}, vertical 9:16, highly detailed, family-friendly, everyone modestly and fully clothed${CFG && CFG.genre === "itihaas" ? ", respectful epic mythology/history painting style, traditional ancient Indian attire and armour, faces in shadow or silhouette, no modern clothes" : ""}, no text, no watermark, no logos, no celebrities`;
   if (CFG && !CFG.__seed) CFG.__seed = Math.floor(Math.random() * 1e8);
-  const b64 = await window.aiImage(prompt, (CFG && CFG.__seed || 0) + Math.floor(Math.random() * 7)), bin = atob(b64), u = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i);
+  const b64 = await window.aiImage(prompt, (CFG && CFG.__seed || 0) + Math.floor(Math.random() * 7), q), bin = atob(b64), u = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i);
   const bmp = await createImageBitmap(new Blob([u])); credits.push(`AI-generated image (Pollinations / FLUX) — "${q}" — no third-party copyright`); return bmp;
 }
 async function anyPhoto(q) {
