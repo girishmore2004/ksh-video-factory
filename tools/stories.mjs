@@ -6,7 +6,6 @@ export const STORY_WORLDS = {
     "Eklavya (Mahabharata): a tribal boy refused by the royal teacher, learns archery alone before a clay statue, and gives his thumb as guru-dakshina without a single complaint",
     "Karna (Mahabharata): raised by a charioteer, mocked at the tournament for his birth, stays loyal to the friend who gave him respect, and gives away his divine armour to a beggar knowing it will cost his life",
     "Bhishma (Mahabharata): takes a lifelong vow for his father's happiness and lies on a bed of arrows waiting for the right moment to leave the world",
-    "Hanuman's leap to Lanka (Ramayana): doubts his own strength until reminded of it, then crosses the ocean for Sita's message",
     "Rani Lakshmibai of Jhansi (1857): with her infant son tied to her back, rides into battle refusing to give up her Jhansi",
     "Maharana Pratap and his horse Chetak at Haldighati: outnumbered, refuses to bow, the wounded horse leaps a stream to save its rider",
     "Chhatrapati Shivaji Maharaj: escapes from Agra hidden in a sweets basket and builds a swarajya fort by fort",
