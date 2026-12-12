@@ -270,5 +270,12 @@
   "title": "🎵 Song 370: Shunya (शून्य)",
   "vibe": "normal",
   "ai": true
+ },
+ {
+  "file": "song380.json",
+  "type": "song",
+  "title": "🎵 Song 380: Oonchi Chhalaang (ऊँची छलाँग)",
+  "vibe": "slow",
+  "ai": true
  }
 ]
