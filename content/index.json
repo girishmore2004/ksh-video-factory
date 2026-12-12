@@ -88,5 +88,26 @@
   "file": "cs21.json",
   "type": "other",
   "title": "Case Study 21: Tata Nano: Lakhtakia ka Sapna"
+ },
+ {
+  "file": "sh13.json",
+  "type": "shayari",
+  "title": "Shayari 13: One Umbrella Two Hearts",
+  "vibe": "normal",
+  "ai": true
+ },
+ {
+  "file": "sh14.json",
+  "type": "shayari",
+  "title": "Shayari 14: Lunchbox Last Bite",
+  "vibe": "fast",
+  "ai": true
+ },
+ {
+  "file": "sh15.json",
+  "type": "shayari",
+  "title": "Shayari 15: Ticket Wala Mod",
+  "vibe": "slow",
+  "ai": true
  }
 ]

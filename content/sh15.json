@@ -1,0 +1,132 @@
+{
+ "title": "Shayari 15: Ticket Wala Mod",
+ "fileName": "shayari-15-ticket-wala-mod-slow",
+ "style": "cinematic",
+ "mood": "zindagi",
+ "gender": "male",
+ "takhallus": "Kya Scene Hai?",
+ "theme": 4,
+ "reciteRate": -9,
+ "scoreBpm": 54,
+ "vibe": "slow",
+ "edgePitchM": -3,
+ "edgePitchF": 0,
+ "tag": "#zindagishayari",
+ "scenes": [
+  {
+   "type": "cHook",
+   "img": [
+    "commons:hand holding crumpled bus ticket",
+    "commons:Indian city bus window view"
+   ],
+   "data": {
+    "tag": "zindagi",
+    "text": "कभी बस का टिकट भी कुछ सिखा जाता है?",
+    "ro": "Kabhi bus ka ticket bhi kuch sikha jaata hai?"
+   },
+   "tts": "कभी बस का... टिकट भी कुछ सिखा जाता है?",
+   "caption": "Kabhi bus ka ticket bhi kuch sikha jaata hai?",
+   "pause": 0.6
+  },
+  {
+   "type": "cSher",
+   "img": [
+    "commons:worn bus ticket in hand",
+    "commons:blurred destination board bus"
+   ],
+   "data": {
+    "lines": [
+     {
+      "hi": "जेब में मुड़ा टिकट, मंज़िल का नाम धुँधला था,",
+      "ro": "Jeb mein muda ticket, manzil ka naam dhundhla tha,",
+      "hl": "टिकट"
+     }
+    ]
+   },
+   "tts": "जेब में मुड़ा टिकट... मंज़िल का नाम धुँधला था,",
+   "caption": "Jeb mein muda ticket, manzil ka naam dhundhla tha,",
+   "pause": 0.9
+  },
+  {
+   "type": "cSher",
+   "img": [
+    "commons:Indian bus window roadside fields",
+    "commons:changing road turn from bus"
+   ],
+   "data": {
+    "lines": [
+     {
+      "hi": "जेब में मुड़ा टिकट, मंज़िल का नाम धुँधला था,",
+      "ro": "Jeb mein muda ticket, manzil ka naam dhundhla tha,",
+      "hl": "टिकट"
+     },
+     {
+      "hi": "फिर भी खिड़की के बाहर हर मोड़ नया-सा खुला था।",
+      "ro": "Phir bhi khidki ke baahar har mod naya-sa khula tha.",
+      "hl": "मोड़"
+     }
+    ]
+   },
+   "tts": "फिर भी खिड़की... के बाहर हर मोड़ नया-सा खुला था।",
+   "caption": "Phir bhi khidki ke baahar har mod naya-sa khula tha.",
+   "pause": 1.3
+  },
+  {
+   "type": "cSher",
+   "img": [
+    "commons:passenger standing near bus exit",
+    "commons:busy bus aisle hurry"
+   ],
+   "data": {
+    "lines": [
+     {
+      "hi": "उतरने की जल्दी में, रास्ते को देखना भूल गए,",
+      "ro": "Utarne ki jaldi mein, raaste ko dekhna bhool gaye,",
+      "hl": "जल्दी"
+     }
+    ]
+   },
+   "tts": "उतरने की जल्दी में... रास्ते को देखना भूल गए,",
+   "caption": "Utarne ki jaldi mein, raaste ko dekhna bhool gaye,",
+   "pause": 0.9
+  },
+  {
+   "type": "cSher",
+   "img": [
+    "commons:bus reaching an unexpected stop",
+    "commons:passenger smiling by bus window"
+   ],
+   "data": {
+    "lines": [
+     {
+      "hi": "उतरने की जल्दी में, रास्ते को देखना भूल गए,",
+      "ro": "Utarne ki jaldi mein, raaste ko dekhna bhool gaye,",
+      "hl": "जल्दी"
+     },
+     {
+      "hi": "ज़िंदगी ने अगला स्टॉप बदला—हम चलते-चलते खिल गए।",
+      "ro": "Zindagi ne agla stop badla—hum chalte-chalte khil gaye.",
+      "hl": "खिल"
+     }
+    ]
+   },
+   "tts": "ज़िंदगी ने अगला... स्टॉप बदला—हम चलते-चलते खिल गए।",
+   "caption": "Zindagi ne agla stop badla—hum chalte-chalte khil gaye.",
+   "pause": 1.4
+  },
+  {
+   "type": "cOutro",
+   "img": [
+    "commons:Indian bus stop at golden hour",
+    "commons:person looking at bus route map"
+   ],
+   "data": {
+    "big": "आपकी ज़िंदगी का अगला स्टॉप क्या है? 🚌",
+    "sub": "Aapki zindagi ka agla stop kya hai?"
+   },
+   "tts": "रास्ता बदले तो बताइए—आपका अगला स्टॉप क्या है?",
+   "caption": "आपकी ज़िंदगी का अगला स्टॉप क्या है? 🚌",
+   "pause": 1
+  }
+ ]
+}

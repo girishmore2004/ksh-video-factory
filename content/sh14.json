@@ -1,0 +1,132 @@
+{
+ "title": "Shayari 14: Lunchbox Last Bite",
+ "fileName": "shayari-14-lunchbox-last-bite-fast",
+ "style": "cinematic",
+ "mood": "maa",
+ "gender": "female",
+ "takhallus": "Kya Scene Hai?",
+ "theme": 3,
+ "reciteRate": 3,
+ "scoreBpm": 80,
+ "vibe": "fast",
+ "edgePitchM": -3,
+ "edgePitchF": 0,
+ "tag": "#maashayari",
+ "scenes": [
+  {
+   "type": "cHook",
+   "img": [
+    "commons:Indian mother packing lunchbox in a small home kitchen",
+    "commons:warm candid Indian family morning"
+   ],
+   "data": {
+    "tag": "maa",
+    "text": "माँ अपने टिफ़िन में सबसे अच्छा हिस्सा किसके लिए बचाती है?",
+    "ro": "Maa apne tiffin mein sabse achchha hissa kiske liye bachati hai?"
+   },
+   "tts": "माँ अपने टिफ़िन... में सबसे अच्छा हिस्सा किसके लिए बचाती है?",
+   "caption": "Maa apne tiffin mein sabse achchha hissa kiske liye bachati hai?",
+   "pause": 0.6
+  },
+  {
+   "type": "cSher",
+   "img": [
+    "commons:homemade paratha placed in a steel lunchbox",
+    "commons:mother packing child's school lunch"
+   ],
+   "data": {
+    "lines": [
+     {
+      "hi": "मेरे डिब्बे में पराँठा रख, अपना कोना खाली रखती है,",
+      "ro": "Mere dibbe mein parantha rakh, apna kona khaali rakhti hai,",
+      "hl": "पराँठा"
+     }
+    ]
+   },
+   "tts": "मेरे डिब्बे में पराँठा रख... अपना कोना खाली रखती है,",
+   "caption": "Mere dibbe mein parantha rakh, apna kona khaali rakhti hai,",
+   "pause": 0.9
+  },
+  {
+   "type": "cSher",
+   "img": [
+    "commons:child returning home and mother asking about lunch",
+    "commons:Indian mother hiding hunger with a smile"
+   ],
+   "data": {
+    "lines": [
+     {
+      "hi": "मेरे डिब्बे में पराँठा रख, अपना कोना खाली रखती है,",
+      "ro": "Mere dibbe mein parantha rakh, apna kona khaali rakhti hai,",
+      "hl": "पराँठा"
+     },
+     {
+      "hi": "मैं लौटूँ तो पूछे, “खा लिया?”—खुद भूख छुपाकर हँसती है।",
+      "ro": "Main lautun to poochhe, “kha liya?”—khud bhookh chhupakar hansti hai.",
+      "hl": "भूख"
+     }
+    ]
+   },
+   "tts": "मैं लौटूँ तो पूछे... “खा लिया?”—खुद भूख छुपाकर हँसती है।",
+   "caption": "Main lautun to poochhe, “kha liya?”—khud bhookh chhupakar hansti hai.",
+   "pause": 1.3
+  },
+  {
+   "type": "cSher",
+   "img": [
+    "commons:mother's hand offering the last bite of food",
+    "commons:warm homemade meal close-up"
+   ],
+   "data": {
+    "lines": [
+     {
+      "hi": "उसकी हथेली की आख़िरी बाइट में घर का स्वाद उतर आता है,",
+      "ro": "Uski hatheli ki aakhiri bite mein ghar ka swaad utar aata hai,",
+      "hl": "हथेली"
+     }
+    ]
+   },
+   "tts": "उसकी हथेली की आख़िरी बाइट में घर का स्वाद उतर आता है... ",
+   "caption": "Uski hatheli ki aakhiri bite mein ghar ka swaad utar aata hai,",
+   "pause": 0.9
+  },
+  {
+   "type": "cSher",
+   "img": [
+    "commons:grown child opening mother's lunchbox",
+    "commons:nostalgic Indian home meal"
+   ],
+   "data": {
+    "lines": [
+     {
+      "hi": "उसकी हथेली की आख़िरी बाइट में घर का स्वाद उतर आता है,",
+      "ro": "Uski hatheli ki aakhiri bite mein ghar ka swaad utar aata hai,",
+      "hl": "हथेली"
+     },
+     {
+      "hi": "बड़ा हो जाऊँ, फिर भी माँ का टिफ़िन मुझे बच्चा कर जाता है।",
+      "ro": "Bada ho jaaun, phir bhi maa ka tiffin mujhe bachcha kar jaata hai.",
+      "hl": "टिफ़िन"
+     }
+    ]
+   },
+   "tts": "बड़ा हो जाऊँ... फिर भी माँ का टिफ़िन मुझे बच्चा कर जाता है।",
+   "caption": "Bada ho jaaun, phir bhi maa ka tiffin mujhe bachcha kar jaata hai.",
+   "pause": 1.4
+  },
+  {
+   "type": "cOutro",
+   "img": [
+    "commons:empty steel lunchbox beside mother and child",
+    "commons:emotional Indian family kitchen"
+   ],
+   "data": {
+    "big": "आपके टिफ़िन में माँ क्या रखती थीं? ❤️",
+    "sub": "Aapke tiffin mein maa kya rakhti thi?"
+   },
+   "tts": "बताइए, आपके टिफ़िन में माँ क्या रखती थीं?",
+   "caption": "आपके टिफ़िन में माँ क्या रखती थीं? ❤️",
+   "pause": 1
+  }
+ ]
+}

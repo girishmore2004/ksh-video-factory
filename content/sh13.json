@@ -1,0 +1,132 @@
+{
+ "title": "Shayari 13: One Umbrella Two Hearts",
+ "fileName": "shayari-13-one-umbrella-two-hearts-normal",
+ "style": "cinematic",
+ "mood": "love",
+ "gender": "male",
+ "takhallus": "Kya Scene Hai?",
+ "theme": 2,
+ "reciteRate": -3,
+ "scoreBpm": 66,
+ "vibe": "normal",
+ "edgePitchM": -3,
+ "edgePitchF": 0,
+ "tag": "#mohabbatshayari",
+ "scenes": [
+  {
+   "type": "cHook",
+   "img": [
+    "commons:young couple sharing umbrella at Indian bus stop",
+    "commons:monsoon bus stop India cinematic"
+   ],
+   "data": {
+    "tag": "mohabbat",
+    "text": "क्या एक छोटी-सी छतरी प्यार की पूरी कहानी कह सकती है?",
+    "ro": "Kya ek chhoti-si chhatri pyaar ki poori kahani keh sakti hai?"
+   },
+   "tts": "क्या एक छोटी-सी... छतरी प्यार की पूरी कहानी कह सकती है?",
+   "caption": "Kya ek chhoti-si chhatri pyaar ki poori kahani keh sakti hai?",
+   "pause": 0.6
+  },
+  {
+   "type": "cSher",
+   "img": [
+    "commons:close up of hands holding umbrella in rain",
+    "commons:Indian couple under umbrella street"
+   ],
+   "data": {
+    "lines": [
+     {
+      "hi": "बस-स्टॉप की छतरी में तुमने आधी जगह दी,",
+      "ro": "Bus-stop ki chhatri mein tumne aadhi jagah di,",
+      "hl": "छतरी"
+     }
+    ]
+   },
+   "tts": "बस-स्टॉप की छतरी में तुमने आधी जगह दी... ",
+   "caption": "Bus-stop ki chhatri mein tumne aadhi jagah di,",
+   "pause": 0.9
+  },
+  {
+   "type": "cSher",
+   "img": [
+    "commons:smiling couple in rain at dusk",
+    "commons:rainy Indian street evening lights"
+   ],
+   "data": {
+    "lines": [
+     {
+      "hi": "बस-स्टॉप की छतरी में तुमने आधी जगह दी,",
+      "ro": "Bus-stop ki chhatri mein tumne aadhi jagah di,",
+      "hl": "छतरी"
+     },
+     {
+      "hi": "बारिश ने राह भिगोई, तुम्हारी हँसी ने शाम सजा दी।",
+      "ro": "Baarish ne raah bhigoi, tumhari hansi ne shaam saja di.",
+      "hl": "हँसी"
+     }
+    ]
+   },
+   "tts": "बारिश ने राह भिगोई... तुम्हारी हँसी ने शाम सजा दी।",
+   "caption": "Baarish ne raah bhigoi, tumhari hansi ne shaam saja di.",
+   "pause": 1.3
+  },
+  {
+   "type": "cSher",
+   "img": [
+    "commons:wet shoes at home doorway after rain",
+    "commons:warm sunlight entering Indian home"
+   ],
+   "data": {
+    "lines": [
+     {
+      "hi": "घर पहुँचा तो जूता भीगा, पर दिल में धूप उतर आई,",
+      "ro": "Ghar pahuncha toh joota bheega, par dil mein dhoop utar aayi,",
+      "hl": "धूप"
+     }
+    ]
+   },
+   "tts": "घर पहुँचा तो जूता भीगा... पर दिल में धूप उतर आई,",
+   "caption": "Ghar pahuncha toh joota bheega, par dil mein dhoop utar aayi,",
+   "pause": 0.9
+  },
+  {
+   "type": "cSher",
+   "img": [
+    "commons:shared umbrella romantic memory India",
+    "commons:couple walking in monsoon rain"
+   ],
+   "data": {
+    "lines": [
+     {
+      "hi": "घर पहुँचा तो जूता भीगा, पर दिल में धूप उतर आई,",
+      "ro": "Ghar pahuncha toh joota bheega, par dil mein dhoop utar aayi,",
+      "hl": "धूप"
+     },
+     {
+      "hi": "तुमने बस छतरी बाँटी थी—मैंने उम्र भर की बात बनाई।",
+      "ro": "Tumne bas chhatri baanti thi—maine umr bhar ki baat banayi.",
+      "hl": "उम्र"
+     }
+    ]
+   },
+   "tts": "तुमने बस छतरी... बाँटी थी—मैंने उम्र भर की बात बनाई।",
+   "caption": "Tumne bas chhatri baanti thi—maine umr bhar ki baat banayi.",
+   "pause": 1.4
+  },
+  {
+   "type": "cOutro",
+   "img": [
+    "commons:Indian monsoon memory comments reel background",
+    "commons:colorful umbrella rainy street India"
+   ],
+   "data": {
+    "big": "तुम्हारी ऐसी याद कौन-सी है? ☔",
+    "sub": "Tumhari aisi yaad kaun-si hai?"
+   },
+   "tts": "बताओ, तुम्हारी ऐसी छोटी-सी याद कौन-सी है?",
+   "caption": "तुम्हारी ऐसी याद कौन-सी है? ☔",
+   "pause": 1
+  }
+ ]
+}
