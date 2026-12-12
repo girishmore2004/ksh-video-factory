@@ -1,7 +1,8 @@
 // Writes a brand-new video idea with GitHub Models (free with the workflow's GITHUB_TOKEN). Falls back to the content bank.
 // usage: node tools/new_idea.mjs <song|shayari|other> <random|slow|normal|fast>  -> prints the new content file name
 import fs from "fs";
-const [type = "song", vibeIn = "random"] = process.argv.slice(2);
+const [type = "song", vibeIn = "random", themeArg = ""] = process.argv.slice(2);
+const theme = themeArg === "" ? Math.floor(Math.random() * 6) : +themeArg;
 const pickR = (a) => a[Math.floor(Math.random() * a.length)], rnd = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
 const speed = vibeIn === "random" ? pickR(["slow", "normal", "fast"]) : vibeIn;
 const index = JSON.parse(fs.readFileSync("content/index.json", "utf8"));
@@ -42,9 +43,19 @@ async function ask(system, user) {
       console.error("idea by", model); return JSON.parse(c);
     } catch (e) { console.error(model, url, e.message); }
   }
-  throw new Error("GitHub Models not reachable");
+  // free public fallback (no key): Pollinations OpenAI-compatible endpoint
+  for (const model of ["openai-large", "openai"]) {
+    try {
+      const r = await fetch("https://text.pollinations.ai/openai", { method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ model, seed: Math.floor(Math.random() * 1e9), response_format: { type: "json_object" }, messages: [{ role: "system", content: system }, { role: "user", content: user }] }) });
+      const txt = await r.text(); if (!r.ok) { console.error("pollinations", model, r.status, txt.slice(0, 150)); continue; }
+      const j = JSON.parse(txt); const c = j.choices[0].message.content.trim().replace(/^```(json)?|```$/g, "");
+      console.error("idea by pollinations/" + model); return JSON.parse(c);
+    } catch (e) { console.error("pollinations", model, e.message); }
+  }
+  throw new Error("AI writer not reachable");
 }
-const SYS = "You are a top Hindi lyricist, shayar and YouTube Shorts script writer for the channel 'Kya Scene Hai?'. Write 100% ORIGINAL text (never copy or closely paraphrase any existing song, poem or shayari). Natural spoken Hindi/Urdu in Devanagari, simple words that every Indian understands, strong emotion, rhyme and rhythm. Output only valid JSON.";
+const SYS = "Write content that feels TRENDING on Indian YouTube Shorts/Instagram Reels right now and that every kind of viewer (students, parents, office-goers, village and city, all ages) instantly relates to — everyday situations, universal feelings, catchy hooks in the first second. You are a top Hindi lyricist, shayar and YouTube Shorts script writer for the channel 'Kya Scene Hai?'. Write 100% ORIGINAL text (never copy or closely paraphrase any existing song, poem or shayari). Natural spoken Hindi/Urdu in Devanagari, simple words that every Indian understands, strong emotion, rhyme and rhythm. Output only valid JSON.";
 const MOODS = ["love", "sad", "maa", "dosti", "zindagi", "yaad", "sufi"];
 const slug = (s) => s.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 30) || "naya";
 const nextNum = (prefix, start) => { let n = start; while (fs.existsSync(`content/${prefix}${String(n).padStart(2, "0")}.json`)) n++; return n; };
@@ -65,7 +76,7 @@ Return JSON: {"title_hi": "2-3 word Hindi title", "title_en": "same in Roman", "
   return [`song${n}.json`, { title: `🎵 Song ${n}: ${j.title_en} (${j.title_hi})`, style: "song", mood, gender: j.gender === "female" ? "female" : "male",
     fileName: `song-${n}-${slug(j.title_en)}-${speed}`, songTitle: j.title_hi, songEn: j.title_en, takhallus: "Kya Scene Hai? · Original Song",
     bpm, key, duration: 60, lang: "hi", vibe: speed, caption: `${style}, ${bpm} BPM, ${key}`, lyrics, lines, hl: j.hl, img: imgs.map(q => "commons:" + q),
-    cta: j.cta, scenes: [] }];
+    cta: j.cta, theme, scenes: [] }];
 }
 const tts = (hi) => hi.includes(",") ? hi.replace(/,\s*/, "... ") : hi.split(" ").map((w, i) => i === 2 ? w + "..." : w).join(" ");
 async function makeShayari() {
@@ -83,7 +94,7 @@ Return JSON: {"title_en": "3-4 word Roman title", "tag": "one word Roman tag lik
   const [a, b] = j.sher1, [c, d] = j.sher2, n = nextNum("sh", 13);
   const rate = { slow: -9, normal: -3, fast: 3 }[speed], sbpm = { slow: 54, normal: 66, fast: 80 }[speed];
   return [`sh${n}.json`, { title: `Shayari ${n}: ${j.title_en}`, fileName: `shayari-${n}-${slug(j.title_en)}-${speed}`, style: "cinematic", mood, gender,
-    takhallus: "Kya Scene Hai?", reciteRate: rate, scoreBpm: sbpm, vibe: speed, edgePitchM: -3, edgePitchF: 0, tag: "#" + j.tag + "shayari",
+    takhallus: "Kya Scene Hai?", theme, reciteRate: rate, scoreBpm: sbpm, vibe: speed, edgePitchM: -3, edgePitchF: 0, tag: "#" + j.tag + "shayari",
     scenes: [H, M(g(1), [a], 0.9), M(g(2), [a, b], 1.3), M(g(3), [c], 0.9), M(g(4), [c, d], 1.4),
       { type: "cOutro", img: g(5), data: { big: j.outro.big, sub: j.outro.sub }, tts: j.outro.tts, caption: j.outro.big, pause: 1.0 }] }];
 }
@@ -100,7 +111,7 @@ Return JSON: {"title": "Roman title", "hook": {"l1": "Roman 3-5 words", "l2": "B
     ...j.scenes.slice(0, 5).map(s => ({ type: "story", light: true, img: c(s.img), data: { year: s.year, head: s.head, sub: s.sub, hl: true }, tts: s.tts, caption: s.ro })),
     { type: "points", img: c(j.hook_img), data: { title: "Sabak", items: j.lesson.items.slice(0, 3) }, tts: j.lesson.tts, caption: j.lesson.ro },
     { type: "cta", img: c(j.hook_img), data: { t1: "Aisi kahaniyan", t2: "ROZ NAYI", t3: "Case Study Series", btn: "FOLLOW KARO", sub: "Comment: aapka sabak?" }, tts: j.cta.tts, caption: j.cta.ro }];
-  return [`cs${n}.json`, { title: `Case Study ${n}: ${j.title}`, fileName: `case-study-${n}-${slug(j.title)}-${speed}`, gapSec: 0.25, kokoroSpeed: 1.12, fx3d: true,
+  return [`cs${n}.json`, { title: `Case Study ${n}: ${j.title}`, fileName: `case-study-${n}-${slug(j.title)}-${speed}`, gapSec: 0.25, kokoroSpeed: 1.12, fx3d: true, theme,
     paceRate: { slow: 10, normal: 20, fast: 28 }[speed], vibe: speed, scenes: sc }];
 }
 try {

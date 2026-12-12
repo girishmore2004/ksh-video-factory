@@ -6,7 +6,7 @@
 <title>Kya Scene Hai? — Video Maker</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=Poppins:wght@400;600;700;800&family=Tiro+Devanagari+Hindi&family=Rozha+One&family=Yatra+One&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=Poppins:wght@400;600;700;800&family=Tiro+Devanagari+Hindi&family=Rozha+One&family=Yatra+One&family=Kalam:wght@400;700&family=Amita:wght@700&family=Laila:wght@600&family=Khand:wght@600&family=Hind:wght@600&family=Teko:wght@500&display=swap" rel="stylesheet">
 <style>
   :root { --bg:#0F0F16; --y:#FFD60A; --p:#FF3D5A; --g:#2ECC71; --t:#f4f4f6; --m:#9a9aab; }
   * { box-sizing: border-box; }
@@ -276,7 +276,19 @@ const MOODS = {
   yaad:  { acc: "#B9A3E8", glow: "rgba(150,120,220,", parts: "rain" },
   sufi:  { acc: "#E6C35C", glow: "rgba(60,170,120,", parts: "dust" },
 };
-const mood = () => MOODS[(CFG && CFG.mood) || "sad"] || MOODS.sad;
+// per-video look: every video gets its own font pair, accent colour and lyric position
+const THEMES = [
+  { f1: "'Rozha One'", f2: "'Tiro Devanagari Hindi'", acc: null, ly: 830 },
+  { f1: "'Yatra One'", f2: "'Kalam'", acc: "#FFD166", ly: 1120 },
+  { f1: "'Amita'", f2: "'Laila'", acc: "#FF8FAB", ly: 900 },
+  { f1: "'Khand'", f2: "'Hind'", acc: "#4CC9F0", ly: 1120 },
+  { f1: "'Laila'", f2: "'Kalam'", acc: "#F4A261", ly: 830 },
+  { f1: "'Teko'", f2: "'Hind'", acc: "#B5E48C", ly: 960 },
+];
+let TH = THEMES[0];
+function setTheme() { let h = 0; for (const c of (CFG && CFG.fileName) || "") h = (h * 31 + c.charCodeAt(0)) >>> 0; TH = THEMES[((CFG && CFG.theme != null) ? CFG.theme : h) % THEMES.length]; }
+async function loadThemeFonts() { try { await document.fonts.load("80px " + TH.f1, "क"); await document.fonts.load("60px " + TH.f2, "क"); } catch (_) {} }
+const mood = () => { const m = MOODS[(CFG && CFG.mood) || "sad"] || MOODS.sad; return TH && TH.acc ? Object.assign({}, m, { acc: TH.acc }) : m; };
 const hash = (k) => { const x = Math.sin(k * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
 let GRAIN = null;
 function grainTiles() {
@@ -348,7 +360,7 @@ function layoutWords(words, px, maxW, fam) {
   if (cur.length) lines.push({ ws: cur, w });
   return { lines, sp };
 }
-function revealLine(text, y, px, prog, hlWord, done, fam = "'Tiro Devanagari Hindi'") {
+function revealLine(text, y, px, prog, hlWord, done, fam = TH.f2) {
   const words = text.split(/\s+/).filter(Boolean); const M = mood();
   const { lines, sp } = layoutWords(words, px, 940, fam);
   const tot = words.reduce((a, w) => a + w.length + 2, 0); let acc = 0, idx = 0;
@@ -379,7 +391,7 @@ const CR = {
     const a = clamp(t / 0.6);
     ctx.save(); ctx.globalAlpha = a; ctx.textAlign = "center"; ctx.textBaseline = "middle";
     ctx.font = "600 34px Poppins"; ctx.fillStyle = mood().acc; ctx.fillText((D.tag || "").toUpperCase(), W / 2, 560); ctx.restore();
-    revealLine(D.text, 760, 84, clamp(t / (d * 0.8)), D.hl, false, "'Rozha One'");
+    revealLine(D.text, 760, 84, clamp(t / (d * 0.8)), D.hl, false, TH.f1);
     if (D.ro) { ctx.save(); ctx.globalAlpha = clamp((t - d * 0.6) / 0.5) * 0.8; ctx.font = "400 40px Poppins"; ctx.textAlign = "center"; ctx.fillStyle = "#EDE6DA"; ctx.fillText(D.ro, W / 2, 1000); ctx.restore(); }
   },
   cSher(t, d, D) {
@@ -393,7 +405,7 @@ const CR = {
     });
   },
   cOutro(t, d, D) {
-    revealLine(D.big, 760, 88, clamp(t / 0.9), null, false, "'Rozha One'");
+    revealLine(D.big, 760, 88, clamp(t / 0.9), null, false, TH.f1);
     ctx.save(); ctx.globalAlpha = clamp((t - 0.6) / 0.5); ctx.textAlign = "center"; ctx.font = "600 42px Poppins"; ctx.fillStyle = mood().acc;
     ctx.fillText(D.sub || "", W / 2, 920); ctx.restore();
   }
@@ -1327,23 +1339,24 @@ async function songMain() {
     // title card
     if (now < TC) { const a = clamp(now / (hookFirst ? 0.2 : 0.6)) * clamp((TC - now) / 0.6), ty = hookFirst ? 330 : 640;
       ctx.save(); ctx.globalAlpha = a; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.font = "600 34px Poppins"; ctx.fillStyle = M.acc; ctx.fillText("ORIGINAL SONG", W / 2, ty);
-      ctx.font = (hookFirst ? 76 : 120) + "px 'Rozha One'"; ctx.shadowColor = M.acc; ctx.shadowBlur = 30; ctx.fillStyle = "#FFF8EC"; ctx.fillText(CFG.songTitle, W / 2, ty + (hookFirst ? 90 : 160)); ctx.restore(); }
+      ctx.font = (hookFirst ? 76 : 120) + "px " + TH.f1; ctx.shadowColor = M.acc; ctx.shadowBlur = 30; ctx.fillStyle = "#FFF8EC"; ctx.fillText(CFG.songTitle, W / 2, ty + (hookFirst ? 90 : 160)); ctx.restore(); }
     // lyrics: previous (dim), current (karaoke reveal, scale on beat), next (preview)
     if (i >= 0 && now >= LY) {
       const dur = (i < T.length - 1 ? T[i + 1] : total - 1.5) - T[i]; let prog = clamp((now - T[i]) / Math.max(0.6, dur * 0.82));
       if (WT && WT[i] && WT[i].length) { const ws = L[i].hi.split(/\s+/).filter(Boolean), tot = ws.reduce((a, w) => a + w.length + 2, 0); let acc = 0, j = -1; const cs = ws.map(w => { const v = acc / tot; acc += w.length + 2; return v; }); cs.push(1);
         for (let q = 0; q < Math.min(ws.length, WT[i].length); q++) if (now >= WT[i][q] - 0.05) j = q;
         if (j < 0) prog = 0; else { const t1 = WT[i][j + 1] ?? (WT[i][j] + 0.5), fr = clamp((now - WT[i][j]) / Math.max(0.12, t1 - WT[i][j])); prog = cs[j] + 0.09 + (cs[j + 1] - cs[j]) * fr * 0.9; } }
-      if (i > 0 && now - T[i] < dur) { ctx.save(); ctx.globalAlpha = 0.55 * clamp(1 - (now - T[i]) / 1.2); revealLine(L[i - 1].hi, 640, 60, 1, null, true); ctx.restore(); }
-      ctx.save(); const sc = 1 + 0.025 * bp; ctx.translate(W / 2, 830); ctx.scale(sc, sc); ctx.translate(-W / 2, -830);
-      revealLine(L[i].hi, 830, 84, prog, CFG.hl, false, "'Rozha One'"); ctx.restore();
-      if (i < L.length - 1) { ctx.save(); ctx.globalAlpha = 0.32 * clamp((now - T[i]) / 0.8); ctx.font = "50px 'Tiro Devanagari Hindi'"; ctx.textAlign = "center"; ctx.fillStyle = "#EDE6DA"; ctx.fillText(L[i + 1].hi, W / 2, 1020); ctx.restore(); }
-      ctx.save(); ctx.globalAlpha = 0.7; ctx.font = "600 28px Poppins"; ctx.textAlign = "center"; ctx.fillStyle = M.acc; ctx.fillText(L[i].sec.toUpperCase(), W / 2, 540); ctx.restore();
+      const LYY = TH.ly;
+      if (i > 0 && now - T[i] < dur) { ctx.save(); ctx.globalAlpha = 0.55 * clamp(1 - (now - T[i]) / 1.2); revealLine(L[i - 1].hi, LYY - 190, 60, 1, null, true); ctx.restore(); }
+      ctx.save(); const sc = 1 + 0.025 * bp; ctx.translate(W / 2, LYY); ctx.scale(sc, sc); ctx.translate(-W / 2, -LYY);
+      revealLine(L[i].hi, LYY, 84, prog, CFG.hl, false, TH.f1); ctx.restore();
+      if (i < L.length - 1) { ctx.save(); ctx.globalAlpha = 0.32 * clamp((now - T[i]) / 0.8); ctx.font = "50px " + TH.f2; ctx.textAlign = "center"; ctx.fillStyle = "#EDE6DA"; ctx.fillText(L[i + 1].hi, W / 2, LYY + 190); ctx.restore(); }
+      ctx.save(); ctx.globalAlpha = 0.7; ctx.font = "600 28px Poppins"; ctx.textAlign = "center"; ctx.fillStyle = M.acc; ctx.fillText(L[i].sec.toUpperCase(), W / 2, LYY - 290); ctx.restore();
     }
-    if (i < 0 && now >= (hookFirst ? 0 : 3.0) && T.length) { ctx.save(); ctx.globalAlpha = 0.45 * clamp((now - (hookFirst ? 0 : 3.0)) / 0.8); ctx.font = "56px 'Tiro Devanagari Hindi'"; ctx.textAlign = "center"; ctx.fillStyle = "#EDE6DA"; ctx.fillText(L[0].hi, W / 2, 830); ctx.restore(); }
+    if (i < 0 && now >= (hookFirst ? 0 : 3.0) && T.length) { ctx.save(); ctx.globalAlpha = 0.45 * clamp((now - (hookFirst ? 0 : 3.0)) / 0.8); ctx.font = "56px " + TH.f2; ctx.textAlign = "center"; ctx.fillStyle = "#EDE6DA"; ctx.fillText(L[0].hi, W / 2, TH.ly); ctx.restore(); }
     // audio-reactive bars
     ctx.save(); const nb = 40, bw = 14, gap = 8, x0 = (W - nb * (bw + gap)) / 2;
-    for (let k = 0; k < nb; k++) { const e = env30(now - Math.abs(k - nb / 2) * 0.012), h = 8 + 120 * e * (0.55 + 0.45 * hash(k * 3 + Math.floor(now * 8))); ctx.globalAlpha = 0.55; ctx.fillStyle = M.acc; rr(x0 + k * (bw + gap), 1300 - h / 2, bw, h, 7); ctx.fill(); }
+    for (let k = 0; k < nb; k++) { const e = env30(now - Math.abs(k - nb / 2) * 0.012), h = 8 + 120 * e * (0.55 + 0.45 * hash(k * 3 + Math.floor(now * 8))); ctx.globalAlpha = 0.55; ctx.fillStyle = M.acc; rr(x0 + k * (bw + gap), (TH.ly > 900 ? 640 : 1300) - h / 2, bw, h, 7); ctx.fill(); }
     ctx.restore();
     // CTA at the end
     if (now > total - 5) { const a = clamp((now - (total - 5)) / 0.6); ctx.save(); ctx.globalAlpha = a; ctx.textAlign = "center"; ctx.font = "600 44px Poppins"; ctx.fillStyle = "#FFF8EC"; ctx.shadowColor = "#000"; ctx.shadowBlur = 20; ctx.fillText(CFG.cta || "", W / 2, 1180); ctx.restore(); }
@@ -1591,6 +1604,7 @@ async function renderOffline({ n, voices, starts, total, drawFrame, vStart = (i)
 // ---------- boot ----------
 async function loadCfg(file) {
   const r = await fetch(file + "?ts=" + Date.now()); CFG = await r.json();
+  setTheme(); await loadThemeFonts();
   $("vtitle").textContent = "Video: " + CFG.title + " · " + CFG.scenes.length + " scenes";
   $("out").innerHTML = "";
   await document.fonts.load("100px Anton"); await document.fonts.load("800 60px Poppins");
