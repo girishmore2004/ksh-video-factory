@@ -172,5 +172,12 @@
   "title": "🎵 Song 260: Peechhe Mat (पीछे मत)",
   "vibe": "slow",
   "ai": true
+ },
+ {
+  "file": "song270.json",
+  "type": "song",
+  "title": "🎵 Song 270: Teesri Ghanti (तीसरी घंटी)",
+  "vibe": "fast",
+  "ai": true
  }
 ]

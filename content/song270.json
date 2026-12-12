@@ -1,0 +1,142 @@
+{
+ "title": "🎵 Song 270: Teesri Ghanti (तीसरी घंटी)",
+ "style": "song",
+ "mood": "sad",
+ "gender": "female",
+ "fileName": "song-270-teesri-ghanti-horror",
+ "songTitle": "तीसरी घंटी",
+ "songEn": "Teesri Ghanti",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 117,
+ "key": "C minor",
+ "duration": 60,
+ "lang": "hi",
+ "vibe": "fast",
+ "genre": "horror",
+ "caption": "slow dread horror ballad, creepy lullaby, out-of-tune toy piano, low drones, scraping strings, distant ghostly choir, whispers and breaths, hushed female vocal, Hindi, cold dark reverb, harmonic minor, tritone endings, 117 BPM, C minor",
+ "captionFull": true,
+ "lyrics": "[intro] [whispered]\nकोई है? — तेरी ही परछाईं…\nसाँस रोक ले…\n\n[verse]\nपीजी की बत्ती झपकी तीन बार\nफोन पे तीन बजकर तैंतीस\nमरी हुई चैट में ‘टाइपिंग…’\nदरवाज़े पर पायल की आवाज़\n\n[chorus]\nपीछे मत देखना, कोई है?\nमेरी साँस में तेरी साँस है\nपीछे मत देखना, कौन है?\nतेरे फोन में मेरी आवाज़ है\n\n[break] [silence]\n\n[chorus] [reversed vocal]\nपीछे मत देखना, कोई है?\nमेरी साँस में तेरी साँस है\nपीछे मत देखना, कौन है?\nतेरे फोन में मेरी आवाज़ है\n\n[outro] [music box]",
+ "lines": [
+  {
+   "hi": "कोई है? — तेरी ही परछाईं…",
+   "sec": "Intro",
+   "img": 0
+  },
+  {
+   "hi": "साँस रोक ले…",
+   "sec": "Intro",
+   "img": 0
+  },
+  {
+   "hi": "पीजी की बत्ती झपकी तीन बार",
+   "sec": "Verse",
+   "img": 0
+  },
+  {
+   "hi": "फोन पे तीन बजकर तैंतीस",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "मरी हुई चैट में ‘टाइपिंग…’",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "दरवाज़े पर पायल की आवाज़",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "पीछे मत देखना, कोई है?",
+   "sec": "Chorus",
+   "img": 2
+  },
+  {
+   "hi": "मेरी साँस में तेरी साँस है",
+   "sec": "Chorus",
+   "img": 2
+  },
+  {
+   "hi": "पीछे मत देखना, कौन है?",
+   "sec": "Chorus",
+   "img": 2
+  },
+  {
+   "hi": "तेरे फोन में मेरी आवाज़ है",
+   "sec": "Chorus",
+   "img": 3
+  },
+  {
+   "hi": "पीछे मत देखना, कोई है?",
+   "sec": "Chorus",
+   "img": 3
+  },
+  {
+   "hi": "मेरी साँस में तेरी साँस है",
+   "sec": "Chorus",
+   "img": 3
+  },
+  {
+   "hi": "पीछे मत देखना, कौन है?",
+   "sec": "Chorus",
+   "img": 4
+  },
+  {
+   "hi": "तेरे फोन में मेरी आवाज़ है",
+   "sec": "Chorus",
+   "img": 4
+  }
+ ],
+ "hl": "पीछे मत देखना",
+ "pov": "POV: PG में रात 3:33 पर ‘Typing…’",
+ "img": [
+  "commons:A dim Indian PG corridor at 3:33 AM, one flickering tube light, a young woman frozen in dread, cinematic cold blue shadows",
+  "commons:Close-up of a phone glowing in a dark shared room, a blank chat screen with an implied typing indicator but no visible text, trembling hand, eerie light",
+  "commons:A narrow corridor leading to a closed bathroom door, faint anklet-shaped shadow near the floor, unsettling stillness, Indian PG details",
+  "commons:A frightened woman listening beside her bed, phone light on her face, shadow stretching behind her, cinematic horror framing",
+  "commons:Sudden darkness in the corridor, a barely visible silhouette behind a half-open door, suspended breath, deep black and cold grey palette",
+  "commons:An old toy music box on a hostel desk at dawn, lid slowly open, pale winter light through barred window, lingering ghostly mood"
+ ],
+ "imgLook": "eerie horror film still, dark teal-green night, single practical light (diya, phone torch, flickering tube light), mist, empty doorway in background, unsettling, crushed blacks",
+ "fx": {
+  "grade": "#1f6b5a",
+  "gradeA": 0.42,
+  "gradeMode": "color",
+  "sat": 0.55,
+  "bright": 0.7,
+  "grain": 0.18,
+  "vhs": true,
+  "flicker": true,
+  "chroma": true,
+  "jump": true,
+  "particles": "fog",
+  "text": "typewriter",
+  "fonts": [
+   "'Kalam'",
+   "'Kalam'"
+  ],
+  "acc": "#FF2E2E",
+  "ink": "#E8E2D0",
+  "cut": 8
+ },
+ "cta": "तुम्हें कौन-सी रात डराती है?",
+ "theme": 3,
+ "category": "horror",
+ "scenes": [],
+ "yt": {
+  "title": "POV: PG mein 3:33 par ‘Typing…’ 😨 | Teesri Ghanti | Hindi Horror Song",
+  "description": "Raat ke 3:33 par phone khud jag gaya… 👻\nPG ki khamoshi mein kiski aahat thi?\nHeadphones laga ke suno—peeche mat dekhna!\nKis second pe darr lag gaya? 👇 Apni real bhoot story comment karo",
+  "hashtags": [
+   "#HorrorSong",
+   "#BhootiyaGaana",
+   "#HindiHorror",
+   "#shorts",
+   "#hindisong",
+   "#HorrorReels",
+   "#RaatKe3Baje",
+   "#KyaSceneHai"
+  ],
+  "playlist": "Kya Scene Hai? · Horror Songs"
+ }
+}
