@@ -417,7 +417,10 @@ function kineticLine(text, y, px, wt, now, hlWord, fam, style = "pop", ink = "#F
         ctx.fillStyle = cur ? M.acc : ink; ctx.fillText(txt, 0, 0);
         if (cur) { ctx.shadowBlur = 0; ctx.fillStyle = M.acc; ctx.fillRect(-wd.w / 2, px * 0.6, wd.w * clamp((now - t0) / Math.max(0.15, (tn || t0 + 0.5) - t0)), 7); }
         ctx.restore(); }
+      else { ctx.save(); ctx.globalAlpha = 0.34; ctx.font = `${px}px ${fam}`; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.lineJoin = "round";
+        ctx.lineWidth = px / 12; ctx.strokeStyle = "rgba(0,0,0,0.55)"; ctx.strokeText(wd.t, x + wd.w / 2, y0 + li * lh); ctx.fillStyle = ink; ctx.fillText(wd.t, x + wd.w / 2, y0 + li * lh); ctx.restore(); }
       x += wd.w + sp; } });
+  return y0 + (lines.length - 1) * lh + px * 0.6;
 }
 const CR = {
   cHook(t, d, D) {
@@ -1144,6 +1147,8 @@ async function reciteScene(ac, scene, prevPCM, sr0) {
 // ================= SONG STUDIO: AI song (ACE-Step 1.5) → mastered, beat-synced cinematic lyric video =================
 let SONGBUF = null;
 const SONG_SPACES = [
+  // ACE-Step 1.5 with its 5 Hz "thinking" planner: detects Hindi from the lyrics (vocal language), uses our BPM/key as metadata (not in the caption)
+  { space: "Reubencf/Kiku-ACE-Step-15", ep: "/song", timeout: 9 * 60e3, args: (c, l, d, s, bpm) => [c, l, d, s, JSON.stringify({ bpm: bpm || 0, keyscale: (CFG && CFG.key) || "", timesignature: "4" })] },
   { space: "victor/ace-step-jam", ep: "/generate", args: (c, l, d, s) => [c, l, d, 8, 7.0, s, "", 0.8] },
   { space: "WeReCooking/ACE-Step-CPU", ep: "/generate", slow: true, named: true, args: (c, l, d, s, bpm) => ({ caption: c, lyrics: l, instrumental: false, bpm: bpm || 90, duration: d, seed: s, steps: 8, lora_select: "None (no LoRA)", lm_model_select: "acestep-5Hz-lm-1.7B-Q8_0.gguf" }) },
   { space: "timefractal/ACE-Step-Turbo-Music-Gen", ep: "/generate_music", args: (c, l, d, s) => [c, l, Math.min(60, d), s, 8] },
@@ -1232,14 +1237,14 @@ async function aiSong() {
       b.textContent = S.slow ? "…free CPU server par gaana ban raha hai (10–25 min, tab khula rakho)" : "…AI gaana bana raha hai (1–3 min)";
       log("Connecting song AI: " + S.space + (S.slow ? " (free CPU, koi quota nahi — 10–25 min lagenge, tab band mat karna)" : ""));
       const c = await connect(S.space);
-      let ep = S.ep, args = S.args(CFG.caption + ", Hindi language vocals" + HOOK_CAP, songLyrics(), dur || CFG.duration || 60, seed, CFG.bpm);
+      let ep = S.ep, args = S.args((CFG.caption || "").replace(/,\s*\d+\s*BPM.*$/i, "") + ", Hindi language vocals" + HOOK_CAP, songLyrics(), dur || CFG.duration || 60, seed, CFG.bpm);
       if (S.named) { // match the Space's real API: keep only parameters it accepts
         const api = await c.view_api(), named = api.named_endpoints || {};
         let E = named[S.ep] ? { name: S.ep, params: named[S.ep].parameters || [] } : pickEndpoint(api, (n, ps) => ps.includes("caption") && ps.includes("lyrics"));
         if (!E) throw new Error("song endpoint not found");
         ep = E.name; args = buildPayload(E.params, args); log("  API " + ep + ": " + Object.keys(args).join(", "));
       }
-      const res = await c.predict(ep, args);
+      const res = S.timeout ? await Promise.race([c.predict(ep, args), new Promise((_, rej) => setTimeout(() => rej(new Error("timeout after " + S.timeout / 60e3 + " min (queue busy)")), S.timeout))]) : await c.predict(ep, args);
       await setSong(await audioFromResult(res.data), "AI · " + S.space + " · seed " + seed);
       return true;
     } catch (e) {
@@ -1249,7 +1254,7 @@ async function aiSong() {
       log("  " + S.space + " failed: " + em(e)); if (/ZeroGPU/i.test(em(e)) && !$("tok").value.trim()) log("  ↳ Tip: Options mein apna free Hugging Face token daalo — free GPU quota badh jaata hai."); return false; }
   };
   // 1) fast free online GPU (1–3 min) when its daily quota is available
-  if (await trySpace(SONG_SPACES[0])) return done();
+  for (const S of SONG_SPACES.filter(x => !x.slow && !/timefractal/.test(x.space))) if (await trySpace(S)) return done();
   if (window.__fastFail) { log("  ⏭ Is server ka GPU quota khatam — naye server par dobara try hoga (CPU par 30+ min barbaad nahi karenge)"); b.disabled = false; return; }
   // 2) your own GPU (WebGPU) — skipped automatically if the GPU is too slow / crashes
   let gpuBad = window.__gpuSlow; try { gpuBad = gpuBad || localStorage.getItem("ksh_gpu_bad") === "1"; } catch (_) {}
@@ -1274,7 +1279,7 @@ async function aiSong() {
     } catch (e) { log("  Aapka GPU: " + em(e).slice(0, 200) + " — ab free online servers"); }
   } else log("  (Aapka GPU is kaam ke liye slow hai — seedha online servers)");
   // 3) remaining online servers (free CPU never runs out of quota)
-  for (const S of SONG_SPACES.slice(1)) if (await trySpace(S)) return done();
+  for (const S of SONG_SPACES.filter(x => x.slow || /timefractal/.test(x.space))) if (await trySpace(S)) return done();
   log("⚠ Auto song server busy/quota khatam. Manual: 'Open ACE-Step' dabao → Copy style + Copy lyrics paste karo → Vocal language: Hindi, BPM " + CFG.bpm + ", Key " + CFG.key + ", Duration 60 → Generate → file download karke yahan upload karo.");
   b.disabled = false; b.textContent = "🎼 AI se gaana banao (auto)";
 }
@@ -1398,7 +1403,7 @@ async function songMain() {
   log(`Beats found: ${A.beats.length} (~${A.beats.length > 4 ? Math.round(60 * (A.beats.length - 1) / (A.beats[A.beats.length - 1] - A.beats[0])) : "?"} per min)`);
   if (AL) log(AL.mode === "heard" ? `🎯 Lyrics sync: singer ne jo gaaya, wahi screen par — ${AL.lines.length} lines, har shabd sahi waqt par` : `🎯 Lyrics sync: singer ke shabdon se (${Math.round(AL.matched * 100)}% shabd mile) — har shabd sahi waqt par`);
   const T = AL ? AL.lines.map(l => l.t - cut) : songTiming(A, total, vAt), WT = AL ? AL.lines.map(l => l.w.map(x => x - cut)) : null,
-    L = AL && AL.mode === "heard" ? AL.lines.map(l => ({ hi: l.text, sec: ((CFG.lines[l.li] || {}).sec) || "", img: 0 })) : CFG.lines, TC = hookFirst ? 2.2 : 3.2, LY = hookFirst ? 0 : 2.6;
+    L = AL && AL.mode === "heard" ? AL.lines.map(l => ({ hi: l.text, sec: ((CFG.lines[l.li] || {}).sec) || "", ro: (CFG.lines[l.li] && CFG.lines[l.li].hi === l.text) ? CFG.lines[l.li].ro : "", img: 0 })) : CFG.lines, TC = hookFirst ? 2.2 : 3.2, LY = hookFirst ? 0 : 2.6;
   setProg(30, "Photos…"); const imgs = [];
   for (let k = 0; k < (CFG.img || []).length; k++) { const q = CFG.img[k].slice(CFG.img[k].indexOf(":") + 1); try { imgs.push(mkPic(await anyPhoto(q))); log(`  photo ${k + 1}: ${q} ✓`); } catch (e) { imgs.push(null); log(`  photo ${k + 1}: ${q} ✗`); } }
   const env30 = (t) => { const h = Math.min(A.env.length - 1, Math.max(0, Math.round(t * 100))); return A.env[h] / (A.pk || 1); };
@@ -1425,6 +1430,8 @@ async function songMain() {
     else if (P === "petals") { for (let k = 0; k < 22; k++) { const x = (hash(k) * W + Math.sin(now * 0.7 + k) * 80) % W, y = (hash(k + 30) * H + now * (60 + 50 * hash(k + 2))) % H; ctx.save(); ctx.translate(x, y); ctx.rotate(now * (0.6 + hash(k)) + k); ctx.globalAlpha = 0.55; ctx.fillStyle = k % 2 ? "#ffb3c6" : "#ff8fab"; ctx.beginPath(); ctx.ellipse(0, 0, 14, 7, 0, 0, Math.PI * 2); ctx.fill(); ctx.restore(); } }
     else if (P === "confetti") { const cols = ["#FF9933", "#FFFFFF", "#138808", "#FFD60A", "#22D3EE"]; for (let k = 0; k < 40; k++) { const x = (hash(k) * W + Math.sin(now * 2 + k) * 40) % W, y = (hash(k + 50) * H + now * (180 + 120 * hash(k + 5))) % H; ctx.save(); ctx.translate(x, y); ctx.rotate(now * 4 * hash(k + 7) + k); ctx.globalAlpha = 0.85; ctx.fillStyle = cols[k % cols.length]; ctx.fillRect(-7, -3, 14, 6); ctx.restore(); } }
     else if (P === "emoji") { const em2 = ["😂", "🤣", "🔥", "😜", "💀"]; ctx.font = "64px sans-serif"; ctx.textAlign = "center"; for (let k = 0; k < 5; k++) { const ph = (now * 0.6 + hash(k)) % 1; ctx.globalAlpha = Math.sin(ph * Math.PI) * 0.9; ctx.fillText(em2[k], 120 + hash(k + 3) * (W - 240), 1550 - ph * 400); } }
+    else if (P === "embers") { ctx.globalCompositeOperation = "screen"; for (let k = 0; k < 34; k++) { const sp2 = 70 + 140 * hash(k + 3), y = H - ((hash(k + 60) * H + now * sp2) % (H + 100)), x = (hash(k) * W + Math.sin(now * 1.3 + k) * 50) % W, r = 2 + 4 * hash(k + 9);
+      const g = ctx.createRadialGradient(x, y, 0, x, y, r * 4); g.addColorStop(0, `rgba(255,${150 + Math.floor(80 * hash(k + 2))},60,${0.75 * (0.6 + 0.4 * bp0)})`); g.addColorStop(1, "rgba(255,90,0,0)"); ctx.fillStyle = g; ctx.fillRect(x - r * 4, y - r * 4, r * 8, r * 8); } }
     else if (P === "rainglass") { ctx.strokeStyle = "rgba(220,235,255,0.35)"; ctx.lineWidth = 3; for (let k = 0; k < 26; k++) { const x = hash(k) * W, y = (hash(k + 40) * H + now * (90 + 160 * hash(k + 8))) % H; ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x + 2, y + 26 + 30 * hash(k)); ctx.stroke(); ctx.fillStyle = "rgba(230,240,255,0.25)"; ctx.beginPath(); ctx.arc(x + 2, y + 30 + 30 * hash(k), 5, 0, Math.PI * 2); ctx.fill(); } }
     ctx.restore();
     if (FX.strobe && bp0 > 0.9 && bi % 2 === 0) { ctx.fillStyle = "rgba(255,255,255,0.28)"; ctx.fillRect(0, 0, W, H); }
@@ -1476,8 +1483,10 @@ async function songMain() {
       const LYY = TH.ly;
       ctx.save(); const sc = 1 + 0.025 * bp; ctx.translate(W / 2, LYY); ctx.scale(sc, sc); ctx.translate(-W / 2, -LYY);
       const wsN = L[i].hi.split(/\s+/).filter(Boolean), wt = (WT && WT[i] && WT[i].length >= wsN.length) ? WT[i] : (() => { const tot = wsN.reduce((a, w) => a + w.length + 2, 0); let acc = 0; return wsN.map(w => { const v = T[i] + Math.max(0.6, dur * 0.8) * acc / tot; acc += w.length + 2; return v; }); })();
-      kineticLine(L[i].hi, LYY, 88, wt, now, CFG.hl, TH.f1, FX.text || "pop", FX.ink || "#FFF8EC"); ctx.restore();
-      if (i < L.length - 1) { ctx.save(); ctx.globalAlpha = fo * 0.32 * clamp((now - T[i]) / 0.8); ctx.font = "50px " + TH.f2; ctx.textAlign = "center"; ctx.fillStyle = "#EDE6DA"; ctx.fillText(L[i + 1].hi, W / 2, LYY + 190); ctx.restore(); }
+      const isCh = /chorus|drop/i.test(L[i].sec || ""), lpx = isCh ? 96 : 82;
+      const yb = kineticLine(L[i].hi, LYY, lpx, wt, now, CFG.hl, TH.f1, FX.text || "pop", FX.ink || "#FFF8EC"); ctx.restore();
+      if (L[i].ro) { ctx.save(); ctx.globalAlpha = fo * 0.8 * clamp((now - T[i] + 0.2) / 0.4); ctx.font = "500 38px Poppins"; ctx.textAlign = "center"; ctx.textBaseline = "top"; ctx.fillStyle = "#F2EBDD"; ctx.shadowColor = "rgba(0,0,0,0.9)"; ctx.shadowBlur = 12; ctx.fillText(L[i].ro, W / 2, yb + 26, 960); ctx.restore(); }
+      if (i < L.length - 1 && !L[i].ro) { ctx.save(); ctx.globalAlpha = fo * 0.32 * clamp((now - T[i]) / 0.8); ctx.font = "50px " + TH.f2; ctx.textAlign = "center"; ctx.fillStyle = "#EDE6DA"; ctx.fillText(L[i + 1].hi, W / 2, LYY + 190); ctx.restore(); }
       ctx.save(); ctx.globalAlpha = fo * 0.5; ctx.font = "600 26px Poppins"; ctx.textAlign = "center"; ctx.fillStyle = M.acc; ctx.fillText(L[i].sec.toUpperCase(), W / 2, LYY - 170); ctx.restore();
       ctx.restore();
     }
@@ -1494,7 +1503,7 @@ async function songMain() {
     ctx.fillStyle = "#000"; ctx.fillRect(0, 0, W, 70); ctx.fillRect(0, H - 70, W, 70); // cinematic bars
   };
   // sound design that follows the song's sections (genre-aware)
-  const G0 = CFG.genre || "", hype = /dj|sports|motivational|funny/.test(G0), soft = /romance|heartbreak|family/.test(G0), EV = [];
+  const G0 = CFG.genre || "", hype = /dj|sports|motivational|funny|rap|itihaas/.test(G0), soft = /romance|heartbreak|family/.test(G0), EV = [];
   L.forEach((l, k) => { const isCh = /chorus|drop/i.test(l.sec), newSec = k === 0 || L[k - 1].sec !== l.sec, t = T[k];
     if (!newSec || t < 1.2) return;
     if (isCh && hype) { EV.push({ t, type: "riser" }, { t, type: "boom" }); }

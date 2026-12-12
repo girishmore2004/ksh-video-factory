@@ -1,6 +1,20 @@
 // Story worlds for "Kya Scene Hai?" songs — real-life Indian situations (composites, no real names).
 // Each seed is a starting point only: the AI must invent its own characters, details and twist.
 export const STORY_WORLDS = {
+  history: [
+    "Abhimanyu (Mahabharata): a 16-year-old who knew how to enter the Chakravyuh but not how to exit, walks in anyway on the 13th day to save his side, fights seven maharathis alone with a broken chariot wheel when his weapons are gone",
+    "Eklavya (Mahabharata): a tribal boy refused by the royal teacher, learns archery alone before a clay statue, and gives his thumb as guru-dakshina without a single complaint",
+    "Karna (Mahabharata): raised by a charioteer, mocked at the tournament for his birth, stays loyal to the friend who gave him respect, and gives away his divine armour to a beggar knowing it will cost his life",
+    "Bhishma (Mahabharata): takes a lifelong vow for his father's happiness and lies on a bed of arrows waiting for the right moment to leave the world",
+    "Hanuman's leap to Lanka (Ramayana): doubts his own strength until reminded of it, then crosses the ocean for Sita's message",
+    "Rani Lakshmibai of Jhansi (1857): with her infant son tied to her back, rides into battle refusing to give up her Jhansi",
+    "Maharana Pratap and his horse Chetak at Haldighati: outnumbered, refuses to bow, the wounded horse leaps a stream to save its rider",
+    "Chhatrapati Shivaji Maharaj: escapes from Agra hidden in a sweets basket and builds a swarajya fort by fort",
+    "Chandragupta and Chanakya: an insulted teacher and a boy with nothing build an empire from scratch",
+    "Prithviraj Chauhan and Sanyogita: the bold swayamvar ride that became legend",
+    "Emperor Ashoka after Kalinga: the conqueror who saw the battlefield and chose peace",
+    "Aryabhata: a young mind in Kusumapura who looked at the sky and gave the world zero-based calculations and the earth's rotation",
+  ],
   city: [
     "a delivery rider in a big city who delivers birthday cakes all evening but nobody remembers his own birthday",
     "two strangers who take the same 8:14 local train for a year and never speak, until one day one seat stays empty",
@@ -64,7 +78,7 @@ export const STORY_WORLDS = {
 };
 // which worlds fit which genre
 export const WORLDS_FOR = {
-  horror: ["horror"], rap: ["city", "struggle", "dosti", "college"], dj: ["fun", "college", "dosti", "city"], romance: ["love", "city", "college"],
+  itihaas: ["history"], horror: ["horror"], rap: ["city", "struggle", "dosti", "college"], dj: ["fun", "college", "dosti", "city"], romance: ["love", "city", "college"],
   motivational: ["struggle", "city", "college"], funny: ["fun", "family", "college"], sports: ["struggle", "dosti"],
   heartbreak: ["love", "dosti", "city"], family: ["family", "college", "city"],
 };
@@ -77,11 +91,17 @@ export const COMEDY = `COMEDY SONG RULES:
 - never reuse any existing viral comedy song, comedian's catchphrase or show name.`;
 // extra rules for rap (original desi hip-hop — never copy or imitate any real rapper's lines, flows, names or disses)
 export const RAP = `RAP WRITING RULES (these override the 4-7 words rule for verses):
-- verses: 8 lines each, 8-12 words per line, dense with specific detail (prices, times, streets-without-real-names, objects, smells, sounds) that build ONE story with a beginning, a problem and a turn.
+- verses: 8 bars each, 10-14 syllables per bar (about 5-8 words — short enough to rap in one breath), packed with specific detail (prices, times, streets-without-real-names, objects, smells, sounds) that build ONE story with a beginning, a problem and a turn.
 - rhyme craft: multi-syllable end rhymes (2-3 syllables match), internal rhymes inside lines, alliteration, at least 2 punchlines with wordplay/double meaning, one callback to an earlier line.
 - logic: every bar must follow from the previous one; verse 1 = where I come from / what it cost, verse 2 = what I did about it / what changed.
 - hook (chorus): 4 short lines, 3-6 words, chantable, the crowd shouts the last word.
 - confident, witty and clean: no violence, drugs, abuse, slurs, or disses; never mention or imitate any real rapper, crew, label, song or catchphrase.`;
+// rules for the epic history/mythology songs
+export const EPIC = `EPIC STORY-SONG RULES:
+- tell the hero's story in order like a bard: Intro (spoken narration that sets the scene in one breath) → Verse (who he/she is and the impossible odds, with 2 vivid historical details) → Build (the moment of decision) → Chorus (the hero's name + the one truth he/she stands for, chantable, goosebumps) → Bridge (the stand / the sacrifice, highest energy) → Chorus.
+- name the hero; use only the widely known version of the story — no invented facts, numbers or quotes attributed to them; no modern politics; respectful to every religion, caste, region and community.
+- language: powerful Hindustani with a few classic words (रण, शौर्य, प्रण, ललकार) but still easy to sing; strong consonants and drum-like rhythm; chorus lines 6-9 syllables, punchy.
+- emotion: pride and goosebumps, end on a line about legacy that viewers will comment.`;
 export function pickStory(genre, n) {
   const ws = WORLDS_FOR[genre] || Object.keys(STORY_WORLDS), all = ws.flatMap(w => STORY_WORLDS[w].map(s => [w, s]));
   return all[((n % all.length) + all.length) % all.length];
@@ -90,10 +110,11 @@ export function pickStory(genre, n) {
 // Songwriting craft rules (our "style bible" for lyrics)
 export const CRAFT = `SONGWRITING CRAFT — follow every rule:
 1. STORY FIRST: one real-feeling person, one place, one moment. Show it with 3-4 concrete details (objects, sounds, times, small actions) — never generic words like "zindagi", "dard", "sapne" alone.
-2. CHORUS = the universal truth of the story in simple words. A stranger who never lived this story must still feel "ye toh meri baat hai". The first chorus line is the hook: short (3-5 words), repeatable, starts the song.
+2. SIMPLE beats clever: viral Hindi songs use everyday words and repetition; the depth comes from the image and the truth, not from difficult words.
+2b. CHORUS = the universal truth of the story in simple words. A stranger who never lived this story must still feel "ye toh meri baat hai". The first chorus line is the hook: short (3-5 words), repeatable, starts the song.
 3. VERSE moves the story forward (what happened). BRIDGE / BREAK = the twist or realisation that changes how we hear the last chorus.
 4. Meaning in layers: line 1 literal, deeper line 2. At least one line that people will want to put in their status / comment.
-5. Sound: 4-7 words per line, similar syllable count inside a section, end rhyme (AABB) + some internal rhyme or alliteration. Words that are easy to sing on a long vowel at the end.
+5. Sound: 6-10 syllables per line, the SAME syllable count for matching lines of a section, end rhyme (AABB) + some internal rhyme or alliteration, line endings on open vowels that are easy to hold.
 6. Language: natural spoken Hindustani in Devanagari (light Hinglish only if a real person would say it), correct grammar, no forced rhyme that breaks meaning.
 7. 100% ORIGINAL: never use or paraphrase lines/hooks from existing songs, films, poems or shayari; no famous catchphrases; no real names, brands, places of real tragedies, or news events.
 8. BANNED clichés: "dil toota", "tere bina jeena", "zindagi ek safar", "sapne sach honge", "kohra/dhundh", "baarish ki boondein", "chai aur tum", "2 baje", "maa ki dua" as a plain line.`;

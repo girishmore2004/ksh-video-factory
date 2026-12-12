@@ -2,7 +2,7 @@
 // usage: node tools/new_idea.mjs <song|shayari|other> <random|slow|normal|fast>  -> prints the new content file name
 import fs from "fs";
 import { GENRES, ORDER } from "./genres.mjs";
-import { pickStory, CRAFT, COMEDY, RAP } from "./stories.mjs";
+import { pickStory, CRAFT, COMEDY, RAP, EPIC } from "./stories.mjs";
 const [type = "song", vibeIn = "random", themeArg = ""] = process.argv.slice(2);
 const theme = themeArg === "" ? Math.floor(Math.random() * 6) : +themeArg;
 const pickR = (a) => a[Math.floor(Math.random() * a.length)], rnd = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
@@ -120,7 +120,7 @@ async function makeSong() {
     brief = await ask(SYS, `You are developing the STORY for an original Hindi ${catKey} song (60-second YouTube Short). Singer: ${singer}.
 ${IDEA ? `The user's topic (must be the story): "${IDEA}"` : `Story seed from the "${world}" world (use it as inspiration, invent your own people and details): ${seed}`}
 Avoid these already-used ideas: ${used.slice(-40).join(" | ") || "none"}.
-Make it feel like a TRUE story from an ordinary Indian life that millions have lived in some form. No real names or real events.
+${catKey === "itihaas" ? "Retell this legendary story faithfully (widely known version only); name the hero; find the most cinematic, emotional moment." : "Make it feel like a TRUE story from an ordinary Indian life that millions have lived in some form. No real names or real events."}
 Return JSON: {"who": "the main person (age, work/study, where they live, one habit)", "moment": "the exact moment the song happens (time, place, what is in their hands)",
 "details": [4 concrete sensory details from that life], "conflict": "what hurts / what is at stake", "turn": "the twist or realisation near the end",
 "truth": "the one universal truth of this story in one simple Hindi sentence (this becomes the chorus meaning)", "hook": "a fresh 3-5 word Hindi hook phrase, never used in any famous song",
@@ -135,15 +135,18 @@ Music: ${style}, ${bpm} BPM, ${key}. Singer voice: ${/female/i.test(style) && !/
 Avoid these already-used titles/themes: ${used.join(" | ") || "none"}. ${TREND_NOTE}
 ${BRIEF}
 ${CRAFT}
-${catKey === "funny" ? COMEDY : catKey === "rap" ? RAP : ""}
+${catKey === "funny" ? COMEDY : catKey === "rap" ? RAP : catKey === "itihaas" ? EPIC : ""}
 LYRIC RULES (very important — an AI singer will sing this, it skips lines that are long or awkward):
 - simple everyday spoken Hindi (light Hinglish ok), grammatically correct, natural word order, every line makes sense on its own
-- each line 4-7 words, easy to sing, AABB rhyme in verse and chorus; the chorus first line = the hook and starts with the hook word
+- every line 6-10 syllables (rap bars 10-14), lines in the same position of a section have the SAME syllable count (±1) so the melody repeats; AABB rhyme ending on an open vowel (aa, ee, oo, e, o) that is nice to hold
+- SIMPLE words a 12-year-old and a 60-year-old both understand; one core image/metaphor for the whole song; no adjective stacking
+- the chorus repeats: line 1 = the hook (3-5 words), line 3 = the hook again (exact repeat); viewers must be able to sing it after one listen
+- you may add one short echo in parentheses at the end of a chorus line, e.g. "(ओ हो)", sung as backing vocal
 - NO stage directions, labels, speaker names, quotes, brackets, emojis or English words like "deadpan" inside any line
 ${userAsk} (chorus = user lines 1-4, verse = lines 5-8 if given)
 Return JSON: {"title_hi": "1-3 word Hindi title (the hook word)", "title_en": "same in Roman", "gender": "male|female",
 "intro": [1-2 very short opening lines for the first section (whisper / spoken / chant / hook teaser as the section tag says)],
-"verse": [${catKey === "rap" ? "8 rap bars, 8-12 words each (verse 1)" : "4 short lines, 5-8 words, vivid specific details"}], ${catKey === "rap" ? '"verse2": [8 more rap bars, 8-12 words each — verse 2, the turn of the story],' : ""}, "chorus": [4 short rhyming singable lines, the hook repeated], "buildup": [2 short hype lines],
+"verse": [${catKey === "rap" ? "8 rap bars, 10-14 syllables each (verse 1)" : "4 short lines, 5-8 words, vivid specific details"}], ${catKey === "rap" ? '"verse2": [8 more rap bars, 10-14 syllables each — verse 2, the turn of the story],' : ""}, "chorus": [4 short rhyming singable lines, the hook repeated], "buildup": [2 short hype lines],
 "bridge": [2 short lines, a twist or realisation], "break_line": "one short spoken/whispered line for the break (or empty)",
 "pov": "first-frame text in Hinglish, max 9 words, starting with 'POV:' or 'Jab' or a time like 'Raat 3 baje…'",
 "hl": "the hook word from the chorus", "cta": "short Hindi call-to-action for comments",
@@ -158,7 +161,7 @@ Return JSON: {"title_hi": "1-3 word Hindi title (the hook word)", "title_en": "s
 ${BRIEF}
 ${CRAFT}
 LYRICS JSON: ${JSON.stringify(pick(j))}
-${catKey === "funny" ? COMEDY : catKey === "rap" ? RAP : ""}
+${catKey === "funny" ? COMEDY : catKey === "rap" ? RAP : catKey === "itihaas" ? EPIC : ""}
 Score 1-10 each: story (concrete & real), depth (meaning that stays), hook (catchy & fresh), singability (4-7 words, rhyme, flow), language (correct, natural), originality (not like any existing song).
 Then REWRITE every line that is generic, clichéd, grammatically wrong, too long, or does not move the story — keep the same JSON keys and the same number of lines per key. Keep the hook as the first chorus line.
 Return JSON: {"scores": {...}, "notes": "one line", "lyrics": {same keys as LYRICS JSON}}`);
@@ -170,7 +173,7 @@ Return JSON: {"scores": {...}, "notes": "one line", "lyrics": {same keys as LYRI
       try { const ed2 = await ask(SYS, `Second round. You are the same strict editor. These lyrics were already rewritten once; make them truly great (target 8+/10 on every score) while keeping the story, the hook and the same JSON keys/line counts.
 ${BRIEF}
 ${CRAFT}
-${catKey === "funny" ? COMEDY : catKey === "rap" ? RAP : ""}
+${catKey === "funny" ? COMEDY : catKey === "rap" ? RAP : catKey === "itihaas" ? EPIC : ""}
 LYRICS JSON: ${JSON.stringify(pick(j))}
 Return JSON: {"scores": {...scores of YOUR final version...}, "notes": "one line", "lyrics": {same keys}}`); apply(ed2, "Editor final"); } catch (e) { console.error("editor round 2 skipped:", e.message); }
     }
@@ -182,14 +185,16 @@ Return JSON: {"scores": {...scores of YOUR final version...}, "notes": "one line
   for (const k of ["intro", "verse", "verse2", "chorus", "buildup", "bridge"]) j[k] = (j[k] || []).map(clean).filter(Boolean);
   j.break_line = clean(j.break_line);
   let vn = 0;
+  const kind = (tag) => (tag.match(/^\[\s*([a-z-]+)/i) || [, ""])[1].toLowerCase();
   const sec = (tag) => {
     const t = tag.toLowerCase();
-    if (t.startsWith("[intro]")) return ["Intro", (j.intro || []).slice(0, 2)];
-    if (t.startsWith("[verse]")) { vn = (vn || 0) + 1; return ["Verse", vn === 2 && j.verse2 && j.verse2.length ? j.verse2 : j.verse]; }
-    if (t.startsWith("[chorus]") || t.startsWith("[drop]")) return [t.startsWith("[drop]") ? "Drop" : "Chorus", j.chorus];
-    if (t.startsWith("[build-up]")) return ["Build-up", (j.buildup || []).slice(0, 2)];
-    if (t.startsWith("[bridge]")) return ["Bridge", (j.bridge || []).slice(0, 2)];
-    if (t.startsWith("[break]")) return ["Break", /silence/.test(t) || !j.break_line ? [] : [j.break_line]];
+    const k = kind(tag);
+    if (k === "intro") return ["Intro", (j.intro || []).slice(0, 2)];
+    if (k === "verse") { vn = (vn || 0) + 1; return ["Verse", vn === 2 && j.verse2 && j.verse2.length ? j.verse2 : j.verse]; }
+    if (k === "chorus" || k === "drop") return [k === "drop" ? "Drop" : "Chorus", j.chorus];
+    if (k === "build" || k === "build-up") return ["Build-up", (j.buildup || []).slice(0, 2)];
+    if (k === "bridge") return ["Bridge", (j.bridge || []).slice(0, 2)];
+    if (k === "break") return ["Break", !j.break_line ? [] : [j.break_line]];
     return ["Outro", []];
   };
   // line budget: an AI singer needs ~1.6 bars per line on slow songs, ~1.2 bars on fast ones — too many lines and it skips/rushes them
@@ -198,12 +203,12 @@ Return JSON: {"scores": {...scores of YOUR final version...}, "notes": "one line
   const count = () => parts.reduce((a, p) => a + p[2].length, 0);
   const drop = (re) => { for (let k = parts.length - 1; k > 0; k--) if (re.test(parts[k][0])) { parts.splice(k, 1); return true; } return false; };
   while (count() > budget + 1) {
-    const choruses = parts.filter(p => /^\[(chorus|drop)\]/i.test(p[0])).length;
-    if (drop(/^\[build-up\]/i) || drop(/^\[break\]/i)) continue;
-    if (catKey === "rap") { const v6 = parts.find(p => /^\[verse\]/i.test(p[0]) && p[2].length > 6); if (v6) { v6[2] = v6[2].slice(0, 6); continue; } }
-    if (choruses >= 3 && drop(/^\[(chorus|drop)\]/i)) continue;
-    const vt = catKey === "rap" ? 4 : 2, v = parts.find(p => /^\[verse\]/i.test(p[0]) && p[2].length > vt); if (v) { v[2] = v[2].slice(0, vt); continue; }
-    if (drop(/^\[bridge\]/i)) continue;
+    const choruses = parts.filter(p => /^\[(chorus|drop)/i.test(p[0])).length;
+    if (drop(/^\[build/i) || drop(/^\[break/i)) continue;
+    if (catKey === "rap") { const v6 = parts.find(p => /^\[verse/i.test(p[0]) && p[2].length > 6); if (v6) { v6[2] = v6[2].slice(0, 6); continue; } }
+    if (choruses >= 3 && drop(/^\[(chorus|drop)/i)) continue;
+    const vt = catKey === "rap" ? 4 : 2, v = parts.find(p => /^\[verse/i.test(p[0]) && p[2].length > vt); if (v) { v[2] = v[2].slice(0, vt); continue; }
+    if (drop(/^\[bridge/i)) continue;
     break;
   }
   console.error(`📏 Line budget ${budget} for ${bpm} BPM → ${count()} lines`);
@@ -211,9 +216,16 @@ Return JSON: {"scores": {...scores of YOUR final version...}, "notes": "one line
   const imgs = (j.img || []).slice(0, 8), n = nextNum("song", 13);
   let li = 0; const lines = parts.flatMap(([, name, ls]) => ls.map(l => ({ hi: l, sec: name, img: Math.min(imgs.length - 1, Math.floor((li++) / 3)) })));
   console.error(`📝 ${lines.length} sung lines · hero: ${j.hero || '-'}`);
+  // Hinglish (Roman) version of every line, shown under the Hindi so every viewer can read & sing along
+  try {
+    const uniq = [...new Set(lines.map(l => l.hi))];
+    const tr = await ask("You transliterate Hindi song lyrics from Devanagari into natural casual Hinglish (Roman script) exactly as Indians type on WhatsApp/Instagram (e.g. 'Tere bina adhoori si lagti hai'). Do not translate. Output only valid JSON.",
+      `Transliterate each line. Return JSON: {"ro": [same number of items, same order]}\nLINES: ${JSON.stringify(uniq)}`);
+    if (tr && Array.isArray(tr.ro) && tr.ro.length === uniq.length) { const m = new Map(uniq.map((h, k) => [h, String(tr.ro[k] || "").trim()])); lines.forEach(l => l.ro = m.get(l.hi) || ""); console.error("🔤 Hinglish lines ✓ e.g. " + lines[0].ro); }
+  } catch (e) { console.error("hinglish step skipped:", e.message); }
   return [`song${n}.json`, { title: `🎵 Song ${n}: ${j.title_en} (${j.title_hi})`, style: "song", mood, gender: j.gender === "female" ? "female" : "male",
     fileName: `song-${n}-${slug(j.title_en)}-${catKey}`, songTitle: j.title_hi, songEn: j.title_en, takhallus: "Kya Scene Hai? · Original Song",
-    bpm, key, duration: 60, lang: "hi", vibe: sp, genre: catKey, caption: `${style}, ${bpm} BPM, ${key}`, captionFull: true, lyrics, lines, hl: j.hl, pov: j.pov,
+    bpm, key, duration: 60, lang: "hi", vibe: sp, genre: catKey, caption: style, captionFull: true, lyrics, lines, hl: j.hl, pov: j.pov,
     img: imgs.map(q => "commons:" + q), hero: j.hero || "", imgLook: G.look, fx: G.fx, cta: j.cta, theme, category: catKey, scenes: [],
     yt: { title: j.yt_title, description: j.yt_description, hashtags: j.hashtags, playlist: "Kya Scene Hai? · " + G.playlist } }];
 }
