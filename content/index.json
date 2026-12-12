@@ -249,5 +249,12 @@
   "title": "🎵 Song 304: Tanki (टंकी)",
   "vibe": "normal",
   "ai": true
+ },
+ {
+  "file": "song350.json",
+  "type": "song",
+  "title": "🎵 Song 350: Yaad Jaga (याद जगा)",
+  "vibe": "slow",
+  "ai": true
  }
 ]

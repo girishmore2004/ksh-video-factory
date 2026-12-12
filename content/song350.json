@@ -1,0 +1,169 @@
+{
+ "title": "🎵 Song 350: Yaad Jaga (याद जगा)",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "male",
+ "fileName": "song-350-yaad-jaga-itihaas",
+ "songTitle": "याद जगा",
+ "songEn": "Yaad Jaga",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 93,
+ "key": "C minor",
+ "duration": 60,
+ "lang": "hi",
+ "vibe": "normal",
+ "genre": "itihaas",
+ "caption": "veer ras epic, folk-orchestral, pakhawaj and nagada rolls, sarangi and bansuri motifs, massive drums, choir, intense male vocal declaiming like a bard, goosebumps build",
+ "captionFull": true,
+ "lyrics": "[Intro - spoken]\nयाद जगा, सागर लाँघ\nसांझ ढली, लहरें गरजीं\n\n[Verse - storytelling]\nठंडी रेत, नमकीन हवा\nमुट्ठी में छोटी मुद्रिका\nदूर लंका, सीता राह तकें\nमन पूछे, कैसे पार करूँ?\n\n[Chorus - anthemic]\nयाद जगा, सागर लाँघ\nहनुमान, राम का नाम\nयाद जगा, सागर लाँघ\nअपनों से जागे बल\n\n[Bridge - powerful belting]\nराम का नाम, विराट रूप\nएक छलाँग, लंका की ओर\n\n[Chorus - anthemic]\nयाद जगा, सागर लाँघ\nहनुमान, राम का नाम\nयाद जगा, सागर लाँघ\nअपनों से जागे बल",
+ "lines": [
+  {
+   "hi": "याद जगा, सागर लाँघ",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Yaad jaga, saagar laangh"
+  },
+  {
+   "hi": "सांझ ढली, लहरें गरजीं",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Saanjh dhali, lehrein garjeen"
+  },
+  {
+   "hi": "ठंडी रेत, नमकीन हवा",
+   "sec": "Verse",
+   "img": 0,
+   "ro": "Thandi ret, namkeen hawa"
+  },
+  {
+   "hi": "मुट्ठी में छोटी मुद्रिका",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Mutthi mein chhoti mudrika"
+  },
+  {
+   "hi": "दूर लंका, सीता राह तकें",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Door Lanka, Sita raah taken"
+  },
+  {
+   "hi": "मन पूछे, कैसे पार करूँ?",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Mann poochhe, kaise paar karoon?"
+  },
+  {
+   "hi": "याद जगा, सागर लाँघ",
+   "sec": "Chorus",
+   "img": 2,
+   "ro": "Yaad jaga, saagar laangh"
+  },
+  {
+   "hi": "हनुमान, राम का नाम",
+   "sec": "Chorus",
+   "img": 2,
+   "ro": "Hanuman, Ram ka naam"
+  },
+  {
+   "hi": "याद जगा, सागर लाँघ",
+   "sec": "Chorus",
+   "img": 2,
+   "ro": "Yaad jaga, saagar laangh"
+  },
+  {
+   "hi": "अपनों से जागे बल",
+   "sec": "Chorus",
+   "img": 3,
+   "ro": "Apnon se jaage bal"
+  },
+  {
+   "hi": "राम का नाम, विराट रूप",
+   "sec": "Bridge",
+   "img": 3,
+   "ro": "Ram ka naam, viraat roop"
+  },
+  {
+   "hi": "एक छलाँग, लंका की ओर",
+   "sec": "Bridge",
+   "img": 3,
+   "ro": "Ek chhalaang, Lanka ki ore"
+  },
+  {
+   "hi": "याद जगा, सागर लाँघ",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Yaad jaga, saagar laangh"
+  },
+  {
+   "hi": "हनुमान, राम का नाम",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Hanuman, Ram ka naam"
+  },
+  {
+   "hi": "याद जगा, सागर लाँघ",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Yaad jaga, saagar laangh"
+  },
+  {
+   "hi": "अपनों से जागे बल",
+   "sec": "Chorus",
+   "img": 5,
+   "ro": "Apnon se jaage bal"
+  }
+ ],
+ "hl": "याद जगा",
+ "pov": "POV: जब कोई तुम्हें ताकत याद दिलाए",
+ "img": [
+  "commons:Wide shot: Hanuman stands on cold sand at the sea's edge at dusk, waves roaring, thoughtful and resolute, cinematic folk-epic style",
+  "commons:Close-up: salty sea wind moves Hanuman's hair and red sash as he watches the vast ocean, fading amber light",
+  "commons:Detail shot: a small golden ring shines in Hanuman's closed palm, dusk light glinting, his fingers tense",
+  "commons:Over-shoulder shot: Hanuman looks across the immense sea toward distant Lanka, twilight sky, worried but steadfast",
+  "commons:Medium shot: Jambavan, an elderly bear-like figure, reminds Hanuman of his strength beside the shore, Hanuman listening with dawning confidence",
+  "commons:Close-up: Hanuman lifts his face and begins to grow in stature, golden light rising around him, fierce calm",
+  "commons:Low-angle wide shot: gigantic Hanuman takes a powerful leap from the rocky shore over the ocean, dramatic clouds and surging waves",
+  "commons:Epic wide shot: Hanuman flies toward distant Lanka above the sea, carrying the ring, dawn glow on the horizon, determined and hopeful"
+ ],
+ "hero": "Ageless male Hanuman, powerful athletic build, warm tawny-brown skin, long dark hair tied back, gold crown, saffron dhoti, red waist sash, gold armlets, holding a small golden ring",
+ "imgLook": "epic ancient Indian battlefield and royal forts, painterly cinematic realism, dust storms, burning torches, golden hour and fire glow, armour, chariots, flags, low-angle heroic framing, dramatic clouds",
+ "fx": {
+  "grade": "#ff6a00",
+  "gradeA": 0.22,
+  "gradeMode": "color",
+  "sat": 0.9,
+  "bright": 0.9,
+  "grain": 0.12,
+  "chroma": true,
+  "particles": "embers",
+  "text": "slam",
+  "fonts": [
+   "'Rozha One'",
+   "'Khand'"
+  ],
+  "acc": "#FF8A00",
+  "ink": "#FFF3DC",
+  "cut": 4,
+  "punch": 0.06
+ },
+ "cta": "किसकी बात ने आपकी ताकत जगाई? कमेंट करें।",
+ "theme": 5,
+ "category": "itihaas",
+ "scenes": [],
+ "yt": {
+  "title": "याद जगा, सागर लाँघ 🔥 | हनुमान की वीर गाथा | Epic Hindi Song",
+  "description": "समुद्र किनारे हनुमान को याद आई अपनी शक्ति।\nराम का नाम लेकर उन्होंने लंका की ओर छलाँग लगाई।\nकभी-कभी किसी अपने की बात हमें हमारा बल याद दिलाती है।\nAgla gaana kis veer par chahiye? Comment karo ⚔️",
+  "hashtags": [
+   "#Itihaas",
+   "#Mahabharat",
+   "#IndianHistory",
+   "#shorts",
+   "#hindisong",
+   "#Hanuman",
+   "#VeerRas",
+   "#EpicSong"
+  ],
+  "playlist": "Kya Scene Hai? · Itihaas Ki Kahaniyan (Epic Songs)"
+ }
+}
