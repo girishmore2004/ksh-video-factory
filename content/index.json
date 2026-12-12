@@ -277,5 +277,12 @@
   "title": "🎵 Song 380: Oonchi Chhalaang (ऊँची छलाँग)",
   "vibe": "slow",
   "ai": true
+ },
+ {
+  "file": "song390.json",
+  "type": "song",
+  "title": "🎵 Song 390: Jaago (जागो)",
+  "vibe": "fast",
+  "ai": true
  }
 ]

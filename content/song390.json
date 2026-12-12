@@ -1,0 +1,192 @@
+{
+ "title": "🎵 Song 390: Jaago (जागो)",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "male",
+ "fileName": "song-390-jaago-itihaas",
+ "songTitle": "जागो",
+ "songEn": "Jaago",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 128,
+ "key": "E minor",
+ "duration": 60,
+ "lang": "hi",
+ "vibe": "fast",
+ "genre": "itihaas",
+ "caption": "epic Indian war anthem, cinematic orchestral hybrid, thundering dhol and nagada, taiko, conch shell blasts, shehnai, deep male choir chants, powerful aggressive male lead vocal with storytelling rap-singing, rising intensity, battle energy",
+ "captionFull": true,
+ "lyrics": "[Intro - spoken]\nचट्टानों से लहरें गरजीं, नमकीन हवा में रेत उड़ी।\nपीछे वानर-दल चुप था, मुट्ठी में मुद्रिका चमकी।\n\n[Verse - storytelling]\nकिष्किंधा से राम-दूत चला\nमुट्ठी में चमकी मुद्रिका\nसीता तक संदेश पहुँचाना\nसागर देख मन डगमगाया\n\n[Build - building energy]\nजाम्बवान ने याद दिलाया\nभूला हुआ बल लौट आया\n\n[Chorus - anthemic]\nजागो, भीतर का बल\nहनुमान, राह भी झुके\nजागो, भीतर का बल\nमन जागे, सागर रुके\n\n[Bridge - powerful belting]\nविराट हुए, तन पर्वत-सा\nराम-नाम ले, छलाँग लगा\n\n[Chorus - anthemic]\nजागो, भीतर का बल\nहनुमान, राह भी झुके\nजागो, भीतर का बल\nमन जागे, सागर रुके",
+ "lines": [
+  {
+   "hi": "चट्टानों से लहरें गरजीं, नमकीन हवा में रेत उड़ी।",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Chattanon se lehrein garji, namkeen hawa mein ret udi."
+  },
+  {
+   "hi": "पीछे वानर-दल चुप था, मुट्ठी में मुद्रिका चमकी।",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Peechhe vanar-dal chup tha, mutthi mein mudrika chamki."
+  },
+  {
+   "hi": "किष्किंधा से राम-दूत चला",
+   "sec": "Verse",
+   "img": 0,
+   "ro": "Kishkindha se Ram-doot chala"
+  },
+  {
+   "hi": "मुट्ठी में चमकी मुद्रिका",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Mutthi mein chamki mudrika"
+  },
+  {
+   "hi": "सीता तक संदेश पहुँचाना",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Sita tak sandesh pahunchana"
+  },
+  {
+   "hi": "सागर देख मन डगमगाया",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Sagar dekh mann dagmagaya"
+  },
+  {
+   "hi": "जाम्बवान ने याद दिलाया",
+   "sec": "Build-up",
+   "img": 2,
+   "ro": "Jambavan ne yaad dilaya"
+  },
+  {
+   "hi": "भूला हुआ बल लौट आया",
+   "sec": "Build-up",
+   "img": 2,
+   "ro": "Bhoola hua bal laut aaya"
+  },
+  {
+   "hi": "जागो, भीतर का बल",
+   "sec": "Chorus",
+   "img": 2,
+   "ro": "Jaago, bheetar ka bal"
+  },
+  {
+   "hi": "हनुमान, राह भी झुके",
+   "sec": "Chorus",
+   "img": 3,
+   "ro": "Hanuman, raah bhi jhuke"
+  },
+  {
+   "hi": "जागो, भीतर का बल",
+   "sec": "Chorus",
+   "img": 3,
+   "ro": "Jaago, bheetar ka bal"
+  },
+  {
+   "hi": "मन जागे, सागर रुके",
+   "sec": "Chorus",
+   "img": 3,
+   "ro": "Mann jaage, sagar ruke"
+  },
+  {
+   "hi": "विराट हुए, तन पर्वत-सा",
+   "sec": "Bridge",
+   "img": 4,
+   "ro": "Viraat hue, tan parvat-sa"
+  },
+  {
+   "hi": "राम-नाम ले, छलाँग लगा",
+   "sec": "Bridge",
+   "img": 4,
+   "ro": "Ram-naam le, chhalaang laga"
+  },
+  {
+   "hi": "जागो, भीतर का बल",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Jaago, bheetar ka bal"
+  },
+  {
+   "hi": "हनुमान, राह भी झुके",
+   "sec": "Chorus",
+   "img": 5,
+   "ro": "Hanuman, raah bhi jhuke"
+  },
+  {
+   "hi": "जागो, भीतर का बल",
+   "sec": "Chorus",
+   "img": 5,
+   "ro": "Jaago, bheetar ka bal"
+  },
+  {
+   "hi": "मन जागे, सागर रुके",
+   "sec": "Chorus",
+   "img": 5,
+   "ro": "Mann jaage, sagar ruke"
+  }
+ ],
+ "hl": "जागो",
+ "pov": "POV: जब रास्ता समंदर जितना बड़ा लगे",
+ "img": [
+  "commons:Wide cinematic view of Hanuman as a respectful silhouette on a rocky shore, vast ocean ahead, waves crashing against dark rocks, stormy epic light, determined stillness",
+  "commons:Low wide shot of Hanuman facing the sea as salty sand blows past his saffron dhoti, pale dawn light, immense distance ahead",
+  "commons:Over-shoulder view of Hanuman's closed hand holding a small bright ring, the ocean and far shore beyond, warm glint of light, quiet resolve",
+  "commons:Wide shot from behind Hanuman: the vanara group stands motionless along the rocky coast, sea spray in the air, tense silence",
+  "commons:Medium rear shot of Jambavan speaking to Hanuman at the shore, Hanuman listening with head lowered, soft gold light beginning to rise",
+  "commons:Close detail of Hanuman's hand opening around the ring as he remembers his strength, saffron cloth moving in the wind, light intensifying",
+  "commons:Epic wide shot of Hanuman in a towering heroic silhouette, gathering strength on the cliff edge, the vanara group behind him, blazing sunrise",
+  "commons:Extreme wide shot of Hanuman leaping across the vast ocean toward Lanka, ring held safe, golden sky and foaming waves below, bold hopeful energy"
+ ],
+ "hero": "Ancient Indian male vanara warrior, powerful athletic build, warm brown fur, long dark hair tied back, saffron dhoti, simple gold armlets and waist belt, shown respectfully as a heroic silhouette or from behind, carrying a small ring; same fixed look in every image, fully dressed in traditional upper-body garment and armour",
+ "heroName": "हनुमान",
+ "sceneTitles": [
+  "समुद्र किनारा",
+  "गरजती लहरें",
+  "राम की मुद्रिका",
+  "थमी साँसें",
+  "याद दिलाई",
+  "बल जागा",
+  "विराट रूप",
+  "एक छलाँग"
+ ],
+ "imgLook": "epic ancient Indian battlefield and royal forts, painterly cinematic realism, dust storms, burning torches, golden hour and fire glow, armour, chariots, flags, low-angle heroic framing, dramatic clouds",
+ "fx": {
+  "grade": "#ff6a00",
+  "gradeA": 0.22,
+  "gradeMode": "color",
+  "sat": 0.9,
+  "bright": 0.9,
+  "grain": 0.12,
+  "chroma": true,
+  "particles": "embers",
+  "text": "slam",
+  "fonts": [
+   "'Rozha One'",
+   "'Khand'"
+  ],
+  "acc": "#FF8A00",
+  "ink": "#FFF3DC",
+  "cut": 4,
+  "punch": 0.06
+ },
+ "cta": "आपको ताकत किसकी बात ने याद दिलाई? लिखो।",
+ "theme": 3,
+ "category": "itihaas",
+ "scenes": [],
+ "yt": {
+  "title": "जागो, भीतर का बल 🔥 | हनुमान की छलाँग | Epic Hindi Song",
+  "description": "समुद्र सामने था, हाथ में राम की मुद्रिका।\nएक याद ने हनुमान का भूला बल जगा दिया।\nआपको ताकत किसकी बात ने याद दिलाई? Agla gaana kis veer par chahiye? Comment karo ⚔️",
+  "hashtags": [
+   "#Itihaas",
+   "#Mahabharat",
+   "#IndianHistory",
+   "#shorts",
+   "#hindisong",
+   "#Hanuman",
+   "#EpicSong",
+   "#HindiReels"
+  ],
+  "playlist": "Kya Scene Hai? · Itihaas Ki Kahaniyan (Epic Songs)"
+ }
+}
