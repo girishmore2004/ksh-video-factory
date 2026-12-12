@@ -28,7 +28,7 @@ async function makeOne(file) {
   const browser = await chromium.launch({ channel: "chrome", headless: true, args: ["--autoplay-policy=no-user-gesture-required", "--js-flags=--max-old-space-size=6144"] });
   try {
     const ctx = await browser.newContext({ acceptDownloads: true, viewport: { width: 1280, height: 900 } });
-    await ctx.addInitScript(() => { window.__gpuSlow = true; window.__strictImages = true; }); // + only legally free images // GitHub servers have no GPU: skip the in-browser song engine
+    await ctx.addInitScript(ff => { window.__gpuSlow = true; window.__strictImages = true; window.__fastFail = ff; }, !!process.env.FAST_FAIL); // + only legally free images // GitHub servers have no GPU: skip the in-browser song engine
     // latest video-maker code lives in this repo (app/index.html) — served in place of the Space page
     await ctx.route(/static\.hf\.space\/(index\.html)?(\?.*)?$/, route => route.fulfill({ status: 200, contentType: "text/html; charset=utf-8", body: fs.readFileSync("app/index.html", "utf8") }));
     await ctx.route(/static\.hf\.space\/[^/?]+\.json/, async route => {

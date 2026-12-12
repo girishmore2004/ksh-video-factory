@@ -1246,6 +1246,7 @@ async function aiSong() {
   };
   // 1) fast free online GPU (1–3 min) when its daily quota is available
   if (await trySpace(SONG_SPACES[0])) return done();
+  if (window.__fastFail) { log("  ⏭ Is server ka GPU quota khatam — naye server par dobara try hoga (CPU par 30+ min barbaad nahi karenge)"); b.disabled = false; return; }
   // 2) your own GPU (WebGPU) — skipped automatically if the GPU is too slow / crashes
   let gpuBad = window.__gpuSlow; try { gpuBad = gpuBad || localStorage.getItem("ksh_gpu_bad") === "1"; } catch (_) {}
   if (!gpuBad) { try { if (!navigator.gpu || !(await navigator.gpu.requestAdapter())) { gpuBad = true; log("  (Is computer par GPU nahi mila — seedha online servers)"); } } catch (_) { gpuBad = true; } }

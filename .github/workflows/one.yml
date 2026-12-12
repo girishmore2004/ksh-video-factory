@@ -1,0 +1,67 @@
+name: make one try
+on:
+  workflow_call:
+    inputs:
+      slots: { type: string, required: true }
+      fast: { type: boolean, default: true }
+      type: { type: string, default: song }
+      idea: { type: string, default: "" }
+      category: { type: string, default: auto }
+      vibe: { type: string, default: random }
+      custom: { type: string, default: "" }
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    permissions:
+      contents: read
+      models: read
+      actions: read
+    strategy:
+      fail-fast: false
+      matrix:
+        slot: ${{ fromJSON(inputs.slots) }}
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      VIBE: ${{ inputs.vibe }}
+      IDEA: ${{ inputs.idea }}
+      CATEGORY: ${{ inputs.category }}
+      SLOT: ${{ !inputs.custom && format('{0}', matrix.slot) || '' }}
+      RUN_NO: ${{ github.run_number }}
+      FAST_FAIL: ${{ inputs.fast && '1' || '' }}
+    steps:
+      - name: Ye video pehle ban chuki?
+        id: chk
+        run: |
+          if gh api "repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/artifacts?per_page=100" --jq '.artifacts[].name' | grep -qx "video-${{ matrix.slot }}"; then
+            echo "done=1" >> "$GITHUB_OUTPUT"; echo "✅ video-${{ matrix.slot }} pehle hi ban chuki — skip"
+          fi
+      - uses: actions/checkout@v4
+        if: steps.chk.outputs.done != '1'
+      - uses: actions/setup-node@v4
+        if: steps.chk.outputs.done != '1'
+        with: { node-version: 20 }
+      - uses: actions/setup-python@v5
+        if: steps.chk.outputs.done != '1'
+        with: { python-version: "3.11" }
+      - name: Whisper model cache (lyrics sync)
+        if: steps.chk.outputs.done != '1'
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/huggingface
+            ~/.cache/torch
+          key: whisper-turbo-demucs-v1
+      - if: steps.chk.outputs.done != '1'
+        run: npm i playwright@1.49.1 && pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu && pip install -q faster-whisper==1.1.1 requests edge-tts demucs
+      - name: Naya idea + video banao (apne alag server par)
+        if: steps.chk.outputs.done != '1'
+        run: node render.mjs "${{ inputs.type }}" 1 "${{ inputs.custom }}"
+      - uses: actions/upload-artifact@v4
+        if: steps.chk.outputs.done != '1' && success()
+        with:
+          name: video-${{ matrix.slot }}
+          path: |
+            out/
+            meta/
