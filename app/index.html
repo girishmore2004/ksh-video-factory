@@ -1399,7 +1399,8 @@ async function songMain() {
     if (FX.jump && now >= jumpT - 0.9 && now < jumpT) { ctx.fillStyle = `rgba(0,0,0,${0.85 * clamp((now - (jumpT - 0.9)) / 0.3)})`; ctx.fillRect(0, 0, W, H); }
     if (FX.jump && now >= jumpT && now < jumpT + 0.7) { const q = (now - jumpT) / 0.7; ctx.save(); ctx.fillStyle = `rgba(180,0,0,${0.55 * (1 - q)})`; ctx.fillRect(0, 0, W, H);
       ctx.translate(W / 2 + (hash(Math.floor(now * 60)) - 0.5) * 40 * (1 - q), H / 2 + (hash(Math.floor(now * 60) + 9) - 0.5) * 40 * (1 - q)); ctx.scale(1.6 - 0.5 * q, 1.6 - 0.5 * q);
-      ctx.font = `150px ${TH.f1}`; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillStyle = "#FF1A1A"; ctx.shadowColor = "#000"; ctx.shadowBlur = 40; ctx.fillText(CFG.hl || "भाग", 0, 0); ctx.restore(); }
+      const jw = CFG.hl || "भाग"; let jpx = 150; ctx.font = `${jpx}px ${TH.f1}`; while (ctx.measureText(jw).width * 1.6 > 960 && jpx > 50) { jpx -= 10; ctx.font = `${jpx}px ${TH.f1}`; }
+      ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillStyle = "#FF1A1A"; ctx.shadowColor = "#000"; ctx.shadowBlur = 40; ctx.fillText(jw, 0, 0); ctx.restore(); }
   };
   const drawFrame = (now) => {
     const i = lineAt(now), Ln = i >= 0 ? L[i] : null, M = mood();
