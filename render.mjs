@@ -82,7 +82,7 @@ for (const f of fs.readdirSync("out").filter(f => f.endsWith(".mp4"))) {
   try {
     const p = "out/" + f, tmp = "/tmp/fin.mp4";
     const m = spawnSync("ffmpeg", ["-hide_banner", "-i", p, "-af", "loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"], { encoding: "utf8" }).stderr;
-    const j = JSON.parse(m.slice(m.lastIndexOf("{")));
+    const j = JSON.parse((m.match(/\{[^{}]*"input_i"[^{}]*\}/) || ["{}"])[0]); if (j.input_i == null) throw new Error("loudness not measured");
     const af = `loudnorm=I=-14:TP=-1.5:LRA=11:measured_I=${j.input_i}:measured_TP=${j.input_tp}:measured_LRA=${j.input_lra}:measured_thresh=${j.input_thresh}:offset=${j.target_offset}:linear=true,aresample=48000`;
     execFileSync("ffmpeg", ["-hide_banner", "-loglevel", "error", "-y", "-i", p, "-map", "0:v", "-map", "0:a", "-c:v", "copy", "-af", af, "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", tmp]);
     fs.copyFileSync(tmp, p); console.log(`🔊 ${f}: loudness ${j.input_i} → -14 LUFS, AAC audio ✓`);
