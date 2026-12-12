@@ -227,7 +227,7 @@ Return JSON: {"scores": {...scores of YOUR final version...}, "notes": "one line
   return [`song${n}.json`, { title: `🎵 Song ${n}: ${j.title_en} (${j.title_hi})`, style: "song", mood, gender: j.gender === "female" ? "female" : "male",
     fileName: `song-${n}-${slug(j.title_en)}-${catKey}`, songTitle: j.title_hi, songEn: j.title_en, takhallus: "Kya Scene Hai? · Original Song",
     bpm, key, duration: 60, lang: "hi", vibe: sp, genre: catKey, caption: style, captionFull: true, lyrics, lines, hl: j.hl, pov: j.pov,
-    img: imgs.map(q => "commons:" + q), hero: j.hero || "", heroName: j.hero_name || "", sceneTitles: Array.isArray(j.scene_titles) ? j.scene_titles.slice(0, 8).map(x => String(x).slice(0, 24)) : [], imgLook: G.look, fx: G.fx, cta: j.cta, theme, category: catKey, scenes: [],
+    img: imgs.map(q => "commons:" + q), hero: j.hero ? j.hero + (catKey === "itihaas" ? ", fully dressed in traditional upper-body garment and armour" : ", fully clothed") : "", heroName: j.hero_name || "", sceneTitles: Array.isArray(j.scene_titles) ? j.scene_titles.slice(0, 8).map(x => String(x).slice(0, 24)) : [], imgLook: G.look, fx: G.fx.scoreboard && !/cricket|क्रिकेट|ओवर|छक्का|विकेट|गेंद|बल्ला|over|wicket|six/i.test(JSON.stringify(j) + lyrics) ? Object.assign({}, G.fx, { scoreboard: false }) : G.fx, cta: j.cta, theme, category: catKey, scenes: [],
     yt: { title: j.yt_title, description: j.yt_description, hashtags: j.hashtags, playlist: "Kya Scene Hai? · " + G.playlist } }];
 }
 const tts = (hi) => hi.includes(",") ? hi.replace(/,\s*/, "... ") : hi.split(" ").map((w, i) => i === 2 ? w + "..." : w).join(" ");
