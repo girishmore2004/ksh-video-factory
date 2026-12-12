@@ -10,6 +10,7 @@ on:
       category: { type: string, default: auto }
       vibe: { type: string, default: random }
       custom: { type: string, default: "" }
+      prefab: { type: string, default: "" }
 jobs:
   make:
     runs-on: ubuntu-latest
@@ -28,7 +29,7 @@ jobs:
       VIBE: ${{ inputs.vibe }}
       IDEA: ${{ inputs.idea }}
       CATEGORY: ${{ inputs.category }}
-      SLOT: ${{ !inputs.custom && format('{0}', matrix.slot) || '' }}
+      SLOT: ${{ !inputs.custom && !inputs.prefab && format('{0}', matrix.slot) || '' }}
       RUN_NO: ${{ github.run_number }}
       FAST_FAIL: ${{ inputs.fast && '1' || '' }}
     steps:
@@ -59,8 +60,10 @@ jobs:
       - name: Naya idea + video banao (apne alag server par)
         if: steps.chk.outputs.done != '1'
         run: |
-          [ -z "${{ inputs.custom }}" ] && export VIDEO_NO=$(( ${{ inputs.base }} + ${{ matrix.slot }} + 1 ))
-          node render.mjs "${{ inputs.type }}" 1 "${{ inputs.custom }}"
+          C="${{ inputs.custom }}"
+          if [ -n "${{ inputs.prefab }}" ]; then C=$(echo "${{ inputs.prefab }}" | cut -d, -f$(( ${{ matrix.slot }} + 1 ))); fi
+          [ -z "$C" ] && export VIDEO_NO=$(( ${{ inputs.base }} + ${{ matrix.slot }} + 1 ))
+          node render.mjs "${{ inputs.type }}" 1 "$C"
       - uses: actions/upload-artifact@v4
         if: steps.chk.outputs.done != '1' && success()
         with:

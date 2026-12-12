@@ -150,6 +150,7 @@ ${catKey === "funny" ? COMEDY : catKey === "rap" ? RAP : catKey === "itihaas" ? 
 LYRIC RULES (very important — an AI singer will sing this, it skips lines that are long or awkward):
 - simple everyday spoken Hindi (light Hinglish ok), grammatically correct, natural word order, every line makes sense on its own
 - every line 6-10 syllables (rap bars 10-14), lines in the same position of a section have the SAME syllable count (±1) so the melody repeats; AABB rhyme ending on an open vowel (aa, ee, oo, e, o) that is nice to hold
+- PRONUNCIATION: never use digits (write numbers as Hindi words); use common Hindi spellings (no Marathi-only letters like ळ, no rare Sanskrit or Persian words that an AI singer will mispronounce); keep names short and repeat a hard name only where it lands on a beat
 - SIMPLE words a 12-year-old and a 60-year-old both understand; one core image/metaphor for the whole song; no adjective stacking
 - the chorus repeats: line 1 = the hook (3-5 words), line 3 = the hook again (exact repeat); viewers must be able to sing it after one listen
 - you may add one short echo in parentheses at the end of a chorus line, e.g. "(ओ हो)", sung as backing vocal

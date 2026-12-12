@@ -1256,8 +1256,21 @@ function engineSong() {
     } catch (e) { reject(e); }
   });
 }
-const HOOK_CAP = ", vocals start immediately at 0:00 with the chorus hook, no instrumental intro, catchy vocal hook first, natural expressive human lead vocals with emotion and breaths, clear Hindi pronunciation, professional studio mix, radio-ready, wide stereo, polished master";
-const songLyrics = () => (CFG.lyrics || "").replace(/^\s*\[Intro\]\s*\n\s*\n/i, "");
+const HOOK_CAP = ", vocals start immediately at 0:00 with the chorus hook, no instrumental intro, catchy vocal hook first, natural expressive human lead vocals with emotion and breaths, clear Hindi pronunciation, crisp diction with every word clearly enunciated, lead vocal upfront and dry (not drowned in reverb or music), professional studio mix, radio-ready, wide stereo, polished master";
+// ---- pronunciation helper: what the AI SINGER reads (the screen still shows the original spelling) ----
+const HI_UNITS = ["शून्य","एक","दो","तीन","चार","पाँच","छह","सात","आठ","नौ","दस","ग्यारह","बारह","तेरह","चौदह","पंद्रह","सोलह","सत्रह","अठारह","उन्नीस","बीस","इक्कीस","बाईस","तेईस","चौबीस","पच्चीस","छब्बीस","सत्ताईस","अट्ठाईस","उनतीस","तीस","इकतीस","बत्तीस","तैंतीस","चौंतीस","पैंतीस","छत्तीस","सैंतीस","अड़तीस","उनतालीस","चालीस","इकतालीस","बयालीस","तैंतालीस","चवालीस","पैंतालीस","छियालीस","सैंतालीस","अड़तालीस","उनचास","पचास","इक्यावन","बावन","तिरपन","चौवन","पचपन","छप्पन","सत्तावन","अट्ठावन","उनसठ","साठ","इकसठ","बासठ","तिरसठ","चौंसठ","पैंसठ","छियासठ","सड़सठ","अड़सठ","उनहत्तर","सत्तर","इकहत्तर","बहत्तर","तिहत्तर","चौहत्तर","पचहत्तर","छिहत्तर","सतहत्तर","अठहत्तर","उन्यासी","अस्सी","इक्यासी","बयासी","तिरासी","चौरासी","पचासी","छियासी","सत्तासी","अट्ठासी","नवासी","नब्बे","इक्यानवे","बानवे","तिरानवे","चौरानवे","पंचानवे","छियानवे","सत्तानवे","अट्ठानवे","निन्यानवे"];
+function hiNumber(n) { n = +n; if (n < 100) return HI_UNITS[n]; if (n >= 1100 && n < 2000) { const h = Math.floor(n / 100), r = n % 100; return HI_UNITS[h] + " सौ" + (r ? " " + HI_UNITS[r] : ""); }
+  if (n < 1000) { const h = Math.floor(n / 100), r = n % 100; return HI_UNITS[h] + " सौ" + (r ? " " + HI_UNITS[r] : ""); } const t = Math.floor(n / 1000), r = n % 1000; return HI_UNITS[t] + " हज़ार" + (r ? " " + hiNumber(r) : ""); }
+function singable(text) {
+  return text.split("\n").map(l => /^\s*\[/.test(l) ? l : l
+    .replace(/\d{1,4}/g, m => hiNumber(m))                        // 1670 -> सोलह सौ सत्तर (singers garble digits)
+    .replace(/ळ/g, "ल").replace(/ऱ/g, "र")                          // Marathi-only letters -> Hindi sounds
+    .replace(/क़/g, "क").replace(/ख़/g, "ख").replace(/ग़/g, "ग").replace(/फ़/g, "फ").replace(/़(?=)/g, (m, o, str) => m) // keep ड़/ढ़ (common in Hindi)
+    .replace(/[‌‍]/g, "")
+    .replace(/[—–]/g, ", ").replace(/…|\.\.\./g, ", ").replace(/["“”‘’'*]/g, "").replace(/\s*!\s*/g, "! ").replace(/\s+,/g, ",").replace(/\s{2,}/g, " ").trim()
+  ).join("\n");
+}
+const songLyrics = () => singable((CFG.lyrics || "").replace(/^\s*\[Intro\]\s*\n\s*\n/i, ""));
 async function aiSong() {
   const b = $("autosong"); b.disabled = true;
   const seed = Math.floor(Math.random() * 1e6);

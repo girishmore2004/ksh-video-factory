@@ -1,0 +1,90 @@
+name: "Daily 3 story songs (ready ~6 AM IST)"
+on:
+  schedule:
+    - cron: "10 23 * * *"   # 04:40 IST — writing + HQ images + singing + render take ~70-80 min, so the 3 videos are ready around 6 AM
+  workflow_dispatch:
+permissions: { contents: write, actions: write }
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: { base: "${{ steps.p.outputs.base }}", cats: "${{ steps.p.outputs.cats }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          B=$(cat numbering.txt 2>/dev/null || echo 0); echo "base=$B" >> "$GITHUB_OUTPUT"
+          D=$(( $(date +%s) / 86400 )); OTHER=(romance sports motivational family heartbreak funny rap horror dj)
+          echo "cats=[\"itihaas\",\"itihaas\",\"${OTHER[$((D % 9))]}\"]" >> "$GITHUB_OUTPUT"
+  write:   # 1) research + lyrics for 3 DIFFERENT stories
+    needs: plan
+    runs-on: ubuntu-latest
+    strategy: { fail-fast: false, matrix: { slot: [0, 1, 2] } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Story + lyrics
+        env:
+          SLOT: "${{ matrix.slot }}"
+          RUN_NO: "${{ github.run_number }}"
+          CATEGORY: "${{ fromJSON(needs.plan.outputs.cats)[matrix.slot] }}"
+          GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}"
+        run: |
+          export VIDEO_NO=$(( ${{ needs.plan.outputs.base }} + ${{ matrix.slot }} + 1 ))
+          [ "${{ matrix.slot }}" = "1" ] && sleep 50; [ "${{ matrix.slot }}" = "2" ] && sleep 100   # AI writer allows ~1 request / 45 s per server
+          V=$( [ "${{ matrix.slot }}" = "0" ] && echo fast || ([ "${{ matrix.slot }}" = "1" ] && echo normal || echo slow) )
+          F=$(node tools/new_idea.mjs song $V ${{ matrix.slot }} | tail -1); echo "file=$F"; mkdir -p idea && cp "content/$F" idea/
+      - uses: actions/upload-artifact@v4
+        with: { name: "idea-${{ matrix.slot }}", path: idea/ }
+  imgs:    # 2) 8 HQ story images per song, one fresh server per image
+    needs: write
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy: { fail-fast: false, matrix: { slot: [0, 1, 2], k: [0, 1, 2, 3, 4, 5, 6, 7] } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: "idea-${{ matrix.slot }}", path: idea }
+        continue-on-error: true
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - uses: actions/cache@v4
+        with: { path: ~/.cache/huggingface, key: imgcheck-v1 }
+      - run: |
+          F=$(ls idea/*.json 2>/dev/null | head -1); [ -z "$F" ] && exit 0; cp "$F" content/
+          npm i @gradio/client@1 && pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q transformers pillow
+          node tools/gen_scene_img.mjs "$(basename $F)" ${{ matrix.k }}
+          mkdir -p im && [ -f imgout/${{ matrix.k }}.jpg ] && cp imgout/${{ matrix.k }}.jpg "im/$(basename $F .json)-${{ matrix.k }}.jpg" || true
+      - uses: actions/upload-artifact@v4
+        with: { name: "img-${{ matrix.slot }}-${{ matrix.k }}", path: im/, if-no-files-found: ignore }
+  save:    # 3) put story + images into the repo, then start the singing + rendering
+    needs: [plan, imgs]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: got }
+      - run: |
+          FILES=""
+          for f in got/idea-*/*.json; do [ -f "$f" ] || continue; b=$(basename $f .json); cp "$f" content/; mkdir -p content/img/$b
+            for i in got/img-*/$b-*.jpg; do [ -f "$i" ] && cp "$i" "content/img/$b/$(basename $i | sed "s/^$b-//")"; done
+            node -e '
+              const fs=require("fs"), b=process.argv[1], f="content/"+b+".json", c=JSON.parse(fs.readFileSync(f,"utf8"));
+              c.img=c.img.map((x,k)=>fs.existsSync(`content/img/${b}/${k}.jpg`)?`file:content/img/${b}/${k}.jpg`:x);
+              fs.writeFileSync(f,JSON.stringify(c,null,1));
+              const idx=JSON.parse(fs.readFileSync("content/index.json","utf8")); if(!idx.find(e=>e.file===b+".json")) idx.push({file:b+".json",type:"song",title:c.title,vibe:c.vibe,ai:true});
+              fs.writeFileSync("content/index.json",JSON.stringify(idx,null,1)); console.log(b, c.title, "HQ images:", c.img.filter(x=>x.startsWith("file:")).length+"/"+c.img.length);' "$b"
+            FILES="$FILES${FILES:+,}$b.json"; done
+          echo "FILES=$FILES" >> $GITHUB_ENV
+          git config user.name "video-bot"; git config user.email "video-bot@users.noreply.github.com"
+          echo $(( ${{ needs.plan.outputs.base }} + 3 )) > numbering.txt
+          git add content numbering.txt; git commit -qm "daily stories + HQ images: $FILES" || true
+          for i in 1 2 3 4 5 6; do git pull -q --rebase && git push -q && break; sleep 5; done
+      - name: Start singing + rendering (each song on its own server)
+        if: env.FILES != ''
+        env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: gh workflow run make.yml -R ${{ github.repository }} -f type=song -f category=itihaas -f "prefab=${{ env.FILES }}"
