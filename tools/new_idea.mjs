@@ -27,14 +27,20 @@ const KEYS = ["C major", "D major", "E minor", "A minor", "G major", "F major", 
 
 async function ask(system, user) {
   const tok = process.env.GITHUB_TOKEN; if (!tok) throw new Error("no GITHUB_TOKEN");
-  for (const model of ["openai/gpt-4.1", "openai/gpt-4o", "openai/gpt-4o-mini"]) {
+  const tries = [["https://models.github.ai/inference/chat/completions", "openai/gpt-4.1"], ["https://models.github.ai/inference/chat/completions", "openai/gpt-4o"],
+    ["https://models.inference.ai.azure.com/chat/completions", "gpt-4o"], ["https://models.github.ai/inference/chat/completions", "openai/gpt-4o-mini"],
+    ["https://models.inference.ai.azure.com/chat/completions", "gpt-4o-mini"]];
+  for (const [url, model] of tries) {
     try {
-      const r = await fetch("https://models.github.ai/inference/chat/completions", {
-        method: "POST", headers: { Authorization: "Bearer " + tok, "Content-Type": "application/json" },
+      const r = await fetch(url, {
+        method: "POST", headers: { Authorization: "Bearer " + tok, "Content-Type": "application/json", Accept: "application/json", "X-GitHub-Api-Version": "2022-11-28" },
         body: JSON.stringify({ model, temperature: 1.0, response_format: { type: "json_object" }, messages: [{ role: "system", content: system }, { role: "user", content: user }] }) });
-      if (!r.ok) { console.error(model, r.status, (await r.text()).slice(0, 200)); continue; }
-      const j = await r.json(); console.error("idea by", model); return JSON.parse(j.choices[0].message.content);
-    } catch (e) { console.error(model, e.message); }
+      const txt = await r.text();
+      if (!r.ok) { console.error(model, url, r.status, txt.slice(0, 200)); continue; }
+      let j; try { j = JSON.parse(txt); } catch { console.error(model, url, "non-JSON reply:", r.status, r.headers.get("content-type"), txt.slice(0, 200)); continue; }
+      let c = j.choices[0].message.content.trim().replace(/^```(json)?|```$/g, "");
+      console.error("idea by", model); return JSON.parse(c);
+    } catch (e) { console.error(model, url, e.message); }
   }
   throw new Error("GitHub Models not reachable");
 }

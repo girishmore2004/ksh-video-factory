@@ -45,7 +45,7 @@ jobs:
         with:
           path: ~/.cache/huggingface
           key: whisper-medium-v1
-      - run: npm i playwright@1.49.1 && pip install -q faster-whisper==1.1.1
+      - run: npm i playwright@1.49.1 && pip install -q faster-whisper==1.1.1 requests
       - name: Naya idea + video banao (GitHub ke server par)
         run: node render.mjs "${{ inputs.type }}" "${{ inputs.count }}" "${{ inputs.custom }}"
       - name: Yaad rakho kya ban chuka (agli baar naya)
