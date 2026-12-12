@@ -1,0 +1,40 @@
+name: "HQ scene images (one runner per image)"
+on:
+  workflow_dispatch:
+    inputs:
+      file: { description: "content file, e.g. v003.json", required: true }
+permissions: { contents: write }
+jobs:
+  img:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy: { fail-fast: false, matrix: { k: [0, 1, 2, 3, 4, 5, 6, 7] } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - uses: actions/cache@v4
+        with: { path: ~/.cache/huggingface, key: imgcheck-v1 }
+      - run: npm i @gradio/client@1 && pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q transformers pillow
+      - run: node tools/gen_scene_img.mjs "${{ inputs.file }}" ${{ matrix.k }}
+      - uses: actions/upload-artifact@v4
+        with: { name: "img-${{ matrix.k }}", path: imgout/, if-no-files-found: ignore }
+  save:
+    needs: img
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: got }
+      - run: |
+          F="${{ inputs.file }}"; B="${F%.json}"; mkdir -p "content/img/$B"
+          for d in got/img-*; do [ -d "$d" ] && cp "$d"/*.jpg "content/img/$B/" 2>/dev/null; done; ls -la "content/img/$B"
+          node -e '
+            const fs=require("fs"), f="content/"+process.argv[1], b=process.argv[2], c=JSON.parse(fs.readFileSync(f,"utf8"));
+            c.img=c.img.map((x,k)=>fs.existsSync(`content/img/${b}/${k}.jpg`)?`file:content/img/${b}/${k}.jpg`:x.replace(/^file:/,"commons:"));
+            fs.writeFileSync(f,JSON.stringify(c,null,1)); console.log(c.img.map(x=>x.slice(0,40)).join("\n"));' "$F" "$B"
+          git config user.name "video-bot"; git config user.email "video-bot@users.noreply.github.com"
+          for i in 1 2 3 4 5; do git add content && git commit -qm "HQ images for $F" && git push -q && break; git pull -q --rebase; done

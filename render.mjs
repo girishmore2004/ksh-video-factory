@@ -44,9 +44,10 @@ async function hfImage(prompt, seed) {
       else if (/^seed$/i.test(n)) args[n] = seed % 2147483647;
       else if (/random/i.test(n)) args[n] = false;
       else if (/enhance|expand/i.test(n)) args[n] = false;
+      else if (/gallery/i.test(n)) args[n] = [];
       else if (p.parameter_has_default) args[n] = p.parameter_default; }
     const res = await Promise.race([HFI.c.predict(HFI.name, args), new Promise((_, rej) => setTimeout(() => rej(new Error("timeout")), 180000))]);
-    const url = (JSON.stringify(res.data).match(/"url":"([^"]+)"/) || [])[1]; if (!url) return null;
+    const urls = [...JSON.stringify(res.data).matchAll(/"url":"([^"]+)"/g)].map(m => m[1]), url = urls[urls.length - 1]; if (!url) return null;
     const b = Buffer.from(await (await fetch(url)).arrayBuffer()); console.log(`  🎨 HQ image from ${HFI.sp}`); return b.length > 20000 ? b : null;
   } catch (e) { const m = String(e.message || e); console.log("  HQ image skipped: " + m.slice(0, 140)); if (/quota|exceeded/i.test(m)) HFI_DEAD = true; return null; }
 }
