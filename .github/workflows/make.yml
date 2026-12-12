@@ -109,17 +109,17 @@ jobs:
         run: |
           mkdir -p out
           find parts -path '*/out/*' -type f -exec cp {} out/ \; || true
-          node -e '
-            const fs=require("fs"),path=require("path");const idx=JSON.parse(fs.readFileSync("content/index.json","utf8"));
-            const metas=[];(function w(d){for(const f of fs.readdirSync(d)){const p=path.join(d,f);fs.statSync(p).isDirectory()?w(p):metas.push(p)}})("parts");
-            for(const p of metas){const b=path.basename(p);
-              if(b.endsWith(".json")&&p.includes("/meta/")){fs.copyFileSync(p,"content/"+b)}
-              if(b.endsWith(".idx")){const e=JSON.parse(fs.readFileSync(p,"utf8"));if(!idx.find(x=>x.file===e.file))idx.push(e)}
-              if(b.endsWith(".made"))fs.appendFileSync("made.txt",b.replace(/\.made$/,"")+"\n")}
-            fs.writeFileSync("content/index.json",JSON.stringify(idx,null,1));'
           ls -la out
           git config user.name "video-bot"; git config user.email "video-bot@users.noreply.github.com"
-          git add made.txt content; git commit -m "made: ${{ inputs.type || 'song' }} (${{ inputs.vibe || 'random' }})" && (git pull --rebase -q; git push) || true
+          # several runs may publish at the same time: always merge onto the newest main, retry until the push lands
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            node tools/merge_meta.js parts
+            git add made.txt content
+            git diff --cached --quiet && break
+            git commit -qm "made: ${{ inputs.type || 'song' }} (${{ inputs.vibe || 'random' }})" && git push -q origin HEAD:main && break
+            sleep $((RANDOM % 15 + 5))
+          done
       - name: Download page par daalo
         uses: softprops/action-gh-release@v2
         with:

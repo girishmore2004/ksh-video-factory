@@ -1,10 +1,8 @@
 sh07.json
 song07.json
-song07.json
 song08.json
 song09.json
 sh14.json
-song13.json
 song13.json
 song160.json
 song161.json
