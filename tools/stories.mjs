@@ -64,7 +64,7 @@ export const STORY_WORLDS = {
 };
 // which worlds fit which genre
 export const WORLDS_FOR = {
-  horror: ["horror"], dj: ["fun", "college", "dosti", "city"], romance: ["love", "city", "college"],
+  horror: ["horror"], rap: ["city", "struggle", "dosti", "college"], dj: ["fun", "college", "dosti", "city"], romance: ["love", "city", "college"],
   motivational: ["struggle", "city", "college"], funny: ["fun", "family", "college"], sports: ["struggle", "dosti"],
   heartbreak: ["love", "dosti", "city"], family: ["family", "college", "city"],
 };
@@ -75,6 +75,13 @@ export const COMEDY = `COMEDY SONG RULES:
 - the hook is a silly repeatable chant of 2-4 words that friends would shout together (invent a NEW one), repeated 2-3 times in the chorus.
 - dry, sarcastic, sing-talk delivery; short lines; at least one line that people will quote in comments.
 - never reuse any existing viral comedy song, comedian's catchphrase or show name.`;
+// extra rules for rap (original desi hip-hop — never copy or imitate any real rapper's lines, flows, names or disses)
+export const RAP = `RAP WRITING RULES (these override the 4-7 words rule for verses):
+- verses: 8 lines each, 8-12 words per line, dense with specific detail (prices, times, streets-without-real-names, objects, smells, sounds) that build ONE story with a beginning, a problem and a turn.
+- rhyme craft: multi-syllable end rhymes (2-3 syllables match), internal rhymes inside lines, alliteration, at least 2 punchlines with wordplay/double meaning, one callback to an earlier line.
+- logic: every bar must follow from the previous one; verse 1 = where I come from / what it cost, verse 2 = what I did about it / what changed.
+- hook (chorus): 4 short lines, 3-6 words, chantable, the crowd shouts the last word.
+- confident, witty and clean: no violence, drugs, abuse, slurs, or disses; never mention or imitate any real rapper, crew, label, song or catchphrase.`;
 export function pickStory(genre, n) {
   const ws = WORLDS_FOR[genre] || Object.keys(STORY_WORLDS), all = ws.flatMap(w => STORY_WORLDS[w].map(s => [w, s]));
   return all[((n % all.length) + all.length) % all.length];

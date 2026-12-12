@@ -120,5 +120,21 @@ export const GENRES = {
     titleFormat: "e.g. \"Papa kabhi 'I love you' nahi bolte, par… ❤️\" or 'Ye gaana Maa ko bhejo'",
     tags: ["#MaaPapa", "#FamilySong", "#MothersLove", "#FathersLove", "#EmotionalSong"], bait: "Papa/Maa ki ek baat batao jo kabhi kahi nahi ❤️",
   },
+  rap: {
+    playlist: "Desi Hip-Hop", mood: "zindagi",
+    brief: "an original desi hip-hop track that tells a REAL street-level story with detail: who, where, what it costs, what changed. Gully realism, sharp wordplay, punchlines, multi-syllable rhymes, a chant hook the crowd shouts back. Never name or imitate any real rapper, crew, label or diss; no violence, drugs, abuse or slurs.",
+    captions: [
+      "gritty desi boom bap hip-hop, dusty vinyl drum break, deep upright bass, chopped string sample, scratches, confident male Hindi rap, tight flow, punchlines, crowd chant hook",
+      "hard Hindi trap, 808 slides, rapid hi-hat rolls, dark bell melody, aggressive confident male rap, double-time flow switch, ad-libs, gang vocal hook",
+      "Mumbai gully rap, dholak and tabla loop over hip-hop drums, harmonium riff, street ambience, raw energetic male rap, call-and-response chorus",
+      "melodic Hindi drill, sliding 808, choppy triplet hi-hats, dark piano, flow switches, confident male rap with a sung hook",
+    ],
+    bpm: [[84, 94], [138, 146]], keys: ["F minor", "C minor", "G minor", "D minor"],
+    scaffold: ["[chorus]", "[verse]", "[chorus]", "[verse]", "[chorus]"],
+    fx: { grade: "#E11D48", gradeA: 0.16, gradeMode: "color", sat: 0.45, bright: 0.85, grain: 0.14, chroma: true, text: "slam", fonts: ["'Teko'", "'Khand'"], acc: "#FF2E63", ink: "#FFFFFF", cut: 2, punch: 0.06 },
+    look: "high-contrast street photography, gritty Indian city lanes, rooftops, local trains, graffiti walls, low-angle hero shots, harsh sodium streetlight and neon, desaturated with one strong colour",
+    titleFormat: "e.g. 'Gully se aaya hoon 🔥 | Desi Hip-Hop' or 'Ye rap har chhote shehar wale ka hai'",
+    tags: ["#DesiHipHop", "#HindiRap", "#GullyRap", "#Rap", "#IndianRap"], bait: "Apne shehar ka naam likho, agla verse wahi ke liye 🎤",
+  },
 };
-export const ORDER = ["horror", "dj", "romance", "motivational", "funny", "sports", "heartbreak", "family"];
+export const ORDER = ["horror", "rap", "dj", "romance", "motivational", "funny", "sports", "heartbreak", "family"];
