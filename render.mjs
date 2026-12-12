@@ -41,6 +41,11 @@ async function makeOne(file) {
       return route.continue();
     });
     const page = await ctx.newPage();
+    await page.exposeFunction("serverTTS", async (text, voice, rate, pitch) => {
+      const f = `/tmp/tts-${Date.now()}-${Math.random().toString(36).slice(2)}.mp3`;
+      execFileSync("python3", ["tools/tts.py", text, voice, String(rate), String(pitch), f], { stdio: ["ignore", "ignore", "inherit"], timeout: 120000 });
+      const b = fs.readFileSync(f).toString("base64"); fs.unlinkSync(f); return b;
+    });
     await page.exposeFunction("alignSong", async (b64, linesJson) => {
       try {
         fs.writeFileSync("/tmp/song.wav", Buffer.from(b64, "base64")); fs.writeFileSync("/tmp/lines.json", linesJson);

@@ -803,6 +803,7 @@ async function edgeTts(text, opt = {}) {
   const [n, g] = EDGE_VOICES[voiceRef()];
   let rate = (CFG && CFG.paceRate != null) ? CFG.paceRate : Number($("pace").value || 20), pitch = rate >= 20 ? 2 : 0;
   if (isCine()) { rate = (CFG.reciteRate ?? -3) + (opt.rate || 0); pitch = ((g === "Male" ? CFG.edgePitchM : CFG.edgePitchF) ?? (g === "Male" ? -3 : 0)) + (opt.pitch || 0); }
+  if (window.serverTTS) { try { const b64 = await window.serverTTS(text, n, rate, pitch), bin = atob(b64), u = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i); return u.buffer; } catch (e) { log("  server voice failed, public servers try: " + em(e).slice(0, 120)); } }
   const order = edgeIdx >= 0 ? [edgeIdx, ...EDGE.map((_, i) => i).filter(i => i !== edgeIdx)] : EDGE.map((_, i) => i);
   for (const k of order) {
     const S = EDGE[k];
