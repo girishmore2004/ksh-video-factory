@@ -34,3 +34,6 @@ song420.json
 v001.json
 v002.json
 v003.json
+v005.json
+v006.json
+v007.json
