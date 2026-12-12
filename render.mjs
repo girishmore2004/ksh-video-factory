@@ -60,7 +60,7 @@ async function makeOne(file) {
     await page.exposeFunction("aiImage", async (prompt0, seed, shot) => {
       // every picture is generated, then INSPECTED (nudity / revealing / shirtless / does-not-match-the-shot) before it may enter the video
       let prompt = prompt0, best = null, fails = 0;
-      for (let k = 0; k < 10 && fails < 5; k++) {
+      for (let k = 0; k < 8 && fails < 4; k++) {
         try {
           const u = `https://image.pollinations.ai/prompt/${encodeURIComponent(prompt)}?width=1080&height=1920&seed=${seed + k * 7}&nologo=true&model=flux&private=true&safe=true`;
           const r = await fetch(u, { signal: AbortSignal.timeout(120000) }); const ct = r.headers.get("content-type") || "";
