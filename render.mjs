@@ -11,11 +11,12 @@ let pick;
 if (custom.trim()) pick = custom.split(",").map(s => s.trim()).filter(Boolean).map(s => s.replace(/\.json$/, "") + ".json");
 else {
   pick = [];
-  const N = Math.max(1, +countArg || 1), seed = Math.floor(Math.random() * 6);
-  const order = ["fast", "normal", "slow"].sort(() => Math.random() - 0.5);
+  const SLOT = process.env.SLOT, RUN = +(process.env.RUN_NO || 0);
+  const N = SLOT != null && SLOT !== "" ? 1 : Math.max(1, +countArg || 1), seed = SLOT ? (RUN + +SLOT) % 6 : Math.floor(Math.random() * 6);
+  const order = SLOT ? ["fast", "normal", "slow"].map((_, i, a) => a[(RUN + +SLOT + i) % 3]) : ["fast", "normal", "slow"].sort(() => Math.random() - 0.5);
   for (let k = 0; k < N; k++) {
     const v = vibe === "random" ? order[k % 3] : vibe, th = String((seed + k) % 6);   // every video: different vibe + different look
-    try { pick.push(execFileSync("node", ["tools/new_idea.mjs", type, v, th], { encoding: "utf8", stdio: ["ignore", "pipe", "inherit"], env: { ...process.env, PICKED: pick.join(",") } }).trim().split("\n").pop()); }
+    try { pick.push(execFileSync("node", ["tools/new_idea.mjs", type, v, th], { encoding: "utf8", stdio: ["ignore", "pipe", "inherit"], env: { ...process.env, PICKED: pick.join(","), ANGLE: String(SLOT ? RUN * 7 + +SLOT : Math.floor(Math.random() * 100) + k) } }).trim().split("\n").pop()); }
     catch (e) { console.error("idea error", e.message); }
   }
   bank.length = 0; bank.push(...JSON.parse(fs.readFileSync("content/index.json", "utf8")));
@@ -69,4 +70,7 @@ const outs = fs.readdirSync("out"); console.log("Files:", outs);
 // remember what was made, so next run picks NEW ideas
 const done = pick.filter(f => { try { const c = JSON.parse(fs.readFileSync("content/" + f, "utf8")); return outs.includes(c.fileName + ".mp4"); } catch { return false; } });
 if (done.length) fs.appendFileSync("made.txt", done.join("\n") + "\n");
+// for the publish job (parallel runs): the new idea files + their index entries
+fs.mkdirSync("meta", { recursive: true });
+for (const f of pick) { try { fs.copyFileSync("content/" + f, "meta/" + f); const e = JSON.parse(fs.readFileSync("content/index.json", "utf8")).find(x => x.file === f); if (e) fs.writeFileSync("meta/" + f + ".idx", JSON.stringify(e)); if (done.includes(f)) fs.writeFileSync("meta/" + f + ".made", ""); } catch {} }
 if (!outs.some(f => f.endsWith(".mp4"))) { console.error("Koi video nahi bani — upar ka log dekho"); process.exit(1); }

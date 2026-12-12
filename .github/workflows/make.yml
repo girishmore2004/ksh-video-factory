@@ -8,7 +8,7 @@ on:
         options: [song, shayari, other]
         default: song
       idea:
-        description: "(Optional) Aapka topic (jaise: college ki dosti) YA apni lines '/' se alag karke (jaise: line1 / line2 / line3 / line4)"
+        description: "(Optional) Aapka topic (jaise: college ki dosti) YA apni lines '/' se alag karke (line1 / line2 / line3 / line4)"
         required: false
         default: ""
       vibe:
@@ -17,7 +17,7 @@ on:
         options: [random, slow, normal, fast]
         default: random
       count:
-        description: "Kitni videos?"
+        description: "Kitni videos? (sab ek saath, alag-alag servers par banti hain)"
         type: choice
         options: ["1", "3", "5"]
         default: "5"
@@ -28,17 +28,30 @@ on:
 permissions:
   contents: write
   models: read
-concurrency:
-  group: make-videos
-  cancel-in-progress: false
 jobs:
-  make:
+  plan:
     runs-on: ubuntu-latest
-    timeout-minutes: 340
+    outputs:
+      slots: ${{ steps.p.outputs.slots }}
+    steps:
+      - id: p
+        run: |
+          N=${{ inputs.count }}; [ -n "${{ inputs.custom }}" ] && N=1
+          echo "slots=[$(seq -s, 0 $((N-1)))]" >> "$GITHUB_OUTPUT"
+  make:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        slot: ${{ fromJSON(needs.plan.outputs.slots) }}
     env:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       VIBE: ${{ inputs.vibe }}
       IDEA: ${{ inputs.idea }}
+      SLOT: ${{ inputs.custom == '' && matrix.slot || '' }}
+      RUN_NO: ${{ github.run_number }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -51,15 +64,42 @@ jobs:
           path: ~/.cache/huggingface
           key: whisper-medium-v1
       - run: npm i playwright@1.49.1 && pip install -q faster-whisper==1.1.1 requests edge-tts
-      - name: Naya idea + video banao (GitHub ke server par)
-        run: node render.mjs "${{ inputs.type }}" "${{ inputs.count }}" "${{ inputs.custom }}"
+      - name: Naya idea + video banao (apne alag server par)
+        run: node render.mjs "${{ inputs.type }}" 1 "${{ inputs.custom }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: video-${{ matrix.slot }}
+          path: |
+            out/
+            meta/
+          if-no-files-found: ignore
+  publish:
+    needs: make
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: video-*
+          path: parts
       - name: Yaad rakho kya ban chuka (agli baar naya)
-        if: always()
         run: |
+          mkdir -p out
+          find parts -path '*/out/*' -type f -exec cp {} out/ \; || true
+          node -e '
+            const fs=require("fs"),path=require("path");const idx=JSON.parse(fs.readFileSync("content/index.json","utf8"));
+            const metas=[];(function w(d){for(const f of fs.readdirSync(d)){const p=path.join(d,f);fs.statSync(p).isDirectory()?w(p):metas.push(p)}})("parts");
+            for(const p of metas){const b=path.basename(p);
+              if(b.endsWith(".json")&&p.includes("/meta/")){fs.copyFileSync(p,"content/"+b)}
+              if(b.endsWith(".idx")){const e=JSON.parse(fs.readFileSync(p,"utf8"));if(!idx.find(x=>x.file===e.file))idx.push(e)}
+              if(b.endsWith(".made"))fs.appendFileSync("made.txt",b.replace(/\.made$/,"")+"\n")}
+            fs.writeFileSync("content/index.json",JSON.stringify(idx,null,1));'
+          ls -la out
           git config user.name "video-bot"; git config user.email "video-bot@users.noreply.github.com"
-          git add made.txt content 2>/dev/null; git commit -m "made: ${{ inputs.type }} (${{ inputs.vibe }})" && git pull --rebase -q && git push || true
+          git add made.txt content; git commit -m "made: ${{ inputs.type }} (${{ inputs.vibe }})" && (git pull --rebase -q; git push) || true
       - name: Download page par daalo
-        if: always()
         uses: softprops/action-gh-release@v2
         with:
           tag_name: videos-${{ github.run_number }}

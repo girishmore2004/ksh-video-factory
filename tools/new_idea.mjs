@@ -26,6 +26,9 @@ const SONG_VIBES = {
 };
 const IDEA = (process.env.IDEA || "").trim();
 const OWN = IDEA.split(/\s*(?:\/|\n|\|)\s*/).filter(Boolean), ownLines = OWN.length >= 4 ? OWN : null;
+const ANGLES = ["college / hostel life", "family and ghar", "first love and crushes", "office hustle and Monday mood", "festivals and shaadi season", "travel, trains and bus journeys",
+  "friendship and yaari", "small-town dreams", "monsoon and chai", "phone, social media and modern love", "mother and father", "self-belief and comeback"];
+const angle = process.env.ANGLE ? ANGLES[+process.env.ANGLE % ANGLES.length] : pickR(ANGLES);
 const userAsk = ownLines ? `IMPORTANT: the user wrote their own lines — use them EXACTLY, word for word, in this order: ${ownLines.join(" / ")}`
   : IDEA ? `IMPORTANT: the user asked for this topic/idea — the whole piece must be about it: "${IDEA}"` : "";
 if (IDEA) console.error(ownLines ? `✍ Aapki apni ${ownLines.length} lines use hongi` : `✍ Aapka topic: ${IDEA}`);
@@ -71,7 +74,7 @@ async function makeSong() {
   const mood = speed === "fast" ? pickR(["love", "dosti", "zindagi"]) : pickR(MOODS);
   const j = await ask(SYS, `Write a NEW original Hindi song for a 60-second YouTube Short.
 Mood/theme: ${mood}. Music: ${style}, ${bpm} BPM (${speed} pace). The singer starts at second 0 with the chorus, so the chorus must be an instant, catchy hook.
-Avoid these already-used titles/themes: ${used.join(" | ") || "none"}. Pick a fresh, specific everyday Indian situation.
+Avoid these already-used titles/themes: ${used.join(" | ") || "none"}. Pick a fresh, specific everyday Indian situation from this world: ${angle}.
 ${userAsk} (chorus = user lines 1-4, verse = lines 5-8 if given)
 Return JSON: {"title_hi": "2-3 word Hindi title", "title_en": "same in Roman", "gender": "male|female", "chorus": [4 short lines, 5-8 words each, rhyming, singable],
 "verse": [4 short lines, vivid images], "hl": "one key word from the chorus", "cta": "short Hindi call-to-action for comments",
@@ -90,7 +93,7 @@ const tts = (hi) => hi.includes(",") ? hi.replace(/,\s*/, "... ") : hi.split(" "
 async function makeShayari() {
   const mood = pickR(MOODS.filter(m => m !== "sufi")), gender = pickR(["male", "female"]);
   const j = await ask(SYS, `Write a NEW original 2-sher Hindi/Urdu shayari for a 40-second YouTube Short. Mood: ${mood}. Pace: ${speed}.
-Avoid these already-used ideas: ${used.join(" | ") || "none"}. Use a fresh, specific, relatable image (not generic).
+Avoid these already-used ideas: ${used.join(" | ") || "none"}. Use a fresh, specific, relatable image (not generic) from this world: ${angle}.
 ${userAsk} (sher1 = user lines 1-2, sher2 = lines 3-4 if given)
 Return JSON: {"title_en": "3-4 word Roman title", "tag": "one word Roman tag like dard/mohabbat/maa/dosti/zindagi/yaad",
 "hook": {"hi": "one curious question line in Devanagari", "ro": "Roman"},
