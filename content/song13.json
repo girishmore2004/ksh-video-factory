@@ -1,0 +1,91 @@
+{
+ "title": "🎵 Song 13: Maa Ki Awaaz (माँ की आवाज़)",
+ "style": "song",
+ "mood": "maa",
+ "gender": "male",
+ "fileName": "song-13-maa-ki-awaaz-slow",
+ "songTitle": "माँ की आवाज़",
+ "songEn": "Maa Ki Awaaz",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 73,
+ "key": "F major",
+ "duration": 60,
+ "lang": "hi",
+ "vibe": "slow",
+ "caption": "Hindi lofi chill, soft breathy vocals, Rhodes piano, dusty lofi drums, vinyl crackle, rain ambience, mellow, 73 BPM, F major",
+ "lyrics": "[Chorus]\nमाँ बोली, बेटा, फिर से उठ जा\nगिरकर भी अपने सपने बुन जा\nतेरी हिम्मत से दिन बदल जाएगा\nतेरा नाम भी चमक जाएगा\n\n[Verse]\nबस की खिड़की, भीगी सी शाम\nजेब में रिज़्यूमे, आँखों में काम\nफोन पे माँ की धीमी आवाज़\nदिल ने फिर से पकड़ी उड़ान\n\n[Chorus]\nमाँ बोली, बेटा, फिर से उठ जा\nगिरकर भी अपने सपने बुन जा\nतेरी हिम्मत से दिन बदल जाएगा\nतेरा नाम भी चमक जाएगा\n\n[Outro]",
+ "lines": [
+  {
+   "hi": "माँ बोली, बेटा, फिर से उठ जा",
+   "sec": "Chorus",
+   "img": 0
+  },
+  {
+   "hi": "गिरकर भी अपने सपने बुन जा",
+   "sec": "Chorus",
+   "img": 0
+  },
+  {
+   "hi": "तेरी हिम्मत से दिन बदल जाएगा",
+   "sec": "Chorus",
+   "img": 1
+  },
+  {
+   "hi": "तेरा नाम भी चमक जाएगा",
+   "sec": "Chorus",
+   "img": 1
+  },
+  {
+   "hi": "बस की खिड़की, भीगी सी शाम",
+   "sec": "Verse",
+   "img": 2
+  },
+  {
+   "hi": "जेब में रिज़्यूमे, आँखों में काम",
+   "sec": "Verse",
+   "img": 2
+  },
+  {
+   "hi": "फोन पे माँ की धीमी आवाज़",
+   "sec": "Verse",
+   "img": 3
+  },
+  {
+   "hi": "दिल ने फिर से पकड़ी उड़ान",
+   "sec": "Verse",
+   "img": 3
+  },
+  {
+   "hi": "माँ बोली, बेटा, फिर से उठ जा",
+   "sec": "Chorus",
+   "img": 4
+  },
+  {
+   "hi": "गिरकर भी अपने सपने बुन जा",
+   "sec": "Chorus",
+   "img": 4
+  },
+  {
+   "hi": "तेरी हिम्मत से दिन बदल जाएगा",
+   "sec": "Chorus",
+   "img": 5
+  },
+  {
+   "hi": "तेरा नाम भी चमक जाएगा",
+   "sec": "Chorus",
+   "img": 5
+  }
+ ],
+ "hl": "उठ जा",
+ "img": [
+  "commons:rainy Indian city bus window",
+  "commons:Indian job interview resume papers",
+  "commons:mother speaking on mobile phone at home",
+  "commons:young Indian man waiting at bus stop in rain",
+  "commons:small Indian kitchen evening light",
+  "commons:sunrise over Indian city rooftops"
+ ],
+ "cta": "तुम्हें किसकी आवाज़ हिम्मत देती है? लिखो।",
+ "theme": 5,
+ "scenes": []
+}
