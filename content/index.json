@@ -298,5 +298,12 @@
   "title": "🎵 Song 420: Haathi Badha (हाथी बढ़ा)",
   "vibe": "fast",
   "ai": true
+ },
+ {
+  "file": "v001.json",
+  "type": "song",
+  "title": "🎬 Video 1: Kile Ki Chandni (किले की चाँदनी)",
+  "vibe": "slow",
+  "ai": true
  }
 ]

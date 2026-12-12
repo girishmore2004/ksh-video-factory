@@ -1,0 +1,208 @@
+{
+ "title": "🎬 Video 1: Kile Ki Chandni (किले की चाँदनी)",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "male",
+ "fileName": "video-001-kile-ki-chandni-itihaas",
+ "songTitle": "किले की चाँदनी",
+ "songEn": "Kile Ki Chandni",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 93,
+ "key": "C minor",
+ "duration": 60,
+ "lang": "hi",
+ "vibe": "normal",
+ "genre": "itihaas",
+ "caption": "epic Indian war anthem, cinematic orchestral hybrid, dhol-tasha and nagada, deep cinematic bass, brass and strings, conch blasts, male choir chants, powerful aggressive male lead with fast storytelling rap-singing in the verse, dramatic pauses, strong beat drop into the chorus",
+ "captionFull": true,
+ "lyrics": "[Intro - spoken]\n1595—अहमदनगर घिरा।\nचाँद बीबी ने भार सँभाला।\n\n[Verse - storytelling]\nशिशु बहादुर शाह बना राजा\nकिले के बाहर मुग़ल घेरा\nअकाल में घटता अन्न था\nचाँद बीबी ने मोर्चा सँभाला\n\n[Chorus - anthemic]\nकिले की चाँदनी\nचाँद बीबी, आस बनी\nकिले की चाँदनी\nराज बचाना जीत बनी\n\n[Bridge - powerful belting]\nहर जीत रण से नहीं आए\nकभी समझौता जन बचाए\n\n[Chorus - anthemic]\nकिले की चाँदनी\nचाँद बीबी, आस बनी\nकिले की चाँदनी\nराज बचाना जीत बनी",
+ "lines": [
+  {
+   "hi": "1595—अहमदनगर घिरा।",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "1595—Ahmednagar ghira."
+  },
+  {
+   "hi": "चाँद बीबी ने भार सँभाला।",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Chaand Bibi ne bhaar sambhaala."
+  },
+  {
+   "hi": "शिशु बहादुर शाह बना राजा",
+   "sec": "Verse",
+   "img": 0,
+   "ro": "Shishu Bahadur Shah bana raja"
+  },
+  {
+   "hi": "किले के बाहर मुग़ल घेरा",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Qile ke baahar Mughal ghera"
+  },
+  {
+   "hi": "अकाल में घटता अन्न था",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Akaal mein ghatta ann tha"
+  },
+  {
+   "hi": "चाँद बीबी ने मोर्चा सँभाला",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Chaand Bibi ne morcha sambhaala"
+  },
+  {
+   "hi": "किले की चाँदनी",
+   "sec": "Chorus",
+   "img": 2,
+   "ro": "Qile ki chaandni"
+  },
+  {
+   "hi": "चाँद बीबी, आस बनी",
+   "sec": "Chorus",
+   "img": 2,
+   "ro": "Chaand Bibi, aas bani"
+  },
+  {
+   "hi": "किले की चाँदनी",
+   "sec": "Chorus",
+   "img": 2,
+   "ro": "Qile ki chaandni"
+  },
+  {
+   "hi": "राज बचाना जीत बनी",
+   "sec": "Chorus",
+   "img": 3,
+   "ro": "Raaj bachaana jeet bani"
+  },
+  {
+   "hi": "हर जीत रण से नहीं आए",
+   "sec": "Bridge",
+   "img": 3,
+   "ro": "Har jeet ran se nahi aaye"
+  },
+  {
+   "hi": "कभी समझौता जन बचाए",
+   "sec": "Bridge",
+   "img": 3,
+   "ro": "Kabhi samjhauta jan bachaaye"
+  },
+  {
+   "hi": "किले की चाँदनी",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Qile ki chaandni"
+  },
+  {
+   "hi": "चाँद बीबी, आस बनी",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Chaand Bibi, aas bani"
+  },
+  {
+   "hi": "किले की चाँदनी",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Qile ki chaandni"
+  },
+  {
+   "hi": "राज बचाना जीत बनी",
+   "sec": "Chorus",
+   "img": 5,
+   "ro": "Raaj bachaana jeet bani"
+  }
+ ],
+ "hl": "किले की चाँदनी",
+ "pov": "POV: किले की रक्षा एक रानी के हाथ",
+ "img": [
+  "commons:Wide cinematic view of Ahmednagar fort at night, a dignified fully covered Deccan queen silhouette on the rampart, moonlight and torch glow, steady expression, low-angle camera, historical Deccan setting.",
+  "commons:Inside the fort, the queen stands near a small child prince in simple Deccan court clothes as courtiers gather, lamplight, solemn resolve, medium-wide shot.",
+  "commons:Distant Mughal encampment beyond Ahmednagar fort during the November 1595 siege, the queen watching from within the walls, muted dusk light, tense wide shot; historically restrained, no invented battle action.",
+  "commons:Quiet interior of the besieged fort, sparse food stores and seated residents, the fully covered queen looking over them with concern and resolve, low lamplight, respectful detail shot.",
+  "commons:The queen leads the fort's defense from within its walls, fully covered Deccan attire, composed posture, torchlit stone passage, over-the-shoulder camera, no specific weapon or combat action.",
+  "commons:A symbolic treaty scene for 23 February 1596: Deccan and Mughal representatives meet across a table as Berar is ceded for peace, the queen present with dignity, balanced candlelight, medium shot.",
+  "commons:A Deccan messenger's route symbolically links Ahmednagar with Bijapur and Golconda, the queen overseeing preparations to seek aid, map-like tabletop without legible text, warm lamplight, overhead shot.",
+  "commons:Symbolic closing image: Ahmednagar fort beneath moonlight, the queen's silhouette beside a quiet sitar and flower painting, dawn touching the walls, reflective wide shot, legacy of responsibility."
+ ],
+ "hero": "चाँद बीबी: दक्कनी दरबारी पोशाक, लंबा अंगरखा और सिर पर ओढ़ा हुआ दुपट्टा; चित्रण गरिमामय और ऐतिहासिक रूप से संयत हो। विशिष्ट रंग या आभूषण स्रोत में प्रमाणित नहीं हैं।; बहादुर शाह: बालक राजकुमार के रूप में साधारण दक्कनी दरबारी वस्त्र; स्रोत में रूप-रंग का विवरण नहीं है।, fully clothed in era-correct attire",
+ "heroName": "चाँद बीबी",
+ "depictSymbols": false,
+ "eraLook": "16th-century Deccan: Ahmednagar fort walls, dignified queen in fully covering armour/robes, cannons, breached wall repaired at night",
+ "facts": {
+  "subject": "Chand Bibi",
+  "mode": "war",
+  "confirmed": [
+   "चाँद बीबी का जन्म 1550 में हुआ और निधन 18 अप्रैल 1600 को हुआ।",
+   "वह अरबी, फ़ारसी, तुर्की, मराठी और कन्नड़ भाषाएँ जानती थीं; सितार बजाती थीं और फूलों की चित्रकारी उनका शौक था।",
+   "1580–1590 में वह बीजापुर में इब्राहिम आदिल शाह द्वितीय की संरक्षिका रहीं।",
+   "1595 में उन्होंने बहादुर शाह को अहमदनगर का राजा घोषित किया और संरक्षिका बनीं।",
+   "नवंबर 1595 में मुग़ल सेना ने अहमदनगर पर चढ़ाई की; चाँद बीबी ने किले की रक्षा का नेतृत्व किया।",
+   "घेराबंदी के दौरान उनकी सेना अकाल से जूझ रही थी।",
+   "23 फ़रवरी 1596 को उन्होंने बरार सौंपकर शांति की; मुराद पीछे हट गया।",
+   "उन्होंने बीजापुर और गोलकोंडा से मुग़लों के विरुद्ध सहायता माँगी।",
+   "8–9 फ़रवरी 1597 को सोनपेट के पास संयुक्त दक्कनी सेना और मुग़लों के बीच युद्ध हुआ; मुग़ल सेना जीती।"
+  ],
+  "legends": [],
+  "avoid": [
+   "चाँद बीबी के अंतिम क्षणों या मृत्यु का कारण—दिए गए स्रोत में विवरण नहीं है।",
+   "उनके मुँह से कहे गए कोई संवाद, भाषण, प्रतिज्ञा या उद्धरण।",
+   "किले की रक्षा में उनके निजी युद्ध-कौशल, किसी विशेष हथियार या किसी निश्चित युद्ध-दृश्य का दावा।",
+   "1595 के घेरे में तोप चलाने या दीवार टूटने जैसी घटना—इस स्रोत में वर्णित नहीं है।",
+   "सोनपेट युद्ध में उनकी प्रत्यक्ष उपस्थिति या युद्ध का नतीजा बदलने का दावा।",
+   "उनके रूप-रंग, आयु-विशिष्ट पहनावे, प्रिय रंग या निजी संबंधों के असमर्थित विवरण।",
+   "लोकप्रिय कथाओं या किंवदंतियों को प्रमाणित इतिहास की तरह प्रस्तुत करना।"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Chand_Bibi"
+ },
+ "sceneTitles": [
+  "किले की चाँदनी",
+  "शिशु राजा",
+  "मुग़ल घेरा",
+  "अकाल का संकट",
+  "किले की रक्षा",
+  "शांति का समझौता",
+  "सहायता की पुकार",
+  "जिम्मेदारी की विरासत"
+ ],
+ "imgLook": "epic ancient Indian battlefield and royal forts, painterly cinematic realism, dust storms, burning torches, golden hour and fire glow, armour, chariots, flags, low-angle heroic framing, dramatic clouds",
+ "fx": {
+  "grade": "#ff6a00",
+  "gradeA": 0.22,
+  "gradeMode": "color",
+  "sat": 0.9,
+  "bright": 0.9,
+  "grain": 0.12,
+  "chroma": true,
+  "particles": "embers",
+  "text": "slam",
+  "fonts": [
+   "'Rozha One'",
+   "'Khand'"
+  ],
+  "acc": "#FF8A00",
+  "ink": "#FFF3DC",
+  "cut": 4,
+  "punch": 0.06
+ },
+ "cta": "आपके लिए नेतृत्व का क्या अर्थ है?",
+ "theme": 2,
+ "category": "itihaas",
+ "scenes": [],
+ "yt": {
+  "title": "किले की चाँदनी 🔥 | चाँद बीबी की कहानी | Epic Hindi Song",
+  "description": "अहमदनगर के किले में संकट के बीच चाँद बीबी ने रक्षा का नेतृत्व किया।\nकभी-कभी लोगों को बचाने के लिए कठिन समझौता भी नेतृत्व होता है।\nसुनिए चाँद बीबी की ऐतिहासिक कहानी।\nAgla gaana kis veer par chahiye? Comment karo ⚔️\n\n📜 Historical note: ye gaana Chand Bibi ki itihaas-par-aadharit kalpanatmak (creative) prastuti hai.  Source: Wikipedia – Chand Bibi",
+  "hashtags": [
+   "#Itihaas",
+   "#Mahabharat",
+   "#IndianHistory",
+   "#shorts",
+   "#hindisong",
+   "#ChandBibi",
+   "#Ahmednagar",
+   "#EpicHindiSong"
+  ],
+  "playlist": "Kya Scene Hai? · Itihaas Ki Kahaniyan (Epic Songs)"
+ }
+}
