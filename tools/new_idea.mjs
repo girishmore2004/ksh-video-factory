@@ -2,6 +2,7 @@
 // usage: node tools/new_idea.mjs <song|shayari|other> <random|slow|normal|fast>  -> prints the new content file name
 import fs from "fs";
 import { GENRES, ORDER } from "./genres.mjs";
+import { pickStory, CRAFT } from "./stories.mjs";
 const [type = "song", vibeIn = "random", themeArg = ""] = process.argv.slice(2);
 const theme = themeArg === "" ? Math.floor(Math.random() * 6) : +themeArg;
 const pickR = (a) => a[Math.floor(Math.random() * a.length)], rnd = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
@@ -111,11 +112,29 @@ async function makeSong() {
   const bpm = rnd(range[0], range[1]), key = pickR(G.keys), style = pickR(G.captions), mood = G.mood;
   const sp = bpm < 90 ? "slow" : bpm < 115 ? "normal" : "fast";
   console.error(`🎼 Genre: ${catKey} · ${bpm} BPM · ${key}`);
+  const singer = /female/i.test(style) && !/male vocal/i.test(style.replace(/female/gi, '')) ? 'female' : /male/i.test(style) ? 'male' : 'any';
+  // ---- writers' room, step 1: a real-feeling story with a meaning (not a topic) ----
+  const [world, seed] = pickStory(catKey, DAY * 7 + SLOTN * 3 + Math.floor(Math.random() * 50));
+  let brief = null;
+  try {
+    brief = await ask(SYS, `You are developing the STORY for an original Hindi ${catKey} song (60-second YouTube Short). Singer: ${singer}.
+${IDEA ? `The user's topic (must be the story): "${IDEA}"` : `Story seed from the "${world}" world (use it as inspiration, invent your own people and details): ${seed}`}
+Avoid these already-used ideas: ${used.slice(-40).join(" | ") || "none"}.
+Make it feel like a TRUE story from an ordinary Indian life that millions have lived in some form. No real names or real events.
+Return JSON: {"who": "the main person (age, work/study, where they live, one habit)", "moment": "the exact moment the song happens (time, place, what is in their hands)",
+"details": [4 concrete sensory details from that life], "conflict": "what hurts / what is at stake", "turn": "the twist or realisation near the end",
+"truth": "the one universal truth of this story in one simple Hindi sentence (this becomes the chorus meaning)", "hook": "a fresh 3-5 word Hindi hook phrase, never used in any famous song",
+"comment_question": "a question that makes viewers share their own version in comments"}`);
+    console.error(`📖 Story: ${brief.who} | ${brief.moment} | truth: ${brief.truth} | hook: ${brief.hook}`);
+  } catch (e) { console.error("story step skipped:", e.message); }
+  const BRIEF = brief ? `STORY BRIEF (write the song from this; keep the hook): ${JSON.stringify(brief)}` : `Story seed: ${IDEA || seed}`;
+  // ---- step 2: the song ----
   const j = await ask(SYS, `Write a NEW original Hindi song for a 60-second YouTube Short in the genre: ${catKey.toUpperCase()}.
 Genre brief: ${G.brief}
 Music: ${style}, ${bpm} BPM, ${key}. Singer voice: ${/female/i.test(style) && !/male vocal/i.test(style.replace(/female/gi, '')) ? 'female' : /male/i.test(style) ? 'male' : 'any'} (write the lyrics from this singer's point of view; the hero in the images must be the same gender). Song sections in order: ${G.scaffold.join(" → ")}. The first 3 seconds must already carry the hook / genre signature.
 Avoid these already-used titles/themes: ${used.join(" | ") || "none"}. ${TREND_NOTE}
-Pick ONE fresh, hyper-specific real-life Indian situation (from this world if it fits the genre: ${angle}). Every line should feel like the viewer's own life.
+${BRIEF}
+${CRAFT}
 LYRIC RULES (very important — an AI singer will sing this, it skips lines that are long or awkward):
 - simple everyday spoken Hindi (light Hinglish ok), grammatically correct, natural word order, every line makes sense on its own
 - each line 4-7 words, easy to sing, AABB rhyme in verse and chorus; the chorus first line = the hook and starts with the hook word
@@ -131,6 +150,22 @@ Return JSON: {"title_hi": "1-3 word Hindi title (the hook word)", "title_en": "s
 "img": [8 different English shots that tell the story line by line in order (what the hero is DOING + where + light + emotion; vary framing: wide, close-up, over-shoulder, detail of an object; keep the same hero; no real people, no text)],
 "yt_title": "YouTube Shorts title max 80 chars in this style: ${G.titleFormat}", "yt_description": "3 short Hinglish lines + this comment question: ${G.bait}",
 "hashtags": [8 hashtags without spaces; must include ${G.tags.slice(0, 3).join(" ")} #shorts #hindisong]}`);
+  // ---- step 3: tough editor — score and rewrite weak lines (keeps the JSON shape) ----
+  if (!ownLines) try {
+    const pick = (o) => ({ title_hi: o.title_hi, title_en: o.title_en, intro: o.intro, verse: o.verse, chorus: o.chorus, buildup: o.buildup, bridge: o.bridge, break_line: o.break_line, hl: o.hl });
+    const ed = await ask(SYS, `You are a strict senior Hindi lyric editor. Judge these lyrics for a ${catKey} song (${bpm} BPM, singer ${singer}).
+${BRIEF}
+${CRAFT}
+LYRICS JSON: ${JSON.stringify(pick(j))}
+Score 1-10 each: story (concrete & real), depth (meaning that stays), hook (catchy & fresh), singability (4-7 words, rhyme, flow), language (correct, natural), originality (not like any existing song).
+Then REWRITE every line that is generic, clichéd, grammatically wrong, too long, or does not move the story — keep the same JSON keys and the same number of lines per key. Keep the hook as the first chorus line.
+Return JSON: {"scores": {...}, "notes": "one line", "lyrics": {same keys as LYRICS JSON}}`);
+    if (ed && ed.lyrics && Array.isArray(ed.lyrics.chorus) && ed.lyrics.chorus.length >= 2) {
+      for (const k of ["title_hi", "title_en", "intro", "verse", "chorus", "buildup", "bridge", "break_line", "hl"]) if (ed.lyrics[k] != null && (typeof ed.lyrics[k] === "string" ? ed.lyrics[k] : ed.lyrics[k].length)) j[k] = ed.lyrics[k];
+      console.error(`✍ Editor scores: ${JSON.stringify(ed.scores || {})} — ${ed.notes || ""}`);
+    }
+  } catch (e) { console.error("editor step skipped:", e.message); }
+  if (brief && brief.comment_question && !j.cta) j.cta = brief.comment_question;
   if (ownLines) { j.chorus = ownLines.slice(0, 4); j.verse = ownLines.length >= 8 ? ownLines.slice(4, 8) : j.chorus; }
   // clean lines: no stage directions / labels / quotes / brackets / emojis — the singer would sing them and the screen would show them
   const clean = (l) => String(l || "").replace(/\[[^\]]*\]|\([^)]*\)/g, " ").replace(/^\s*[^\s:]{1,14}\s*:\s*/u, "").replace(/["“”'‘’*_#]/g, "").replace(/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]/gu, "").replace(/\s+/g, " ").trim();
