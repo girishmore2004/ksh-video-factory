@@ -67,7 +67,7 @@ let ask = async function (system, user) {
     } catch (e) { console.error(model, url, e.message); }
   }
   // free public fallback (no key): Pollinations OpenAI-compatible endpoint (limit: 1 reply / 45 s per server)
-  for (let k = 0; k < 7; k++) {
+  for (let k = 0; k < 12; k++) {
     try {
       const r = await fetch("https://text.pollinations.ai/openai", { method: "POST", headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ model: "openai", seed: Math.floor(Math.random() * 1e9), response_format: { type: "json_object" }, messages: [{ role: "system", content: system }, { role: "user", content: user }] }) });
@@ -76,7 +76,7 @@ let ask = async function (system, user) {
       const j = JSON.parse(txt); const c = j.choices[0].message.content.trim().replace(/^```(json)?|```$/g, "");
       const o = JSON.parse(c.slice(c.indexOf("{"), c.lastIndexOf("}") + 1)); // the model sometimes adds a sentence around the JSON
       console.error("idea by pollinations"); return o;
-    } catch (e) { console.error("pollinations", e.message); await new Promise(z => setTimeout(z, 20000)); }
+    } catch (e) { console.error("pollinations", e.message); await new Promise(z => setTimeout(z, 30000 + k * 5000)); }
   }
   throw new Error("AI writer not reachable");
 }
@@ -270,7 +270,9 @@ Return JSON: {"title": "Roman title", "hook": {"l1": "Roman 3-5 words", "l2": "B
     paceRate: { slow: 10, normal: 20, fast: 28 }[speed], vibe: speed, scenes: sc }];
 }
 try {
-  const [file, cfg] = await (type === "song" ? makeSong() : type === "shayari" ? makeShayari() : makeOther());
+  const make = () => type === "song" ? makeSong() : type === "shayari" ? makeShayari() : makeOther();
+  let made1; try { made1 = await make(); } catch (e1) { console.error("✍ writer busy (" + e1.message + ") — 90s ruk ke poora gaana dobara likh raha hoon"); await new Promise(z => setTimeout(z, 90000)); made1 = await make(); }
+  const [file, cfg] = made1;
   fs.writeFileSync("content/" + file, JSON.stringify(cfg, null, 1));
   index.push({ file, type, title: cfg.title, vibe: speed, ai: true }); fs.writeFileSync("content/index.json", JSON.stringify(index, null, 1));
   console.error(`✨ Naya idea (${speed}): ${cfg.title}`); console.log(file);
