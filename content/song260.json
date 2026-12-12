@@ -1,0 +1,142 @@
+{
+ "title": "🎵 Song 260: Peechhe Mat (पीछे मत)",
+ "style": "song",
+ "mood": "sad",
+ "gender": "female",
+ "fileName": "song-260-peechhe-mat-horror",
+ "songTitle": "पीछे मत",
+ "songEn": "Peechhe Mat",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 73,
+ "key": "F minor",
+ "duration": 60,
+ "lang": "hi",
+ "vibe": "slow",
+ "genre": "horror",
+ "caption": "dark cinematic horror pop, haunting, eerie, ominous, detuned music box, sub bass drone, temple bell, ghungroo, heartbeat kick, reversed vocals, whispered female vocal, breathy, Hindi, dark reverb, minor key, unresolved tension, sparse intro building to dark trap chorus, 73 BPM, F minor",
+ "captionFull": true,
+ "lyrics": "[intro] [whispered]\nपीछे मत देखना…\nकौन है? — मैं।\n\n[verse]\nधुंध में ढाबा, रात के तीन\nचाय ठंडी, सड़कें सुनसान\nफोन पे घर का मिस्ड कॉल\nखिड़की में दिखा मेरा ही चेहरा\n\n[chorus]\nपीछे मत देखना, कोई है\nसाँस रोक ले, कोई है\nघुँघरू बोले, कोई है\nपीछे मत देखना, कोई है\n\n[break] [silence]\n\n[chorus] [reversed vocal]\nपीछे मत देखना, कोई है\nसाँस रोक ले, कोई है\nघुँघरू बोले, कोई है\nपीछे मत देखना, कोई है\n\n[outro] [music box]",
+ "lines": [
+  {
+   "hi": "पीछे मत देखना…",
+   "sec": "Intro",
+   "img": 0
+  },
+  {
+   "hi": "कौन है? — मैं।",
+   "sec": "Intro",
+   "img": 0
+  },
+  {
+   "hi": "धुंध में ढाबा, रात के तीन",
+   "sec": "Verse",
+   "img": 0
+  },
+  {
+   "hi": "चाय ठंडी, सड़कें सुनसान",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "फोन पे घर का मिस्ड कॉल",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "खिड़की में दिखा मेरा ही चेहरा",
+   "sec": "Verse",
+   "img": 1
+  },
+  {
+   "hi": "पीछे मत देखना, कोई है",
+   "sec": "Chorus",
+   "img": 2
+  },
+  {
+   "hi": "साँस रोक ले, कोई है",
+   "sec": "Chorus",
+   "img": 2
+  },
+  {
+   "hi": "घुँघरू बोले, कोई है",
+   "sec": "Chorus",
+   "img": 2
+  },
+  {
+   "hi": "पीछे मत देखना, कोई है",
+   "sec": "Chorus",
+   "img": 3
+  },
+  {
+   "hi": "पीछे मत देखना, कोई है",
+   "sec": "Chorus",
+   "img": 3
+  },
+  {
+   "hi": "साँस रोक ले, कोई है",
+   "sec": "Chorus",
+   "img": 3
+  },
+  {
+   "hi": "घुँघरू बोले, कोई है",
+   "sec": "Chorus",
+   "img": 4
+  },
+  {
+   "hi": "पीछे मत देखना, कोई है",
+   "sec": "Chorus",
+   "img": 4
+  }
+ ],
+ "hl": "पीछे मत देखना",
+ "pov": "POV: धुंध में ढाबे पर अकेले रुके",
+ "img": [
+  "commons:Foggy Indian highway dhaba at 3 AM, one steaming tea glass, empty road, cold blue moonlight, eerie cinematic horror-pop mood.",
+  "commons:Close-up of a phone glowing with an unanswered call in a trembling hand, roadside tea stall blurred behind, dark winter fog.",
+  "commons:A lone traveler frozen beside a dhaba window, seeing a shadow that resembles them in the glass, dim amber tube-light, rising dread.",
+  "commons:Empty highway stretching into thick fog, distant temple bell silhouette and faint ankle-bell glimmer, deep navy shadows, no visible ghost.",
+  "commons:Sudden near-black frame with a tiny phone screen and a breath-cloud in the cold air, tense silence, cinematic close-up.",
+  "commons:Detuned music box on a roadside counter beside untouched tea, fog swallowing the highway beyond, unsettling unresolved ending."
+ ],
+ "imgLook": "eerie horror film still, dark teal-green night, single practical light (diya, phone torch, flickering tube light), mist, empty doorway in background, unsettling, crushed blacks",
+ "fx": {
+  "grade": "#1f6b5a",
+  "gradeA": 0.42,
+  "gradeMode": "color",
+  "sat": 0.55,
+  "bright": 0.7,
+  "grain": 0.18,
+  "vhs": true,
+  "flicker": true,
+  "chroma": true,
+  "jump": true,
+  "particles": "fog",
+  "text": "typewriter",
+  "fonts": [
+   "'Kalam'",
+   "'Kalam'"
+  ],
+  "acc": "#FF2E2E",
+  "ink": "#E8E2D0",
+  "cut": 8
+ },
+ "cta": "तुमने कभी ऐसी आवाज़ सुनी?",
+ "theme": 2,
+ "category": "horror",
+ "scenes": [],
+ "yt": {
+  "title": "Raat 3 baje dhabe par mat rukna 😨 | Peechhe Mat | Hindi Horror Song",
+  "description": "Dhुंध भरी रात, सुनसान हाईवे और एक अजीब कॉल…\nआवाज़ पीछे से आई—पर सड़क खाली थी। 👻\nकिस second pe darr lag gaya? 👇 Apni real bhoot story comment karo",
+  "hashtags": [
+   "#HorrorSong",
+   "#BhootiyaGaana",
+   "#HindiHorror",
+   "#shorts",
+   "#hindisong",
+   "#HorrorReels",
+   "#ScaryShorts",
+   "#RaatKeTeen"
+  ],
+  "playlist": "Kya Scene Hai? · Horror Songs"
+ }
+}

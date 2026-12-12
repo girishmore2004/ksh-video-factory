@@ -165,5 +165,12 @@
   "title": "🎵 Song 241: Aangan Ki Aahat (आँगन की आहट)",
   "vibe": "normal",
   "ai": true
+ },
+ {
+  "file": "song260.json",
+  "type": "song",
+  "title": "🎵 Song 260: Peechhe Mat (पीछे मत)",
+  "vibe": "slow",
+  "ai": true
  }
 ]
