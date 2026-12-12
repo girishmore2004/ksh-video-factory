@@ -1,0 +1,192 @@
+{
+ "title": "🎵 Song 370: Shunya (शून्य)",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "male",
+ "fileName": "song-370-shunya-itihaas",
+ "songTitle": "शून्य",
+ "songEn": "Shunya",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 95,
+ "key": "C minor",
+ "duration": 60,
+ "lang": "hi",
+ "vibe": "normal",
+ "genre": "itihaas",
+ "caption": "epic Indian war anthem, cinematic orchestral hybrid, thundering dhol and nagada, taiko, conch shell blasts, shehnai, deep male choir chants, powerful aggressive male lead vocal with storytelling rap-singing, rising intensity, battle energy",
+ "captionFull": true,
+ "lyrics": "[Intro - spoken]\nकुसुमपुर, आधी रात की छत।\nदीप काँपे, तारे जगमग।\n\n[Verse - storytelling]\nतेईस बरस के आर्यभट\nताड़पत्र पर तारों की गिनती\nकाली स्याही, काँपती लौ\nजल में चाँद हिला धीरे\n\n[Build - building energy]\nगिनती थमी, उठी निगाह\nधरती घूमी—खुली राह\n\n[Chorus - anthemic]\nशून्य से खुला आसमान\nआर्यभट की बदली नज़र\nशून्य से खुला आसमान\nनज़र बदलो, बात नई\n\n[Bridge - powerful belting]\nतारे नहीं, धरती घूमे\nशून्य से भी हिसाब झूमे\n\n[Chorus - anthemic]\nशून्य से खुला आसमान\nआर्यभट की बदली नज़र\nशून्य से खुला आसमान\nनज़र बदलो, बात नई",
+ "lines": [
+  {
+   "hi": "कुसुमपुर, आधी रात की छत।",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Kusumpur, aadhi raat ki chhat."
+  },
+  {
+   "hi": "दीप काँपे, तारे जगमग।",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Deep kaanpe, taare jagmag."
+  },
+  {
+   "hi": "तेईस बरस के आर्यभट",
+   "sec": "Verse",
+   "img": 0,
+   "ro": "Teis baras ke Aryabhat"
+  },
+  {
+   "hi": "ताड़पत्र पर तारों की गिनती",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Taadpatra par taaron ki ginti"
+  },
+  {
+   "hi": "काली स्याही, काँपती लौ",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Kaali syaahi, kaampti lau"
+  },
+  {
+   "hi": "जल में चाँद हिला धीरे",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Jal mein chaand hila dheere"
+  },
+  {
+   "hi": "गिनती थमी, उठी निगाह",
+   "sec": "Build-up",
+   "img": 2,
+   "ro": "Ginti thami, uthi nigaah"
+  },
+  {
+   "hi": "धरती घूमी—खुली राह",
+   "sec": "Build-up",
+   "img": 2,
+   "ro": "Dharti ghoomi—khuli raah"
+  },
+  {
+   "hi": "शून्य से खुला आसमान",
+   "sec": "Chorus",
+   "img": 2,
+   "ro": "Shunya se khula aasmaan"
+  },
+  {
+   "hi": "आर्यभट की बदली नज़र",
+   "sec": "Chorus",
+   "img": 3,
+   "ro": "Aryabhat ki badli nazar"
+  },
+  {
+   "hi": "शून्य से खुला आसमान",
+   "sec": "Chorus",
+   "img": 3,
+   "ro": "Shunya se khula aasmaan"
+  },
+  {
+   "hi": "नज़र बदलो, बात नई",
+   "sec": "Chorus",
+   "img": 3,
+   "ro": "Nazar badlo, baat nayi"
+  },
+  {
+   "hi": "तारे नहीं, धरती घूमे",
+   "sec": "Bridge",
+   "img": 4,
+   "ro": "Taare nahi, dharti ghoome"
+  },
+  {
+   "hi": "शून्य से भी हिसाब झूमे",
+   "sec": "Bridge",
+   "img": 4,
+   "ro": "Shunya se bhi hisaab jhoome"
+  },
+  {
+   "hi": "शून्य से खुला आसमान",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Shunya se khula aasmaan"
+  },
+  {
+   "hi": "आर्यभट की बदली नज़र",
+   "sec": "Chorus",
+   "img": 5,
+   "ro": "Aryabhat ki badli nazar"
+  },
+  {
+   "hi": "शून्य से खुला आसमान",
+   "sec": "Chorus",
+   "img": 5,
+   "ro": "Shunya se khula aasmaan"
+  },
+  {
+   "hi": "नज़र बदलो, बात नई",
+   "sec": "Chorus",
+   "img": 5,
+   "ro": "Nazar badlo, baat nayi"
+  }
+ ],
+ "hl": "शून्य",
+ "pov": "POV: जब नज़र बदली, आसमान खुला",
+ "img": [
+  "commons:Wide establishing shot of ancient Kusumapura observatory rooftop at midnight, the same young scholar in ivory dhoti and saffron shawl standing beneath a clear star-filled sky, oil lamp glowing, quiet wonder, cinematic epic scale, no text",
+  "commons:Medium rear shot of the scholar counting stars on the rooftop, palm-leaf manuscript in one hand and trembling oil lamp in the other, deep indigo night and warm flame, focused mood, no text",
+  "commons:Close detail of his hand marking calculations on palm leaf, dark ink visible beside the wavering lamp flame, ancient rooftop softly blurred behind, dramatic warm light, no text",
+  "commons:Detail shot of a water vessel near his feet, the moon trembling in its rippling surface while clear stars shine above, symbolic and still, cool midnight light, no text",
+  "commons:Over-shoulder shot as the scholar pauses his calculations and looks up at the stars, lamp flame bending in the breeze, his silhouette framed against the sky, sudden insight, no text",
+  "commons:Wide symbolic shot of the scholar watching the turning earth suggested through a slow celestial sweep above Kusumapura, stars appearing to move across the sky, respectful historical imagery, no text",
+  "commons:Close detail of the palm-leaf manuscript with a small empty place in the calculation beside written marks, scholar's hand poised with stylus, oil lamp lighting the page, thoughtful mood, no text",
+  "commons:Epic final wide shot from behind: the scholar raises the palm-leaf manuscript toward the vast starry sky above Kusumapura, lamp glowing at his side, legacy and awe, cinematic dawn-edge light, no text"
+ ],
+ "hero": "23-year-old Indian man, male, medium-brown skin, shoulder-length wavy black hair, clean-shaven, wearing a simple ivory ancient Indian dhoti and deep saffron shawl, holding a palm-leaf manuscript and a small oil lamp; respectful historical scholar silhouette, same fixed look in every image",
+ "heroName": "आर्यभट",
+ "sceneTitles": [
+  "कुसुमपुर",
+  "तारों की गिनती",
+  "ताड़पत्र",
+  "जल का चाँद",
+  "ठहरी नज़र",
+  "धरती की चाल",
+  "शून्य का स्थान",
+  "खुला आसमान"
+ ],
+ "imgLook": "epic ancient Indian battlefield and royal forts, painterly cinematic realism, dust storms, burning torches, golden hour and fire glow, armour, chariots, flags, low-angle heroic framing, dramatic clouds",
+ "fx": {
+  "grade": "#ff6a00",
+  "gradeA": 0.22,
+  "gradeMode": "color",
+  "sat": 0.9,
+  "bright": 0.9,
+  "grain": 0.12,
+  "chroma": true,
+  "particles": "embers",
+  "text": "slam",
+  "fonts": [
+   "'Rozha One'",
+   "'Khand'"
+  ],
+  "acc": "#FF8A00",
+  "ink": "#FFF3DC",
+  "cut": 4,
+  "punch": 0.06
+ },
+ "cta": "कब बदला आपका नज़रिया? कमेंट करें।",
+ "theme": 1,
+ "category": "itihaas",
+ "scenes": [],
+ "yt": {
+  "title": "शून्य से खुला आसमान 🔥 | आर्यभट की कहानी | Epic Hindi Song",
+  "description": "कुसुमपुर की छत पर एक नई नज़र ने आकाश का मतलब बदल दिया।\nआर्यभट की सोच और शून्य की शक्ति पर एक मौलिक इतिहास-गीत।\nआपने कब नया नज़रिया अपनाया? Agla gaana kis veer par chahiye? Comment karo ⚔️",
+  "hashtags": [
+   "#Itihaas",
+   "#Mahabharat",
+   "#IndianHistory",
+   "#shorts",
+   "#hindisong",
+   "#Aryabhata",
+   "#Shunya",
+   "#HindiMusic"
+  ],
+  "playlist": "Kya Scene Hai? · Itihaas Ki Kahaniyan (Epic Songs)"
+ }
+}

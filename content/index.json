@@ -263,5 +263,12 @@
   "title": "🎵 Song 360: Chaar Gadde (चार गद्दे)",
   "vibe": "fast",
   "ai": true
+ },
+ {
+  "file": "song370.json",
+  "type": "song",
+  "title": "🎵 Song 370: Shunya (शून्य)",
+  "vibe": "normal",
+  "ai": true
  }
 ]
