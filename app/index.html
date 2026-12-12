@@ -1822,7 +1822,19 @@ async function autoMake(spec) {
     try {
       if (CFG.style === "song") { await aiSong(); if (!SONGBUF) { log("  gaana nahi bana — skip"); continue; }
         window.__align = null;
-        if (window.alignSong) { try { log("🎯 Lyrics sync: singer ke shabd sun kar timing set kar raha hoon (1–3 min)…"); const r = await window.alignSong(wav16(SONGBUF), JSON.stringify({ lines: CFG.lines.map(l => l.hi) })); if (r && r.lines && r.lines.length && (r.mode === "heard" || r.lines.length === CFG.lines.length)) window.__align = r; else log("  sync nahi mila — auto timing"); } catch (e) { log("  sync error: " + em(e)); } }
+        if (window.alignSong) {
+          const align = async () => { try { log("🎯 Lyrics sync: singer ke shabd sun kar timing set kar raha hoon (1–3 min)…"); const r = await window.alignSong(wav16(SONGBUF), JSON.stringify({ lines: CFG.lines.map(l => l.hi) })); return r && r.lines && r.lines.length && (r.mode === "heard" || r.lines.length === CFG.lines.length) ? r : null; } catch (e) { log("  sync error: " + em(e)); return null; } };
+          let r = await align();
+          // best of 2 takes: if the AI singer skipped many lines, try one more take and keep the one that sings more of our lyrics
+          if ((!r || (r.matched || 0) < 0.65) && !window.__secondTake) {
+            window.__secondTake = true; const keep = SONGBUF, keepLbl = $("songprev").src; log(`🎤 Singer ne sirf ${Math.round(((r && r.matched) || 0) * 100)}% lines gaayi — ek aur take try kar raha hoon`);
+            try { await aiSong(); } catch (_) {}
+            if (SONGBUF && SONGBUF !== keep) { const r2 = await align(); if (r2 && (r2.matched || 0) > ((r && r.matched) || 0)) { r = r2; log(`  ✓ Naya take behtar: ${Math.round(r2.matched * 100)}% lines`); } else { SONGBUF = keep; $("songprev").src = keepLbl; log("  pehla take hi behtar — wahi rakha"); } }
+            else SONGBUF = keep;
+            window.__secondTake = false;
+          }
+          if (r) window.__align = r; else log("  sync nahi mila — auto timing");
+        }
         if (await songMain()) ok++; }
       else { if (await main()) ok++; }
     } catch (e) { log("  Error: " + em(e)); }

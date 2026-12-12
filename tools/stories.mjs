@@ -17,10 +17,7 @@ export const STORY_WORLDS = {
     "Lachit Borphukan at Saraighat: sick and weak, he is carried to the Brahmaputra battlefield and turns the river battle around",
     "Rani Durgavati of Gondwana: rides elephants into battle to defend her kingdom and chooses honour over surrender",
     "Shaheed Bhagat Singh: a 23-year-old who smiles and sings on his last morning, his courage for a free India",
-    "Chandragupta and Chanakya: an insulted teacher and a boy with nothing build an empire from scratch",
     "Prithviraj Chauhan and Sanyogita: the bold swayamvar ride that became legend",
-    "Emperor Ashoka after Kalinga: the conqueror who saw the battlefield and chose peace",
-    "Aryabhata: a young mind in Kusumapura who looked at the sky and gave the world zero-based calculations and the earth's rotation",
   ],
   city: [
     "a delivery rider in a big city who delivers birthday cakes all evening but nobody remembers his own birthday",

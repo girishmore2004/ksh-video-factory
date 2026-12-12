@@ -138,7 +138,7 @@ export const GENRES = {
   },
   itihaas: {
     playlist: "Itihaas Ki Kahaniyan (Epic Songs)", mood: "zindagi",
-    brief: "a high-energy EPIC story-song about a legendary hero from Indian history or mythology (public-domain stories), told like a war ballad: set the scene, the impossible odds, the hero's stand, the price, and the legacy. Name the hero. Use only the widely known version of the story; no modern politics, never insult any religion, caste, region or community; heroic and respectful.",
+    brief: "a high-energy EPIC action story-song about a legendary Indian YODHA (warrior) from history or mythology (public-domain stories), told like a war ballad: set the scene, the impossible odds, the hero's stand, the price, and the legacy. Name the hero. Use only the widely known version of the story; no modern politics, never insult any religion, caste, region or community; heroic and respectful.",
     captions: [
       "epic Indian war anthem, cinematic orchestral hybrid, thundering dhol and nagada, taiko, conch shell blasts, shehnai, deep male choir chants, powerful aggressive male lead vocal with storytelling rap-singing, rising intensity, battle energy",
       "mythological rock ballad, heavy distorted guitars, tabla and dhol groove, sitar riff, war drums, gang chants, gritty powerful male vocal, cinematic build, triumphant chorus",
