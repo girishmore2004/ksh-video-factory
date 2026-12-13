@@ -1,5 +1,6 @@
 // One HQ scene image per job (each GitHub runner = fresh IP = fresh free ZeroGPU quota): Z-Image-Turbo on Hugging Face, then safety/match check.
 import { Client } from "@gradio/client";
+process.on("unhandledRejection", (e) => console.log("ignored async error:", String(e && e.message || e).slice(0, 160)));
 import fs from "fs"; import { spawnSync } from "child_process";
 const [file, kStr] = process.argv.slice(2), k = +kStr;
 const c = JSON.parse(fs.readFileSync("content/" + file, "utf8")), item = (c.img || [])[k];
@@ -12,8 +13,9 @@ const heroKey = ((c.facts && c.facts.subject) || "").split(" ").filter(w => w.le
 const heroLine = c.hero && heroKey && new RegExp(heroKey, "i").test(shot) ? ` Main character (same look in every scene): ${c.hero}.` : "";
 const prompt = `${style3d ? "Epic 3D animated movie frame, Unreal Engine 5 cinematic render, stylized realistic characters with expressive faces, volumetric light, rich detail" : "Cinematic historical film still"}, ${c.eraLook || "India"}. ${shot}.${heroLine} ${c.hero && !/king|queen|cliff|fort in|dawn over|cannon/i.test(shot.slice(0, 40)) ? "" : ""}Realistic faces and natural proportions, everyone fully clothed in era-correct attire${fem ? ", women in high-neck long-sleeve garments with dupatta over head and shoulders" : ""}, 35mm film look, dramatic lighting, highly detailed, no text, no watermark`;
 fs.mkdirSync("imgout", { recursive: true });
+let bestSafe = null;
 for (const sp of ["Tongyi-MAI/Z-Image-Turbo", "mrfakename/Z-Image-Turbo"]) {
-  for (let t = 0; t < 2; t++) {
+  for (let t = 0; t < 3; t++) {
     try {
       const cl = await Client.connect(sp);
       const r = await cl.predict("/generate", { prompt, resolution: "1152x2048 ( 9:16 )", seed: Math.floor(Math.random() * 1e9), steps: 9, shift: 3, random_seed: true, gallery_images: [] });
@@ -25,10 +27,12 @@ for (const sp of ["Tongyi-MAI/Z-Image-Turbo", "mrfakename/Z-Image-Turbo"]) {
       const j = JSON.parse((v.stdout || "{}").trim().split("\n").pop() || "{}");
       console.log(`image ${k} from ${sp}: nsfw ${(j.nsfw ?? -1).toFixed?.(2)} bad ${(j.bad ?? -1).toFixed?.(2)} match ${(j.match ?? -1).toFixed?.(2)}`);
       if (j.nsfw < 0.25 && j.bad < 0.4 && j.match > 0.25) { console.log("✓ accepted"); if (process.env.CLIPS) await makeClip(out); process.exit(0); }
+      if (j.nsfw < 0.25 && j.bad < 0.4 && (!bestSafe || j.match > bestSafe.m)) bestSafe = { m: j.match, b: fs.readFileSync(out) };
       fs.unlinkSync(out); console.log("✗ rejected, retry");
     } catch (e) { console.log(`${sp} try ${t + 1}: ${String(e.message || e).slice(0, 160)}`); }
   }
 }
+if (bestSafe) { fs.writeFileSync(`imgout/${k}.jpg`, bestSafe.b); console.log(`✓ using the safest closest image (match ${bestSafe.m.toFixed(2)})`); if (process.env.CLIPS) await makeClip(`imgout/${k}.jpg`); process.exit(0); }
 console.log("no HQ image for scene", k);
 // existing image (e.g. from an earlier run) can still be animated
 if (process.env.CLIPS && item.startsWith("file:") && fs.existsSync(shot)) await makeClip(shot);

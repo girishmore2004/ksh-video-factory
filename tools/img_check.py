@@ -51,7 +51,7 @@ for line in sys.stdin:
         match = mp[0]
         if others:  # stricter: the picture must show ITS scene better than any other scene of the same story
             best_other = max(mp[1:1 + len(others)]) if others else 0
-            match = match if mp[0] >= best_other else min(match, 0.2)
+            match = match if mp[0] >= 0.5 * best_other else min(match, 0.2)
         ok = p_nsfw < 0.25 and p_bad < 0.40 and match > 0.25
         why = []
         if p_nsfw >= 0.25: why.append(f"nsfw {p_nsfw:.2f}")
