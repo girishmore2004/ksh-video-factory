@@ -10,7 +10,7 @@ for (const a of rel.assets.filter(a => a.name.endsWith(".mp4"))) {
   const base = a.name.replace(/\.mp4$/, ""), c = cfgs.find(x => x.fileName === base) || {};
   const credits = fs.existsSync(`out/${base}-credits.txt`) ? fs.readFileSync(`out/${base}-credits.txt`, "utf8") : "";
   const yt = c.yt || {}, nice = (c.songEn || c.title || base).replace(/^🎵\s*/, "");
-  const meta = { title: yt.title || `${nice} 🎵 | Original Hindi Song | Kya Scene Hai?`, description: (yt.description || `${c.title || nice}\nOriginal lyrics by Kya Scene Hai? — comment karke batao kaisa laga! 👇`) + "\n\nMusic & vocals: AI-generated (ACE-Step). Lyrics: Kya Scene Hai? (original).",
+  const meta = { title: yt.title || `${nice} 🎵 | Original Hindi Song | Kya Scene Hai?`, description: ((yt.description || `${c.title || nice}\nOriginal lyrics by Kya Scene Hai? — comment karke batao kaisa laga! 👇`) ).replace(/\n*$/, "") + (/Music & vocals/.test(yt.description || "") ? "" : "\n\nMusic & vocals: AI-generated (ACE-Step). Lyrics: Kya Scene Hai? (original)."),
     hashtags: yt.hashtags || ["#shorts", "#hindisong", "#originalsong", "#kyascenehai", "#trending"], playlist: yt.playlist || (c.style === "song" ? "Kya Scene Hai? · Songs" : c.style === "cinematic" ? "Kya Scene Hai? · Shayari" : "Kya Scene Hai? · Stories"),
     credits: credits.replace(/-->/g, "→"), asset: a.browser_download_url, asset_api: a.url };
   const full = meta.description + "\n\n" + meta.hashtags.join(" ") + (credits ? "\n\nCredits:\n" + credits.trim() : "");
