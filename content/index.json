@@ -340,5 +340,19 @@
   "title": "🎬 Video 7: Dil Ka Darwaza (दिल का दरवाज़ा)",
   "vibe": "slow",
   "ai": true
+ },
+ {
+  "file": "v011.json",
+  "type": "song",
+  "title": "🎬 Video 11: Maharana Pratap aur Chetak",
+  "vibe": "fast",
+  "ai": true
+ },
+ {
+  "file": "v012.json",
+  "type": "song",
+  "title": "🎬 Video 12: Abhimanyu",
+  "vibe": "fast",
+  "ai": true
  }
 ]

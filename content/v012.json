@@ -1,0 +1,262 @@
+{
+ "title": "🎬 Video 12: Abhimanyu",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "male",
+ "fileName": "video-012-abhimanyu-itihaas",
+ "songTitle": "अभिमन्यु",
+ "songEn": "Abhimanyu",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 134,
+ "key": "D minor",
+ "duration": 105,
+ "lang": "hi",
+ "vibe": "fast",
+ "genre": "itihaas",
+ "caption": "high-energy mythological epic anthem, thundering war drums and nagada, conch shells, sitar and brass riffs, huge male choir, powerful roaring male lead with clear Hindi diction, fast storytelling verses, emotional bridge, explosive stadium chorus",
+ "captionFull": true,
+ "lyrics": "[Chorus - anthemic]\nअभिमन्यु, अभिमन्यु!\nचक्रव्यूह में अकेला शेर!\n\n[Intro - spoken]\nकुरुक्षेत्र का तेरहवाँ दिन, अर्जुन था रण से दूर\nद्रोण ने रचा चक्रव्यूह, पांडव थे मजबूर\n\n[Verse - storytelling]\nमाँ की कोख में सुना था, व्यूह भेदने का राज़\nबाहर आने की बात पे, थम गई थी आवाज़\nसोलह बरस का बालक बोला, मैं खोलूँगा द्वार\nपीछे-पीछे आना तुम, मैं करता हूँ वार\n\n[Build - building energy]\nजयद्रथ ने रोका रस्ता, बंद हुआ हर द्वार\nअंदर अकेला अभिमन्यु, चारों ओर तलवार\n\n[Chorus - anthemic]\nअभिमन्यु, अभिमन्यु!\nचक्रव्यूह में अकेला शेर!\nटूटा पहिया, फिर भी लड़ा!\nअभिमन्यु, अभिमन्यु!\n\n[Verse - storytelling]\nधनुष कटा, रथ टूटा, फिर भी रुका ना हाथ\nरथ का पहिया उठा लिया, सात महारथी साथ\nएक बालक पर टूट पड़े, रण के नियम भूल\nलाल हुई उस धरती पर, गिरा वो वीर फूल\n\n[Bridge - powerful belting]\nकहते हैं अर्जुन रो पड़ा, काँप उठा आकाश\nअभिमन्यु अमर हो गया, बनकर साहस का प्रकाश\n\n[Chorus - anthemic]\nअभिमन्यु, अभिमन्यु!\nचक्रव्यूह में अकेला शेर!\nटूटा पहिया, फिर भी लड़ा!\nअभिमन्यु, अभिमन्यु!",
+ "lines": [
+  {
+   "hi": "अभिमन्यु, अभिमन्यु!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Abhimanyu, Abhimanyu!"
+  },
+  {
+   "hi": "चक्रव्यूह में अकेला शेर!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Chakravyuh mein akela sher!"
+  },
+  {
+   "hi": "कुरुक्षेत्र का तेरहवाँ दिन, अर्जुन था रण से दूर",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Kurukshetra ka terahvaan din, Arjun tha ran se door"
+  },
+  {
+   "hi": "द्रोण ने रचा चक्रव्यूह, पांडव थे मजबूर",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Dron ne racha chakravyuh, Pandav the majboor"
+  },
+  {
+   "hi": "माँ की कोख में सुना था, व्यूह भेदने का राज़",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Maa ki kokh mein suna tha, vyuh bhedne ka raaz"
+  },
+  {
+   "hi": "बाहर आने की बात पे, थम गई थी आवाज़",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Bahar aane ki baat pe, tham gayi thi aawaz"
+  },
+  {
+   "hi": "सोलह बरस का बालक बोला, मैं खोलूँगा द्वार",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Solah baras ka baalak bola, main kholunga dwaar"
+  },
+  {
+   "hi": "पीछे-पीछे आना तुम, मैं करता हूँ वार",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Peechhe-peechhe aana tum, main karta hoon vaar"
+  },
+  {
+   "hi": "जयद्रथ ने रोका रस्ता, बंद हुआ हर द्वार",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Jayadrath ne roka rasta, band hua har dwaar"
+  },
+  {
+   "hi": "अंदर अकेला अभिमन्यु, चारों ओर तलवार",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Andar akela Abhimanyu, chaaron or talwaar"
+  },
+  {
+   "hi": "अभिमन्यु, अभिमन्यु!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Abhimanyu, Abhimanyu!"
+  },
+  {
+   "hi": "चक्रव्यूह में अकेला शेर!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Chakravyuh mein akela sher!"
+  },
+  {
+   "hi": "टूटा पहिया, फिर भी लड़ा!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Toota pahiya, phir bhi lada!"
+  },
+  {
+   "hi": "अभिमन्यु, अभिमन्यु!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Abhimanyu, Abhimanyu!"
+  },
+  {
+   "hi": "धनुष कटा, रथ टूटा, फिर भी रुका ना हाथ",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Dhanush kata, rath toota, phir bhi ruka na haath"
+  },
+  {
+   "hi": "रथ का पहिया उठा लिया, सात महारथी साथ",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Rath ka pahiya utha liya, saat maharathi saath"
+  },
+  {
+   "hi": "एक बालक पर टूट पड़े, रण के नियम भूल",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Ek baalak par toot pade, ran ke niyam bhool"
+  },
+  {
+   "hi": "लाल हुई उस धरती पर, गिरा वो वीर फूल",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Laal hui us dharti par, gira vo veer phool"
+  },
+  {
+   "hi": "कहते हैं अर्जुन रो पड़ा, काँप उठा आकाश",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Kehte hain Arjun ro pada, kaanp utha aakash"
+  },
+  {
+   "hi": "अभिमन्यु अमर हो गया, बनकर साहस का प्रकाश",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Abhimanyu amar ho gaya, bankar saahas ka prakash"
+  },
+  {
+   "hi": "अभिमन्यु, अभिमन्यु!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Abhimanyu, Abhimanyu!"
+  },
+  {
+   "hi": "चक्रव्यूह में अकेला शेर!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Chakravyuh mein akela sher!"
+  },
+  {
+   "hi": "टूटा पहिया, फिर भी लड़ा!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Toota pahiya, phir bhi lada!"
+  },
+  {
+   "hi": "अभिमन्यु, अभिमन्यु!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Abhimanyu, Abhimanyu!"
+  }
+ ],
+ "hl": "अभिमन्यु",
+ "pov": "POV: 16 साल का एक योद्धा, जो अंदर जाना जानता था… बाहर आना नहीं",
+ "img": [
+  "commons:dawn over the vast Kurukshetra battlefield, thousands of ancient soldiers and chariots, a giant spiral wheel-shaped army formation (chakravyuh) seen from above, dust and golden light, epic wide shot",
+  "commons:a pregnant queen in a royal palace bedroom at night listening as a warrior prince explains a spiral battle formation drawn on the floor, oil lamps, the queen falling asleep, soft mystical light",
+  "file:content/img/v012/2.jpg",
+  "commons:the entrance of the spiral army formation being blocked by an armoured king on a chariot, the young prince alone inside surrounded by a ring of soldiers with raised swords",
+  "commons:heroic low-angle shot of Abhimanyu standing on a broken chariot raising a chariot wheel above his head against a stormy red sky, dust and sparks",
+  "commons:Abhimanyu fighting with a chariot wheel as a weapon against several armoured warriors attacking him at once, arrows in the air, dramatic action",
+  "file:content/img/v012/6.jpg",
+  "commons:the archer prince Arjuna seen from behind kneeling in grief on the battlefield at dusk, thunder clouds and lightning, a glowing light rising to the sky, emotional"
+ ],
+ "hero": "Abhimanyu: 16-year-old prince warrior, slim, fierce young face, curly black hair with a thin gold crown band, golden-bronze armour with red sash, holding a bow",
+ "heroName": "अभिमन्यु",
+ "depictSymbols": false,
+ "eraLook": "ancient Indian epic (Mahabharata) era: bronze and gold armour, crowns and armbands, horse-drawn wooden chariots, bows, maces and swords, dusty Kurukshetra battlefield, no turbans, no guns, no cannons, no modern objects",
+ "facts": {
+  "subject": "Abhimanyu",
+  "mode": "epic",
+  "source": "https://en.wikipedia.org/wiki/Abhimanyu",
+  "confirmed": [
+   "महाभारत: युद्ध के 13वें दिन द्रोण का चक्रव्यूह",
+   "जयद्रथ ने पांडवों को व्यूह के बाहर रोका",
+   "अभिमन्यु ने रथ का पहिया हथियार बनाया",
+   "कई महारथियों ने एक साथ हमला किया"
+  ],
+  "legends": [
+   "गर्भ में चक्रव्यूह का ज्ञान सुनना",
+   "'सात महारथी' — परंपरागत गिनती"
+  ],
+  "avoid": [
+   "महाभारत को ऐतिहासिक तथ्य बताना — ये महाकाव्य कथा है"
+  ]
+ },
+ "sceneTitles": [
+  "तेरहवाँ दिन",
+  "माँ की कोख का ज्ञान",
+  "व्यूह में प्रवेश",
+  "बंद हुआ द्वार",
+  "टूटा पहिया",
+  "सात महारथी",
+  "वीर गति",
+  "अर्जुन का शोक"
+ ],
+ "imgLook": "epic ancient Indian battlefield and royal forts, painterly cinematic realism, dust storms, burning torches, golden hour and fire glow, armour, chariots, flags, low-angle heroic framing, dramatic clouds",
+ "fx": {
+  "grade": "#ff6a00",
+  "gradeA": 0.22,
+  "gradeMode": "color",
+  "sat": 0.9,
+  "bright": 0.9,
+  "grain": 0.12,
+  "chroma": true,
+  "particles": "embers",
+  "text": "slam",
+  "fonts": [
+   "'Rozha One'",
+   "'Khand'"
+  ],
+  "acc": "#FF8A00",
+  "ink": "#FFF3DC",
+  "cut": 4,
+  "punch": 0.06
+ },
+ "cta": "अगला गाना किस योद्धा पर? 👇",
+ "theme": 2,
+ "category": "itihaas",
+ "scenes": [],
+ "yt": {
+  "title": "Abhimanyu: चक्रव्यूह में अकेला 16 साल का योद्धा ⚔️ | Mahabharat",
+  "tags": [
+   "Abhimanyu",
+   "Abhimanyu chakravyuh",
+   "Abhimanyu ki kahani",
+   "Mahabharat story in hindi",
+   "Chakravyuh",
+   "Abhimanyu vadh",
+   "Mahabharat shorts",
+   "Arjun Abhimanyu",
+   "epic war song hindi",
+   "mahabharat song",
+   "itihaas shorts",
+   "mythology shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#Abhimanyu",
+   "#Chakravyuh",
+   "#Mahabharat",
+   "#Itihaas",
+   "#EpicSong"
+  ],
+  "playlist": "Mahabharat & Ramayan Ki Kahaniyan",
+  "description": "Abhimanyu की कहानी — महाभारत के 13वें दिन चक्रव्यूह में अकेला लड़ा 16 साल का योद्धा।\nअंदर जाना जानता था, बाहर आना नहीं… फिर भी रथ का टूटा पहिया उठाकर लड़ता रहा। Abhimanyu chakravyuh story in Hindi.\nअगला गाना किस योद्धा पर चाहिए? Comment करो ⚔️\n\n📜 ये गाना महाकाव्य (महाभारत) की कथा पर आधारित रचनात्मक प्रस्तुति है। Source: Wikipedia – Abhimanyu\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
+ },
+ "imgExplicit": true,
+ "packId": "abhimanyu"
+}

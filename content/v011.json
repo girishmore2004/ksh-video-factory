@@ -1,0 +1,262 @@
+{
+ "title": "🎬 Video 11: Maharana Pratap aur Chetak",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "male",
+ "fileName": "video-011-maharana-pratap-itihaas",
+ "songTitle": "महाराणा प्रताप",
+ "songEn": "Maharana Pratap aur Chetak",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 134,
+ "key": "D minor",
+ "duration": 105,
+ "lang": "hi",
+ "vibe": "fast",
+ "genre": "itihaas",
+ "caption": "high-energy epic Indian war anthem, fast and aggressive, explosive dhol-tasha and nagada, pounding taiko, brass and strings, conch blasts, gang vocal war cries, powerful shouting male lead full of fire and adrenaline, clear Hindi diction, fast storytelling verses, massive beat drop into a stadium-sized chorus",
+ "captionFull": true,
+ "lyrics": "[Chorus - anthemic]\nचेतक की उड़ान!\nराणा की शान!\n\n[Intro - spoken]\nपंद्रह सौ छिहत्तर, हल्दी जैसी माटी\nआमने-सामने सेनाएँ, गूँज उठी घाटी\n\n[Verse - storytelling]\nभाला थामे राणा निकला, नीले घोड़े पर\nचेतक उड़ता हवा के जैसा, ना था कोई डर\nहाथी पर बैठे सेनापति पर, किया सीधा वार\nचेतक ने हाथी पर टापें, रख दीं उस बार\n\n[Build - building energy]\nघायल हुआ चेतक लेकिन, रुका नहीं वो एक पल\nराणा को ले पार कर गया, गहरा नाला उस पल\n\n[Chorus - anthemic]\nचेतक की उड़ान!\nराणा की शान!\nहल्दीघाटी बोले!\nझुका नहीं मेवाड़!\n\n[Verse - storytelling]\nपार पहुँचकर चेतक गिरा, राणा के छलके नैन\nसाथी खोया, घर भी छूटा, फिर भी मन में चैन\nजंगल-जंगल भटका राणा, घास की रोटी खाई\nपर ना झुका किसी के आगे, मेवाड़ की आन बचाई\n\n[Bridge - powerful belting]\nकहते हैं हल्दीघाटी में, आज भी गूँजे टाप\nझुकना नहीं सीखा जिसने, वो है राणा प्रताप\n\n[Chorus - anthemic]\nचेतक की उड़ान!\nराणा की शान!\nहल्दीघाटी बोले!\nझुका नहीं मेवाड़!",
+ "lines": [
+  {
+   "hi": "चेतक की उड़ान!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Chetak ki udaan!"
+  },
+  {
+   "hi": "राणा की शान!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Rana ki shaan!"
+  },
+  {
+   "hi": "पंद्रह सौ छिहत्तर, हल्दी जैसी माटी",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Pandrah sau chhihattar, haldi jaisi maati"
+  },
+  {
+   "hi": "आमने-सामने सेनाएँ, गूँज उठी घाटी",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Aamne-saamne senaayein, goonj uthi ghaati"
+  },
+  {
+   "hi": "भाला थामे राणा निकला, नीले घोड़े पर",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Bhaala thaame Rana nikla, neele ghode par"
+  },
+  {
+   "hi": "चेतक उड़ता हवा के जैसा, ना था कोई डर",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Chetak udta hawa ke jaisa, na tha koi dar"
+  },
+  {
+   "hi": "हाथी पर बैठे सेनापति पर, किया सीधा वार",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Haathi par baithe senapati par, kiya seedha vaar"
+  },
+  {
+   "hi": "चेतक ने हाथी पर टापें, रख दीं उस बार",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Chetak ne haathi par taapein, rakh deen us baar"
+  },
+  {
+   "hi": "घायल हुआ चेतक लेकिन, रुका नहीं वो एक पल",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Ghaayal hua Chetak lekin, ruka nahin vo ek pal"
+  },
+  {
+   "hi": "राणा को ले पार कर गया, गहरा नाला उस पल",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Rana ko le paar kar gaya, gehra naala us pal"
+  },
+  {
+   "hi": "चेतक की उड़ान!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Chetak ki udaan!"
+  },
+  {
+   "hi": "राणा की शान!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Rana ki shaan!"
+  },
+  {
+   "hi": "हल्दीघाटी बोले!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Haldighati bole!"
+  },
+  {
+   "hi": "झुका नहीं मेवाड़!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Jhuka nahin Mewar!"
+  },
+  {
+   "hi": "पार पहुँचकर चेतक गिरा, राणा के छलके नैन",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Paar pahunchkar Chetak gira, Rana ke chhalke nain"
+  },
+  {
+   "hi": "साथी खोया, घर भी छूटा, फिर भी मन में चैन",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Saathi khoya, ghar bhi chhoota, phir bhi man mein chain"
+  },
+  {
+   "hi": "जंगल-जंगल भटका राणा, घास की रोटी खाई",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Jungle-jungle bhatka Rana, ghaas ki roti khaayi"
+  },
+  {
+   "hi": "पर ना झुका किसी के आगे, मेवाड़ की आन बचाई",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Par na jhuka kisi ke aage, Mewar ki aan bachaayi"
+  },
+  {
+   "hi": "कहते हैं हल्दीघाटी में, आज भी गूँजे टाप",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Kehte hain Haldighati mein, aaj bhi goonje taap"
+  },
+  {
+   "hi": "झुकना नहीं सीखा जिसने, वो है राणा प्रताप",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Jhukna nahin seekha jisne, vo hai Rana Pratap"
+  },
+  {
+   "hi": "चेतक की उड़ान!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Chetak ki udaan!"
+  },
+  {
+   "hi": "राणा की शान!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Rana ki shaan!"
+  },
+  {
+   "hi": "हल्दीघाटी बोले!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Haldighati bole!"
+  },
+  {
+   "hi": "झुका नहीं मेवाड़!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Jhuka nahin Mewar!"
+  }
+ ],
+ "hl": "महाराणा",
+ "pov": "POV: घायल घोड़ा, पीछे पूरी सेना… और एक छलांग",
+ "img": [
+  "commons:two huge armies facing each other in the narrow Haldighati valley with yellow-ochre soil, Aravalli hills, banners, dust, morning sun, epic wide shot",
+  "file:content/img/v011/1.jpg",
+  "commons:the horse Chetak rearing up with its front hooves on the head of a decorated war elephant while Maharana Pratap thrusts his spear at the rider, epic action",
+  "commons:the wounded horse Chetak galloping away with Maharana Pratap through dust and arrows, enemy riders far behind",
+  "commons:heroic low-angle shot of Maharana Pratap on Chetak leaping over a stream in the hills, mid-air, water splashing, dramatic sky",
+  "file:content/img/v011/5.jpg",
+  "commons:Maharana Pratap with his family and loyal men in a rugged Aravalli forest camp, simple shelter, bread on a fire, determination",
+  "commons:Maharana Pratap standing on a hill top at sunrise beside his horse, Mewar valleys below, proud and unbowed, legacy"
+ ],
+ "hero": "Maharana Pratap: tall powerful Rajput king in his 30s, thick mustache, steel helmet with plume, chainmail armour, long spear, riding a blue-grey war horse (Chetak)",
+ "heroName": "महाराणा प्रताप",
+ "depictSymbols": false,
+ "eraLook": "16th-century Rajput Mewar: chainmail and steel helmets, long spears (bhala), decorated war horses and war elephants, yellow-ochre soil of Haldighati valley in the Aravalli hills, men only, no cannons, no guns",
+ "facts": {
+  "subject": "Maharana Pratap",
+  "mode": "history",
+  "source": "https://en.wikipedia.org/wiki/Maharana_Pratap",
+  "confirmed": [
+   "1576: हल्दीघाटी का युद्ध",
+   "महाराणा प्रताप का घोड़ा चेतक युद्ध में घायल हुआ और बाद में मर गया",
+   "प्रताप ने अधीनता स्वीकार नहीं की और संघर्ष जारी रखा"
+  ],
+  "legends": [
+   "चेतक का हाथी के मस्तक पर टाप रखना और नाले की छलांग",
+   "घास की रोटी खाने की कथा"
+  ],
+  "avoid": [
+   "किसी समुदाय के ख़िलाफ़ बात",
+   "युद्ध के परिणाम को बढ़ा-चढ़ाकर बताना"
+  ]
+ },
+ "sceneTitles": [
+  "हल्दीघाटी, 1576",
+  "चेतक की दौड़",
+  "हाथी पर वार",
+  "घायल चेतक",
+  "नाले की छलांग",
+  "चेतक का बलिदान",
+  "जंगल का जीवन",
+  "झुका नहीं मेवाड़"
+ ],
+ "imgLook": "epic ancient Indian battlefield and royal forts, painterly cinematic realism, dust storms, burning torches, golden hour and fire glow, armour, chariots, flags, low-angle heroic framing, dramatic clouds",
+ "fx": {
+  "grade": "#ff6a00",
+  "gradeA": 0.22,
+  "gradeMode": "color",
+  "sat": 0.9,
+  "bright": 0.9,
+  "grain": 0.12,
+  "chroma": true,
+  "particles": "embers",
+  "text": "slam",
+  "fonts": [
+   "'Rozha One'",
+   "'Khand'"
+  ],
+  "acc": "#FF8A00",
+  "ink": "#FFF3DC",
+  "cut": 4,
+  "punch": 0.06
+ },
+ "cta": "चेतक या प्रताप — किसकी हिम्मत बड़ी? 👇",
+ "theme": 2,
+ "category": "itihaas",
+ "scenes": [],
+ "yt": {
+  "title": "Maharana Pratap aur Chetak: घायल घोड़े की आख़िरी छलांग 🐎⚔️",
+  "tags": [
+   "Maharana Pratap",
+   "Chetak",
+   "Haldighati yudh",
+   "Maharana Pratap story in hindi",
+   "Battle of Haldighati 1576",
+   "Chetak horse story",
+   "Mewar history",
+   "Rajput history in hindi",
+   "itihaas shorts",
+   "epic war song hindi",
+   "Maharana Pratap song",
+   "Rajput warrior"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#MaharanaPratap",
+   "#Chetak",
+   "#Haldighati",
+   "#Itihaas",
+   "#EpicSong"
+  ],
+  "playlist": "Itihaas Ke Yodha",
+  "description": "Maharana Pratap और Chetak की कहानी — 1576, हल्दीघाटी: घायल चेतक अपने राणा को लेकर आख़िरी साँस तक दौड़ा।\nसब कुछ छूटा, पर मेवाड़ का सर नहीं झुका। Maharana Pratap and Chetak story in Hindi.\nचेतक या प्रताप — किसकी हिम्मत बड़ी? Comment करो 👇\n\n📜 Historical note: ये इतिहास पर आधारित रचनात्मक प्रस्तुति है; लोककथाएँ 'कहते हैं' से अलग बताई गई हैं। Source: Wikipedia – Maharana Pratap\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
+ },
+ "imgExplicit": true,
+ "packId": "pratap"
+}
