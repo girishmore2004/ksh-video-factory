@@ -34,8 +34,8 @@ export const HISTORY = [
 
 export const MODE = {
   war: { scaffold: ["[Hook - anthemic]", "[Intro - spoken]", "[Verse - storytelling]", "[Build - building energy]", "[Chorus - anthemic]", "[Bridge - powerful belting]", "[Chorus - anthemic]"],
-    captions: ["epic Indian war anthem, cinematic orchestral hybrid, dhol-tasha and nagada, deep cinematic bass, brass and strings, conch blasts, male choir chants, powerful aggressive male lead with fast storytelling rap-singing in the verse, dramatic pauses, strong beat drop into the chorus",
-      "modern bass-heavy cinematic anthem, war drums, distorted 808, sitar riff, gang chants, gritty powerful male vocal, triumphant chorus, explosive drop"] },
+    captions: ["high-energy epic Indian war anthem, fast and aggressive, explosive dhol-tasha and nagada, pounding taiko, cinematic orchestral hybrid, deep cinematic bass, brass and strings, conch blasts, male choir chants, powerful shouting male lead full of fire and adrenaline, gang vocal war cries, fast storytelling rap-singing in the verse, dramatic pauses, massive beat drop into a stadium-sized chorus",
+      "modern bass-heavy cinematic war trap anthem, 140 BPM energy, war drums, distorted 808, sitar riff, crowd gang chants, gritty roaring male vocal, triumphant explosive chorus, hard-hitting drop"] },
   sacrifice: { scaffold: ["[Hook - powerful]", "[Intro - soft]", "[Verse - storytelling]", "[Build - building energy]", "[Chorus - powerful belting]", "[Break - spoken]", "[Chorus - powerful belting]"],
     captions: ["emotional cinematic Indian ballad that builds from restrained piano and sarangi to massive drums and choir, expressive heartfelt male vocal, goosebumps climax, soft emotional outro",
       "veer ras epic, bansuri and strings intro, pakhawaj and nagada build, choir swells, intense expressive male vocal declaiming like a bard, tragic yet proud"] },

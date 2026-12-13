@@ -40,7 +40,7 @@ jobs:
     needs: write
     if: always()
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 35
     strategy: { fail-fast: false, matrix: { slot: [0, 1, 2], k: [0, 1, 2, 3, 4, 5, 6, 7] } }
     steps:
       - uses: actions/checkout@v4
@@ -56,10 +56,15 @@ jobs:
       - run: |
           F=$(ls idea/*.json 2>/dev/null | head -1); [ -z "$F" ] && exit 0; cp "$F" content/
           npm i @gradio/client@1 && pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q transformers pillow
-          node tools/gen_scene_img.mjs "$(basename $F)" ${{ matrix.k }}
-          mkdir -p im && [ -f imgout/${{ matrix.k }}.jpg ] && cp imgout/${{ matrix.k }}.jpg "im/$(basename $F .json)-${{ matrix.k }}.jpg" || true
+          CLIPS=1 node tools/gen_scene_img.mjs "$(basename $F)" ${{ matrix.k }}
+          mkdir -p im cl && [ -f imgout/${{ matrix.k }}.jpg ] && cp imgout/${{ matrix.k }}.jpg "im/$(basename $F .json)-${{ matrix.k }}.jpg" || true
+          [ -f imgout/${{ matrix.k }}.mp4 ] && cp imgout/${{ matrix.k }}.mp4 cl/ || true
+          echo "B=$(basename $F .json)" >> $GITHUB_ENV
       - uses: actions/upload-artifact@v4
         with: { name: "img-${{ matrix.slot }}-${{ matrix.k }}", path: im/, if-no-files-found: ignore }
+      - uses: actions/upload-artifact@v4
+        if: env.B != ''
+        with: { name: "clip-${{ env.B }}-${{ matrix.k }}", path: "cl/*.mp4", if-no-files-found: ignore }
   save:    # 3) put story + images into the repo, then start the singing + rendering
     needs: [plan, imgs]
     if: always()
@@ -70,6 +75,7 @@ jobs:
         with: { path: got }
       - run: |
           FILES=""
+          rm -rf got/clip-*
           for f in got/idea-*/*.json; do [ -f "$f" ] || continue; b=$(basename $f .json); cp "$f" content/; mkdir -p content/img/$b
             for i in got/img-*/$b-*.jpg; do [ -f "$i" ] && cp "$i" "content/img/$b/$(basename $i | sed "s/^$b-//")"; done
             node -e '
@@ -87,4 +93,4 @@ jobs:
       - name: Start singing + rendering (each song on its own server)
         if: env.FILES != ''
         env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
-        run: gh workflow run make.yml -R ${{ github.repository }} -f type=song -f category=itihaas -f "prefab=${{ env.FILES }}"
+        run: gh workflow run make.yml -R ${{ github.repository }} -f type=song -f category=itihaas -f "prefab=${{ env.FILES }}" -f "assets_run=${{ github.run_id }}"

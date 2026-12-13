@@ -4,10 +4,11 @@ import fs from "fs"; import { spawnSync } from "child_process";
 const [file, kStr] = process.argv.slice(2), k = +kStr;
 const c = JSON.parse(fs.readFileSync("content/" + file, "utf8")), item = (c.img || [])[k];
 if (!item) { console.log("no image", k); process.exit(0); }
-if (item.startsWith("file:")) { console.log("scene", k, "already has an HQ image"); process.exit(0); }
+if (item.startsWith("file:")) { console.log("scene", k, "already has an HQ image"); if (process.env.CLIPS) { fs.mkdirSync("imgout", { recursive: true }); await makeClip(item.slice(5)); } process.exit(0); }
 const shot = item.slice(item.indexOf(":") + 1);
 const fem = /\b(queen|woman|girl|lady|mother|wife|princess|rani|she|her)\b/i.test(shot);
-const prompt = `Cinematic historical film still, ${c.eraLook || "India"}. ${shot}. ${c.hero && !/king|queen|cliff|fort in|dawn over|cannon/i.test(shot.slice(0, 40)) ? "" : ""}Realistic faces and natural proportions, everyone fully clothed in era-correct attire${fem ? ", women in high-neck long-sleeve garments with dupatta over head and shoulders" : ""}, 35mm film look, dramatic lighting, highly detailed, no text, no watermark`;
+const style3d = c.genre === "itihaas" || c.style3d;
+const prompt = `${style3d ? "Epic 3D animated movie frame, Unreal Engine 5 cinematic render, stylized realistic characters with expressive faces, volumetric light, rich detail" : "Cinematic historical film still"}, ${c.eraLook || "India"}. ${shot}. ${c.hero && !/king|queen|cliff|fort in|dawn over|cannon/i.test(shot.slice(0, 40)) ? "" : ""}Realistic faces and natural proportions, everyone fully clothed in era-correct attire${fem ? ", women in high-neck long-sleeve garments with dupatta over head and shoulders" : ""}, 35mm film look, dramatic lighting, highly detailed, no text, no watermark`;
 fs.mkdirSync("imgout", { recursive: true });
 for (const sp of ["Tongyi-MAI/Z-Image-Turbo", "mrfakename/Z-Image-Turbo"]) {
   for (let t = 0; t < 2; t++) {
@@ -17,13 +18,36 @@ for (const sp of ["Tongyi-MAI/Z-Image-Turbo", "mrfakename/Z-Image-Turbo"]) {
       const urls = [...JSON.stringify(r.data).matchAll(/"url":"([^"]+)"/g)].map(m => m[1]); const url = urls[urls.length - 1];
       if (!url) throw new Error("no image in result");
       const b = Buffer.from(await (await fetch(url)).arrayBuffer()); const out = `imgout/${k}.jpg`; fs.writeFileSync(out, b);
-      const v = spawnSync("python3", ["tools/img_check.py"], { input: JSON.stringify({ path: out, prompt, shot: shot.slice(0, 280) }) + "\n", encoding: "utf8", timeout: 600000 });
+      const v = spawnSync("python3", ["tools/img_check.py"], { input: JSON.stringify({ path: out, prompt, shot: shot.slice(0, 280), others: (c.img || []).map(x => x.slice(x.indexOf(":") + 1)).filter((_, i) => i !== k) }) + "\n", encoding: "utf8", timeout: 600000 });
       if (v.status !== 0 && !v.stdout) console.log("checker error:", (v.stderr || "").slice(-400));
       const j = JSON.parse((v.stdout || "{}").trim().split("\n").pop() || "{}");
       console.log(`image ${k} from ${sp}: nsfw ${(j.nsfw ?? -1).toFixed?.(2)} bad ${(j.bad ?? -1).toFixed?.(2)} match ${(j.match ?? -1).toFixed?.(2)}`);
-      if (j.nsfw < 0.25 && j.bad < 0.4 && j.match > 0.25) { console.log("✓ accepted"); process.exit(0); }
+      if (j.nsfw < 0.25 && j.bad < 0.4 && j.match > 0.25) { console.log("✓ accepted"); if (process.env.CLIPS) await makeClip(out); process.exit(0); }
       fs.unlinkSync(out); console.log("✗ rejected, retry");
     } catch (e) { console.log(`${sp} try ${t + 1}: ${String(e.message || e).slice(0, 160)}`); }
   }
 }
-console.log("no HQ image for scene", k); process.exit(0);
+console.log("no HQ image for scene", k);
+// existing image (e.g. from an earlier run) can still be animated
+if (process.env.CLIPS && item.startsWith("file:") && fs.existsSync(shot)) await makeClip(shot);
+process.exit(0);
+async function makeClip(img) {
+  const { handle_file } = await import("@gradio/client");
+  const desc = /^content\//.test(shot) ? ((c.sceneTitles || [])[k] || c.songEn || "the scene") : shot.slice(0, 220);
+  const motion = (c.motion && c.motion[k]) || `cinematic slow camera push-in, natural realistic movement: ${desc}; wind moves cloth and flags, torches flicker, people move naturally, no morphing, no text`;
+  for (const sp of ["zerogpu-aoti/wan2-2-fp8da-aoti-faster", "Upsampler/wan-2-2-14b-image-to-video"]) {
+    try {
+      const cl = await Client.connect(sp); const api = await cl.view_api(); const eps = Object.entries(api.named_endpoints || {});
+      const ep = eps.find(([n, v]) => (v.parameters || []).some(p => /image/i.test(p.parameter_name)) && (v.parameters || []).some(p => /prompt/i.test(p.parameter_name)));
+      if (!ep) { console.log(sp, "no i2v endpoint", eps.map(e => e[0]).join(",")); continue; }
+      const args = {}; for (const p of ep[1].parameters) { const n = p.parameter_name;
+        if (/image/i.test(n)) args[n] = handle_file(fs.readFileSync(img)); else if (/neg/i.test(n)) args[n] = "morphing, distorted face, extra limbs, blurry, text, watermark, modern objects, nudity";
+        else if (/prompt/i.test(n)) args[n] = motion; else if (/duration/i.test(n)) args[n] = 3.5; else if (/^steps$/i.test(n)) args[n] = 4;
+        else if (/randomize/i.test(n)) args[n] = true; else if (p.parameter_has_default) args[n] = p.parameter_default; }
+      const t0 = Date.now(); const r = await Promise.race([cl.predict(ep[0], args), new Promise((_, rej) => setTimeout(() => rej(new Error("timeout")), 360000))]);
+      const urls = [...JSON.stringify(r.data).matchAll(/"url":"([^"]+)"/g)].map(m => m[1]); const u = urls.find(x => /\.mp4|video/i.test(x)) || urls[0];
+      if (!u) throw new Error("no video");
+      fs.writeFileSync(`imgout/${k}.mp4`, Buffer.from(await (await fetch(u)).arrayBuffer())); console.log(`🎞 clip ${k} from ${sp} in ${Math.round((Date.now() - t0) / 1000)}s`); return;
+    } catch (e) { console.log(`clip via ${sp}: ${String(e.message || e).slice(0, 160)}`); }
+  }
+}

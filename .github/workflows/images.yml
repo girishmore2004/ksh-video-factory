@@ -3,6 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       file: { description: "content file, e.g. v003.json", required: true }
+      clips: { description: "also make animated clips (image-to-video)", type: boolean, default: true }
 permissions: { contents: write }
 jobs:
   img:
@@ -19,8 +20,13 @@ jobs:
         with: { path: ~/.cache/huggingface, key: imgcheck-v1 }
       - run: npm i @gradio/client@1 && pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q transformers pillow
       - run: node tools/gen_scene_img.mjs "${{ inputs.file }}" ${{ matrix.k }}
+        env: { CLIPS: "${{ inputs.clips && '1' || '' }}" }
+      - id: n
+        run: F="${{ inputs.file }}"; echo "b=${F%.json}" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-artifact@v4
-        with: { name: "img-${{ matrix.k }}", path: imgout/, if-no-files-found: ignore }
+        with: { name: "clip-${{ steps.n.outputs.b }}-${{ matrix.k }}", path: "imgout/*.mp4", if-no-files-found: ignore }
+      - uses: actions/upload-artifact@v4
+        with: { name: "img-${{ matrix.k }}", path: "imgout/*.jpg", if-no-files-found: ignore }
   save:
     needs: img
     if: always()

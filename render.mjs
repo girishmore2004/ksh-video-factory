@@ -74,7 +74,7 @@ async function makeOne(file) {
     // latest video-maker code lives in this repo (app/index.html) — served in place of the Space page
     await ctx.route(/static\.hf\.space\/(index\.html)?(\?.*)?$/, route => route.fulfill({ status: 200, contentType: "text/html; charset=utf-8", body: fs.readFileSync("app/index.html", "utf8") }));
     // hand-picked images stored in the repo (e.g. Canva images): content/img/...
-    await ctx.route(/static\.hf\.space\/repo\/(.+)$/, route => { const f = decodeURIComponent(new URL(route.request().url()).pathname.replace(/^\/repo\//, "")); const ok = /^content\/img\/[\w.\-\/]+$/.test(f) && fs.existsSync(f);
+    await ctx.route(/static\.hf\.space\/repo\/(.+)$/, route => { const f = decodeURIComponent(new URL(route.request().url()).pathname.replace(/^\/repo\//, "")); const ok = /^content\/(img|clips)\/[\w.\-\/]+$/.test(f) && fs.existsSync(f);
       route.fulfill(ok ? { status: 200, contentType: f.endsWith(".png") ? "image/png" : "image/jpeg", body: fs.readFileSync(f) } : { status: 404, body: "" }); });
     await ctx.route(/static\.hf\.space\/[^/?]+\.json/, async route => {
       const name = new URL(route.request().url()).pathname.split("/").pop(), local = "content/" + name;

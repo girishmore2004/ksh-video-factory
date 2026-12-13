@@ -111,7 +111,7 @@ async function makeSong() {
   const G = GENRES[catKey];
   // ---- Historical Soul: choose a real subject, research it live, decide its story MODE (war / sacrifice / romance / devotion / legacy) ----
   const HSUB = catKey === "itihaas" ? pickSubject(used, DAY * 7 + SLOTN * 3) : null, HM = HSUB ? MODE[HSUB.mode] : null;
-  const ranges = HSUB && /romance|devotion/.test(HSUB.mode) ? [[72, 88]] : HSUB && HSUB.mode === "legacy" ? [[88, 100]] : G.bpm;
+  const ranges = HSUB && /romance|devotion/.test(HSUB.mode) ? [[72, 88]] : HSUB && HSUB.mode === "legacy" ? [[88, 100]] : HSUB && /war|sacrifice/.test(HSUB.mode) ? [[126, 142]] : G.bpm;
   const range = vibeIn === "slow" ? ranges[0] : vibeIn === "fast" ? ranges[ranges.length - 1] : pickR(ranges);
   const bpm = rnd(range[0], range[1]), key = pickR(G.keys), style = HM ? pickR(HM.captions) : pickR(G.captions), mood = G.mood;
   if (HSUB) console.error(`🏛 Historical Soul: ${HSUB.name} · mode ${HSUB.mode}`);

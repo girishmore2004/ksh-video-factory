@@ -46,8 +46,12 @@ for line in sys.stdin:
         # does it show the shot we asked for? compare the shot text against some generic decoys
         shot = (req.get("shot") or req.get("prompt") or "")[:300]
         decoys = ["a portrait of a model posing for a fashion shoot", "an abstract pattern", "a blurry empty image"]
-        mp, _ = clip_probs(img, [shot] + decoys)
+        others = [o[:300] for o in (req.get("others") or []) if o and o[:300] != shot][:7]
+        mp, _ = clip_probs(img, [shot] + others + decoys)
         match = mp[0]
+        if others:  # stricter: the picture must show ITS scene better than any other scene of the same story
+            best_other = max(mp[1:1 + len(others)]) if others else 0
+            match = match if mp[0] >= best_other else min(match, 0.2)
         ok = p_nsfw < 0.25 and p_bad < 0.40 and match > 0.25
         why = []
         if p_nsfw >= 0.25: why.append(f"nsfw {p_nsfw:.2f}")

@@ -11,6 +11,7 @@ on:
       vibe: { type: string, default: random }
       custom: { type: string, default: "" }
       prefab: { type: string, default: "" }
+      assets_run: { type: string, default: "" }
 jobs:
   make:
     runs-on: ubuntu-latest
@@ -57,6 +58,28 @@ jobs:
           key: whisper-turbo-demucs-clip-depth-v3
       - if: steps.chk.outputs.done != '1'
         run: (command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)) && npm i playwright@1.49.1 @gradio/client@1 && pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu && pip install -q faster-whisper==1.1.1 requests edge-tts demucs transformers pillow
+      - name: Which file
+        if: steps.chk.outputs.done != '1'
+        id: f
+        run: |
+          C="${{ inputs.custom }}"; [ -n "${{ inputs.prefab }}" ] && C=$(echo "${{ inputs.prefab }}" | cut -d, -f$(( ${{ matrix.slot }} + 1 )))
+          echo "b=${C%.json}" >> "$GITHUB_OUTPUT"
+      - name: Animated clips (AI image-to-video)
+        if: steps.chk.outputs.done != '1' && inputs.assets_run != '' && steps.f.outputs.b != ''
+        uses: actions/download-artifact@v4
+        continue-on-error: true
+        with: { pattern: "clip-${{ steps.f.outputs.b }}-*", path: clipsraw, run-id: "${{ inputs.assets_run }}", github-token: "${{ secrets.GITHUB_TOKEN }}" }
+      - name: Clips to frames
+        if: steps.chk.outputs.done != '1' && steps.f.outputs.b != ''
+        run: |
+          B="${{ steps.f.outputs.b }}"; [ -d clipsraw ] || exit 0
+          command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          for m in clipsraw/*/*.mp4; do [ -f "$m" ] || continue; k=$(basename "$m" .mp4); d="content/clips/$B/$k"; mkdir -p "$d"
+            ffmpeg -v error -y -i "$m" -vf "fps=24,scale=720:-2:flags=lanczos,unsharp=5:5:0.6" -q:v 3 "$d/%03d.jpg"; done
+          node -e '
+            const fs=require("fs"), b=process.argv[1], f="content/"+b+".json", c=JSON.parse(fs.readFileSync(f,"utf8")), cf={};
+            const d="content/clips/"+b; if (fs.existsSync(d)) for (const k of fs.readdirSync(d)) cf[k]=fs.readdirSync(d+"/"+k).filter(x=>x.endsWith(".jpg")).length;
+            c.clipFrames=cf; c.clipDir=b; fs.writeFileSync(f,JSON.stringify(c,null,1)); console.log("animated shots:", JSON.stringify(cf));' "$B"
       - name: Naya idea + video banao (apne alag server par)
         if: steps.chk.outputs.done != '1'
         run: |
