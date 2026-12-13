@@ -8,7 +8,9 @@ const shot = item.slice(item.indexOf(":") + 1);
 if (item.startsWith("file:")) { console.log("scene", k, "already has an HQ image"); if (process.env.CLIPS) { fs.mkdirSync("imgout", { recursive: true }); await makeClip(item.slice(5)); } process.exit(0); }
 const fem = /\b(queen|woman|girl|lady|mother|wife|princess|rani|she|her)\b/i.test(shot);
 const style3d = c.genre === "itihaas" || c.style3d;
-const prompt = `${style3d ? "Epic 3D animated movie frame, Unreal Engine 5 cinematic render, stylized realistic characters with expressive faces, volumetric light, rich detail" : "Cinematic historical film still"}, ${c.eraLook || "India"}. ${shot}. ${c.hero && !/king|queen|cliff|fort in|dawn over|cannon/i.test(shot.slice(0, 40)) ? "" : ""}Realistic faces and natural proportions, everyone fully clothed in era-correct attire${fem ? ", women in high-neck long-sleeve garments with dupatta over head and shoulders" : ""}, 35mm film look, dramatic lighting, highly detailed, no text, no watermark`;
+const heroKey = ((c.facts && c.facts.subject) || "").split(" ").filter(w => w.length > 3)[0] || "";
+const heroLine = c.hero && heroKey && new RegExp(heroKey, "i").test(shot) ? ` Main character (same look in every scene): ${c.hero}.` : "";
+const prompt = `${style3d ? "Epic 3D animated movie frame, Unreal Engine 5 cinematic render, stylized realistic characters with expressive faces, volumetric light, rich detail" : "Cinematic historical film still"}, ${c.eraLook || "India"}. ${shot}.${heroLine} ${c.hero && !/king|queen|cliff|fort in|dawn over|cannon/i.test(shot.slice(0, 40)) ? "" : ""}Realistic faces and natural proportions, everyone fully clothed in era-correct attire${fem ? ", women in high-neck long-sleeve garments with dupatta over head and shoulders" : ""}, 35mm film look, dramatic lighting, highly detailed, no text, no watermark`;
 fs.mkdirSync("imgout", { recursive: true });
 for (const sp of ["Tongyi-MAI/Z-Image-Turbo", "mrfakename/Z-Image-Turbo"]) {
   for (let t = 0; t < 2; t++) {

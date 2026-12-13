@@ -33,7 +33,10 @@ jobs:
           export VIDEO_NO=$(( ${{ needs.plan.outputs.base }} + ${{ matrix.slot }} + 1 ))
           [ "${{ matrix.slot }}" = "1" ] && sleep 50; [ "${{ matrix.slot }}" = "2" ] && sleep 100   # AI writer allows ~1 request / 45 s per server
           V=$( [ "${{ matrix.slot }}" = "0" ] && echo fast || ([ "${{ matrix.slot }}" = "1" ] && echo normal || echo slow) )
-          F=$(node tools/new_idea.mjs song $V ${{ matrix.slot }} | tail -1); echo "file=$F"; mkdir -p idea && cp "content/$F" idea/
+          # 1st choice: hand-crafted yodha library (same recipe as the Tanaji video); when it runs out: AI writers' room
+          F=$(node tools/build_pack.mjs ${{ matrix.slot }} $VIDEO_NO | tail -1) || F=""
+          [ -z "$F" ] && F=$(node tools/new_idea.mjs song $V ${{ matrix.slot }} | tail -1)
+          echo "file=$F"; mkdir -p idea && cp "content/$F" idea/ && grep -h . content/packs_used.txt 2>/dev/null | tail -1 > idea/pack.txt || true
       - uses: actions/upload-artifact@v4
         with: { name: "idea-${{ matrix.slot }}", path: idea/ }
   imgs:    # 2) 8 HQ story images per song, one fresh server per image
@@ -76,6 +79,7 @@ jobs:
       - run: |
           FILES=""
           rm -rf got/clip-*
+          for t in got/idea-*/pack.txt; do [ -s "$t" ] && cat "$t" >> content/packs_used.txt; done
           for f in got/idea-*/*.json; do [ -f "$f" ] || continue; b=$(basename $f .json); cp "$f" content/; mkdir -p content/img/$b
             for i in got/img-*/$b-*.jpg; do [ -f "$i" ] && cp "$i" "content/img/$b/$(basename $i | sed "s/^$b-//")"; done
             node -e '
