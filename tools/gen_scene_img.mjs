@@ -17,8 +17,8 @@ let bestSafe = null;
 for (const sp of ["Tongyi-MAI/Z-Image-Turbo", "mrfakename/Z-Image-Turbo"]) {
   for (let t = 0; t < 3; t++) {
     try {
-      const cl = await Client.connect(sp);
-      const r = await cl.predict("/generate", { prompt, resolution: "1152x2048 ( 9:16 )", seed: Math.floor(Math.random() * 1e9), steps: 9, shift: 3, random_seed: true, gallery_images: [] });
+      const cl = await Promise.race([Client.connect(sp), new Promise((_, rej) => setTimeout(() => rej(new Error("connect timeout")), 60000))]);
+      const r = await Promise.race([new Promise((_, rej) => setTimeout(() => rej(new Error("image timeout 150s")), 150000)), cl.predict("/generate", { prompt, resolution: "1152x2048 ( 9:16 )", seed: Math.floor(Math.random() * 1e9), steps: 9, shift: 3, random_seed: true, gallery_images: [] })]);
       const urls = [...JSON.stringify(r.data).matchAll(/"url":"([^"]+)"/g)].map(m => m[1]); const url = urls[urls.length - 1];
       if (!url) throw new Error("no image in result");
       const b = Buffer.from(await (await fetch(url)).arrayBuffer()); const out = `imgout/${k}.jpg`; fs.writeFileSync(out, b);
@@ -43,7 +43,7 @@ async function makeClip(img) {
   const motion = (c.motion && c.motion[k]) || `cinematic slow camera push-in, natural realistic movement: ${desc}; wind moves cloth and flags, torches flicker, people move naturally, no morphing, no text`;
   for (const sp of ["zerogpu-aoti/wan2-2-fp8da-aoti-faster", "Upsampler/wan-2-2-14b-image-to-video"]) {
     try {
-      const cl = await Client.connect(sp); const api = await cl.view_api(); const eps = Object.entries(api.named_endpoints || {});
+      const cl = await Promise.race([Client.connect(sp), new Promise((_, rej) => setTimeout(() => rej(new Error("connect timeout")), 60000))]); const api = await cl.view_api(); const eps = Object.entries(api.named_endpoints || {});
       const ep = eps.find(([n, v]) => (v.parameters || []).some(p => /image/i.test(p.parameter_name)) && (v.parameters || []).some(p => /prompt/i.test(p.parameter_name)));
       if (!ep) { console.log(sp, "no i2v endpoint", eps.map(e => e[0]).join(",")); continue; }
       const args = {}; for (const p of ep[1].parameters) { const n = p.parameter_name;
