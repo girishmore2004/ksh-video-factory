@@ -1580,7 +1580,7 @@ async function songMain() {
       const mw = 900, mh = 1080, sc = Math.min(mw / refPic.width, mh / refPic.height) * (1 + 0.03 * clamp((now - (total - 3.8)) / 3.8)), w = refPic.width * sc, h = refPic.height * sc, x = (W - w) / 2, y = 470 + (mh - h) / 2;
       ctx.shadowColor = "rgba(255,170,60,0.5)"; ctx.shadowBlur = 40; ctx.drawImage(refPic, x, y, w, h); ctx.shadowBlur = 0; ctx.strokeStyle = "#D9A441"; ctx.lineWidth = 6; ctx.strokeRect(x - 8, y - 8, w + 16, h + 16);
       ctx.textAlign = "center"; ctx.fillStyle = "#FFD27A"; ctx.font = `64px ${TH.f1}`; ctx.fillText("असली इतिहास", W / 2, 300); ctx.fillStyle = "#FFF3DC"; ctx.font = "600 46px Poppins"; ctx.fillText(rc.title || "", W / 2, 385, 980);
-      ctx.font = "400 26px Poppins"; ctx.fillStyle = "rgba(255,243,220,0.75)"; ctx.fillText("Photo: " + (rc.credit || ""), W / 2, Math.min(H - 150, y + h + 60), 1000); ctx.restore(); }
+      ctx.font = "400 26px Poppins"; ctx.fillStyle = "rgba(255,243,220,0.75)"; ctx.fillText("Photo: " + (rc.credit || ""), W / 2, Math.min(H - 150, y + h + 140), 1000); ctx.restore(); }
     else if (now > total - 5) { const a = clamp((now - (total - 5)) / 0.6); if (CFG.cta) { ctx.save(); ctx.globalAlpha = a; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.font = "700 44px Poppins"; const tw = Math.min(980, ctx.measureText(CFG.cta).width + 70); rr((W - tw) / 2, 330, tw, 92, 46); ctx.fillStyle = "rgba(0,0,0,0.7)"; ctx.fill(); ctx.fillStyle = "#FFF8EC"; ctx.fillText(CFG.cta, W / 2, 377, 930); ctx.restore(); } }
     if (!CFG.fx && now > total - 0.8) { ctx.fillStyle = `rgba(0,0,0,${clamp((now - (total - 0.8)) / 0.8)})`; ctx.fillRect(0, 0, W, H); }
     cineOverlay(now, total);
