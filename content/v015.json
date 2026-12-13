@@ -254,8 +254,20 @@
    "#EpicSong"
   ],
   "playlist": "Itihaas Ke Yodha",
-  "description": "Rani Lakshmibai की कहानी — 1858: झाँसी घिरी, दीवार टूटी, और रानी बेटे को पीठ पर बाँधकर निकल पड़ीं।\nकालपी से ग्वालियर तक लड़ीं और अमर हो गईं। Rani Lakshmibai story in Hindi.\nअगली कहानी किस वीरांगना पर? Comment करो 👇\n\n📜 Historical note: ये इतिहास पर आधारित रचनात्मक प्रस्तुति है; लोककथाएँ 'कहते हैं' से अलग बताई गई हैं। Source: Wikipedia – Rani of Jhansi\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
+  "description": "Rani Lakshmibai की कहानी — 1858: झाँसी घिरी, दीवार टूटी, और रानी बेटे को पीठ पर बाँधकर निकल पड़ीं।\nकालपी से ग्वालियर तक लड़ीं और अमर हो गईं। Rani Lakshmibai story in Hindi.\nअगली कहानी किस वीरांगना पर? Comment करो 👇\n\n📜 Historical note: ये इतिहास पर आधारित रचनात्मक प्रस्तुति है; लोककथाएँ 'कहते हैं' से अलग बताई गई हैं। Source: Wikipedia – Rani of Jhansi\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original).\n\n🖼 Asli smarak/chitra: Rani Lakshmibai Statue, Shimla.jpg — Slyronit · CC BY-SA 4.0 · Wikimedia Commons (licence: CC BY-SA 4.0, share-alike). https://commons.wikimedia.org/wiki/File:Rani_Lakshmibai_Statue,_Shimla.jpg"
  },
  "imgExplicit": true,
- "packId": "lakshmibai"
+ "packId": "lakshmibai",
+ "clipFrames": {
+  "1": 86,
+  "4": 86,
+  "7": 86
+ },
+ "clipDir": "v015",
+ "refCard": {
+  "img": "content/img/v015/ref.jpg",
+  "credit": "Slyronit · CC BY-SA 4.0 · Wikimedia Commons",
+  "title": "Rani Lakshmibai का स्मारक",
+  "source": "https://commons.wikimedia.org/wiki/File:Rani_Lakshmibai_Statue,_Shimla.jpg"
+ }
 }

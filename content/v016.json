@@ -254,8 +254,19 @@
    "#EpicSong"
   ],
   "playlist": "Mahabharat & Ramayan Ki Kahaniyan",
-  "description": "Karna की कहानी — सूर्यपुत्र, जिसे जन्म से ठुकराया गया, पर जो दान में सबसे बड़ा निकला।\nजानता था कि कवच-कुंडल देने से मौत पास आएगी, फिर भी दे दिया। Karna story in Hindi, Mahabharat.\nकर्ण सही था या ग़लत? Comment करो 👇\n\n📜 ये गाना महाकाव्य (महाभारत) की कथा पर आधारित रचनात्मक प्रस्तुति है। Source: Wikipedia – Karna\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
+  "description": "Karna की कहानी — सूर्यपुत्र, जिसे जन्म से ठुकराया गया, पर जो दान में सबसे बड़ा निकला।\nजानता था कि कवच-कुंडल देने से मौत पास आएगी, फिर भी दे दिया। Karna story in Hindi, Mahabharat.\nकर्ण सही था या ग़लत? Comment करो 👇\n\n📜 ये गाना महाकाव्य (महाभारत) की कथा पर आधारित रचनात्मक प्रस्तुति है। Source: Wikipedia – Karna\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original).\n\n🖼 Asli smarak/chitra: Karna Statue.png — India142 · CC BY-SA 4.0 · Wikimedia Commons (licence: CC BY-SA 4.0, share-alike). https://commons.wikimedia.org/wiki/File:Karna_Statue.png"
  },
  "imgExplicit": true,
- "packId": "karna"
+ "packId": "karna",
+ "clipFrames": {
+  "2": 86,
+  "5": 86
+ },
+ "clipDir": "v016",
+ "refCard": {
+  "img": "content/img/v016/ref.jpg",
+  "credit": "India142 · CC BY-SA 4.0 · Wikimedia Commons",
+  "title": "Karna का स्मारक",
+  "source": "https://commons.wikimedia.org/wiki/File:Karna_Statue.png"
+ }
 }
