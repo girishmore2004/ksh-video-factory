@@ -255,8 +255,19 @@
    "#EpicSong"
   ],
   "playlist": "Itihaas Ke Yodha",
-  "description": "Maharana Pratap और Chetak की कहानी — 1576, हल्दीघाटी: घायल चेतक अपने राणा को लेकर आख़िरी साँस तक दौड़ा।\nसब कुछ छूटा, पर मेवाड़ का सर नहीं झुका। Maharana Pratap and Chetak story in Hindi.\nचेतक या प्रताप — किसकी हिम्मत बड़ी? Comment करो 👇\n\n📜 Historical note: ये इतिहास पर आधारित रचनात्मक प्रस्तुति है; लोककथाएँ 'कहते हैं' से अलग बताई गई हैं। Source: Wikipedia – Maharana Pratap\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
+  "description": "Maharana Pratap और Chetak की कहानी — 1576, हल्दीघाटी: घायल चेतक अपने राणा को लेकर आख़िरी साँस तक दौड़ा।\nसब कुछ छूटा, पर मेवाड़ का सर नहीं झुका। Maharana Pratap and Chetak story in Hindi.\nचेतक या प्रताप — किसकी हिम्मत बड़ी? Comment करो 👇\n\n📜 Historical note: ये इतिहास पर आधारित रचनात्मक प्रस्तुति है; लोककथाएँ 'कहते हैं' से अलग बताई गई हैं। Source: Wikipedia – Maharana Pratap\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original).\n\n🖼 Asli smarak/chitra: Statue of Maharana Pratap in Shaheedi Park.jpg — Pur 0 0 · CC0 · Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Statue_of_Maharana_Pratap_in_Shaheedi_Park.jpg"
  },
  "imgExplicit": true,
- "packId": "pratap"
+ "packId": "pratap",
+ "clipFrames": {
+  "1": 86,
+  "5": 86
+ },
+ "clipDir": "v011",
+ "refCard": {
+  "img": "content/img/v011/ref.jpg",
+  "credit": "Pur 0 0 · CC0 · Wikimedia Commons",
+  "title": "Maharana Pratap का स्मारक",
+  "source": "https://commons.wikimedia.org/wiki/File:Statue_of_Maharana_Pratap_in_Shaheedi_Park.jpg"
+ }
 }

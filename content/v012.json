@@ -258,5 +258,10 @@
   "description": "Abhimanyu की कहानी — महाभारत के 13वें दिन चक्रव्यूह में अकेला लड़ा 16 साल का योद्धा।\nअंदर जाना जानता था, बाहर आना नहीं… फिर भी रथ का टूटा पहिया उठाकर लड़ता रहा। Abhimanyu chakravyuh story in Hindi.\nअगला गाना किस योद्धा पर चाहिए? Comment करो ⚔️\n\n📜 ये गाना महाकाव्य (महाभारत) की कथा पर आधारित रचनात्मक प्रस्तुति है। Source: Wikipedia – Abhimanyu\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
  },
  "imgExplicit": true,
- "packId": "abhimanyu"
+ "packId": "abhimanyu",
+ "clipFrames": {
+  "2": 86,
+  "6": 86
+ },
+ "clipDir": "v012"
 }
