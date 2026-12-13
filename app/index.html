@@ -1596,6 +1596,7 @@ async function songMain() {
     else if (isCh && G0 === "horror") EV.push({ t, type: "boom", deep: true });
   });
   if (FX.jump && jumpT > 0) EV.push({ t: jumpT, type: "stinger" }, { t: jumpT, type: "boom", deep: true });
+  if (CFG.songFile) EV.length = 0; // the chosen take already has its sound design
   let mixF = mix; try { mixF = await addSfx(mix, EV); if (EV.length) log(`🎚 Sound design: ${EV.map(e => e.type + "@" + e.t.toFixed(1)).join(", ")}`); } catch (e) { log("sfx skipped: " + em(e)); }
   setProg(45, "Rendering lyric video…");
   try {
@@ -1891,7 +1892,8 @@ async function autoMake(spec) {
     if (!opts.includes(f)) { log(`  ${f}: list mein nahi, skip`); continue; }
     $("pick").value = f; await loadCfg(f); log(`===== ${CFG.title} =====`);
     try {
-      if (CFG.style === "song") { await aiSong(); if (!SONGBUF) { log("  gaana nahi bana — skip"); continue; }
+      if (CFG.style === "song" && CFG.songFile) { try { const r = await fetch("repo/" + CFG.songFile); await setSong(await r.arrayBuffer(), "chosen take"); window.__secondTake = true; log("🎵 Chuna hua gaana (pehle wala behtar take): " + CFG.songFile); } catch (e) { log("chosen song missing: " + em(e)); } }
+      if (CFG.style === "song") { if (!SONGBUF) await aiSong(); if (!SONGBUF) { log("  gaana nahi bana — skip"); continue; }
         window.__align = null;
         if (window.alignSong) {
           const align = async () => { try { log("🎯 Lyrics sync: singer ke shabd sun kar timing set kar raha hoon (1–3 min)…"); const r = await window.alignSong(wav16(SONGBUF), JSON.stringify({ lines: CFG.lines.map(l => l.hi) })); return r && r.lines && r.lines.length && (r.mode === "heard" || r.lines.length === CFG.lines.length) ? r : null; } catch (e) { log("  sync error: " + em(e)); return null; } };
