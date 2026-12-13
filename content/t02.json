@@ -1,0 +1,250 @@
+{
+ "title": "🎬 Trial: Chindi Bhau",
+ "style": "song",
+ "mood": "masti",
+ "gender": "male",
+ "fileName": "video-T02-chindi-bhau",
+ "songTitle": "चिंधी भाऊ",
+ "songEn": "चिंधी भाऊ",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 124,
+ "key": "D minor",
+ "duration": 95,
+ "lang": "hi",
+ "vibe": "fast",
+ "genre": "funny",
+ "caption": "funny spooky Marathi-Hindi comedy song, bouncy dholki and tuba groove, music-box and creepy organ riffs, comedic boo shouts, cartoonish sound effects, playful male lead with clear Hindi diction, kids' gang vocals singalong chorus, catchy and silly",
+ "captionFull": true,
+ "lyrics": "[Chorus - anthemic]\nचिंधी भाऊ आला रे!\nरात को घंटी बजे!\n\n[Intro - spoken]\nपुराने संदूक में सोया, सौ साल का पुतला\nआधी रात आँख खुली, बोला अब मैं निकला\n\n[Verse - storytelling]\nछम-छम घंटी बाँध के, घूमा पूरा घर\nसोचा सबको डराऊँगा, बन जाऊँगा डर\nदादी के कमरे में घुसा, किया ज़ोर से भौं\nदादी बोली चश्मा दे, फिर देखूँ तू कौन\n\n[Build - building energy]\nबिल्ली ने पीछा किया, भागा सीढ़ी पार\nमुन्नी ने पकड़ लिया, बोली कितना प्यार\n\n[Chorus - anthemic]\nचिंधी भाऊ आला रे!\nरात को घंटी बजे!\nडराने आया, ख़ुद डर गया!\nचिंधी भाऊ आला रे!\n\n[Verse - storytelling]\nचोटी बाँधी, फ़्रॉक पहनाई, बना दी गुड़िया रानी\nटी-पार्टी में बिठा के, दिया कप में पानी\nरोया चिंधी भाऊ, मेरी इज़्ज़त गई\nडराने आया था मैं, ये क्या हालत हुई\n\n[Bridge - powerful belting]\nकल फिर आऊँगा मैं, इस बार पक्का डराऊँगा\nपहले थोड़ा सो लूँ, फिर से घंटी बजाऊँगा\n\n[Chorus - anthemic]\nचिंधी भाऊ आला रे!\nरात को घंटी बजे!\nडराने आया, ख़ुद डर गया!\nचिंधी भाऊ आला रे!",
+ "lines": [
+  {
+   "hi": "चिंधी भाऊ आला रे!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Chindi Bhau aala re!"
+  },
+  {
+   "hi": "रात को घंटी बजे!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Raat ko ghanti baje!"
+  },
+  {
+   "hi": "पुराने संदूक में सोया, सौ साल का पुतला",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Puraane sandook mein soya, sau saal ka putla"
+  },
+  {
+   "hi": "आधी रात आँख खुली, बोला अब मैं निकला",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Aadhi raat aankh khuli, bola ab main nikla"
+  },
+  {
+   "hi": "छम-छम घंटी बाँध के, घूमा पूरा घर",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Chham-chham ghanti baandh ke, ghooma poora ghar"
+  },
+  {
+   "hi": "सोचा सबको डराऊँगा, बन जाऊँगा डर",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Socha sabko daraaoonga, ban jaaoonga dar"
+  },
+  {
+   "hi": "दादी के कमरे में घुसा, किया ज़ोर से भौं",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Daadi ke kamre mein ghusa, kiya zor se bhau"
+  },
+  {
+   "hi": "दादी बोली चश्मा दे, फिर देखूँ तू कौन",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Daadi boli chashma de, phir dekhoon tu kaun"
+  },
+  {
+   "hi": "बिल्ली ने पीछा किया, भागा सीढ़ी पार",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Billi ne peechha kiya, bhaaga seedhi paar"
+  },
+  {
+   "hi": "मुन्नी ने पकड़ लिया, बोली कितना प्यार",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Munni ne pakad liya, boli kitna pyaar"
+  },
+  {
+   "hi": "चिंधी भाऊ आला रे!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Chindi Bhau aala re!"
+  },
+  {
+   "hi": "रात को घंटी बजे!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Raat ko ghanti baje!"
+  },
+  {
+   "hi": "डराने आया, ख़ुद डर गया!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Daraane aaya, khud dar gaya!"
+  },
+  {
+   "hi": "चिंधी भाऊ आला रे!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Chindi Bhau aala re!"
+  },
+  {
+   "hi": "चोटी बाँधी, फ़्रॉक पहनाई, बना दी गुड़िया रानी",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Choti baandhi, frock pehnaayi, bana di gudiya raani"
+  },
+  {
+   "hi": "टी-पार्टी में बिठा के, दिया कप में पानी",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Tea-party mein bitha ke, diya cup mein paani"
+  },
+  {
+   "hi": "रोया चिंधी भाऊ, मेरी इज़्ज़त गई",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Roya Chindi Bhau, meri izzat gayi"
+  },
+  {
+   "hi": "डराने आया था मैं, ये क्या हालत हुई",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Daraane aaya tha main, ye kya haalat hui"
+  },
+  {
+   "hi": "कल फिर आऊँगा मैं, इस बार पक्का डराऊँगा",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Kal phir aaoonga main, is baar pakka daraaoonga"
+  },
+  {
+   "hi": "पहले थोड़ा सो लूँ, फिर से घंटी बजाऊँगा",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Pehle thoda so loon, phir se ghanti bajaaoonga"
+  },
+  {
+   "hi": "चिंधी भाऊ आला रे!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Chindi Bhau aala re!"
+  },
+  {
+   "hi": "रात को घंटी बजे!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Raat ko ghanti baje!"
+  },
+  {
+   "hi": "डराने आया, ख़ुद डर गया!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Daraane aaya, khud dar gaya!"
+  },
+  {
+   "hi": "चिंधी भाऊ आला रे!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Chindi Bhau aala re!"
+  }
+ ],
+ "hl": "चिंधी",
+ "pov": "POV: पुराने संदूक की गुड़िया डराने निकली… और ख़ुद डर गई",
+ "img": [
+  "commons:Chindi Bhau the patchwork rag doll standing on a dark wooden staircase at midnight with tiny arms raised trying to look scary, bell glowing, moonlight, very funny",
+  "commons:an old steel trunk in a dusty attic slowly opening at midnight, Chindi Bhau peeking out with mismatched button eyes glowing",
+  "commons:Chindi Bhau tiptoeing sneakily through a dark corridor of an old Maharashtrian wada with brass oil lamps, comedic sneaky pose",
+  "commons:a sleepy grandmother in a modest cotton saree sitting in bed squinting without glasses at Chindi Bhau who is shouting boo, comedic",
+  "commons:a fat ginger cat chasing a panicking Chindi Bhau down a wooden staircase, doll flying through the air, action comedy",
+  "commons:a happy little girl about 7 in a modest frock hugging Chindi Bhau tightly, the doll shocked with wide button eyes",
+  "commons:Chindi Bhau dressed in a pink frock with ribbons sitting at a kids' tea party with teddy bears, crying comically",
+  "commons:Chindi Bhau asleep and snoring inside the open trunk at dawn, soft sunlight, peaceful and funny ending"
+ ],
+ "hero": "Chindi Bhau: an ORIGINAL small patchwork cloth rag doll about one foot tall, mismatched button eyes (one red, one blue), stitched zig-zag grin, messy yellow wool hair, tiny patched green kurta, a small brass bell tied on one wrist",
+ "heroName": "चिंधी भाऊ",
+ "depictSymbols": false,
+ "eraLook": "old Maharashtrian wada house at night: wooden doors and pillars, brass oil lamps, tulsi vrindavan in the courtyard, steel trunk, moonlight; cute-spooky 3D animated comedy, no blood, no real horror",
+ "facts": {
+  "subject": "Chindi Bhau",
+  "mode": "fiction",
+  "source": "https://en.wikipedia.org/wiki/",
+  "confirmed": [
+   "मूल काल्पनिक पात्र — Kya Scene Hai? का अपना"
+  ],
+  "legends": [],
+  "avoid": []
+ },
+ "sceneTitles": [
+  "आधी रात",
+  "संदूक खुला",
+  "चुपके-चुपके",
+  "दादी का चश्मा",
+  "बिल्ली का हमला",
+  "मुन्नी का प्यार",
+  "टी-पार्टी",
+  "कल फिर आऊँगा"
+ ],
+ "imgLook": "high-quality 3D animated feature-film style, cinematic lighting, warm nostalgic colours with spooky blue moonlight, playful mood",
+ "fx": {
+  "grade": "#ffe14d",
+  "gradeA": 0.16,
+  "gradeMode": "soft-light",
+  "sat": 1.25,
+  "bright": 1,
+  "grain": 0.03,
+  "punch": 0.1,
+  "particles": "emoji",
+  "text": "bouncy",
+  "fonts": [
+   "'Yatra One'",
+   "'Hind'"
+  ],
+  "acc": "#FF5DA2",
+  "ink": "#FFFFFF",
+  "cut": 4
+ },
+ "cta": "चिंधी भाऊ का अगला कांड क्या हो? 👇",
+ "theme": 2,
+ "category": "funny",
+ "scenes": [],
+ "yt": {
+  "title": "चिंधी भाऊ: डराने आया, ख़ुद डर गया 😂👻 | Funny Horror Song",
+  "tags": [
+   "Chindi Bhau",
+   "funny horror song",
+   "comedy horror hindi",
+   "haunted doll funny",
+   "marathi comedy song",
+   "kids funny song",
+   "Kya Scene Hai",
+   "original song",
+   "bhoot comedy",
+   "funny shorts hindi"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#ChindiBhau",
+   "#FunnyHorror",
+   "#ComedySong",
+   "#KyaSceneHai"
+  ],
+  "playlist": "Mahabharat & Ramayan Ki Kahaniyan",
+  "description": "पुराने संदूक की गुड़िया चिंधी भाऊ आधी रात डराने निकली… पर दादी, बिल्ली और मुन्नी ने उसका ही कांड कर दिया! 😂👻\nOriginal character & song by Kya Scene Hai?\nचिंधी भाऊ का अगला कांड क्या हो? Comment करो 👇\n\n📜 ये गाना महाकाव्य (महाभारत) की कथा पर आधारित रचनात्मक प्रस्तुति है। Source: Wikipedia – \n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
+ },
+ "imgExplicit": true,
+ "style3d": true
+}

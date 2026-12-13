@@ -1,0 +1,257 @@
+{
+ "title": "🎬 Trial: Tatya Vinchu Tribute",
+ "style": "song",
+ "mood": "masti",
+ "gender": "male",
+ "fileName": "video-T01-tatya-vinchu-tribute",
+ "songTitle": "तात्या विंचू को सलाम",
+ "songEn": "तात्या विंचू याद है? 😱 90s का वो डर | Zapatlela Tribute Song",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 112,
+ "key": "D minor",
+ "duration": 95,
+ "lang": "hi",
+ "vibe": "fast",
+ "genre": "horror",
+ "caption": "nostalgic spooky-fun Marathi-Hindi pop song, 90s retro synth and dholki groove, eerie music-box melody, playful horror sound effects, warm male lead with clear Hindi diction, singalong chorus with kids' gang vocals, catchy and funny",
+ "captionFull": true,
+ "lyrics": "[Chorus - anthemic]\nतात्या विंचू याद है?\nनब्बे का वो डर!\n\n[Intro - spoken]\nशनिवार की रात थी, टीवी पे लगी फ़िल्म\nZapatlela चली जब, उड़ गई सबकी नींद\n\n[Verse - storytelling]\nआई बोली सो जा बाळा, मैं बोला बस थोड़ा और\nपरदे पे तात्या हँसा, कमरे में मचा शोर\nबत्ती बुझी, दिल धड़का, खिड़की पे परछाई\nदादी की कहानियों से भी, ज़्यादा उसने डराई\n\n[Build - building energy]\nस्कूल में अगले दिन, बस उसकी ही बात\nहर दोस्त बना तात्या, हँसी-डर साथ-साथ\n\n[Chorus - anthemic]\nतात्या विंचू याद है?\nनब्बे का वो डर!\nकंबल में छुप जाते थे!\nतात्या विंचू याद है?\n\n[Verse - storytelling]\nबड़े हो गए हम सब, शहर बदल गए घर\nपर खिलौनों की दुकान में, आज भी लगता डर\nमराठी सिनेमा का वो, सबसे OG विलेन\nआज भी मीम्स में ज़िंदा, वो डर, वो पागलपन\n\n[Bridge - powerful belting]\nहँसाया भी, डराया भी, वो दौर था कमाल\nतात्या विंचू तुझे सलाम, नब्बे का वो धमाल\n\n[Chorus - anthemic]\nतात्या विंचू याद है?\nनब्बे का वो डर!\nकंबल में छुप जाते थे!\nतात्या विंचू याद है?",
+ "lines": [
+  {
+   "hi": "तात्या विंचू याद है?",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Tatya Vinchu yaad hai?"
+  },
+  {
+   "hi": "नब्बे का वो डर!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Nabbe ka vo dar!"
+  },
+  {
+   "hi": "शनिवार की रात थी, टीवी पे लगी फ़िल्म",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Shanivaar ki raat thi, TV pe lagi film"
+  },
+  {
+   "hi": "Zapatlela चली जब, उड़ गई सबकी नींद",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Zapatlela chali jab, ud gayi sabki neend"
+  },
+  {
+   "hi": "आई बोली सो जा बाळा, मैं बोला बस थोड़ा और",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Aai boli so ja baala, main bola bas thoda aur"
+  },
+  {
+   "hi": "परदे पे तात्या हँसा, कमरे में मचा शोर",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Parde pe Tatya hansa, kamre mein macha shor"
+  },
+  {
+   "hi": "बत्ती बुझी, दिल धड़का, खिड़की पे परछाई",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Batti bujhi, dil dhadka, khidki pe parchhaai"
+  },
+  {
+   "hi": "दादी की कहानियों से भी, ज़्यादा उसने डराई",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Daadi ki kahaaniyon se bhi, zyaada usne daraayi"
+  },
+  {
+   "hi": "स्कूल में अगले दिन, बस उसकी ही बात",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "School mein agle din, bas uski hi baat"
+  },
+  {
+   "hi": "हर दोस्त बना तात्या, हँसी-डर साथ-साथ",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Har dost bana Tatya, hansi-dar saath-saath"
+  },
+  {
+   "hi": "तात्या विंचू याद है?",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Tatya Vinchu yaad hai?"
+  },
+  {
+   "hi": "नब्बे का वो डर!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Nabbe ka vo dar!"
+  },
+  {
+   "hi": "कंबल में छुप जाते थे!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Kambal mein chhup jaate the!"
+  },
+  {
+   "hi": "तात्या विंचू याद है?",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Tatya Vinchu yaad hai?"
+  },
+  {
+   "hi": "बड़े हो गए हम सब, शहर बदल गए घर",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Bade ho gaye hum sab, shehar badal gaye ghar"
+  },
+  {
+   "hi": "पर खिलौनों की दुकान में, आज भी लगता डर",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Par khilaunon ki dukaan mein, aaj bhi lagta dar"
+  },
+  {
+   "hi": "मराठी सिनेमा का वो, सबसे OG विलेन",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Marathi cinema ka vo, sabse OG villain"
+  },
+  {
+   "hi": "आज भी मीम्स में ज़िंदा, वो डर, वो पागलपन",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Aaj bhi memes mein zinda, vo dar, vo paagalpan"
+  },
+  {
+   "hi": "हँसाया भी, डराया भी, वो दौर था कमाल",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Hansaaya bhi, daraaya bhi, vo daur tha kamaal"
+  },
+  {
+   "hi": "तात्या विंचू तुझे सलाम, नब्बे का वो धमाल",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Tatya Vinchu tujhe salaam, nabbe ka vo dhamaal"
+  },
+  {
+   "hi": "तात्या विंचू याद है?",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Tatya Vinchu yaad hai?"
+  },
+  {
+   "hi": "नब्बे का वो डर!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Nabbe ka vo dar!"
+  },
+  {
+   "hi": "कंबल में छुप जाते थे!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Kambal mein chhup jaate the!"
+  },
+  {
+   "hi": "तात्या विंचू याद है?",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Tatya Vinchu yaad hai?"
+  }
+ ],
+ "hl": "तात्या",
+ "pov": "POV: 90s में शनिवार रात Zapatlela देखी और नींद उड़ गई",
+ "img": [
+  "commons:a scared 90s Maharashtrian boy peeking out from under a blanket at a glowing CRT television in a dark room at night, only blue TV glow on his face, comedic fear",
+  "commons:a 90s Maharashtrian middle-class family sitting on the floor in front of a CRT television on a Saturday night, old wall clock, ceiling fan, warm tube light",
+  "commons:close-up of a VHS cassette sliding into an old VCR on a wooden shelf, glowing in the dark, dust in the light beam, retro mood",
+  "commons:a mother in a modest cotton saree pointing to bed while the 90s boy begs to watch a little more, lantern-like lamp light, funny expressions",
+  "commons:the 90s boy running down a dark corridor of an old Maharashtrian wada house at night, long spooky shadows of tree branches on the wall, moonlight, comedic panic",
+  "commons:90s schoolkids in white-and-blue uniforms on a school playground acting spooky with funny faces and laughing, bright morning",
+  "commons:the same boy now a grown man in his 30s inside a modern toy shop, startled by a shelf, then laughing at himself, nostalgic mood",
+  "commons:an old single-screen cinema hall at night in a Maharashtra town with warm neon lights and people walking in, nostalgic golden glow, no readable text"
+ ],
+ "hero": "a 90s Maharashtrian boy about 9 years old, oil-combed hair, striped half-sleeve shirt and shorts, big expressive eyes",
+ "heroName": "तात्या विंचू को सलाम",
+ "depictSymbols": false,
+ "eraLook": "1990s Maharashtra middle-class home and town: CRT television, VHS cassettes and VCR, ceiling fan, tube light, old wall clock, steel almirah, 90s school uniforms, single-screen cinema hall; NO dolls, NO puppets, NO toys with faces, no text on posters",
+ "facts": {
+  "subject": "Zapatlela",
+  "mode": "fiction",
+  "source": "https://en.wikipedia.org/wiki/Zapatlela",
+  "confirmed": [
+   "Zapatlela (1993), Mahesh Kothare की मराठी हॉरर-कॉमेडी",
+   "तात्या विंचू इसका यादगार खलनायक"
+  ],
+  "legends": [],
+  "avoid": [
+   "फ़िल्म का किरदार/गुड़िया दिखाना",
+   "असली आवाज़ की नक़ल"
+  ]
+ },
+ "sceneTitles": [
+  "शनिवार की रात",
+  "टीवी के सामने",
+  "VHS का ज़माना",
+  "बस थोड़ा और",
+  "वाड़े का डर",
+  "स्कूल की बातें",
+  "आज भी डर",
+  "OG को सलाम"
+ ],
+ "imgLook": "high-quality 3D animated feature-film style, cinematic lighting, warm nostalgic colours with spooky blue moonlight, playful mood",
+ "fx": {
+  "grade": "#1f6b5a",
+  "gradeA": 0.3,
+  "gradeMode": "color",
+  "sat": 0.75,
+  "bright": 0.85,
+  "grain": 0.15,
+  "vhs": true,
+  "flicker": true,
+  "chroma": true,
+  "particles": "fog",
+  "text": "typewriter",
+  "fonts": [
+   "'Kalam'",
+   "'Kalam'"
+  ],
+  "acc": "#FF2E2E",
+  "ink": "#E8E2D0",
+  "cut": 5
+ },
+ "cta": "तुम्हें Zapatlela देखकर डर लगा था? 👇",
+ "theme": 2,
+ "category": "horror",
+ "scenes": [],
+ "yt": {
+  "title": "तात्या विंचू याद है? 😱 90s का वो डर | Zapatlela Tribute Song",
+  "tags": [
+   "Tatya Vinchu",
+   "Zapatlela",
+   "Zapatlela tribute",
+   "90s nostalgia",
+   "Marathi movie",
+   "Marathi horror comedy",
+   "90s kids",
+   "Kya Scene Hai",
+   "original song",
+   "nostalgia song hindi"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#TatyaVinchu",
+   "#Zapatlela",
+   "#90sKids",
+   "#Nostalgia",
+   "#Marathi"
+  ],
+  "playlist": "Itihaas Ke Yodha",
+  "description": "90s की शनिवार रात, टीवी पर Zapatlela, और तात्या विंचू का वो डर! 😱 ये गाना उस दौर को सलाम है।\nFan tribute — original song & visuals by Kya Scene Hai?; not affiliated with the film's makers.\nतुम्हें Zapatlela देखकर डर लगा था? Comment करो 👇\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
+ },
+ "imgExplicit": true,
+ "style3d": true
+}
