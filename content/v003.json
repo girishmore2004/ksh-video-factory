@@ -233,7 +233,7 @@
  "yt": {
   "title": "सिंह गढ़ पे, सिंह चढ़ा! ⚔️ तानाजी मालुसरे | Epic War Song | Itihaas",
   "playlist": "Itihaas Ki Kahaniyan (Epic Songs)",
-  "description": "1670, कोंढाणा: आधी रात खड़ी चट्टान चढ़कर तानाजी मालुसरे और उनके मावळों ने किला जीता, पर तानाजी लौटे नहीं।\n\n📜 Historical note: ये इतिहास पर आधारित रचनात्मक प्रस्तुति है। 'गढ़ आया, सिंह गया' वाले शब्द और विवाह छोड़कर आने की बात परंपरागत कथाएँ हैं। Source: Wikipedia – Tanaji Malusare",
+  "description": "1670, कोंढाणा: आधी रात खड़ी चट्टान चढ़कर तानाजी मालुसरे और उनके मावळों ने किला जीता, पर तानाजी लौटे नहीं।\n\n📜 Historical note: ये इतिहास पर आधारित रचनात्मक प्रस्तुति है। 'गढ़ आया, सिंह गया' वाले शब्द और विवाह छोड़कर आने की बात परंपरागत कथाएँ हैं। Source: Wikipedia – Tanaji Malusare\n\n🖼 Asli smarak/chitra: Subedar Tanaji Malusare Memorial.jpg — Amit20081980 · CC BY-SA 3.0 · Wikimedia Commons (licence: CC BY-SA 3.0, share-alike). https://commons.wikimedia.org/wiki/File:Subedar_Tanaji_Malusare_Memorial.jpg",
   "hashtags": [
    "#Tanaji",
    "#Sinhagad",
@@ -256,5 +256,11 @@
   "7": 86
  },
  "clipDir": "v003",
- "refImg": "File:Subedar Tanaji Malusare Memorial.jpg"
+ "refImg": "File:Subedar Tanaji Malusare Memorial.jpg",
+ "refCard": {
+  "img": "content/img/v003/ref.jpg",
+  "credit": "Amit20081980 · CC BY-SA 3.0 · Wikimedia Commons",
+  "title": "Tanaji Malusare का स्मारक",
+  "source": "https://commons.wikimedia.org/wiki/File:Subedar_Tanaji_Malusare_Memorial.jpg"
+ }
 }
