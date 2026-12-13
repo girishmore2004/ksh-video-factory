@@ -1,23 +1,35 @@
 name: "YouTube: release due videos to the Zapier feed (6 PM / 8 PM IST)"
 on:
   schedule:
-    - cron: "*/20 11-16 * * *"   # every 20 min, 16:30–22:10 IST — if GitHub skips one, the next one catches up
+    - cron: "*/20 11-16 * * *"
   workflow_dispatch:
-permissions: { contents: write }
+permissions: { contents: write, pages: write, id-token: write }
 concurrency: { group: yt-post, cancel-in-progress: false }
 jobs:
   post:
     runs-on: ubuntu-latest
+    environment: { name: github-pages }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 20 }
-      - run: |
+      - name: Videos for the site (direct .mp4 links that Zapier can fetch)
+        run: |
+          mkdir -p _site/v
+          node tools/yt_queue.mjs site | while read url name; do curl -sSfL -o "_site/v/$name" "$url"; done
+          echo '<meta charset="utf-8"><p>Kya Scene Hai? video files for YouTube upload.</p>' > _site/index.html
+          ls -la _site/v
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: _site }
+      - uses: actions/deploy-pages@v4
+      - name: Put due videos in the feed (after the files are live)
+        run: |
           git config user.name "video-bot"; git config user.email "video-bot@users.noreply.github.com"
-          for i in 1 2 3 4 5 6; do
-            git fetch -q origin main && git reset -q --hard origin/main
-            node tools/yt_queue.mjs post && git add yt
-            git diff --cached --quiet && break
-            git commit -qm "youtube feed: due videos" && git push -q origin HEAD:main && break
-            sleep $((RANDOM % 15 + 5))
+          node tools/yt_queue.mjs post
+          for f in $(node tools/yt_queue.mjs site | awk '{print $2}'); do
+            for i in $(seq 1 20); do curl -sfI "https://girishmore2004.github.io/ksh-video-factory/v/$f" | grep -qi "video/mp4" && break; sleep 15; done
           done
+          git add yt; git diff --cached --quiet && exit 0
+          git commit -qm "youtube feed: due videos"
+          for i in 1 2 3 4 5 6; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 7; done

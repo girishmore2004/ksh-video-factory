@@ -9,6 +9,9 @@ const istDate = (ms) => new Date(ms + 19800e3).toISOString().slice(0, 10);
 const slotMs = (day, hm) => Date.parse(`${day}T${hm}:00+05:30`);
 const clean = s => String(s || "").replace(/[<>]/g, "").trim();
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const PAGES = "https://girishmore2004.github.io/ksh-video-factory/v/";   // GitHub Pages: plain video/mp4, no redirect — Zapier can fetch it
+const fileOf = x => x.asset.split("/").pop();
+const linkOf = x => PAGES + fileOf(x);
 const [cmd, arg] = process.argv.slice(2);
 if (cmd === "add") {
   const q = load(), items = JSON.parse(fs.readFileSync(arg, "utf8")), now = Date.now();
@@ -27,11 +30,11 @@ if (cmd === "add") {
   save(q);
   const items = q.filter(x => x.posted).sort((a, b) => b.at - a.at).slice(0, 30).map(x => `  <item>
    <title>${esc(x.title)}</title>
-   <link>${esc(x.asset)}</link>
-   <guid isPermaLink="false">ksh-${esc(x.id)}</guid>
+   <link>${esc(linkOf(x))}</link>
+   <guid isPermaLink="false">ksh-${esc(x.id)}${x.rev ? "-r" + x.rev : ""}</guid>
    <pubDate>${new Date(Date.parse(x.posted)).toUTCString()}</pubDate>
    <description>${esc(x.description)}</description>
-   <enclosure url="${esc(x.asset)}" type="video/mp4" length="0"/>
+   <enclosure url="${esc(linkOf(x))}" type="video/mp4" length="0"/>
 ${x.tags.slice(0, 15).map(t => `   <category>${esc(t)}</category>`).join("\n")}
   </item>`).join("\n");
   fs.writeFileSync(FEED, `<?xml version="1.0" encoding="UTF-8"?>
@@ -45,4 +48,8 @@ ${items}
 </rss>
 `);
   console.log(`feed: ${n} new, ${q.filter(x => !x.posted).length} waiting`);
+}
+if (cmd === "site") {   // list videos the Pages site must serve: posted in the last 3 days or due within 1 hour
+  const now = Date.now();
+  for (const x of load()) if ((x.posted && Date.parse(x.posted) > now - 3 * 864e5) || (!x.posted && x.at - 60 * 60e3 <= now)) console.log(x.asset + " " + fileOf(x));
 }
