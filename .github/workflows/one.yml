@@ -80,6 +80,10 @@ jobs:
             const fs=require("fs"), b=process.argv[1], f="content/"+b+".json", c=JSON.parse(fs.readFileSync(f,"utf8")), cf={};
             const d="content/clips/"+b; if (fs.existsSync(d)) for (const k of fs.readdirSync(d)) cf[k]=fs.readdirSync(d+"/"+k).filter(x=>x.endsWith(".jpg")).length;
             c.clipFrames=cf; c.clipDir=b; fs.writeFileSync(f,JSON.stringify(c,null,1)); console.log("animated shots:", JSON.stringify(cf));' "$B"
+      - name: Asli smarak / historic image card (Wikimedia Commons, free licence + credit)
+        if: steps.chk.outputs.done != '1' && steps.f.outputs.b != ''
+        continue-on-error: true
+        run: node tools/ref_image.mjs "${{ steps.f.outputs.b }}.json"
       - name: Naya idea + video banao (apne alag server par)
         if: steps.chk.outputs.done != '1'
         run: |

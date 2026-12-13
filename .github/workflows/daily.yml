@@ -1,7 +1,7 @@
-name: "Daily 3 story songs (ready ~6 AM IST)"
+name: "Daily 2 yodha story songs (ready before 6 PM IST)"
 on:
   schedule:
-    - cron: "10 23 * * *"   # 04:40 IST — writing + HQ images + singing + render take ~70-80 min, so the 3 videos are ready around 6 AM
+    - cron: "47 8 * * *"   # 14:17 IST — writing + images + 3D clips + singing + render take ~80-100 min, so both videos are ready well before 6 PM (GitHub may start a little late)
   workflow_dispatch:
 permissions: { contents: write, actions: write }
 jobs:
@@ -14,11 +14,11 @@ jobs:
         run: |
           B=$(cat numbering.txt 2>/dev/null || echo 0); echo "base=$B" >> "$GITHUB_OUTPUT"
           D=$(( $(date +%s) / 86400 )); OTHER=(romance sports motivational family heartbreak funny rap horror dj)
-          echo "cats=[\"itihaas\",\"itihaas\",\"${OTHER[$((D % 9))]}\"]" >> "$GITHUB_OUTPUT"
+          echo "cats=[\"itihaas\",\"itihaas\"]" >> "$GITHUB_OUTPUT"
   write:   # 1) research + lyrics for 3 DIFFERENT stories
     needs: plan
     runs-on: ubuntu-latest
-    strategy: { fail-fast: false, matrix: { slot: [0, 1, 2] } }
+    strategy: { fail-fast: false, matrix: { slot: [0, 1] } }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -41,7 +41,7 @@ jobs:
     if: always()
     runs-on: ubuntu-latest
     timeout-minutes: 35
-    strategy: { fail-fast: false, matrix: { slot: [0, 1, 2], k: [0, 1, 2, 3, 4, 5, 6, 7] } }
+    strategy: { fail-fast: false, matrix: { slot: [0, 1], k: [0, 1, 2, 3, 4, 5, 6, 7] } }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
@@ -87,7 +87,7 @@ jobs:
             FILES="$FILES${FILES:+,}$b.json"; done
           echo "FILES=$FILES" >> $GITHUB_ENV
           git config user.name "video-bot"; git config user.email "video-bot@users.noreply.github.com"
-          echo $(( ${{ needs.plan.outputs.base }} + 3 )) > numbering.txt
+          echo $(( ${{ needs.plan.outputs.base }} + 2 )) > numbering.txt
           git add content numbering.txt; git commit -qm "daily stories + HQ images: $FILES" || true
           for i in 1 2 3 4 5 6; do git pull -q --rebase && git push -q && break; sleep 5; done
       - name: Start singing + rendering (each song on its own server)

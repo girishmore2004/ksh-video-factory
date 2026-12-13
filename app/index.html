@@ -1455,6 +1455,7 @@ async function songMain() {
     L = AL && AL.mode === "heard" ? AL.lines.map(l => ({ hi: l.text, sec: ((CFG.lines[l.li] || {}).sec) || "", ro: (CFG.lines[l.li] && CFG.lines[l.li].hi === l.text) ? CFG.lines[l.li].ro : "", img: (CFG.lines[l.li] || {}).img || 0 })) : CFG.lines, TC = hookFirst ? 2.2 : 3.2, LY = hookFirst ? 0 : 2.6;
   setProg(30, "Photos…"); const imgs = [];
   for (let k = 0; k < (CFG.img || []).length; k++) { const q = CFG.img[k].slice(CFG.img[k].indexOf(":") + 1); try { if (CFG.img[k].startsWith("file:")) { const r = await fetch("repo/" + q); if (!r.ok) throw new Error("missing " + q); imgs.push(mkPic(await createImageBitmap(await r.blob()))); log(`  photo ${k + 1}: ${q} ✓ (hand-picked image)`); await withDepth(imgs[imgs.length - 1]); continue; } imgs.push(mkPic(await anyPhoto(q))); log(`  photo ${k + 1}: ${q} ✓`); await withDepth(imgs[imgs.length - 1]); } catch (e) { imgs.push(null); log(`  photo ${k + 1}: ${q} ✗`); } }
+  let refPic = null; if (CFG.refCard && CFG.refCard.img) { try { const r = await fetch("repo/" + CFG.refCard.img); if (r.ok) { refPic = await createImageBitmap(await r.blob()); log("  🖼 asli smarak card ✓ (" + CFG.refCard.credit + ")"); } } catch (e) { log("  ref card skipped: " + em(e)); } }
   const env30 = (t) => { const h = Math.min(A.env.length - 1, Math.max(0, Math.round(t * 100))); return A.env[h] / (A.pk || 1); };
   let bi = 0;
   const beatS = 60 / (CFG.bpm || 90), per = Math.max(2, Math.min((CFG.fx && CFG.fx.cut) || (CFG.vibe === "fast" ? 4 : 8), 2 * Math.floor(4.2 / beatS / 2) || 2)), bt = A.beats.filter(b => b > 1.0), CUTS = [];
@@ -1574,7 +1575,13 @@ async function songMain() {
     for (let k = 0; k < nb; k++) { const e = env30(now - Math.abs(k - nb / 2) * 0.012), h = 8 + 120 * e * (0.55 + 0.45 * hash(k * 3 + Math.floor(now * 8))); ctx.globalAlpha = 0.4; ctx.fillStyle = M.acc; rr(x0 + k * (bw + gap), TH.ly + 330 - h / 2, bw, h, 7); ctx.fill(); }
     ctx.restore();
     // CTA at the end
-    if (now > total - 5) { const a = clamp((now - (total - 5)) / 0.6); if (CFG.cta) { ctx.save(); ctx.globalAlpha = a; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.font = "700 44px Poppins"; const tw = Math.min(980, ctx.measureText(CFG.cta).width + 70); rr((W - tw) / 2, 330, tw, 92, 46); ctx.fillStyle = "rgba(0,0,0,0.7)"; ctx.fill(); ctx.fillStyle = "#FFF8EC"; ctx.fillText(CFG.cta, W / 2, 377, 930); ctx.restore(); } }
+    if (refPic && now > total - 3.8) { // end card: the REAL memorial / historic artwork, with credit
+      const a = clamp((now - (total - 3.8)) / 0.5), rc = CFG.refCard; ctx.save(); ctx.globalAlpha = a; ctx.fillStyle = "rgba(8,6,4,0.94)"; ctx.fillRect(0, 0, W, H);
+      const mw = 900, mh = 1080, sc = Math.min(mw / refPic.width, mh / refPic.height) * (1 + 0.03 * clamp((now - (total - 3.8)) / 3.8)), w = refPic.width * sc, h = refPic.height * sc, x = (W - w) / 2, y = 470 + (mh - h) / 2;
+      ctx.shadowColor = "rgba(255,170,60,0.5)"; ctx.shadowBlur = 40; ctx.drawImage(refPic, x, y, w, h); ctx.shadowBlur = 0; ctx.strokeStyle = "#D9A441"; ctx.lineWidth = 6; ctx.strokeRect(x - 8, y - 8, w + 16, h + 16);
+      ctx.textAlign = "center"; ctx.fillStyle = "#FFD27A"; ctx.font = `64px ${TH.f1}`; ctx.fillText("असली इतिहास", W / 2, 300); ctx.fillStyle = "#FFF3DC"; ctx.font = "600 46px Poppins"; ctx.fillText(rc.title || "", W / 2, 385, 980);
+      ctx.font = "400 26px Poppins"; ctx.fillStyle = "rgba(255,243,220,0.75)"; ctx.fillText("Photo: " + (rc.credit || ""), W / 2, Math.min(H - 150, y + h + 60), 1000); ctx.restore(); }
+    else if (now > total - 5) { const a = clamp((now - (total - 5)) / 0.6); if (CFG.cta) { ctx.save(); ctx.globalAlpha = a; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.font = "700 44px Poppins"; const tw = Math.min(980, ctx.measureText(CFG.cta).width + 70); rr((W - tw) / 2, 330, tw, 92, 46); ctx.fillStyle = "rgba(0,0,0,0.7)"; ctx.fill(); ctx.fillStyle = "#FFF8EC"; ctx.fillText(CFG.cta, W / 2, 377, 930); ctx.restore(); } }
     if (!CFG.fx && now > total - 0.8) { ctx.fillStyle = `rgba(0,0,0,${clamp((now - (total - 0.8)) / 0.8)})`; ctx.fillRect(0, 0, W, H); }
     cineOverlay(now, total);
     if (FX.grain) { const tl2 = grainTiles()[Math.floor(now * 30) % 4]; ctx.save(); ctx.globalAlpha = FX.grain; ctx.globalCompositeOperation = "overlay"; ctx.drawImage(tl2, 0, 0, W, H); ctx.restore(); }
