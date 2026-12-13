@@ -1,0 +1,261 @@
+{
+ "title": "🎬 Video 15: Rani Lakshmibai",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "female",
+ "fileName": "video-015-rani-lakshmibai-itihaas",
+ "songTitle": "रानी लक्ष्मीबाई",
+ "songEn": "Rani Lakshmibai",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 136,
+ "key": "D minor",
+ "duration": 105,
+ "lang": "hi",
+ "vibe": "fast",
+ "genre": "itihaas",
+ "caption": "high-energy epic Indian war anthem, fast and aggressive, explosive dhol-tasha and nagada, pounding taiko, brass and strings, conch blasts, gang vocal war cries, powerful fierce female lead with a male gang choir full of fire and adrenaline, clear Hindi diction, fast storytelling verses, massive beat drop into a stadium-sized chorus",
+ "captionFull": true,
+ "lyrics": "[Chorus - anthemic]\nझाँसी की रानी!\nहाथ में तलवार!\n\n[Intro - spoken]\nअठारह सौ अट्ठावन, झाँसी पर घेरा भारी\nअंग्रेज़ों की तोपें गरजीं, जागी झाँसी सारी\n\n[Verse - storytelling]\nकहते हैं रानी बोली, झाँसी नहीं दूँगी\nजब तक साँस रहेगी तन में, पीछे ना हटूँगी\nकिले की दीवार पे ख़ुद, तोपों के संग खड़ी\nसारी झाँसी साथ जुटी, आई जंग की घड़ी\n\n[Build - building energy]\nटूटी दीवार, घुसे सिपाही, जलने लगा शहर\nबेटे को पीठ पे बाँधा, निकली रात के पहर\n\n[Chorus - anthemic]\nझाँसी की रानी!\nहाथ में तलवार!\nपीठ पे बाँधा लाल!\nझाँसी की रानी!\n\n[Verse - storytelling]\nघोड़े पर दौड़ी कालपी, फिर ग्वालियर की ओर\nतात्या टोपे संग मिलकर, दिखाया फिर से ज़ोर\nजून की वो तपती सुबह, घिर गई रानी आख़िर\nलड़ते-लड़ते गिरी धरा पर, बनकर अमर मुसाफ़िर\n\n[Bridge - powerful belting]\nडर को जिसने डरा दिया, वो थी झाँसी वाली\nहर बेटी में आज भी जलती, उसकी ज्योत निराली\n\n[Chorus - anthemic]\nझाँसी की रानी!\nहाथ में तलवार!\nपीठ पे बाँधा लाल!\nझाँसी की रानी!",
+ "lines": [
+  {
+   "hi": "झाँसी की रानी!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Jhansi ki Rani!"
+  },
+  {
+   "hi": "हाथ में तलवार!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Haath mein talwaar!"
+  },
+  {
+   "hi": "अठारह सौ अट्ठावन, झाँसी पर घेरा भारी",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Athaarah sau atthaavan, Jhansi par ghera bhaari"
+  },
+  {
+   "hi": "अंग्रेज़ों की तोपें गरजीं, जागी झाँसी सारी",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Angrezon ki topein garjeen, jaagi Jhansi saari"
+  },
+  {
+   "hi": "कहते हैं रानी बोली, झाँसी नहीं दूँगी",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Kehte hain Rani boli, Jhansi nahin doongi"
+  },
+  {
+   "hi": "जब तक साँस रहेगी तन में, पीछे ना हटूँगी",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Jab tak saans rahegi tan mein, peechhe na hatoongi"
+  },
+  {
+   "hi": "किले की दीवार पे ख़ुद, तोपों के संग खड़ी",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Kile ki deewar pe khud, topon ke sang khadi"
+  },
+  {
+   "hi": "सारी झाँसी साथ जुटी, आई जंग की घड़ी",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Saari Jhansi saath juti, aayi jung ki ghadi"
+  },
+  {
+   "hi": "टूटी दीवार, घुसे सिपाही, जलने लगा शहर",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Tooti deewar, ghuse sipaahi, jalne laga shehar"
+  },
+  {
+   "hi": "बेटे को पीठ पे बाँधा, निकली रात के पहर",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Bete ko peeth pe baandha, nikli raat ke pehar"
+  },
+  {
+   "hi": "झाँसी की रानी!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Jhansi ki Rani!"
+  },
+  {
+   "hi": "हाथ में तलवार!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Haath mein talwaar!"
+  },
+  {
+   "hi": "पीठ पे बाँधा लाल!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Peeth pe baandha laal!"
+  },
+  {
+   "hi": "झाँसी की रानी!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Jhansi ki Rani!"
+  },
+  {
+   "hi": "घोड़े पर दौड़ी कालपी, फिर ग्वालियर की ओर",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Ghode par daudi Kalpi, phir Gwalior ki or"
+  },
+  {
+   "hi": "तात्या टोपे संग मिलकर, दिखाया फिर से ज़ोर",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Tatya Tope sang milkar, dikhaaya phir se zor"
+  },
+  {
+   "hi": "जून की वो तपती सुबह, घिर गई रानी आख़िर",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "June ki vo tapti subah, ghir gayi Rani aakhir"
+  },
+  {
+   "hi": "लड़ते-लड़ते गिरी धरा पर, बनकर अमर मुसाफ़िर",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Ladte-ladte giri dhara par, bankar amar musaafir"
+  },
+  {
+   "hi": "डर को जिसने डरा दिया, वो थी झाँसी वाली",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Dar ko jisne dara diya, vo thi Jhansi waali"
+  },
+  {
+   "hi": "हर बेटी में आज भी जलती, उसकी ज्योत निराली",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Har beti mein aaj bhi jalti, uski jyot niraali"
+  },
+  {
+   "hi": "झाँसी की रानी!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Jhansi ki Rani!"
+  },
+  {
+   "hi": "हाथ में तलवार!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Haath mein talwaar!"
+  },
+  {
+   "hi": "पीठ पे बाँधा लाल!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Peeth pe baandha laal!"
+  },
+  {
+   "hi": "झाँसी की रानी!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Jhansi ki Rani!"
+  }
+ ],
+ "hl": "रानी",
+ "pov": "POV: बेटे को पीठ पर बाँधकर, तलवार हाथ में… एक रानी",
+ "img": [
+  "file:content/img/v015/0.jpg",
+  "file:content/img/v015/1.jpg",
+  "file:content/img/v015/2.jpg",
+  "file:content/img/v015/3.jpg",
+  "file:content/img/v015/4.jpg",
+  "file:content/img/v015/5.jpg",
+  "file:content/img/v015/6.jpg",
+  "file:content/img/v015/7.jpg"
+ ],
+ "hero": "Rani Lakshmibai: young Indian queen warrior, fierce determined face, fully covering white-and-maroon riding attire with a turban and dupatta tied across her chest, sword in hand, on a white horse",
+ "heroName": "रानी लक्ष्मीबाई",
+ "depictSymbols": false,
+ "eraLook": "1857-58 Jhansi, central India: stone fort of Jhansi, cannons on the walls, British soldiers in red coats in the distance, Indian soldiers in turbans, the queen always in fully covering riding attire (angrakha, pyjama and turban) with a sword, horses, smoke",
+ "facts": {
+  "subject": "Rani Lakshmibai",
+  "mode": "history",
+  "source": "https://en.wikipedia.org/wiki/Rani_of_Jhansi",
+  "confirmed": [
+   "1858: अंग्रेज़ों ने झाँसी को घेरा",
+   "रानी झाँसी से निकलकर कालपी पहुँचीं, फिर तात्या टोपे के साथ ग्वालियर",
+   "जून 1858 में ग्वालियर के पास लड़ते हुए वीरगति"
+  ],
+  "legends": [
+   "'मैं अपनी झाँसी नहीं दूँगी' — परंपरा में प्रसिद्ध शब्द",
+   "बेटे को पीठ पर बाँधकर निकलने की लोकप्रिय छवि"
+  ],
+  "avoid": [
+   "रानी की उम्र (जन्म-वर्ष विवादित)"
+  ]
+ },
+ "sceneTitles": [
+  "झाँसी, 1858",
+  "रानी का संकल्प",
+  "किले की दीवार",
+  "सारी झाँसी साथ",
+  "पीठ पर लाल",
+  "कालपी से ग्वालियर",
+  "आख़िरी लड़ाई",
+  "अमर ज्योत"
+ ],
+ "imgLook": "epic ancient Indian battlefield and royal forts, painterly cinematic realism, dust storms, burning torches, golden hour and fire glow, armour, chariots, flags, low-angle heroic framing, dramatic clouds",
+ "fx": {
+  "grade": "#ff6a00",
+  "gradeA": 0.22,
+  "gradeMode": "color",
+  "sat": 0.9,
+  "bright": 0.9,
+  "grain": 0.12,
+  "chroma": true,
+  "particles": "embers",
+  "text": "slam",
+  "fonts": [
+   "'Rozha One'",
+   "'Khand'"
+  ],
+  "acc": "#FF8A00",
+  "ink": "#FFF3DC",
+  "cut": 4,
+  "punch": 0.06
+ },
+ "cta": "अगली कहानी किस वीरांगना पर? 👇",
+ "theme": 2,
+ "category": "itihaas",
+ "scenes": [],
+ "yt": {
+  "title": "Rani Lakshmibai: बेटा पीठ पर, तलवार हाथ में ⚔️ | Jhansi ki Rani",
+  "tags": [
+   "Rani Lakshmibai",
+   "Jhansi ki Rani",
+   "Rani Lakshmibai story in hindi",
+   "1857 revolt",
+   "Jhansi 1858",
+   "Tatya Tope",
+   "Indian freedom struggle",
+   "veerangana story",
+   "itihaas shorts",
+   "epic war song hindi",
+   "Lakshmibai song",
+   "women warrior india"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#RaniLakshmibai",
+   "#JhansiKiRani",
+   "#1857",
+   "#Itihaas",
+   "#EpicSong"
+  ],
+  "playlist": "Itihaas Ke Yodha",
+  "description": "Rani Lakshmibai की कहानी — 1858: झाँसी घिरी, दीवार टूटी, और रानी बेटे को पीठ पर बाँधकर निकल पड़ीं।\nकालपी से ग्वालियर तक लड़ीं और अमर हो गईं। Rani Lakshmibai story in Hindi.\nअगली कहानी किस वीरांगना पर? Comment करो 👇\n\n📜 Historical note: ये इतिहास पर आधारित रचनात्मक प्रस्तुति है; लोककथाएँ 'कहते हैं' से अलग बताई गई हैं। Source: Wikipedia – Rani of Jhansi\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
+ },
+ "imgExplicit": true,
+ "packId": "lakshmibai"
+}

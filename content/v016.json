@@ -1,0 +1,261 @@
+{
+ "title": "🎬 Video 16: Karna",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "male",
+ "fileName": "video-016-karna-itihaas",
+ "songTitle": "दानवीर कर्ण",
+ "songEn": "Karna",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 130,
+ "key": "D minor",
+ "duration": 105,
+ "lang": "hi",
+ "vibe": "fast",
+ "genre": "itihaas",
+ "caption": "high-energy mythological epic anthem, thundering war drums and nagada, conch shells, sitar and brass riffs, huge male choir, powerful roaring male lead with clear Hindi diction, fast storytelling verses, emotional bridge, explosive stadium chorus",
+ "captionFull": true,
+ "lyrics": "[Chorus - anthemic]\nकर्ण! दानवीर कर्ण!\nमाँगा जो, दे दिया सब!\n\n[Intro - spoken]\nनदी में बहता एक बालक, सूरज जैसी शान\nसारथी के घर में पला, किसको थी पहचान\n\n[Verse - storytelling]\nरंगभूमि में तीर चलाए, थम गया दरबार\nकुल पूछा, जात पूछी, गूँजा बस धिक्कार\nदुर्योधन ने हाथ थामा, दिया अंग का राज\nउस दिन से कर्ण ने ठाना, दोस्ती ही है ताज\n\n[Build - building energy]\nइंद्र आए भिक्षु बनकर, माँगा कवच-कुंडल\nजानता था मौत छुपी है, फिर भी दिया उसी पल\n\n[Chorus - anthemic]\nकर्ण! दानवीर कर्ण!\nमाँगा जो, दे दिया सब!\nकवच दिया, कुंडल दिया!\nकर्ण! दानवीर कर्ण!\n\n[Verse - storytelling]\nकुंती आई सच बताने, तू मेरा ही लाल\nकर्ण बोला देर हो गई, दोस्ती है ढाल\nरण में पहिया धँसा कीचड़ में, हाथ थे खाली\nसूरज ढलता देख रहा था, आँखें थीं सवाली\n\n[Bridge - powerful belting]\nहारा वो रण में भले, जीता हर इंसान\nदान की जब बात चले, सबसे पहले कर्ण का नाम\n\n[Chorus - anthemic]\nकर्ण! दानवीर कर्ण!\nमाँगा जो, दे दिया सब!\nकवच दिया, कुंडल दिया!\nकर्ण! दानवीर कर्ण!",
+ "lines": [
+  {
+   "hi": "कर्ण! दानवीर कर्ण!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Karn! Daanveer Karn!"
+  },
+  {
+   "hi": "माँगा जो, दे दिया सब!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Maanga jo, de diya sab!"
+  },
+  {
+   "hi": "नदी में बहता एक बालक, सूरज जैसी शान",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Nadi mein behta ek baalak, sooraj jaisi shaan"
+  },
+  {
+   "hi": "सारथी के घर में पला, किसको थी पहचान",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Saarthi ke ghar mein pala, kisko thi pehchaan"
+  },
+  {
+   "hi": "रंगभूमि में तीर चलाए, थम गया दरबार",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Rangbhoomi mein teer chalaaye, tham gaya darbaar"
+  },
+  {
+   "hi": "कुल पूछा, जात पूछी, गूँजा बस धिक्कार",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Kul poochha, jaat poochhi, goonja bas dhikkaar"
+  },
+  {
+   "hi": "दुर्योधन ने हाथ थामा, दिया अंग का राज",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Duryodhan ne haath thaama, diya Ang ka raaj"
+  },
+  {
+   "hi": "उस दिन से कर्ण ने ठाना, दोस्ती ही है ताज",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Us din se Karn ne thaana, dosti hi hai taaj"
+  },
+  {
+   "hi": "इंद्र आए भिक्षु बनकर, माँगा कवच-कुंडल",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Indra aaye bhikshu bankar, maanga kavach-kundal"
+  },
+  {
+   "hi": "जानता था मौत छुपी है, फिर भी दिया उसी पल",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Jaanta tha maut chhupi hai, phir bhi diya usi pal"
+  },
+  {
+   "hi": "कर्ण! दानवीर कर्ण!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Karn! Daanveer Karn!"
+  },
+  {
+   "hi": "माँगा जो, दे दिया सब!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Maanga jo, de diya sab!"
+  },
+  {
+   "hi": "कवच दिया, कुंडल दिया!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Kavach diya, kundal diya!"
+  },
+  {
+   "hi": "कर्ण! दानवीर कर्ण!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Karn! Daanveer Karn!"
+  },
+  {
+   "hi": "कुंती आई सच बताने, तू मेरा ही लाल",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Kunti aayi sach batane, tu mera hi laal"
+  },
+  {
+   "hi": "कर्ण बोला देर हो गई, दोस्ती है ढाल",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Karn bola der ho gayi, dosti hai dhaal"
+  },
+  {
+   "hi": "रण में पहिया धँसा कीचड़ में, हाथ थे खाली",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Ran mein pahiya dhansa keechad mein, haath the khaali"
+  },
+  {
+   "hi": "सूरज ढलता देख रहा था, आँखें थीं सवाली",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Sooraj dhalta dekh raha tha, aankhein thi savaali"
+  },
+  {
+   "hi": "हारा वो रण में भले, जीता हर इंसान",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Haara vo ran mein bhale, jeeta har insaan"
+  },
+  {
+   "hi": "दान की जब बात चले, सबसे पहले कर्ण का नाम",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Daan ki jab baat chale, sabse pehle Karn ka naam"
+  },
+  {
+   "hi": "कर्ण! दानवीर कर्ण!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Karn! Daanveer Karn!"
+  },
+  {
+   "hi": "माँगा जो, दे दिया सब!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Maanga jo, de diya sab!"
+  },
+  {
+   "hi": "कवच दिया, कुंडल दिया!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Kavach diya, kundal diya!"
+  },
+  {
+   "hi": "कर्ण! दानवीर कर्ण!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Karn! Daanveer Karn!"
+  }
+ ],
+ "hl": "दानवीर",
+ "pov": "POV: जिसे सबने ठुकराया, वो सबसे बड़ा दानी बना",
+ "img": [
+  "file:content/img/v016/0.jpg",
+  "file:content/img/v016/1.jpg",
+  "file:content/img/v016/2.jpg",
+  "commons:an old beggar-sage at dawn by a river asking for alms, the warrior Karna peeling off his glowing golden armour to give it, divine light",
+  "file:content/img/v016/4.jpg",
+  "file:content/img/v016/5.jpg",
+  "file:content/img/v016/6.jpg",
+  "commons:the setting sun over the Kurukshetra battlefield with a lone golden bow lying on the ground, warriors bowing their heads, legacy mood"
+ ],
+ "hero": "Karna: tall noble warrior in his 30s, dark long hair, calm proud face, golden radiant armour (kavach) and sun-shaped earrings (kundal), holding a great bow",
+ "heroName": "दानवीर कर्ण",
+ "depictSymbols": false,
+ "eraLook": "ancient Indian epic (Mahabharata) era: bronze and gold armour, crowns and armbands, horse-drawn wooden chariots, bows, maces and swords, dusty Kurukshetra battlefield, no turbans, no guns, no cannons, no modern objects",
+ "facts": {
+  "subject": "Karna",
+  "mode": "epic",
+  "source": "https://en.wikipedia.org/wiki/Karna",
+  "confirmed": [
+   "महाभारत: कर्ण को कुंती ने नदी में बहाया, सारथी अधिरथ ने पाला",
+   "रंगभूमि में कुल पर अपमान, दुर्योधन ने अंग का राजा बनाया",
+   "इंद्र ने भिक्षु बनकर कवच-कुंडल माँगे",
+   "युद्ध में रथ का पहिया धँसा"
+  ],
+  "legends": [
+   "कुंती से भेंट की बातचीत — काव्यात्मक रूप"
+  ],
+  "avoid": [
+   "महाकाव्य को इतिहास बताना"
+  ]
+ },
+ "sceneTitles": [
+  "बहता बालक",
+  "रंगभूमि",
+  "दोस्ती का हाथ",
+  "कवच-कुंडल का दान",
+  "सूर्यपुत्र",
+  "कुंती का सच",
+  "धँसा पहिया",
+  "दानवीर"
+ ],
+ "imgLook": "epic ancient Indian battlefield and royal forts, painterly cinematic realism, dust storms, burning torches, golden hour and fire glow, armour, chariots, flags, low-angle heroic framing, dramatic clouds",
+ "fx": {
+  "grade": "#ff6a00",
+  "gradeA": 0.22,
+  "gradeMode": "color",
+  "sat": 0.9,
+  "bright": 0.9,
+  "grain": 0.12,
+  "chroma": true,
+  "particles": "embers",
+  "text": "slam",
+  "fonts": [
+   "'Rozha One'",
+   "'Khand'"
+  ],
+  "acc": "#FF8A00",
+  "ink": "#FFF3DC",
+  "cut": 4,
+  "punch": 0.06
+ },
+ "cta": "कर्ण सही था या ग़लत? 👇",
+ "theme": 2,
+ "category": "itihaas",
+ "scenes": [],
+ "yt": {
+  "title": "Karna: जिसने अपनी मौत भी दान कर दी 🌅 | Daanveer Karn | Mahabharat",
+  "tags": [
+   "Karna",
+   "Karna story in hindi",
+   "Daanveer Karn",
+   "Karna kavach kundal",
+   "Mahabharat Karna",
+   "Suryaputra Karn",
+   "Karna and Duryodhan friendship",
+   "Mahabharat shorts",
+   "mythology song hindi",
+   "epic song hindi",
+   "itihaas shorts",
+   "Karna Kunti"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#Karna",
+   "#DaanveerKarn",
+   "#Mahabharat",
+   "#Itihaas",
+   "#EpicSong"
+  ],
+  "playlist": "Mahabharat & Ramayan Ki Kahaniyan",
+  "description": "Karna की कहानी — सूर्यपुत्र, जिसे जन्म से ठुकराया गया, पर जो दान में सबसे बड़ा निकला।\nजानता था कि कवच-कुंडल देने से मौत पास आएगी, फिर भी दे दिया। Karna story in Hindi, Mahabharat.\nकर्ण सही था या ग़लत? Comment करो 👇\n\n📜 ये गाना महाकाव्य (महाभारत) की कथा पर आधारित रचनात्मक प्रस्तुति है। Source: Wikipedia – Karna\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
+ },
+ "imgExplicit": true,
+ "packId": "karna"
+}
