@@ -1564,5 +1564,930 @@
    ],
    "desc": "Baji Prabhu Deshpande की कहानी — 1660, घोड़खिंड: राजा को बचाने के लिए एक योद्धा दीवार बन गया।\nजब तक विशालगढ़ से तोप ना गरजी, बाजी पीछे नहीं हटे। Battle of Pavan Khind history in Hindi.\nअगला गाना किस योद्धा पर चाहिए? Comment करो ⚔️"
   }
+ },
+ {
+  "id": "hanuman",
+  "subject": "Hanuman",
+  "wiki": "Hanuman",
+  "legend": true,
+  "bpm": 134,
+  "caption": "high-energy mythological epic anthem, thundering war drums and nagada, conch shells, sitar and brass riffs, huge male choir, powerful roaring male lead with clear Hindi diction, fast storytelling verses, emotional bridge, explosive stadium chorus",
+  "eraLook": "Ramayana era: ancient forests, golden Lanka city with towers, sea coast, bows and maces, no guns, no modern objects",
+  "hero": "Hanuman: mighty divine monkey-faced warrior, golden-orange fur, golden crown and armbands, red dhoti, holding a golden mace (gada)",
+  "heroName": "पवनपुत्र हनुमान",
+  "pov": "POV: जब एक छलांग ने पूरा समंदर पार कर दिया",
+  "cta": "जय श्री राम लिखो 👇",
+  "hook": [
+   [
+    "जय बजरंगी! जय हनुमान!",
+    "Jai Bajrangi! Jai Hanuman!"
+   ],
+   [
+    "एक छलांग, पार समंदर!",
+    "Ek chhalaang, paar samandar!"
+   ],
+   [
+    "लंका जली, गूँजा नाम!",
+    "Lanka jali, goonja naam!"
+   ],
+   [
+    "जय बजरंगी! जय हनुमान!",
+    "Jai Bajrangi! Jai Hanuman!"
+   ]
+  ],
+  "intro": [
+   [
+    "सीता माँ का पता नहीं, वानर सब हैरान",
+    "Sita Maa ka pata nahin, vaanar sab hairaan"
+   ],
+   [
+    "जामवंत ने याद दिलाई, तू है शक्ति की खान",
+    "Jaamvant ne yaad dilaayi, tu hai shakti ki khaan"
+   ]
+  ],
+  "v1": [
+   [
+    "पर्वत जैसा रूप बना, उड़ चला आकाश",
+    "Parvat jaisa roop bana, ud chala aakaash"
+   ],
+   [
+    "सागर गरजा, लहरें काँपीं, थमी न उसकी आस",
+    "Saagar garja, lehrein kaanpi, thami na uski aas"
+   ],
+   [
+    "अशोक वाटिका पहुँचा, दी राम की अँगूठी",
+    "Ashok Vaatika pahuncha, di Ram ki angoothi"
+   ],
+   [
+    "माँ की आँखों में आँसू, आस न अब तक टूटी",
+    "Maa ki aankhon mein aansu, aas na ab tak tooti"
+   ]
+  ],
+  "build": [
+   [
+    "रावण ने पूँछ जलाई, सोचा होगा अपमान",
+    "Raavan ne poonchh jalaayi, socha hoga apmaan"
+   ],
+   [
+    "उसी आग से जली लंका, देखता रहा जहान",
+    "Usi aag se jali Lanka, dekhta raha jahaan"
+   ]
+  ],
+  "v2": [
+   [
+    "रण में लक्ष्मण मूर्छित, संकट था भारी",
+    "Ran mein Lakshman moorchhit, sankat tha bhaari"
+   ],
+   [
+    "संजीवनी ना पहचानी, उठा लाया पहाड़ी",
+    "Sanjeevani na pehchaani, utha laaya pahaadi"
+   ],
+   [
+    "रात ढली न सूरज निकला, लौट आया वीर",
+    "Raat dhali na sooraj nikla, laut aaya veer"
+   ],
+   [
+    "राम ने गले लगाया, भर आया नैनों में नीर",
+    "Ram ne gale lagaaya, bhar aaya nainon mein neer"
+   ]
+  ],
+  "bridge": [
+   [
+    "सीना चीरा, राम दिखे, ऐसी उसकी भक्ति",
+    "Seena cheera, Ram dikhe, aisi uski bhakti"
+   ],
+   [
+    "भक्ति में जो शक्ति है, वो बन गई हस्ती",
+    "Bhakti mein jo shakti hai, vo ban gayi hasti"
+   ]
+  ],
+  "scenes": [
+   "a group of worried monkey warriors on a rocky sea shore at dusk, an old wise bear elder (Jambavan) speaking to the mighty Hanuman, ancient epic atmosphere",
+   "Hanuman flying high over a stormy ocean with huge waves, arms stretched forward, golden sunlight breaking through clouds",
+   "Hanuman kneeling respectfully in a quiet garden of ashoka trees at night, offering a small golden ring to a sad royal lady in a simple modest saree (Sita), soft moonlight",
+   "Hanuman standing tall in a royal golden court, a ten-headed demon king on a high throne, guards with spears, tense mood",
+   "heroic low-angle shot of Hanuman with a blazing tail leaping over burning golden towers of Lanka at night, flames and sparks",
+   "Hanuman flying through a starry night sky carrying an entire green mountain glowing with herbs on one hand",
+   "a prince with bow (Rama) embracing Hanuman with tears of joy in a forest war camp at dawn, warriors watching",
+   "Hanuman kneeling in devotion with folded hands, a glowing divine light at his chest, temple-like golden aura, peaceful epic sunset"
+  ],
+  "sceneTitles": [
+   "याद आई शक्ति",
+   "समंदर पार",
+   "अशोक वाटिका",
+   "रावण का दरबार",
+   "लंका दहन",
+   "संजीवनी पर्वत",
+   "राम का आलिंगन",
+   "भक्ति की शक्ति"
+  ],
+  "facts": {
+   "confirmed": [
+    "रामायण (वाल्मीकि): हनुमान ने समुद्र लाँघा",
+    "अशोक वाटिका में सीता को राम की अँगूठी दी",
+    "लंका दहन",
+    "संजीवनी के लिए पर्वत उठा लाए"
+   ],
+   "legends": [
+    "सीना चीरकर राम-सीता दिखाना — लोककथा/बाद की परंपरा"
+   ],
+   "avoid": [
+    "महाकाव्य को इतिहास बताना"
+   ]
+  },
+  "yt": {
+   "title": "Hanuman: एक छलांग में पार समंदर 🔥 | Lanka Dahan | Ramayan",
+   "tags": [
+    "Hanuman",
+    "Hanuman story in hindi",
+    "Lanka Dahan",
+    "Sanjeevani parvat",
+    "Ramayan shorts",
+    "Bajrangbali",
+    "Jai Hanuman song",
+    "Ramayan story hindi",
+    "epic song hindi",
+    "itihaas shorts",
+    "mythology song hindi"
+   ],
+   "hashtags": [
+    "#shorts",
+    "#Hanuman",
+    "#JaiShriRam",
+    "#Ramayan",
+    "#Itihaas",
+    "#EpicSong"
+   ],
+   "desc": "पवनपुत्र हनुमान की कहानी — समंदर लाँघा, लंका जलाई, संजीवनी के लिए पूरा पर्वत उठा लाए।\nHanuman story in Hindi, Ramayan.\nजय श्री राम लिखो 👇"
+  }
+ },
+ {
+  "id": "shivaji_agra",
+  "subject": "Shivaji Maharaj escape from Agra",
+  "wiki": "Shivaji",
+  "legend": false,
+  "bpm": 136,
+  "caption": "high-energy historical war anthem, thundering dhol and nagada, tutari horns, shehnai riffs, huge male choir, powerful roaring male lead with clear Hindi diction, fast powada-style storytelling verses, emotional bridge, explosive chorus",
+  "eraLook": "17th century Maratha and Mughal India: Maratha warriors in white angarkha and saffron pheta turbans, swords and shields, Mughal red-sandstone forts and courts, oil lamps, palanquins, no guns in hands, no modern objects",
+  "hero": "Shivaji Maharaj: Maratha king in his 30s, sharp eyes, pointed beard and moustache, saffron turban with pearl string, white-and-gold angarkha, sword at waist",
+  "heroName": "छत्रपति शिवाजी महाराज",
+  "pov": "POV: बादशाह की कैद, और राजा मिठाई की टोकरी में निकल गया",
+  "cta": "जय भवानी, जय शिवाजी लिखो 👇",
+  "hook": [
+   [
+    "जय भवानी! जय शिवाजी!",
+    "Jai Bhavani! Jai Shivaji!"
+   ],
+   [
+    "कैद में भी शेर था!",
+    "Qaid mein bhi sher tha!"
+   ],
+   [
+    "टोकरी में निकल गया!",
+    "Tokri mein nikal gaya!"
+   ],
+   [
+    "जय भवानी! जय शिवाजी!",
+    "Jai Bhavani! Jai Shivaji!"
+   ]
+  ],
+  "intro": [
+   [
+    "सोलह सौ छियासठ का साल, आगरा का दरबार",
+    "Solah sau chhiyaasath ka saal, Agra ka darbaar"
+   ],
+   [
+    "राजे पहुँचे संधि करने, साथ था छोटा कुमार",
+    "Raaje pahunche sandhi karne, saath tha chhota kumaar"
+   ]
+  ],
+  "v1": [
+   [
+    "पीछे खड़ा किया उनको, हुआ खुला अपमान",
+    "Peechhe khada kiya unko, hua khula apmaan"
+   ],
+   [
+    "राजे गरजे भरी सभा में, झुका नहीं स्वाभिमान",
+    "Raaje garje bhari sabha mein, jhuka nahin swaabhimaan"
+   ],
+   [
+    "घेरा डाला पहरेदारों ने, बन गया घर ही जेल",
+    "Ghera daala pehredaaron ne, ban gaya ghar hi jail"
+   ],
+   [
+    "राजे ने मन में ठाना, अब खेलूँगा खेल",
+    "Raaje ne man mein thaana, ab kheloonga khel"
+   ]
+  ],
+  "build": [
+   [
+    "बीमारी का बहाना, रोज़ बँटी मिठाई",
+    "Beemaari ka bahaana, roz banti mithaai"
+   ],
+   [
+    "पहरेदार भी आदी हुए, किसने सोची चतुराई",
+    "Pehredaar bhi aadi hue, kisne sochi chaturaai"
+   ]
+  ],
+  "v2": [
+   [
+    "बड़ी टोकरी में बैठे, निकले राजे चुपचाप",
+    "Badi tokri mein baithe, nikle Raaje chupchaap"
+   ],
+   [
+    "हीरोजी लेटा बिस्तर पर, ओढ़ के उनकी छाप",
+    "Hiroji leta bistar par, odh ke unki chhaap"
+   ],
+   [
+    "साधु बनकर राह चले, सैकड़ों कोस की दौड़",
+    "Saadhu bankar raah chale, saikdon kos ki daud"
+   ],
+   [
+    "राजगढ़ में लौटे राजे, गूँजा हर इक मोड़",
+    "Raajgad mein laute Raaje, goonja har ik mod"
+   ]
+  ],
+  "bridge": [
+   [
+    "तलवार नहीं, बुद्धि से जीती ये लड़ाई",
+    "Talwaar nahin, buddhi se jeeti ye ladaai"
+   ],
+   [
+    "स्वराज की ज्योत जली, जो कभी न बुझ पाई",
+    "Swaraj ki jyot jali, jo kabhi na bujh paayi"
+   ]
+  ],
+  "scenes": [
+   "a Maratha king and a young boy prince arriving at a grand Mughal red-sandstone court with courtiers, tense atmosphere, 17th century",
+   "Shivaji Maharaj standing angry and proud in a crowded Mughal court, nobles shocked, emperor on a high marble throne in the background",
+   "a mansion surrounded by Mughal guards with spears at night, torches, Shivaji Maharaj looking out of a latticed window, determined",
+   "servants carrying many large covered wicker sweet baskets out of a mansion gate at evening, guards checking casually, oil lamps",
+   "heroic shot of Shivaji Maharaj hidden inside a large wicker basket being carried through a dark gate, eyes alert, dramatic shadows",
+   "a loyal man lying on a bed covered with a blanket, only a hand with a royal ring showing, guards peeking at the door, candle light",
+   "Shivaji Maharaj disguised as a wandering sadhu in saffron robes walking on a dusty road with companions at sunrise, hills ahead",
+   "Shivaji Maharaj returning to a hill fort in the Sahyadri mountains, saffron flags waving, Maratha soldiers cheering, golden sunrise"
+  ],
+  "sceneTitles": [
+   "आगरा दरबार",
+   "अपमान",
+   "नज़रबंदी",
+   "मिठाई की टोकरियाँ",
+   "चुपचाप फ़रार",
+   "हीरोजी का बलिदान",
+   "साधु वेश",
+   "राजगढ़ वापसी"
+  ],
+  "facts": {
+   "confirmed": [
+    "1666 में शिवाजी महाराज संभाजी के साथ आगरा गए",
+    "औरंगज़ेब के दरबार में अपमान, फिर नज़रबंदी",
+    "मिठाई/फल की टोकरियों में छुपकर निकले",
+    "हीरोजी फर्जंद बिस्तर पर लेटे रहे"
+   ],
+   "legends": [
+    "साधु वेश में लौटने का सटीक रास्ता — परंपरागत वर्णन"
+   ],
+   "avoid": [
+    "तारीख़ों पर ज़्यादा दावा"
+   ]
+  },
+  "yt": {
+   "title": "Shivaji Maharaj: आगरा की कैद से मिठाई की टोकरी में फ़रार 🧺⚔️ | Itihaas",
+   "tags": [
+    "Shivaji Maharaj",
+    "Shivaji Maharaj Agra escape",
+    "Agra se sutka",
+    "Shivaji story in hindi",
+    "Chhatrapati Shivaji",
+    "Hiroji Farzand",
+    "Maratha history",
+    "itihaas shorts",
+    "history song hindi",
+    "epic song hindi",
+    "Aurangzeb Shivaji"
+   ],
+   "hashtags": [
+    "#shorts",
+    "#ShivajiMaharaj",
+    "#JaiBhavani",
+    "#Maratha",
+    "#Itihaas",
+    "#EpicSong"
+   ],
+   "desc": "1666, आगरा — छत्रपति शिवाजी महाराज नज़रबंद, चारों तरफ़ पहरा। फिर मिठाई की टोकरियाँ… और राजे आज़ाद!\nShivaji Maharaj Agra escape story in Hindi.\nजय भवानी, जय शिवाजी लिखो 👇"
+  }
+ },
+ {
+  "id": "bhishma",
+  "subject": "Bhishma",
+  "wiki": "Bhishma",
+  "legend": true,
+  "bpm": 128,
+  "caption": "high-energy mythological epic anthem, thundering war drums and nagada, conch shells, sitar and brass riffs, huge male choir, powerful roaring male lead with clear Hindi diction, fast storytelling verses, emotional bridge, explosive stadium chorus",
+  "eraLook": "ancient Indian epic era: bronze and gold armour, crowns and armbands, horse-drawn wooden chariots, bows, maces and swords, no turbans, no guns, no cannons, no modern objects, dusty Kurukshetra battlefield",
+  "hero": "Bhishma: tall old warrior with long white hair and white beard, silver armour, white robes, calm stern face, holding a great bow",
+  "heroName": "भीष्म पितामह",
+  "pov": "POV: एक प्रतिज्ञा, जिसने पूरी ज़िंदगी बदल दी",
+  "cta": "भीष्म की प्रतिज्ञा सही थी? 👇",
+  "hook": [
+   [
+    "भीष्म! भीष्म पितामह!",
+    "Bheeshm! Bheeshm Pitaamah!"
+   ],
+   [
+    "एक वचन, पूरा जीवन!",
+    "Ek vachan, poora jeevan!"
+   ],
+   [
+    "तीरों की सेज पे भी अटल!",
+    "Teeron ki sej pe bhi atal!"
+   ],
+   [
+    "भीष्म! भीष्म पितामह!",
+    "Bheeshm! Bheeshm Pitaamah!"
+   ]
+  ],
+  "intro": [
+   [
+    "गंगा का बेटा देवव्रत, सूरज जैसा तेज",
+    "Ganga ka beta Devvrat, sooraj jaisa tej"
+   ],
+   [
+    "राजगद्दी का वारिस था, क़िस्मत ने लिखा कुछ और",
+    "Raajgaddi ka vaaris tha, kismat ne likha kuchh aur"
+   ]
+  ],
+  "v1": [
+   [
+    "पिता के सुख की ख़ातिर, छोड़ दिया सिंहासन",
+    "Pita ke sukh ki khaatir, chhod diya sinhaasan"
+   ],
+   [
+    "आजीवन ब्रह्मचारी रहूँगा, गूँजा उसका वचन",
+    "Aajeevan brahmachaari rahoonga, goonja uska vachan"
+   ],
+   [
+    "देवता भी फूल बरसाए, नाम मिला भीष्म",
+    "Devta bhi phool barsaaye, naam mila Bheeshm"
+   ],
+   [
+    "इच्छा मृत्यु का वर मिला, ऐसी थी वो क़सम",
+    "Ichchha mrityu ka var mila, aisi thi vo kasam"
+   ]
+  ],
+  "build": [
+   [
+    "हस्तिनापुर की रक्षा में, बीत गई हर उमर",
+    "Hastinapur ki raksha mein, beet gayi har umar"
+   ],
+   [
+    "अपनों के बीच युद्ध आया, टूटा उसका जिगर",
+    "Apnon ke beech yuddh aaya, toota uska jigar"
+   ]
+  ],
+  "v2": [
+   [
+    "कुरुक्षेत्र में दस दिन तक, रोका पूरा तूफ़ान",
+    "Kurukshetra mein das din tak, roka poora toofaan"
+   ],
+   [
+    "अर्जुन के तीरों से छलनी, गिरा वो बलवान",
+    "Arjun ke teeron se chhalni, gira vo balvaan"
+   ],
+   [
+    "तीरों की शैया पर लेटा, देखा सूरज का मोड़",
+    "Teeron ki shaiya par leta, dekha sooraj ka mod"
+   ],
+   [
+    "उत्तरायण तक प्राण रखे, वचन न पाया तोड़",
+    "Uttarayan tak praan rakhe, vachan na paaya tod"
+   ]
+  ],
+  "bridge": [
+   [
+    "जो कहा, वही जिया, ऐसा था वो वीर",
+    "Jo kaha, wahi jiya, aisa tha vo veer"
+   ],
+   [
+    "वचन की जब बात चले, आए भीष्म की तस्वीर",
+    "Vachan ki jab baat chale, aaye Bheeshm ki tasveer"
+   ]
+  ],
+  "scenes": [
+   "a divine river goddess in modest white robes rising from the glowing Ganga river holding a young prince's hand, ancient epic dawn",
+   "a young prince (Devavrata) raising his hand to take a solemn vow before an old king and a royal court, divine light from the sky, flower petals falling",
+   "gods in the sky showering flowers on the young prince, golden clouds, royal palace below, epic moment",
+   "the white-haired Bhishma in silver armour standing guard at the gates of a grand ancient palace city (Hastinapur), banners flying",
+   "heroic low-angle shot of old Bhishma in silver armour shooting arrows from a chariot on the Kurukshetra battlefield, dust and arrows everywhere",
+   "an archer prince in a chariot (Arjuna) with tears in his eyes releasing arrows toward the old warrior Bhishma, dramatic battlefield",
+   "old Bhishma lying on a bed of arrows on the battlefield at dusk, warriors from both sides kneeling around him respectfully",
+   "old Bhishma on the bed of arrows looking at the rising winter sun, peaceful golden light, quiet battlefield, legacy mood"
+  ],
+  "sceneTitles": [
+   "गंगापुत्र",
+   "भीष्म प्रतिज्ञा",
+   "देवताओं का आशीर्वाद",
+   "हस्तिनापुर का रक्षक",
+   "कुरुक्षेत्र",
+   "अर्जुन के तीर",
+   "तीरों की शैया",
+   "उत्तरायण"
+  ],
+  "facts": {
+   "confirmed": [
+    "महाभारत: देवव्रत गंगा और शांतनु के पुत्र",
+    "आजीवन ब्रह्मचर्य की प्रतिज्ञा, नाम भीष्म",
+    "इच्छा मृत्यु का वरदान",
+    "शरशैया पर उत्तरायण की प्रतीक्षा"
+   ],
+   "legends": [],
+   "avoid": [
+    "महाकाव्य को इतिहास बताना"
+   ]
+  },
+  "yt": {
+   "title": "Bhishma Pitamah: एक वचन, जिसके लिए पूरी ज़िंदगी दे दी 🏹 | Mahabharat",
+   "tags": [
+    "Bhishma",
+    "Bhishma Pitamah",
+    "Bhishma pratigya",
+    "Bhishma story in hindi",
+    "Mahabharat shorts",
+    "Baan shaiya",
+    "Mahabharat story hindi",
+    "epic song hindi",
+    "itihaas shorts",
+    "mythology song hindi"
+   ],
+   "hashtags": [
+    "#shorts",
+    "#Bhishma",
+    "#Mahabharat",
+    "#BhishmaPitamah",
+    "#Itihaas",
+    "#EpicSong"
+   ],
+   "desc": "भीष्म पितामह — जिसने पिता के सुख के लिए राजगद्दी और पूरा जीवन दे दिया, और तीरों की शैया पर भी वचन नहीं तोड़ा।\nBhishma story in Hindi, Mahabharat.\nभीष्म की प्रतिज्ञा सही थी? Comment करो 👇"
+  }
+ },
+ {
+  "id": "durgavati",
+  "subject": "Rani Durgavati",
+  "wiki": "Rani_Durgavati",
+  "legend": false,
+  "bpm": 134,
+  "caption": "high-energy historical war anthem, thundering dhol and nagada, tutari horns, shehnai riffs, huge male choir, powerful fierce female lead with clear Hindi diction, fast powada-style storytelling verses, emotional bridge, explosive chorus",
+  "eraLook": "16th century Gondwana central India: hill forests, stone forts, war elephants, warriors with swords, spears, bows and shields, no guns in hands, no modern objects",
+  "hero": "Rani Durgavati: brave queen in her 30s, fully covered modest royal attire with long sleeves, traditional saree draped as armour with metal breastplate, crown-like headpiece, sword in hand, fierce eyes",
+  "heroName": "रानी दुर्गावती",
+  "pov": "POV: वो रानी जो हाथी पर चढ़कर ख़ुद रण में उतरी",
+  "cta": "रानी दुर्गावती को सलाम लिखो 👇",
+  "hook": [
+   [
+    "दुर्गावती! गोंडवाना की शान!",
+    "Durgavati! Gondwana ki shaan!"
+   ],
+   [
+    "हाथी पे सवार रानी!",
+    "Haathi pe savaar Rani!"
+   ],
+   [
+    "झुकी नहीं, लड़ी अंत तक!",
+    "Jhuki nahin, ladi ant tak!"
+   ],
+   [
+    "दुर्गावती! गोंडवाना की शान!",
+    "Durgavati! Gondwana ki shaan!"
+   ]
+  ],
+  "intro": [
+   [
+    "चंदेलों की बेटी थी वो, गोंडों की महारानी",
+    "Chandelon ki beti thi vo, Gondon ki Mahaarani"
+   ],
+   [
+    "पति गए तो राज सँभाला, लिखी नई कहानी",
+    "Pati gaye to raaj sambhaala, likhi nayi kahaani"
+   ]
+  ],
+  "v1": [
+   [
+    "सोलह साल राज चलाया, खेत हुए आबाद",
+    "Solah saal raaj chalaaya, khet hue aabaad"
+   ],
+   [
+    "तालाब बनवाए गाँवों में, प्रजा रही आज़ाद",
+    "Taalaab banvaaye gaanvon mein, praja rahi aazaad"
+   ],
+   [
+    "मुग़ल सेना चढ़ आई, माँगा उसका राज",
+    "Mughal sena chadh aayi, maanga uska raaj"
+   ],
+   [
+    "रानी बोली झुकना नहीं, ये है मेरी लाज",
+    "Rani boli jhukna nahin, ye hai meri laaj"
+   ]
+  ],
+  "build": [
+   [
+    "नरई नाले की घाटी में, घेरा दुश्मन को",
+    "Narai naale ki ghaati mein, ghera dushman ko"
+   ],
+   [
+    "पहले दिन ही भगा दिया, मुग़लों के दल को",
+    "Pehle din hi bhaga diya, Mughalon ke dal ko"
+   ]
+  ],
+  "v2": [
+   [
+    "दूसरे दिन तोपें आईं, बढ़ा भारी ज़ोर",
+    "Doosre din topein aayin, badha bhaari zor"
+   ],
+   [
+    "तीर लगे पर डटी रही, रण का था वो शोर",
+    "Teer lage par dati rahi, ran ka tha vo shor"
+   ],
+   [
+    "घायल होकर भी न झुकी, न दी अपनी शान",
+    "Ghaayal hokar bhi na jhuki, na di apni shaan"
+   ],
+   [
+    "अपनी कटार उठा ली, दे दी अपनी जान",
+    "Apni kataar utha li, de di apni jaan"
+   ]
+  ],
+  "bridge": [
+   [
+    "चौबीस जून आए जब, याद करे ये देश",
+    "Chaubees June aaye jab, yaad kare ye desh"
+   ],
+   [
+    "बलिदान दिवस रानी का, अमर उसका संदेश",
+    "Balidaan Divas Rani ka, amar uska sandesh"
+   ]
+  ],
+  "scenes": [
+   "a royal wedding procession of a young bride in fully covered modest red attire arriving at a stone fort in a green hill forest, 16th century central India",
+   "the queen Durgavati seated on a stone throne in a fort court, ministers bowing, fully covered modest royal attire, calm and strong",
+   "villagers working in green fields beside a large stone water tank built by the queen, the fort on a hill behind, peaceful morning",
+   "a Mughal messenger delivering a scroll to the queen in her court, the queen standing up firmly refusing, tense mood",
+   "heroic low-angle shot of Rani Durgavati riding a decorated war elephant into battle, sword raised, fully covered armour, dust and banners",
+   "Gond warriors with bows and spears ambushing an army in a narrow forest valley beside a stream, dramatic morning light",
+   "the injured queen still fighting on her war elephant amid arrows and smoke, fierce expression, battlefield chaos",
+   "a stone memorial in a forest valley at sunset with flowers and a lit lamp, a sword resting on it, villagers bowing respectfully"
+  ],
+  "sceneTitles": [
+   "गोंडवाना की रानी",
+   "राजदरबार",
+   "प्रजा का राज",
+   "झुकेंगे नहीं",
+   "हाथी पर रानी",
+   "नरई घाटी",
+   "आख़िरी लड़ाई",
+   "बलिदान"
+  ],
+  "facts": {
+   "confirmed": [
+    "दुर्गावती चंदेल राजवंश की बेटी, गोंड राजा दलपत शाह से विवाह",
+    "पति की मृत्यु के बाद गढ़ा-कटंगा पर शासन",
+    "1564 में आसफ़ ख़ान के नेतृत्व में मुग़ल हमला",
+    "नरई नाला युद्ध में घायल होकर स्वयं प्राण दिए; 24 जून बलिदान दिवस"
+   ],
+   "legends": [
+    "सटीक संवाद काव्यात्मक"
+   ],
+   "avoid": []
+  },
+  "yt": {
+   "title": "Rani Durgavati: हाथी पर चढ़कर लड़ी वो रानी ⚔️🐘 | Itihaas",
+   "tags": [
+    "Rani Durgavati",
+    "Rani Durgavati story in hindi",
+    "Gondwana",
+    "Durgavati balidan diwas",
+    "Narai nala yuddh",
+    "Indian queens history",
+    "itihaas shorts",
+    "history song hindi",
+    "epic song hindi",
+    "veer naari"
+   ],
+   "hashtags": [
+    "#shorts",
+    "#RaniDurgavati",
+    "#Gondwana",
+    "#VeerNaari",
+    "#Itihaas",
+    "#EpicSong"
+   ],
+   "desc": "गोंडवाना की रानी दुर्गावती — 16 साल प्रजा का राज चलाया, और 1564 में मुग़ल सेना से हाथी पर चढ़कर ख़ुद लड़ीं।\nRani Durgavati story in Hindi.\nरानी दुर्गावती को सलाम लिखो 👇"
+  }
+ },
+ {
+  "id": "ghatotkach",
+  "subject": "Ghatotkacha",
+  "wiki": "Ghatotkacha",
+  "legend": true,
+  "bpm": 136,
+  "caption": "high-energy mythological epic anthem, thundering war drums and nagada, conch shells, sitar and brass riffs, huge male choir, powerful roaring male lead with clear Hindi diction, fast storytelling verses, emotional bridge, explosive stadium chorus",
+  "eraLook": "ancient Indian epic era: bronze and gold armour, crowns and armbands, horse-drawn wooden chariots, bows, maces and swords, no turbans, no guns, no cannons, no modern objects, dark night battlefield lit by torches",
+  "hero": "Ghatotkacha: giant young warrior, huge muscular build fully covered by dark bronze armour, wild dark hair, bald-ish head with topknot, fierce but kind face, holding a giant mace",
+  "heroName": "वीर घटोत्कच",
+  "pov": "POV: भीम का बेटा, जिसने अपनी मौत से पांडवों को बचाया",
+  "cta": "घटोत्कच को सलाम लिखो 👇",
+  "hook": [
+   [
+    "घटोत्कच! भीम का लाल!",
+    "Ghatotkach! Bheem ka laal!"
+   ],
+   [
+    "रात का रण, उसका राज!",
+    "Raat ka ran, uska raaj!"
+   ],
+   [
+    "गिरा तो भी सेना दबी!",
+    "Gira to bhi sena dabi!"
+   ],
+   [
+    "घटोत्कच! भीम का लाल!",
+    "Ghatotkach! Bheem ka laal!"
+   ]
+  ],
+  "intro": [
+   [
+    "जंगल की रानी हिडिंबा, भीम से जुड़ा नाता",
+    "Jangal ki Rani Hidimba, Bheem se juda naata"
+   ],
+   [
+    "जन्मा एक विशाल बालक, माया का था ज्ञाता",
+    "Janma ek vishaal baalak, maaya ka tha gyaata"
+   ]
+  ],
+  "v1": [
+   [
+    "पिता ने कहा जब ज़रूरत हो, आ जाना तुम पास",
+    "Pita ne kaha jab zaroorat ho, aa jaana tum paas"
+   ],
+   [
+    "कुरुक्षेत्र में युद्ध छिड़ा, पूरी हुई वो आस",
+    "Kurukshetra mein yuddh chhida, poori hui vo aas"
+   ],
+   [
+    "चौदहवीं रात अँधेरी, मशालें थीं जलती",
+    "Chaudahvi raat andheri, mashaalein thi jalti"
+   ],
+   [
+    "घटोत्कच की माया से, कौरव सेना हिलती",
+    "Ghatotkach ki maaya se, Kaurav sena hilti"
+   ]
+  ],
+  "build": [
+   [
+    "आसमान से पत्थर बरसे, गूँजी उसकी हुँकार",
+    "Aasmaan se patthar barse, goonji uski hunkaar"
+   ],
+   [
+    "दुर्योधन घबरा उठा, कर्ण से करी पुकार",
+    "Duryodhan ghabra utha, Karn se kari pukaar"
+   ]
+  ],
+  "v2": [
+   [
+    "कर्ण ने वो शक्ति चलाई, जो अर्जुन को थी रखी",
+    "Karn ne vo shakti chalaayi, jo Arjun ko thi rakhi"
+   ],
+   [
+    "घटोत्कच ने सीना ताना, मौत की राह चखी",
+    "Ghatotkach ne seena taana, maut ki raah chakhi"
+   ],
+   [
+    "गिरते-गिरते बड़ा बना, कुचली दुश्मन फ़ौज",
+    "Girte-girte bada bana, kuchli dushman fauj"
+   ],
+   [
+    "बेटे ने बचाया चाचा, पांडव रोए रोज़",
+    "Bete ne bachaaya chaacha, Paandav roye roz"
+   ]
+  ],
+  "bridge": [
+   [
+    "जो अपनों के लिए मिटे, वो सच्चा है वीर",
+    "Jo apnon ke liye mite, vo sachcha hai veer"
+   ],
+   [
+    "घटोत्कच का नाम रहे, जब तक बहे नीर",
+    "Ghatotkach ka naam rahe, jab tak bahe neer"
+   ]
+  ],
+  "scenes": [
+   "a dense ancient forest with a forest queen in modest leaf-and-cloth attire holding a giant baby, the mighty Bhima standing beside, warm firelight",
+   "the strong warrior Bhima placing his hand on the shoulder of his giant young son Ghatotkacha in a forest clearing, promise moment",
+   "Ghatotkacha arriving at the Kurukshetra war camp at dusk, giant figure towering over tents, soldiers looking up amazed",
+   "night battlefield lit by hundreds of torches, Ghatotkacha towering over the enemy army swinging a giant mace, sparks",
+   "heroic low-angle shot of giant Ghatotkacha in the night sky raining rocks on an army below, magical mist, dramatic",
+   "a worried prince in golden crown (Duryodhana) pleading with a warrior in golden armour (Karna) in a chariot at night, torches",
+   "the warrior Karna in a chariot hurling a glowing divine spear of light into the night sky toward the giant Ghatotkacha",
+   "the giant Ghatotkacha falling over the enemy army at dawn, Pandava warriors watching with tears, epic sad mood"
+  ],
+  "sceneTitles": [
+   "जंगल का बालक",
+   "पिता का वचन",
+   "रण में आगमन",
+   "रात का युद्ध",
+   "माया की बारिश",
+   "दुर्योधन घबराया",
+   "कर्ण की शक्ति",
+   "अंतिम बलिदान"
+  ],
+  "facts": {
+   "confirmed": [
+    "महाभारत: घटोत्कच भीम और हिडिंबा के पुत्र",
+    "कुरुक्षेत्र युद्ध की रात में भयंकर युद्ध",
+    "कर्ण ने अर्जुन के लिए रखी वासवी शक्ति घटोत्कच पर चलाई",
+    "गिरते समय शरीर बड़ा कर कौरव सेना को दबाया"
+   ],
+   "legends": [],
+   "avoid": [
+    "महाकाव्य को इतिहास बताना"
+   ]
+  },
+  "yt": {
+   "title": "Ghatotkach: जिसकी मौत ने अर्जुन को बचा लिया 🌑⚔️ | Mahabharat",
+   "tags": [
+    "Ghatotkach",
+    "Ghatotkacha story in hindi",
+    "Bheem ka beta",
+    "Ghatotkach Karna",
+    "Vasavi shakti",
+    "Mahabharat shorts",
+    "Mahabharat story hindi",
+    "epic song hindi",
+    "itihaas shorts",
+    "mythology song hindi"
+   ],
+   "hashtags": [
+    "#shorts",
+    "#Ghatotkach",
+    "#Mahabharat",
+    "#Bheem",
+    "#Itihaas",
+    "#EpicSong"
+   ],
+   "desc": "भीम का बेटा घटोत्कच — कुरुक्षेत्र की रात का राजा, जिसने अपनी जान देकर अर्जुन को कर्ण की शक्ति से बचा लिया।\nGhatotkach story in Hindi, Mahabharat.\nघटोत्कच को सलाम लिखो 👇"
+  }
+ },
+ {
+  "id": "durgadas",
+  "subject": "Veer Durgadas Rathore",
+  "wiki": "Durgadas_Rathore",
+  "legend": false,
+  "bpm": 132,
+  "caption": "high-energy historical war anthem, thundering dhol and nagada, tutari horns, shehnai riffs, huge male choir, powerful roaring male lead with clear Hindi diction, fast powada-style storytelling verses, emotional bridge, explosive chorus",
+  "eraLook": "17th century Rajasthan (Marwar): desert, sandstone forts, Rajput warriors in angarkha and colourful safa turbans, swords, spears and shields, horses and camels, no guns in hands, no modern objects",
+  "hero": "Durgadas Rathore: Rajput warrior in his 40s, thick curled moustache, saffron safa turban, white angarkha with chainmail, curved sword, riding a brown horse",
+  "heroName": "वीर दुर्गादास राठौड़",
+  "pov": "POV: जिसने एक बच्चे राजा के लिए 25 साल लड़ाई लड़ी",
+  "cta": "दुर्गादास को सलाम लिखो 👇",
+  "hook": [
+   [
+    "दुर्गादास! मारवाड़ का मान!",
+    "Durgadas! Marwar ka maan!"
+   ],
+   [
+    "घोड़े की पीठ पे जीवन!",
+    "Ghode ki peeth pe jeevan!"
+   ],
+   [
+    "राजा बचाया, राज बचाया!",
+    "Raja bachaaya, raaj bachaaya!"
+   ],
+   [
+    "दुर्गादास! मारवाड़ का मान!",
+    "Durgadas! Marwar ka maan!"
+   ]
+  ],
+  "intro": [
+   [
+    "जसवंत सिंह चले गए, मारवाड़ था सूना",
+    "Jaswant Singh chale gaye, Marwar tha soona"
+   ],
+   [
+    "नन्हा अजीत गद्दी का, दुश्मन था दूना",
+    "Nanha Ajit gaddi ka, dushman tha doona"
+   ]
+  ],
+  "v1": [
+   [
+    "दिल्ली में घेरा डाला, माँगा नन्हा कुमार",
+    "Dilli mein ghera daala, maanga nanha kumaar"
+   ],
+   [
+    "दुर्गादास ने ठान लिया, उठी हर तलवार",
+    "Durgadas ne thaan liya, uthi har talwaar"
+   ],
+   [
+    "राजपूतों ने रोकी सेना, जान लगा दी दाँव",
+    "Rajputon ne roki sena, jaan laga di daanv"
+   ],
+   [
+    "चुपके से निकला बालक, पहुँचा अपने गाँव",
+    "Chupke se nikla baalak, pahuncha apne gaanv"
+   ]
+  ],
+  "build": [
+   [
+    "घोड़े पर ही रोटी सेंकी, भाले की नोक पर",
+    "Ghode par hi roti senki, bhaale ki nok par"
+   ],
+   [
+    "सालों तक लड़ता रहा, रेगिस्तान के छोर पर",
+    "Saalon tak ladta raha, registaan ke chhor par"
+   ]
+  ],
+  "v2": [
+   [
+    "पच्चीस बरस न रुका वो, न थका न हारा",
+    "Pachchees baras na ruka vo, na thaka na haara"
+   ],
+   [
+    "अजीत को गद्दी दिलाई, जोधपुर फिर हमारा",
+    "Ajit ko gaddi dilaayi, Jodhpur phir hamaara"
+   ],
+   [
+    "बदले में कुछ न माँगा, न धन न सम्मान",
+    "Badle mein kuchh na maanga, na dhan na sammaan"
+   ],
+   [
+    "उज्जैन में शांत हुआ, अमर रहा वो नाम",
+    "Ujjain mein shaant hua, amar raha vo naam"
+   ]
+  ],
+  "bridge": [
+   [
+    "माई ऐसा पूत जण, जैसा दुर्गादास",
+    "Maai aisa poot jan, jaisa Durgadas"
+   ],
+   [
+    "मारवाड़ के हर दिल में, अब भी उसका वास",
+    "Marwar ke har dil mein, ab bhi uska vaas"
+   ]
+  ],
+  "scenes": [
+   "a sad Rajput royal court in a sandstone palace, an infant prince in the arms of a caretaker, warriors in colourful turbans bowing, oil lamps",
+   "Mughal soldiers surrounding a Rajput mansion in Delhi at night, torches, Durgadas Rathore standing at the gate with sword drawn",
+   "Rajput warriors fighting fiercely in a narrow street at night to hold back soldiers, swords clashing, dramatic shadows",
+   "a woman in modest disguise carrying a baby in a basket slipping out through a back lane at night, a horse waiting",
+   "heroic low-angle shot of Durgadas Rathore on a brown horse in the Thar desert at sunset, roasting bread on the tip of his spear over a small fire",
+   "Rajput cavalry charging across golden desert dunes with saffron banners, dust clouds, Durgadas leading",
+   "a young prince (Ajit Singh) being crowned in Mehrangarh-like sandstone fort, Durgadas bowing with folded hands, crowd celebrating",
+   "an old Durgadas Rathore sitting peacefully on a river ghat at sunset with an old sword beside him, temple bells, legacy mood"
+  ],
+  "sceneTitles": [
+   "सूना मारवाड़",
+   "दिल्ली का घेरा",
+   "राठौड़ों का बलिदान",
+   "बालक बचा",
+   "भाले पर रोटी",
+   "रेगिस्तान की लड़ाई",
+   "राज्याभिषेक",
+   "अमर नाम"
+  ],
+  "facts": {
+   "confirmed": [
+    "1678 में महाराजा जसवंत सिंह की मृत्यु के बाद अजीत सिंह का जन्म",
+    "औरंगज़ेब ने अजीत सिंह को कब्ज़े में लेना चाहा",
+    "दुर्गादास ने बालक को दिल्ली से सुरक्षित निकाला",
+    "लंबे संघर्ष के बाद 1707 के बाद अजीत सिंह ने जोधपुर वापस पाया; दुर्गादास का अंत उज्जैन के पास"
+   ],
+   "legends": [
+    "भाले की नोक पर रोटी — लोक-कथन",
+    "'माई ऐसा पूत जण' — लोक दोहा"
+   ],
+   "avoid": []
+  },
+  "yt": {
+   "title": "Durgadas Rathore: घोड़े की पीठ पर 25 साल की लड़ाई 🐎⚔️ | Itihaas",
+   "tags": [
+    "Durgadas Rathore",
+    "Veer Durgadas",
+    "Durgadas Rathore story in hindi",
+    "Marwar history",
+    "Ajit Singh Jodhpur",
+    "Rajput history",
+    "itihaas shorts",
+    "history song hindi",
+    "epic song hindi",
+    "Rajasthan history"
+   ],
+   "hashtags": [
+    "#shorts",
+    "#DurgadasRathore",
+    "#Marwar",
+    "#Rajput",
+    "#Itihaas",
+    "#EpicSong"
+   ],
+   "desc": "वीर दुर्गादास राठौड़ — जिसने नन्हे राजा अजीत सिंह को दिल्ली से बचाया और सालों घोड़े की पीठ पर लड़कर मारवाड़ लौटाया, बदले में कुछ नहीं माँगा।\nDurgadas Rathore story in Hindi.\nदुर्गादास को सलाम लिखो 👇"
+  }
  }
 ]

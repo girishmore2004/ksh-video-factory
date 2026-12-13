@@ -1,22 +1,35 @@
 name: "Daily 2 yodha story songs (ready before 6 PM IST)"
 on:
   schedule:
+    - cron: "17 10 * * *"  # 15:47 IST backup — runs only if GitHub skipped/failed the 14:17 run (it has skipped once)
     - cron: "47 8 * * *"   # 14:17 IST — writing + images + 3D clips + singing + render take ~80-100 min, so both videos are ready well before 6 PM (GitHub may start a little late)
   workflow_dispatch:
 permissions: { contents: write, actions: write }
+concurrency: { group: daily-videos, cancel-in-progress: false }
 jobs:
   plan:
     runs-on: ubuntu-latest
-    outputs: { base: "${{ steps.p.outputs.base }}", cats: "${{ steps.p.outputs.cats }}" }
+    outputs: { base: "${{ steps.p.outputs.base }}", cats: "${{ steps.p.outputs.cats }}", go: "${{ steps.g.outputs.go }}" }
     steps:
       - uses: actions/checkout@v4
+      - id: g   # backup run: skip if today's videos were already started by an earlier run
+        env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: |
+          GO=true
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            TODAY=$(TZ=Asia/Kolkata date +%F)
+            N=$(gh api "repos/${{ github.repository }}/actions/workflows/daily.yml/runs?per_page=20" --jq "[.workflow_runs[] | select(.id != ${{ github.run_id }}) | select(.conclusion != \"failure\" and .conclusion != \"cancelled\") | select((.created_at | fromdate | . + 19800 | strftime(\"%Y-%m-%d\")) == \"$TODAY\")] | length")
+            [ "${N:-0}" -gt 0 ] && GO=false
+          fi
+          echo "go=$GO" >> "$GITHUB_OUTPUT"; echo "go=$GO"
       - id: p
         run: |
           B=$(cat numbering.txt 2>/dev/null || echo 0); echo "base=$B" >> "$GITHUB_OUTPUT"
           D=$(( $(date +%s) / 86400 )); OTHER=(romance sports motivational family heartbreak funny rap horror dj)
           echo "cats=[\"itihaas\",\"itihaas\"]" >> "$GITHUB_OUTPUT"
-  write:   # 1) research + lyrics for 3 DIFFERENT stories
+  write:   # 1) research + lyrics for 2 DIFFERENT stories
     needs: plan
+    if: needs.plan.outputs.go == 'true'
     runs-on: ubuntu-latest
     strategy: { fail-fast: false, matrix: { slot: [0, 1] } }
     steps:
@@ -40,8 +53,8 @@ jobs:
       - uses: actions/upload-artifact@v4
         with: { name: "idea-${{ matrix.slot }}", path: idea/ }
   imgs:    # 2) 8 HQ story images per song, one fresh server per image
-    needs: write
-    if: always()
+    needs: [plan, write]
+    if: always() && needs.plan.outputs.go == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 35
     strategy: { fail-fast: false, matrix: { slot: [0, 1], k: [0, 1, 2, 3, 4, 5, 6, 7] } }
@@ -70,7 +83,7 @@ jobs:
         with: { name: "clip-${{ env.B }}-${{ matrix.k }}", path: "cl/*.mp4", if-no-files-found: ignore }
   save:    # 3) put story + images into the repo, then start the singing + rendering
     needs: [plan, imgs]
-    if: always()
+    if: always() && needs.plan.outputs.go == 'true'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
