@@ -1,0 +1,23 @@
+name: "YouTube: release due videos to the Zapier feed (6 PM / 8 PM IST)"
+on:
+  schedule:
+    - cron: "*/20 11-16 * * *"   # every 20 min, 16:30–22:10 IST — if GitHub skips one, the next one catches up
+  workflow_dispatch:
+permissions: { contents: write }
+concurrency: { group: yt-post, cancel-in-progress: false }
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: |
+          git config user.name "video-bot"; git config user.email "video-bot@users.noreply.github.com"
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            node tools/yt_queue.mjs post && git add yt
+            git diff --cached --quiet && break
+            git commit -qm "youtube feed: due videos" && git push -q origin HEAD:main && break
+            sleep $((RANDOM % 15 + 5))
+          done

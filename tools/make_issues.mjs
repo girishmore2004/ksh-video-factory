@@ -5,6 +5,7 @@ const gh = (...a) => execFileSync("gh", a, { encoding: "utf8" });
 try { gh("label", "create", "review", "--color", "FBCA04", "--force"); gh("label", "create", "approved", "--color", "0E8A16", "--force"); gh("label", "create", "published", "--color", "1D76DB", "--force"); gh("label", "create", "rejected", "--color", "B60205", "--force"); } catch {}
 const rel = JSON.parse(gh("api", `repos/${repo}/releases/tags/${tag}`));
 const cfgs = fs.readdirSync("content").filter(f => f.endsWith(".json") && f !== "index.json").map(f => { try { return JSON.parse(fs.readFileSync("content/" + f, "utf8")); } catch { return null; } }).filter(Boolean);
+const ytItems = [];
 for (const a of rel.assets.filter(a => a.name.endsWith(".mp4"))) {
   const base = a.name.replace(/\.mp4$/, ""), c = cfgs.find(x => x.fileName === base) || {};
   const credits = fs.existsSync(`out/${base}-credits.txt`) ? fs.readFileSync(`out/${base}-credits.txt`, "utf8") : "";
@@ -14,6 +15,9 @@ for (const a of rel.assets.filter(a => a.name.endsWith(".mp4"))) {
     credits: credits.replace(/-->/g, "→"), asset: a.browser_download_url, asset_api: a.url };
   const full = meta.description + "\n\n" + meta.hashtags.join(" ") + (credits ? "\n\nCredits:\n" + credits.trim() : "");
   const body = `### 🎬 Upload kit — ready for YouTube Shorts\n\n**1. Video download karo:** ${a.browser_download_url}\n\n**2. Title (copy):**\n\`\`\`\n${meta.title}\n\`\`\`\n**3. Description + hashtags (copy):**\n\`\`\`\n${full}\n\`\`\`\n**4. Tags (YouTube Studio → Show more → Tags, copy):**\n\`\`\`\n${((c.yt && c.yt.tags) || []).join(", ")}\n\`\`\`\n**5. Playlist:** ${meta.playlist}\n\n**6. YouTube app:** Upload → title/description paste → playlist chuno → "Altered or synthetic content" = **Yes** (AI music) → Schedule **6:00 PM** (pehli video) / **8:00 PM** (doosri).\n\n${c.facts ? `**📜 Fact check (${c.facts.subject}, mode: ${c.facts.mode})** — source: ${c.facts.source}\n- ✅ Facts used: ${(c.facts.confirmed || []).slice(0, 8).join(" · ")}\n- 🌀 Legends (shown as legend): ${(c.facts.legends || []).join(" · ") || "—"}\n- ⛔ Avoided: ${(c.facts.avoid || []).join(" · ") || "—"}\n\n**🎵 Lyrics:**\n\`\`\`\n${c.lyrics || ""}\n\`\`\`\n\n` : ""}Category: ${c.category || c.style || "-"} · ${c.vibe || ""}  |  Upload ho gaya to issue **Close** kar do.\n\n<!--META ${JSON.stringify(meta).replace(/-->/g, "→")} META-->`;
+  ytItems.push({ id: base + "-" + rel.id, title: meta.title, description: full, tags: (c.yt && c.yt.tags) || [], asset: a.browser_download_url });
   const url = gh("issue", "create", "--title", `🎬 Upload: ${meta.title}`.slice(0, 120), "--body", body, "--label", "review").trim();
   console.log("approval card:", url);
 }
+
+fs.writeFileSync("yt_items.json", JSON.stringify(ytItems));

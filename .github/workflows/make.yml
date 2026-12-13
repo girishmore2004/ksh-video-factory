@@ -157,3 +157,15 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node tools/make_issues.mjs "videos-${{ github.run_number }}" || true
+      - name: YouTube auto-publish queue (daily videos → 6 PM / 8 PM IST slots)
+        if: always() && inputs.prefab != ''
+        run: |
+          [ -s yt_items.json ] || exit 0
+          git config user.name "video-bot"; git config user.email "video-bot@users.noreply.github.com"
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            node tools/yt_queue.mjs add yt_items.json && git add yt
+            git diff --cached --quiet && break
+            git commit -qm "youtube queue" && git push -q origin HEAD:main && break
+            sleep $((RANDOM % 15 + 5))
+          done
