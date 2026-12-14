@@ -368,5 +368,19 @@
   "title": "🎬 Video 16: Karna",
   "vibe": "fast",
   "ai": true
+ },
+ {
+  "file": "v017.json",
+  "type": "song",
+  "title": "🎬 Video 17: Lachit Borphukan",
+  "vibe": "fast",
+  "ai": true
+ },
+ {
+  "file": "v018.json",
+  "type": "song",
+  "title": "🎬 Video 18: Eklavya",
+  "vibe": "fast",
+  "ai": true
  }
 ]

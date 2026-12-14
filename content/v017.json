@@ -1,0 +1,259 @@
+{
+ "title": "🎬 Video 17: Lachit Borphukan",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "male",
+ "fileName": "video-017-lachit-borphukan-itihaas",
+ "songTitle": "लाचित बरफूकन",
+ "songEn": "Lachit Borphukan",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 134,
+ "key": "D minor",
+ "duration": 105,
+ "lang": "hi",
+ "vibe": "fast",
+ "genre": "itihaas",
+ "caption": "high-energy epic Indian war anthem, fast and aggressive, explosive dhol-tasha and nagada, pounding taiko, brass and strings, conch blasts, gang vocal war cries, powerful shouting male lead full of fire and adrenaline, clear Hindi diction, fast storytelling verses, massive beat drop into a stadium-sized chorus",
+ "captionFull": true,
+ "lyrics": "[Chorus - anthemic]\nलाचित! लाचित!\nब्रह्मपुत्र गरजे!\n\n[Intro - spoken]\nसोलह सौ इकहत्तर, ब्रह्मपुत्र की धार\nमुग़ल नावों का बेड़ा, आया असम के द्वार\n\n[Verse - storytelling]\nसराईघाट पर बाँधे मोर्चे, रातों-रात दीवार\nअहोम वीरों ने ठाना, लौटेगा हर वार\nपर सेनापति लाचित तब, पड़ा था बीमार\nबुख़ार से जलता तन था, मन में थी ललकार\n\n[Build - building energy]\nसैनिक पीछे हटने लगे, डगमग हुई कतार\nलाचित बोला नाव में रखो, मैं ख़ुद करूँगा वार\n\n[Chorus - anthemic]\nलाचित! लाचित!\nब्रह्मपुत्र गरजे!\nबीमार था, फिर भी लड़ा!\nलाचित! लाचित!\n\n[Verse - storytelling]\nछोटी नावें, तेज़ चालें, घेर लिया हर ओर\nनदी के मोड़ पे फँस गया, दुश्मन का हर ज़ोर\nपीछे हटा मुग़ल बेड़ा, जीत गया असम\nकुछ महीनों में लाचित ने, छोड़ दिया ये दम\n\n[Bridge - powerful belting]\nहर साल चौबीस नवंबर, असम मनाए नाम\nलाचित दिवस पर गूँजे, उस वीर का पैग़ाम\n\n[Chorus - anthemic]\nलाचित! लाचित!\nब्रह्मपुत्र गरजे!\nबीमार था, फिर भी लड़ा!\nलाचित! लाचित!",
+ "lines": [
+  {
+   "hi": "लाचित! लाचित!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Lachit! Lachit!"
+  },
+  {
+   "hi": "ब्रह्मपुत्र गरजे!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Brahmaputra garje!"
+  },
+  {
+   "hi": "सोलह सौ इकहत्तर, ब्रह्मपुत्र की धार",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Solah sau ikhattar, Brahmaputra ki dhaar"
+  },
+  {
+   "hi": "मुग़ल नावों का बेड़ा, आया असम के द्वार",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Mughal naavon ka beda, aaya Assam ke dwaar"
+  },
+  {
+   "hi": "सराईघाट पर बाँधे मोर्चे, रातों-रात दीवार",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Saraighat par baandhe morche, raaton-raat deewar"
+  },
+  {
+   "hi": "अहोम वीरों ने ठाना, लौटेगा हर वार",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Ahom veeron ne thaana, lautega har vaar"
+  },
+  {
+   "hi": "पर सेनापति लाचित तब, पड़ा था बीमार",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Par senapati Lachit tab, pada tha beemaar"
+  },
+  {
+   "hi": "बुख़ार से जलता तन था, मन में थी ललकार",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Bukhaar se jalta tan tha, man mein thi lalkaar"
+  },
+  {
+   "hi": "सैनिक पीछे हटने लगे, डगमग हुई कतार",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Sainik peechhe hatne lage, dagmag hui kataar"
+  },
+  {
+   "hi": "लाचित बोला नाव में रखो, मैं ख़ुद करूँगा वार",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Lachit bola naav mein rakho, main khud karoonga vaar"
+  },
+  {
+   "hi": "लाचित! लाचित!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Lachit! Lachit!"
+  },
+  {
+   "hi": "ब्रह्मपुत्र गरजे!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Brahmaputra garje!"
+  },
+  {
+   "hi": "बीमार था, फिर भी लड़ा!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Beemaar tha, phir bhi lada!"
+  },
+  {
+   "hi": "लाचित! लाचित!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Lachit! Lachit!"
+  },
+  {
+   "hi": "छोटी नावें, तेज़ चालें, घेर लिया हर ओर",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Chhoti naavein, tez chaalein, gher liya har or"
+  },
+  {
+   "hi": "नदी के मोड़ पे फँस गया, दुश्मन का हर ज़ोर",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Nadi ke mod pe phans gaya, dushman ka har zor"
+  },
+  {
+   "hi": "पीछे हटा मुग़ल बेड़ा, जीत गया असम",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Peechhe hata Mughal beda, jeet gaya Assam"
+  },
+  {
+   "hi": "कुछ महीनों में लाचित ने, छोड़ दिया ये दम",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Kuchh maheenon mein Lachit ne, chhod diya ye dam"
+  },
+  {
+   "hi": "हर साल चौबीस नवंबर, असम मनाए नाम",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Har saal chaubees November, Assam manaaye naam"
+  },
+  {
+   "hi": "लाचित दिवस पर गूँजे, उस वीर का पैग़ाम",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Lachit Divas par goonje, us veer ka paighaam"
+  },
+  {
+   "hi": "लाचित! लाचित!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Lachit! Lachit!"
+  },
+  {
+   "hi": "ब्रह्मपुत्र गरजे!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Brahmaputra garje!"
+  },
+  {
+   "hi": "बीमार था, फिर भी लड़ा!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Beemaar tha, phir bhi lada!"
+  },
+  {
+   "hi": "लाचित! लाचित!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Lachit! Lachit!"
+  }
+ ],
+ "hl": "लाचित",
+ "pov": "POV: बुख़ार से तपता सेनापति… और नदी पर सबसे बड़ी लड़ाई",
+ "img": [
+  "commons:the wide Brahmaputra river at dawn with green hills and mist, a huge fleet of large war boats with sails approaching, epic wide shot",
+  "file:content/img/v017/1.jpg",
+  "file:content/img/v017/2.jpg",
+  "commons:the general Lachit lying feverish on a simple bed in a bamboo tent, soldiers worried, rain outside, oil lamp",
+  "commons:heroic low-angle shot of Lachit Borphukan standing in the front of a small wooden war boat with sword raised, river spray, storm clouds",
+  "file:content/img/v017/5.jpg",
+  "file:content/img/v017/6.jpg",
+  "file:content/img/v017/7.jpg"
+ ],
+ "hero": "Lachit Borphukan: Ahom general in his 40s, lean strong face, Assamese warrior attire with a red-and-white gamosa scarf, sword in hand, pale and feverish but determined",
+ "heroName": "लाचित बरफूकन",
+ "depictSymbols": false,
+ "eraLook": "17th-century Ahom kingdom, Assam: wide Brahmaputra river with hills and mist, wooden war boats, Ahom warriors in Assamese attire with gamosa scarves, spears, swords and bows, men only, no turbans",
+ "facts": {
+  "subject": "Lachit Borphukan",
+  "mode": "history",
+  "source": "https://en.wikipedia.org/wiki/Lachit_Borphukan",
+  "confirmed": [
+   "1671: ब्रह्मपुत्र पर सराईघाट का युद्ध",
+   "लाचित बरफूकन युद्ध के समय बीमार थे और नाव पर सवार होकर नेतृत्व किया",
+   "अहोम सेना ने मुग़ल बेड़े को हराया",
+   "24 नवंबर को असम में लाचित दिवस"
+  ],
+  "legends": [],
+  "avoid": [
+   "मामा का सिर काटने की कथा (हिंसक और विवादित)"
+  ]
+ },
+ "sceneTitles": [
+  "सराईघाट, 1671",
+  "रातों-रात दीवार",
+  "अहोम वीर",
+  "बीमार सेनापति",
+  "नाव पर लाचित",
+  "नदी का युद्ध",
+  "असम की जीत",
+  "लाचित दिवस"
+ ],
+ "imgLook": "epic ancient Indian battlefield and royal forts, painterly cinematic realism, dust storms, burning torches, golden hour and fire glow, armour, chariots, flags, low-angle heroic framing, dramatic clouds",
+ "fx": {
+  "grade": "#ff6a00",
+  "gradeA": 0.22,
+  "gradeMode": "color",
+  "sat": 0.9,
+  "bright": 0.9,
+  "grain": 0.12,
+  "chroma": true,
+  "particles": "embers",
+  "text": "slam",
+  "fonts": [
+   "'Rozha One'",
+   "'Khand'"
+  ],
+  "acc": "#FF8A00",
+  "ink": "#FFF3DC",
+  "cut": 4,
+  "punch": 0.06
+ },
+ "cta": "असम के और किस वीर पर गाना चाहिए? 👇",
+ "theme": 2,
+ "category": "itihaas",
+ "scenes": [],
+ "yt": {
+  "title": "Lachit Borphukan: बुख़ार में भी नदी पर जीता असम का सेनापति 🚣⚔️",
+  "tags": [
+   "Lachit Borphukan",
+   "Battle of Saraighat",
+   "Lachit Borphukan story in hindi",
+   "Saraighat 1671",
+   "Ahom kingdom",
+   "Assam history",
+   "Lachit Divas",
+   "Brahmaputra battle",
+   "itihaas shorts",
+   "epic war song hindi",
+   "Indian naval history",
+   "Assam warrior"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#LachitBorphukan",
+   "#Saraighat",
+   "#AssamHistory",
+   "#Itihaas",
+   "#EpicSong"
+  ],
+  "playlist": "Itihaas Ke Yodha",
+  "description": "Lachit Borphukan की कहानी — 1671, सराईघाट: बीमार सेनापति ने नाव पर सवार होकर ब्रह्मपुत्र पर असम को जिताया।\nहर साल 24 नवंबर को लाचित दिवस मनाया जाता है। Battle of Saraighat history in Hindi.\nअसम के और किस वीर पर गाना चाहिए? Comment करो 👇\n\n📜 Historical note: ये इतिहास पर आधारित रचनात्मक प्रस्तुति है; लोककथाएँ 'कहते हैं' से अलग बताई गई हैं। Source: Wikipedia – Lachit Borphukan\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
+ },
+ "imgExplicit": true,
+ "packId": "lachit"
+}

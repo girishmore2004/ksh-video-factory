@@ -1,0 +1,261 @@
+{
+ "title": "🎬 Video 18: Eklavya",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "male",
+ "fileName": "video-018-eklavya-itihaas",
+ "songTitle": "एकलव्य",
+ "songEn": "Eklavya",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 128,
+ "key": "D minor",
+ "duration": 105,
+ "lang": "hi",
+ "vibe": "fast",
+ "genre": "itihaas",
+ "caption": "high-energy mythological epic anthem, thundering war drums and nagada, conch shells, sitar and brass riffs, huge male choir, powerful roaring male lead with clear Hindi diction, fast storytelling verses, emotional bridge, explosive stadium chorus",
+ "captionFull": true,
+ "lyrics": "[Chorus - anthemic]\nएकलव्य! एकलव्य!\nगुरु माना मिट्टी को!\n\n[Intro - spoken]\nजंगल का एक बालक, आँखों में था तीर\nराजगुरु ने लौटा दिया, टूटी ना तक़दीर\n\n[Verse - storytelling]\nमिट्टी से गुरु की मूरत, रोज़ झुकाया शीश\nसुबह-शाम चलते रहे तीर, मन में बस आशीष\nभौंकता कुत्ता आया तो, सात बाण एक साथ\nबिना ज़ख़्म के रोक दिया, ऐसा था वो हाथ\n\n[Build - building energy]\nअर्जुन ने देखा तो पूछा, कौन है ये वीर\nद्रोण पहुँचे जंगल में, बदली फिर तक़दीर\n\n[Chorus - anthemic]\nएकलव्य! एकलव्य!\nगुरु माना मिट्टी को!\nअँगूठा दे दिया हँसकर!\nएकलव्य! एकलव्य!\n\n[Verse - storytelling]\nगुरु दक्षिणा क्या दूँ गुरुवर, बोला वो नादान\nमाँगा दाएँ हाथ का अँगूठा, सन्न रहा जहान\nहँसकर काटा अँगूठा, रख दिया गुरु के पाँव\nधनुष छूटा हाथों से, पर छूटा ना वो भाव\n\n[Bridge - powerful belting]\nसवाल आज भी पूछे दुनिया, किसका था ये न्याय\nएकलव्य की लगन अमर है, कोई ना भुला पाए\n\n[Chorus - anthemic]\nएकलव्य! एकलव्य!\nगुरु माना मिट्टी को!\nअँगूठा दे दिया हँसकर!\nएकलव्य! एकलव्य!",
+ "lines": [
+  {
+   "hi": "एकलव्य! एकलव्य!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Eklavya! Eklavya!"
+  },
+  {
+   "hi": "गुरु माना मिट्टी को!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Guru maana mitti ko!"
+  },
+  {
+   "hi": "जंगल का एक बालक, आँखों में था तीर",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Jungle ka ek baalak, aankhon mein tha teer"
+  },
+  {
+   "hi": "राजगुरु ने लौटा दिया, टूटी ना तक़दीर",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Rajguru ne lauta diya, tooti na taqdeer"
+  },
+  {
+   "hi": "मिट्टी से गुरु की मूरत, रोज़ झुकाया शीश",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Mitti se guru ki moorat, roz jhukaaya sheesh"
+  },
+  {
+   "hi": "सुबह-शाम चलते रहे तीर, मन में बस आशीष",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Subah-shaam chalte rahe teer, man mein bas aashish"
+  },
+  {
+   "hi": "भौंकता कुत्ता आया तो, सात बाण एक साथ",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Bhaunkta kutta aaya to, saat baan ek saath"
+  },
+  {
+   "hi": "बिना ज़ख़्म के रोक दिया, ऐसा था वो हाथ",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Bina zakhm ke rok diya, aisa tha vo haath"
+  },
+  {
+   "hi": "अर्जुन ने देखा तो पूछा, कौन है ये वीर",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Arjun ne dekha to poochha, kaun hai ye veer"
+  },
+  {
+   "hi": "द्रोण पहुँचे जंगल में, बदली फिर तक़दीर",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Dron pahunche jungle mein, badli phir taqdeer"
+  },
+  {
+   "hi": "एकलव्य! एकलव्य!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Eklavya! Eklavya!"
+  },
+  {
+   "hi": "गुरु माना मिट्टी को!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Guru maana mitti ko!"
+  },
+  {
+   "hi": "अँगूठा दे दिया हँसकर!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Angootha de diya hanskar!"
+  },
+  {
+   "hi": "एकलव्य! एकलव्य!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Eklavya! Eklavya!"
+  },
+  {
+   "hi": "गुरु दक्षिणा क्या दूँ गुरुवर, बोला वो नादान",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Guru dakshina kya doon guruvar, bola vo naadaan"
+  },
+  {
+   "hi": "माँगा दाएँ हाथ का अँगूठा, सन्न रहा जहान",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Maanga daayein haath ka angootha, sann raha jahaan"
+  },
+  {
+   "hi": "हँसकर काटा अँगूठा, रख दिया गुरु के पाँव",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Hanskar kaata angootha, rakh diya guru ke paanv"
+  },
+  {
+   "hi": "धनुष छूटा हाथों से, पर छूटा ना वो भाव",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Dhanush chhoota haathon se, par chhoota na vo bhaav"
+  },
+  {
+   "hi": "सवाल आज भी पूछे दुनिया, किसका था ये न्याय",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Savaal aaj bhi poochhe duniya, kiska tha ye nyaay"
+  },
+  {
+   "hi": "एकलव्य की लगन अमर है, कोई ना भुला पाए",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Eklavya ki lagan amar hai, koi na bhula paaye"
+  },
+  {
+   "hi": "एकलव्य! एकलव्य!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Eklavya! Eklavya!"
+  },
+  {
+   "hi": "गुरु माना मिट्टी को!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Guru maana mitti ko!"
+  },
+  {
+   "hi": "अँगूठा दे दिया हँसकर!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Angootha de diya hanskar!"
+  },
+  {
+   "hi": "एकलव्य! एकलव्य!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Eklavya! Eklavya!"
+  }
+ ],
+ "hl": "एकलव्य",
+ "pov": "POV: गुरु ने मना किया… तो उसने मिट्टी को गुरु बना लिया",
+ "img": [
+  "file:content/img/v018/0.jpg",
+  "file:content/img/v018/1.jpg",
+  "file:content/img/v018/2.jpg",
+  "file:content/img/v018/3.jpg",
+  "file:content/img/v018/4.jpg",
+  "commons:the elderly teacher in white robes standing before the kneeling tribal boy in the forest, asking for a gift, tense emotional moment",
+  "file:content/img/v018/6.jpg",
+  "file:content/img/v018/7.jpg"
+ ],
+ "hero": "Eklavya: tribal forest boy about 15, lean and strong, long tied hair, simple brown dhoti and cloth across the chest, focused eyes, holding a wooden bow",
+ "heroName": "एकलव्य",
+ "depictSymbols": false,
+ "eraLook": "ancient Indian epic (Mahabharata) era: bronze and gold armour, crowns and armbands, horse-drawn wooden chariots, bows, maces and swords, dusty Kurukshetra battlefield, no turbans, no guns, no cannons, no modern objects",
+ "facts": {
+  "subject": "Eklavya",
+  "mode": "epic",
+  "source": "https://en.wikipedia.org/wiki/Ekalavya",
+  "confirmed": [
+   "महाभारत: द्रोण ने एकलव्य को शिष्य बनाने से मना किया",
+   "एकलव्य ने द्रोण की मूर्ति बनाकर अभ्यास किया",
+   "कुत्ते का मुँह बाणों से बंद करने की घटना",
+   "गुरु दक्षिणा में दाएँ हाथ का अँगूठा"
+  ],
+  "legends": [
+   "'सात बाण' — परंपरागत गिनती"
+  ],
+  "avoid": [
+   "महाकाव्य को इतिहास बताना"
+  ]
+ },
+ "sceneTitles": [
+  "लौटा दिया",
+  "मिट्टी के गुरु",
+  "अकेला अभ्यास",
+  "सात बाण",
+  "धनुर्धर",
+  "गुरु दक्षिणा",
+  "अँगूठे का दान",
+  "अमर लगन"
+ ],
+ "imgLook": "epic ancient Indian battlefield and royal forts, painterly cinematic realism, dust storms, burning torches, golden hour and fire glow, armour, chariots, flags, low-angle heroic framing, dramatic clouds",
+ "fx": {
+  "grade": "#ff6a00",
+  "gradeA": 0.22,
+  "gradeMode": "color",
+  "sat": 0.9,
+  "bright": 0.9,
+  "grain": 0.12,
+  "chroma": true,
+  "particles": "embers",
+  "text": "slam",
+  "fonts": [
+   "'Rozha One'",
+   "'Khand'"
+  ],
+  "acc": "#FF8A00",
+  "ink": "#FFF3DC",
+  "cut": 4,
+  "punch": 0.06
+ },
+ "cta": "एकलव्य के साथ न्याय हुआ? 👇",
+ "theme": 2,
+ "category": "itihaas",
+ "scenes": [],
+ "yt": {
+  "title": "Eklavya: गुरु ने मना किया, फिर भी बना महान धनुर्धर 🏹 | Mahabharat",
+  "tags": [
+   "Eklavya",
+   "Eklavya story in hindi",
+   "Eklavya Dronacharya",
+   "Eklavya angutha",
+   "Mahabharat story",
+   "guru dakshina story",
+   "Eklavya ki kahani",
+   "Mahabharat shorts",
+   "mythology song hindi",
+   "itihaas shorts",
+   "epic song hindi",
+   "archer story"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#Eklavya",
+   "#GuruDakshina",
+   "#Mahabharat",
+   "#Itihaas",
+   "#EpicSong"
+  ],
+  "playlist": "Mahabharat & Ramayan Ki Kahaniyan",
+  "description": "Eklavya की कहानी — जंगल का बालक जिसने मिट्टी की मूरत को गुरु मानकर धनुर्विद्या सीखी।\nगुरु दक्षिणा में अँगूठा माँगा गया, और उसने हँसकर दे दिया। Eklavya story in Hindi.\nएकलव्य के साथ न्याय हुआ या नहीं? Comment करो 👇\n\n📜 ये गाना महाकाव्य (महाभारत) की कथा पर आधारित रचनात्मक प्रस्तुति है। Source: Wikipedia – Ekalavya\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
+ },
+ "imgExplicit": true,
+ "packId": "eklavya"
+}
