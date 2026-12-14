@@ -252,8 +252,18 @@
    "#EpicSong"
   ],
   "playlist": "Itihaas Ke Yodha",
-  "description": "Lachit Borphukan की कहानी — 1671, सराईघाट: बीमार सेनापति ने नाव पर सवार होकर ब्रह्मपुत्र पर असम को जिताया।\nहर साल 24 नवंबर को लाचित दिवस मनाया जाता है। Battle of Saraighat history in Hindi.\nअसम के और किस वीर पर गाना चाहिए? Comment करो 👇\n\n📜 Historical note: ये इतिहास पर आधारित रचनात्मक प्रस्तुति है; लोककथाएँ 'कहते हैं' से अलग बताई गई हैं। Source: Wikipedia – Lachit Borphukan\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
+  "description": "Lachit Borphukan की कहानी — 1671, सराईघाट: बीमार सेनापति ने नाव पर सवार होकर ब्रह्मपुत्र पर असम को जिताया।\nहर साल 24 नवंबर को लाचित दिवस मनाया जाता है। Battle of Saraighat history in Hindi.\nअसम के और किस वीर पर गाना चाहिए? Comment करो 👇\n\n📜 Historical note: ये इतिहास पर आधारित रचनात्मक प्रस्तुति है; लोककथाएँ 'कहते हैं' से अलग बताई गई हैं। Source: Wikipedia – Lachit Borphukan\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original).\n\n🖼 Asli smarak/chitra: Lachit Borphukan Statue.jpg — Debajitsaikia78 · CC BY-SA 4.0 · Wikimedia Commons (licence: CC BY-SA 4.0, share-alike). https://commons.wikimedia.org/wiki/File:Lachit_Borphukan_Statue.jpg"
  },
  "imgExplicit": true,
- "packId": "lachit"
+ "packId": "lachit",
+ "clipFrames": {
+  "2": 86
+ },
+ "clipDir": "v017",
+ "refCard": {
+  "img": "content/img/v017/ref.jpg",
+  "credit": "Debajitsaikia78 · CC BY-SA 4.0 · Wikimedia Commons",
+  "title": "Lachit Borphukan का स्मारक",
+  "source": "https://commons.wikimedia.org/wiki/File:Lachit_Borphukan_Statue.jpg"
+ }
 }
