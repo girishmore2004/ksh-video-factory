@@ -1,0 +1,259 @@
+{
+ "title": "🎬 Video 20: Jatayu",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "male",
+ "fileName": "video-020-jatayu-itihaas",
+ "songTitle": "जटायु",
+ "songEn": "Jatayu",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 132,
+ "key": "D minor",
+ "duration": 105,
+ "lang": "hi",
+ "vibe": "fast",
+ "genre": "itihaas",
+ "caption": "high-energy mythological epic anthem, thundering war drums and nagada, conch shells, sitar and brass riffs, huge male choir, powerful roaring male lead with clear Hindi diction, fast storytelling verses, emotional bridge, explosive stadium chorus",
+ "captionFull": true,
+ "lyrics": "[Chorus - anthemic]\nजटायु! जटायु!\nबूढ़े पंख, जवान हिम्मत!\n\n[Intro - spoken]\nपंचवटी की सूनी कुटिया, सीता थी अकेली\nछल से ले चला रावण, आकाश में उड़ी पहेली\n\n[Verse - storytelling]\nपुकार सुनी बूढ़े पंछी ने, खोल दिए फिर पंख\nउम्र भले ढल चुकी थी, जागा मन का शंख\nरावण को ललकारा उसने, रोक लिया आकाश\nजब तक सीने में दम है, ना होगा ये विनाश\n\n[Build - building energy]\nचोंच से तोड़ा रथ उसका, पंजों से किया वार\nरावण की तलवार उठी, कट गए पंख उस बार\n\n[Chorus - anthemic]\nजटायु! जटायु!\nबूढ़े पंख, जवान हिम्मत!\nरावण से टकराया!\nजटायु! जटायु!\n\n[Verse - storytelling]\nराम-लखन जब पहुँचे, टूटी साँसों की धार\nबता दिया रावण ले गया, दक्षिण की ओर सवार\nराम ने गोद में लिया, जैसे अपना तात\nअपने हाथों किया संस्कार, ऐसी थी वो बात\n\n[Bridge - powerful belting]\nछोटा हो या बूढ़ा कोई, अधर्म देख ना मौन\nजटायु बनकर पूछो ख़ुद से, लड़ेगा आज कौन\n\n[Chorus - anthemic]\nजटायु! जटायु!\nबूढ़े पंख, जवान हिम्मत!\nरावण से टकराया!\nजटायु! जटायु!",
+ "lines": [
+  {
+   "hi": "जटायु! जटायु!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Jatayu! Jatayu!"
+  },
+  {
+   "hi": "बूढ़े पंख, जवान हिम्मत!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Boodhe pankh, jawaan himmat!"
+  },
+  {
+   "hi": "पंचवटी की सूनी कुटिया, सीता थी अकेली",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Panchvati ki sooni kutiya, Sita thi akeli"
+  },
+  {
+   "hi": "छल से ले चला रावण, आकाश में उड़ी पहेली",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Chhal se le chala Raavan, aakash mein udi paheli"
+  },
+  {
+   "hi": "पुकार सुनी बूढ़े पंछी ने, खोल दिए फिर पंख",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Pukaar suni boodhe panchhi ne, khol diye phir pankh"
+  },
+  {
+   "hi": "उम्र भले ढल चुकी थी, जागा मन का शंख",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Umra bhale dhal chuki thi, jaaga man ka shankh"
+  },
+  {
+   "hi": "रावण को ललकारा उसने, रोक लिया आकाश",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Raavan ko lalkaara usne, rok liya aakash"
+  },
+  {
+   "hi": "जब तक सीने में दम है, ना होगा ये विनाश",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Jab tak seene mein dam hai, na hoga ye vinaash"
+  },
+  {
+   "hi": "चोंच से तोड़ा रथ उसका, पंजों से किया वार",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Chonch se toda rath uska, panjon se kiya vaar"
+  },
+  {
+   "hi": "रावण की तलवार उठी, कट गए पंख उस बार",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Raavan ki talwaar uthi, kat gaye pankh us baar"
+  },
+  {
+   "hi": "जटायु! जटायु!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Jatayu! Jatayu!"
+  },
+  {
+   "hi": "बूढ़े पंख, जवान हिम्मत!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Boodhe pankh, jawaan himmat!"
+  },
+  {
+   "hi": "रावण से टकराया!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Raavan se takraaya!"
+  },
+  {
+   "hi": "जटायु! जटायु!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Jatayu! Jatayu!"
+  },
+  {
+   "hi": "राम-लखन जब पहुँचे, टूटी साँसों की धार",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Ram-Lakhan jab pahunche, tooti saanson ki dhaar"
+  },
+  {
+   "hi": "बता दिया रावण ले गया, दक्षिण की ओर सवार",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Bata diya Raavan le gaya, dakshin ki or savaar"
+  },
+  {
+   "hi": "राम ने गोद में लिया, जैसे अपना तात",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Ram ne god mein liya, jaise apna taat"
+  },
+  {
+   "hi": "अपने हाथों किया संस्कार, ऐसी थी वो बात",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Apne haathon kiya sanskaar, aisi thi vo baat"
+  },
+  {
+   "hi": "छोटा हो या बूढ़ा कोई, अधर्म देख ना मौन",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Chhota ho ya boodha koi, adharm dekh na maun"
+  },
+  {
+   "hi": "जटायु बनकर पूछो ख़ुद से, लड़ेगा आज कौन",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Jatayu bankar poochho khud se, ladega aaj kaun"
+  },
+  {
+   "hi": "जटायु! जटायु!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Jatayu! Jatayu!"
+  },
+  {
+   "hi": "बूढ़े पंख, जवान हिम्मत!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Boodhe pankh, jawaan himmat!"
+  },
+  {
+   "hi": "रावण से टकराया!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Raavan se takraaya!"
+  },
+  {
+   "hi": "जटायु! जटायु!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Jatayu! Jatayu!"
+  }
+ ],
+ "hl": "जटायु",
+ "pov": "POV: बूढ़ा था, अकेला था… फिर भी रावण से भिड़ गया",
+ "img": [
+  "file:content/img/v020/0.jpg",
+  "commons:a gigantic old eagle-vulture spreading its vast wings on a tall tree in the forest, looking up at the sky, fierce eyes, wind",
+  "file:content/img/v020/2.jpg",
+  "commons:the giant eagle attacking the golden flying chariot with its claws and beak, pieces of the chariot breaking, clouds, epic action",
+  "commons:heroic low-angle shot of the giant old eagle Jatayu with wings fully spread against a stormy sky, lightning, feathers flying",
+  "file:content/img/v020/5.jpg",
+  "file:content/img/v020/6.jpg",
+  "file:content/img/v020/7.jpg"
+ ],
+ "hero": "Jatayu: a gigantic old majestic eagle-vulture with vast brown and golden wings, white feathered head, fierce wise eyes",
+ "heroName": "जटायु",
+ "depictSymbols": false,
+ "eraLook": "ancient Indian epic (Ramayana) era: forests, ashram huts, golden Lanka palace, bows and maces, flowing ancient garments and ornaments, vanara warriors with monkey faces and human bodies in armour, no guns, no cannons, no modern objects",
+ "facts": {
+  "subject": "Jatayu",
+  "mode": "epic",
+  "source": "https://en.wikipedia.org/wiki/Jatayu",
+  "confirmed": [
+   "रामायण: रावण के सीता-हरण के समय जटायु ने उसे रोका",
+   "रावण ने जटायु के पंख काट दिए",
+   "जटायु ने राम को बताया कि रावण सीता को दक्षिण दिशा में ले गया",
+   "राम ने जटायु का अंतिम संस्कार किया"
+  ],
+  "legends": [],
+  "avoid": [
+   "महाकाव्य को इतिहास बताना"
+  ]
+ },
+ "sceneTitles": [
+  "पंचवटी",
+  "बूढ़ा पंछी",
+  "ललकार",
+  "आकाश में युद्ध",
+  "जटायु",
+  "कटे पंख",
+  "राम की गोद",
+  "अंतिम संस्कार"
+ ],
+ "imgLook": "epic ancient Indian battlefield and royal forts, painterly cinematic realism, dust storms, burning torches, golden hour and fire glow, armour, chariots, flags, low-angle heroic framing, dramatic clouds",
+ "fx": {
+  "grade": "#ff6a00",
+  "gradeA": 0.22,
+  "gradeMode": "color",
+  "sat": 0.9,
+  "bright": 0.9,
+  "grain": 0.12,
+  "chroma": true,
+  "particles": "embers",
+  "text": "slam",
+  "fonts": [
+   "'Rozha One'",
+   "'Khand'"
+  ],
+  "acc": "#FF8A00",
+  "ink": "#FFF3DC",
+  "cut": 4,
+  "punch": 0.06
+ },
+ "cta": "आज के जटायु कौन हैं? 👇",
+ "theme": 2,
+ "category": "itihaas",
+ "scenes": [],
+ "yt": {
+  "title": "Jatayu: बूढ़ा पंछी जो रावण से अकेला भिड़ गया 🦅 | Ramayan",
+  "tags": [
+   "Jatayu",
+   "Jatayu story in hindi",
+   "Jatayu Ravan yudh",
+   "Ramayan story",
+   "Sita haran",
+   "Jatayu ki kahani",
+   "Ramayan shorts",
+   "Ram Jatayu",
+   "mythology song hindi",
+   "itihaas shorts",
+   "epic song hindi",
+   "Ramayan song"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#Jatayu",
+   "#Ramayan",
+   "#SitaHaran",
+   "#Itihaas",
+   "#EpicSong"
+  ],
+  "playlist": "Mahabharat & Ramayan Ki Kahaniyan",
+  "description": "Jatayu की कहानी — बूढ़ा पंछी जिसने सीता-हरण के समय अकेले रावण को ललकारा।\nपंख कट गए, पर आख़िरी साँस तक राम को रास्ता बताया। Jatayu story in Hindi, Ramayan.\nआज के जटायु कौन हैं? Comment करो 👇\n\n📜 ये गाना महाकाव्य (रामायण) की कथा पर आधारित रचनात्मक प्रस्तुति है। Source: Wikipedia – Jatayu\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
+ },
+ "imgExplicit": true,
+ "packId": "jatayu"
+}

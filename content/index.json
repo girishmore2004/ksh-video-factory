@@ -382,5 +382,19 @@
   "title": "🎬 Video 18: Eklavya",
   "vibe": "fast",
   "ai": true
+ },
+ {
+  "file": "v019.json",
+  "type": "song",
+  "title": "🎬 Video 19: Rani Abbakka",
+  "vibe": "fast",
+  "ai": true
+ },
+ {
+  "file": "v020.json",
+  "type": "song",
+  "title": "🎬 Video 20: Jatayu",
+  "vibe": "fast",
+  "ai": true
  }
 ]

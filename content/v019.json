@@ -1,0 +1,260 @@
+{
+ "title": "🎬 Video 19: Rani Abbakka",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "female",
+ "fileName": "video-019-abbakka-chowta-itihaas",
+ "songTitle": "रानी अब्बक्का",
+ "songEn": "Rani Abbakka",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 134,
+ "key": "D minor",
+ "duration": 105,
+ "lang": "hi",
+ "vibe": "fast",
+ "genre": "itihaas",
+ "caption": "high-energy epic Indian war anthem, fast and aggressive, explosive dhol-tasha and nagada, pounding taiko, brass and strings, conch blasts, gang vocal war cries, powerful fierce female lead with a male gang choir full of fire and adrenaline, clear Hindi diction, fast storytelling verses, massive beat drop into a stadium-sized chorus",
+ "captionFull": true,
+ "lyrics": "[Chorus - anthemic]\nअब्बक्का! अब्बक्का!\nसमंदर में लगी आग!\n\n[Intro - spoken]\nअरब सागर के किनारे, उल्लाल का छोटा राज\nपुर्तगाली जहाज़ आए, बदल गए अंदाज़\n\n[Verse - storytelling]\nबोले कर दो, झुक जाओ, बंद करो व्यापार\nरानी बोली मेरी धरती, मेरा है अधिकार\nछोटी सी सेना थी पर, हौसला था विशाल\nबरसों तक टकराती रही, जलती रही मशाल\n\n[Build - building energy]\nरात अँधेरी, लहरें काली, नावें बढ़ीं चुपचाप\nअग्नि-बाण चढ़े धनुष पर, रानी का था प्रताप\n\n[Chorus - anthemic]\nअब्बक्का! अब्बक्का!\nसमंदर में लगी आग!\nउल्लाल की रानी!\nअब्बक्का! अब्बक्का!\n\n[Verse - storytelling]\nजलते तीर उड़े आसमाँ में, जा पहुँचे जहाज़\nलपटों में घिरा बेड़ा, टूटा उनका नाज़\nकहते हैं धोखे से पकड़ी, फिर भी ना मानी हार\nक़ैद में भी लड़ती रही, अंतिम साँस तक वार\n\n[Bridge - powerful belting]\nआज भी तुलुनाडु गाए, अब्बक्का का नाम\nसमंदर से टकराई जो, उस रानी को सलाम\n\n[Chorus - anthemic]\nअब्बक्का! अब्बक्का!\nसमंदर में लगी आग!\nउल्लाल की रानी!\nअब्बक्का! अब्बक्का!",
+ "lines": [
+  {
+   "hi": "अब्बक्का! अब्बक्का!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Abbakka! Abbakka!"
+  },
+  {
+   "hi": "समंदर में लगी आग!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Samandar mein lagi aag!"
+  },
+  {
+   "hi": "अरब सागर के किनारे, उल्लाल का छोटा राज",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Arab Saagar ke kinaare, Ullal ka chhota raaj"
+  },
+  {
+   "hi": "पुर्तगाली जहाज़ आए, बदल गए अंदाज़",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Purtgaali jahaaz aaye, badal gaye andaaz"
+  },
+  {
+   "hi": "बोले कर दो, झुक जाओ, बंद करो व्यापार",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Bole kar do, jhuk jaao, band karo vyaapaar"
+  },
+  {
+   "hi": "रानी बोली मेरी धरती, मेरा है अधिकार",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Rani boli meri dharti, mera hai adhikaar"
+  },
+  {
+   "hi": "छोटी सी सेना थी पर, हौसला था विशाल",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Chhoti si sena thi par, hausla tha vishaal"
+  },
+  {
+   "hi": "बरसों तक टकराती रही, जलती रही मशाल",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Barson tak takraati rahi, jalti rahi mashaal"
+  },
+  {
+   "hi": "रात अँधेरी, लहरें काली, नावें बढ़ीं चुपचाप",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Raat andheri, lehrein kaali, naavein badheen chupchaap"
+  },
+  {
+   "hi": "अग्नि-बाण चढ़े धनुष पर, रानी का था प्रताप",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Agni-baan chadhe dhanush par, Rani ka tha prataap"
+  },
+  {
+   "hi": "अब्बक्का! अब्बक्का!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Abbakka! Abbakka!"
+  },
+  {
+   "hi": "समंदर में लगी आग!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Samandar mein lagi aag!"
+  },
+  {
+   "hi": "उल्लाल की रानी!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Ullal ki Rani!"
+  },
+  {
+   "hi": "अब्बक्का! अब्बक्का!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Abbakka! Abbakka!"
+  },
+  {
+   "hi": "जलते तीर उड़े आसमाँ में, जा पहुँचे जहाज़",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Jalte teer ude aasmaan mein, ja pahunche jahaaz"
+  },
+  {
+   "hi": "लपटों में घिरा बेड़ा, टूटा उनका नाज़",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Lapton mein ghira beda, toota unka naaz"
+  },
+  {
+   "hi": "कहते हैं धोखे से पकड़ी, फिर भी ना मानी हार",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Kehte hain dhokhe se pakdi, phir bhi na maani haar"
+  },
+  {
+   "hi": "क़ैद में भी लड़ती रही, अंतिम साँस तक वार",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Qaid mein bhi ladti rahi, antim saans tak vaar"
+  },
+  {
+   "hi": "आज भी तुलुनाडु गाए, अब्बक्का का नाम",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Aaj bhi Tulunadu gaaye, Abbakka ka naam"
+  },
+  {
+   "hi": "समंदर से टकराई जो, उस रानी को सलाम",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Samandar se takraayi jo, us Rani ko salaam"
+  },
+  {
+   "hi": "अब्बक्का! अब्बक्का!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Abbakka! Abbakka!"
+  },
+  {
+   "hi": "समंदर में लगी आग!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Samandar mein lagi aag!"
+  },
+  {
+   "hi": "उल्लाल की रानी!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Ullal ki Rani!"
+  },
+  {
+   "hi": "अब्बक्का! अब्बक्का!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Abbakka! Abbakka!"
+  }
+ ],
+ "hl": "रानी",
+ "pov": "POV: छोटा सा राज्य, सामने विदेशी जहाज़… और एक रानी",
+ "img": [
+  "commons:the Arabian Sea coast at Ullal at sunset with coconut palms, a small stone fort and temple, large European sailing galleons anchored offshore, epic wide shot",
+  "commons:Portuguese officers in 16th-century armour and hats demanding tribute in a coastal Indian court, the queen in a fully covering saree standing firm on her throne",
+  "file:content/img/v019/2.jpg",
+  "file:content/img/v019/3.jpg",
+  "file:content/img/v019/4.jpg",
+  "file:content/img/v019/5.jpg",
+  "commons:the queen in fully covering saree standing proudly in a dark stone prison cell, chains on the floor, a shaft of light, defiant",
+  "file:content/img/v019/7.jpg"
+ ],
+ "hero": "Rani Abbakka Chowta: dignified coastal Indian queen in her 40s, fully covering green-and-gold saree with armour plates, hair tied, a bow and fire arrows, fierce calm eyes",
+ "heroName": "रानी अब्बक्का",
+ "depictSymbols": false,
+ "eraLook": "16th-century coastal Karnataka (Tulu Nadu, Ullal): Arabian Sea coast with coconut palms, small stone fort and temple, Portuguese galleons with sails, local warriors in coastal attire with bows and swords, the queen always in fully covering saree and armour",
+ "facts": {
+  "subject": "Abbakka Chowta",
+  "mode": "history",
+  "source": "https://en.wikipedia.org/wiki/Abbakka_Chowta",
+  "confirmed": [
+   "16वीं सदी: उल्लाल (तुलुनाडु) की रानी अब्बक्का चौटा ने पुर्तगालियों का विरोध किया",
+   "कई दशकों तक संघर्ष",
+   "अंत में धोखे से पकड़ी गईं और क़ैद में संघर्ष करती रहीं"
+  ],
+  "legends": [
+   "अग्नि-बाणों से जहाज़ जलाने की लोकप्रिय कथा"
+  ],
+  "avoid": [
+   "सटीक तारीख़ें (स्रोतों में मतभेद)"
+  ]
+ },
+ "sceneTitles": [
+  "उल्लाल",
+  "कर दो, झुक जाओ",
+  "रानी का जवाब",
+  "रात की चाल",
+  "अग्नि-बाण",
+  "जलता बेड़ा",
+  "क़ैद में भी",
+  "तुलुनाडु की रानी"
+ ],
+ "imgLook": "epic ancient Indian battlefield and royal forts, painterly cinematic realism, dust storms, burning torches, golden hour and fire glow, armour, chariots, flags, low-angle heroic framing, dramatic clouds",
+ "fx": {
+  "grade": "#ff6a00",
+  "gradeA": 0.22,
+  "gradeMode": "color",
+  "sat": 0.9,
+  "bright": 0.9,
+  "grain": 0.12,
+  "chroma": true,
+  "particles": "embers",
+  "text": "slam",
+  "fonts": [
+   "'Rozha One'",
+   "'Khand'"
+  ],
+  "acc": "#FF8A00",
+  "ink": "#FFF3DC",
+  "cut": 4,
+  "punch": 0.06
+ },
+ "cta": "अब्बक्का का नाम पहले सुना था? 👇",
+ "theme": 2,
+ "category": "itihaas",
+ "scenes": [],
+ "yt": {
+  "title": "Rani Abbakka: जिसने विदेशी जहाज़ों में आग लगा दी 🔥🏹",
+  "tags": [
+   "Rani Abbakka",
+   "Abbakka Chowta",
+   "Rani Abbakka story in hindi",
+   "Ullal",
+   "Tulu Nadu history",
+   "Portuguese in India",
+   "Indian women warriors",
+   "forgotten heroes of india",
+   "itihaas shorts",
+   "epic war song hindi",
+   "veerangana",
+   "Karnataka history"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#RaniAbbakka",
+   "#Ullal",
+   "#ForgottenHeroes",
+   "#Itihaas",
+   "#EpicSong"
+  ],
+  "playlist": "Itihaas Ke Yodha",
+  "description": "Rani Abbakka Chowta की कहानी — उल्लाल की रानी जिसने बरसों तक पुर्तगाली जहाज़ों से टक्कर ली।\nकहते हैं अग्नि-बाणों से उनका बेड़ा जला दिया। Rani Abbakka story in Hindi.\nअब्बक्का का नाम पहले सुना था? Comment करो 👇\n\n📜 Historical note: ये इतिहास पर आधारित रचनात्मक प्रस्तुति है; लोककथाएँ 'कहते हैं' से अलग बताई गई हैं। Source: Wikipedia – Abbakka Chowta\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
+ },
+ "imgExplicit": true,
+ "packId": "abbakka"
+}
