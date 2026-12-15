@@ -256,5 +256,10 @@
   "description": "Rani Abbakka Chowta की कहानी — उल्लाल की रानी जिसने बरसों तक पुर्तगाली जहाज़ों से टक्कर ली।\nकहते हैं अग्नि-बाणों से उनका बेड़ा जला दिया। Rani Abbakka story in Hindi.\nअब्बक्का का नाम पहले सुना था? Comment करो 👇\n\n📜 Historical note: ये इतिहास पर आधारित रचनात्मक प्रस्तुति है; लोककथाएँ 'कहते हैं' से अलग बताई गई हैं। Source: Wikipedia – Abbakka Chowta\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
  },
  "imgExplicit": true,
- "packId": "abbakka"
+ "packId": "abbakka",
+ "clipFrames": {
+  "2": 86,
+  "4": 86
+ },
+ "clipDir": "v019"
 }
