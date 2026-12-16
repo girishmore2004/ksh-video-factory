@@ -1,0 +1,260 @@
+{
+ "title": "🎬 Video 22: Angad ka Paanv",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "male",
+ "fileName": "video-022-angad-itihaas",
+ "songTitle": "अंगद",
+ "songEn": "Angad ka Paanv",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 136,
+ "key": "D minor",
+ "duration": 105,
+ "lang": "hi",
+ "vibe": "fast",
+ "genre": "itihaas",
+ "caption": "high-energy mythological epic anthem, thundering war drums and nagada, conch shells, sitar and brass riffs, huge male choir, powerful roaring male lead with clear Hindi diction, fast storytelling verses, emotional bridge, explosive stadium chorus",
+ "captionFull": true,
+ "lyrics": "[Chorus - anthemic]\nअंगद का पाँव!\nहिला ना सका कोई!\n\n[Intro - spoken]\nलंका के दरबार में, आया एक दूत\nराम का संदेश लिए, वानर वीर सपूत\n\n[Verse - storytelling]\nरावण बोला हँसकर, बंदर क्या बोलेगा\nअंगद बोला युद्ध रोको, वरना सब डोलेगा\nपाँव जमाया धरती पर, बोला लो ये शर्त\nजो ये पाँव हिला देगा, मैं हारूँ वहीं तुरंत\n\n[Build - building energy]\nएक-एक कर वीर उठे, लगा दिया सब ज़ोर\nपाँव रहा जस का तस, गूँजा सभा में शोर\n\n[Chorus - anthemic]\nअंगद का पाँव!\nहिला ना सका कोई!\nलंका काँपी, दरबार झुका!\nअंगद का पाँव!\n\n[Verse - storytelling]\nआख़िर रावण ख़ुद उठा, झुका पाँव की ओर\nअंगद बोला मेरे नहीं, राम के चरण हैं ठौर\nसुनकर सन्न हुई लंका, शर्म से झुका ताज\nएक दूत ने दिखा दिया, सच का क्या है राज़\n\n[Bridge - powerful belting]\nबल नहीं, विश्वास है वो, जो ना डगमगाए\nअंगद जैसा अडिग रहो, कोई ना हिला पाए\n\n[Chorus - anthemic]\nअंगद का पाँव!\nहिला ना सका कोई!\nलंका काँपी, दरबार झुका!\nअंगद का पाँव!",
+ "lines": [
+  {
+   "hi": "अंगद का पाँव!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Angad ka paanv!"
+  },
+  {
+   "hi": "हिला ना सका कोई!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Hila na saka koi!"
+  },
+  {
+   "hi": "लंका के दरबार में, आया एक दूत",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Lanka ke darbaar mein, aaya ek doot"
+  },
+  {
+   "hi": "राम का संदेश लिए, वानर वीर सपूत",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Ram ka sandesh liye, vaanar veer sapoot"
+  },
+  {
+   "hi": "रावण बोला हँसकर, बंदर क्या बोलेगा",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Raavan bola hanskar, bandar kya bolega"
+  },
+  {
+   "hi": "अंगद बोला युद्ध रोको, वरना सब डोलेगा",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Angad bola yuddh roko, varna sab dolega"
+  },
+  {
+   "hi": "पाँव जमाया धरती पर, बोला लो ये शर्त",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Paanv jamaaya dharti par, bola lo ye shart"
+  },
+  {
+   "hi": "जो ये पाँव हिला देगा, मैं हारूँ वहीं तुरंत",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Jo ye paanv hila dega, main haaroon vahin turant"
+  },
+  {
+   "hi": "एक-एक कर वीर उठे, लगा दिया सब ज़ोर",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Ek-ek kar veer uthe, laga diya sab zor"
+  },
+  {
+   "hi": "पाँव रहा जस का तस, गूँजा सभा में शोर",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Paanv raha jas ka tas, goonja sabha mein shor"
+  },
+  {
+   "hi": "अंगद का पाँव!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Angad ka paanv!"
+  },
+  {
+   "hi": "हिला ना सका कोई!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Hila na saka koi!"
+  },
+  {
+   "hi": "लंका काँपी, दरबार झुका!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Lanka kaanpi, darbaar jhuka!"
+  },
+  {
+   "hi": "अंगद का पाँव!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Angad ka paanv!"
+  },
+  {
+   "hi": "आख़िर रावण ख़ुद उठा, झुका पाँव की ओर",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Aakhir Raavan khud utha, jhuka paanv ki or"
+  },
+  {
+   "hi": "अंगद बोला मेरे नहीं, राम के चरण हैं ठौर",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Angad bola mere nahin, Ram ke charan hain thaur"
+  },
+  {
+   "hi": "सुनकर सन्न हुई लंका, शर्म से झुका ताज",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Sunkar sann hui Lanka, sharm se jhuka taaj"
+  },
+  {
+   "hi": "एक दूत ने दिखा दिया, सच का क्या है राज़",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Ek doot ne dikha diya, sach ka kya hai raaz"
+  },
+  {
+   "hi": "बल नहीं, विश्वास है वो, जो ना डगमगाए",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Bal nahin, vishwas hai vo, jo na dagmagaaye"
+  },
+  {
+   "hi": "अंगद जैसा अडिग रहो, कोई ना हिला पाए",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Angad jaisa adig raho, koi na hila paaye"
+  },
+  {
+   "hi": "अंगद का पाँव!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Angad ka paanv!"
+  },
+  {
+   "hi": "हिला ना सका कोई!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Hila na saka koi!"
+  },
+  {
+   "hi": "लंका काँपी, दरबार झुका!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Lanka kaanpi, darbaar jhuka!"
+  },
+  {
+   "hi": "अंगद का पाँव!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Angad ka paanv!"
+  }
+ ],
+ "hl": "अंगद",
+ "pov": "POV: रावण के पूरे दरबार में… कोई एक पाँव नहीं हिला पाया",
+ "img": [
+  "file:content/img/v022/0.jpg",
+  "file:content/img/v022/1.jpg",
+  "file:content/img/v022/2.jpg",
+  "file:content/img/v022/3.jpg",
+  "file:content/img/v022/4.jpg",
+  "commons:powerful demon warriors straining and failing to lift the vanara prince's foot, sweat, the court in uproar, comic yet epic",
+  "commons:the ten-headed demon king bending down towards the vanara prince's foot while the prince steps back and points upward, tense dramatic moment",
+  "file:content/img/v022/7.jpg"
+ ],
+ "hero": "Angad: young vanara warrior prince with a monkey face and powerful human body, golden armour and crown, red cloth, confident smile",
+ "heroName": "अंगद",
+ "depictSymbols": false,
+ "eraLook": "ancient Indian epic (Ramayana) era: forests, ashram huts, golden Lanka palace, bows and maces, flowing ancient garments and ornaments, vanara warriors with monkey faces and human bodies in armour, no guns, no cannons, no modern objects",
+ "facts": {
+  "subject": "Angad",
+  "mode": "epic",
+  "source": "https://en.wikipedia.org/wiki/Angada",
+  "confirmed": [
+   "रामचरितमानस: अंगद राम के दूत बनकर रावण की सभा में गए",
+   "अंगद ने पाँव जमाकर चुनौती दी, कोई हिला न सका",
+   "रावण स्वयं उठा तो अंगद ने राम के चरण पकड़ने को कहा"
+  ],
+  "legends": [
+   "ये प्रसंग तुलसीदास के रामचरितमानस में प्रसिद्ध है"
+  ],
+  "avoid": [
+   "महाकाव्य को इतिहास बताना"
+  ]
+ },
+ "sceneTitles": [
+  "लंका",
+  "राम का दूत",
+  "रावण की हँसी",
+  "अंगद की शर्त",
+  "अडिग",
+  "कोई ना हिला सका",
+  "चरण किसके?",
+  "सच की जीत"
+ ],
+ "imgLook": "epic ancient Indian battlefield and royal forts, painterly cinematic realism, dust storms, burning torches, golden hour and fire glow, armour, chariots, flags, low-angle heroic framing, dramatic clouds",
+ "fx": {
+  "grade": "#ff6a00",
+  "gradeA": 0.22,
+  "gradeMode": "color",
+  "sat": 0.9,
+  "bright": 0.9,
+  "grain": 0.12,
+  "chroma": true,
+  "particles": "embers",
+  "text": "slam",
+  "fonts": [
+   "'Rozha One'",
+   "'Khand'"
+  ],
+  "acc": "#FF8A00",
+  "ink": "#FFF3DC",
+  "cut": 4,
+  "punch": 0.06
+ },
+ "cta": "अगली कहानी रामायण से या महाभारत से? 👇",
+ "theme": 2,
+ "category": "itihaas",
+ "scenes": [],
+ "yt": {
+  "title": "Angad ka Paanv: रावण का पूरा दरबार हार गया 🦶🔥 | Ramayan",
+  "tags": [
+   "Angad",
+   "Angad ka paanv",
+   "Angad Ravan samvad",
+   "Ramayan story in hindi",
+   "Ramcharitmanas",
+   "Angad story",
+   "Ramayan shorts",
+   "Lanka darbar",
+   "mythology song hindi",
+   "itihaas shorts",
+   "epic song hindi",
+   "Ramayan song"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#Angad",
+   "#Ramayan",
+   "#Ramcharitmanas",
+   "#Itihaas",
+   "#EpicSong"
+  ],
+  "playlist": "Mahabharat & Ramayan Ki Kahaniyan",
+  "description": "Angad का पाँव — रावण की सभा में राम के दूत ने पाँव जमाया, और कोई हिला न सका।\nफिर रावण ख़ुद उठा… तो अंगद ने ऐसा जवाब दिया कि लंका शर्म से झुक गई। Angad Ravan story in Hindi.\nअगली कहानी रामायण से या महाभारत से? Comment करो 👇\n\n📜 ये गाना महाकाव्य (रामायण) की कथा पर आधारित रचनात्मक प्रस्तुति है। Source: Wikipedia – Angada\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
+ },
+ "imgExplicit": true,
+ "packId": "angad"
+}

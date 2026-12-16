@@ -1,0 +1,261 @@
+{
+ "title": "🎬 Video 21: Baji Prabhu Deshpande",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "male",
+ "fileName": "video-021-baji-prabhu-deshpande-itihaas",
+ "songTitle": "बाजी प्रभु देशपांडे",
+ "songEn": "Baji Prabhu Deshpande",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 136,
+ "key": "D minor",
+ "duration": 105,
+ "lang": "hi",
+ "vibe": "fast",
+ "genre": "itihaas",
+ "caption": "high-energy epic Indian war anthem, fast and aggressive, explosive dhol-tasha and nagada, pounding taiko, brass and strings, conch blasts, gang vocal war cries, powerful shouting male lead full of fire and adrenaline, clear Hindi diction, fast storytelling verses, massive beat drop into a stadium-sized chorus",
+ "captionFull": true,
+ "lyrics": "[Chorus - anthemic]\nपावन खिंड! पावन खिंड!\nजब तक तोप ना गरजे!\n\n[Intro - spoken]\nपन्हाला घिरा था चारों ओर, बरस रहा आषाढ़\nराजा को निकालना था, बीच में था पहाड़\n\n[Verse - storytelling]\nरात अँधेरी, कीचड़-पत्थर, भागे मावले वीर\nपीछे दुश्मन की फ़ौज लगी, जैसे बहता नीर\nघोड़खिंड पर बाजी बोले, महाराज आप चलो\nजब तक तोपें ना गरजें, मुझको यहीं रहने दो\n\n[Build - building energy]\nतीन सौ मावले साथ, सामने सेना भारी\nदो-दो तलवारें हाथ में, बाजी की थी तैयारी\n\n[Chorus - anthemic]\nपावन खिंड! पावन खिंड!\nजब तक तोप ना गरजे!\nबाजी ना हटे पीछे!\nपावन खिंड! पावन खिंड!\n\n[Verse - storytelling]\nघंटों तक रुका रहा दर्रा, गिरते रहे जवान\nघाव हज़ारों तन पर थे, पर टूटी ना वो आन\nविशालगढ़ से तोप गरजी, पहुँच गए महाराज\nतब जाकर बाजी ने छोड़ी, साँसों की आवाज़\n\n[Bridge - powerful belting]\nउस दिन से घोड़खिंड बनी, पावन खिंड महान\nएक वीर दीवार बना, बच गई सबकी जान\n\n[Chorus - anthemic]\nपावन खिंड! पावन खिंड!\nजब तक तोप ना गरजे!\nबाजी ना हटे पीछे!\nपावन खिंड! पावन खिंड!",
+ "lines": [
+  {
+   "hi": "पावन खिंड! पावन खिंड!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Paavan Khind! Paavan Khind!"
+  },
+  {
+   "hi": "जब तक तोप ना गरजे!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Jab tak top na garje!"
+  },
+  {
+   "hi": "पन्हाला घिरा था चारों ओर, बरस रहा आषाढ़",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Panhala ghira tha chaaron or, baras raha Aashaadh"
+  },
+  {
+   "hi": "राजा को निकालना था, बीच में था पहाड़",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Raja ko nikaalna tha, beech mein tha pahaad"
+  },
+  {
+   "hi": "रात अँधेरी, कीचड़-पत्थर, भागे मावले वीर",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Raat andheri, keechad-patthar, bhaage maavle veer"
+  },
+  {
+   "hi": "पीछे दुश्मन की फ़ौज लगी, जैसे बहता नीर",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Peechhe dushman ki fauj lagi, jaise behta neer"
+  },
+  {
+   "hi": "घोड़खिंड पर बाजी बोले, महाराज आप चलो",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Ghodkhind par Baji bole, Maharaj aap chalo"
+  },
+  {
+   "hi": "जब तक तोपें ना गरजें, मुझको यहीं रहने दो",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Jab tak topein na garjein, mujhko yahin rehne do"
+  },
+  {
+   "hi": "तीन सौ मावले साथ, सामने सेना भारी",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Teen sau maavle saath, saamne sena bhaari"
+  },
+  {
+   "hi": "दो-दो तलवारें हाथ में, बाजी की थी तैयारी",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Do-do talwaarein haath mein, Baji ki thi taiyaari"
+  },
+  {
+   "hi": "पावन खिंड! पावन खिंड!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Paavan Khind! Paavan Khind!"
+  },
+  {
+   "hi": "जब तक तोप ना गरजे!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Jab tak top na garje!"
+  },
+  {
+   "hi": "बाजी ना हटे पीछे!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Baji na hate peechhe!"
+  },
+  {
+   "hi": "पावन खिंड! पावन खिंड!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Paavan Khind! Paavan Khind!"
+  },
+  {
+   "hi": "घंटों तक रुका रहा दर्रा, गिरते रहे जवान",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Ghanton tak ruka raha darra, girte rahe jawaan"
+  },
+  {
+   "hi": "घाव हज़ारों तन पर थे, पर टूटी ना वो आन",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Ghaav hazaaron tan par the, par tooti na vo aan"
+  },
+  {
+   "hi": "विशालगढ़ से तोप गरजी, पहुँच गए महाराज",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Vishalgadh se top garji, pahunch gaye Maharaj"
+  },
+  {
+   "hi": "तब जाकर बाजी ने छोड़ी, साँसों की आवाज़",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Tab jaakar Baji ne chhodi, saanson ki aawaz"
+  },
+  {
+   "hi": "उस दिन से घोड़खिंड बनी, पावन खिंड महान",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Us din se Ghodkhind bani, Paavan Khind mahaan"
+  },
+  {
+   "hi": "एक वीर दीवार बना, बच गई सबकी जान",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Ek veer deewar bana, bach gayi sabki jaan"
+  },
+  {
+   "hi": "पावन खिंड! पावन खिंड!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Paavan Khind! Paavan Khind!"
+  },
+  {
+   "hi": "जब तक तोप ना गरजे!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Jab tak top na garje!"
+  },
+  {
+   "hi": "बाजी ना हटे पीछे!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Baji na hate peechhe!"
+  },
+  {
+   "hi": "पावन खिंड! पावन खिंड!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Paavan Khind! Paavan Khind!"
+  }
+ ],
+ "hl": "बाजी",
+ "pov": "POV: एक आदमी ने कहा — जब तक तोप ना गरजे, कोई आगे नहीं जाएगा",
+ "img": [
+  "commons:Panhala hill fort surrounded by a huge army camp in pouring monsoon rain at night, campfires hissing, lightning over the Sahyadri mountains",
+  "file:content/img/v021/1.jpg",
+  "commons:the commander Baji Prabhu in the rain at the mouth of a narrow rocky mountain pass, turning to speak to a Maratha king on horseback, determined faces",
+  "file:content/img/v021/3.jpg",
+  "file:content/img/v021/4.jpg",
+  "file:content/img/v021/5.jpg",
+  "file:content/img/v021/6.jpg",
+  "file:content/img/v021/7.jpg"
+ ],
+ "hero": "Baji Prabhu Deshpande: Maratha commander in his 50s, broad shoulders, thick mustache, white angarkha soaked by rain, saffron turban, a long sword (dandpatta) in each hand",
+ "heroName": "बाजी प्रभु देशपांडे",
+ "depictSymbols": false,
+ "eraLook": "17th-century Maratha, Sahyadri mountains in heavy monsoon rain, narrow rocky pass (Ghod Khind), men only in white angarkhas and saffron turbans with dandpatta and talwar swords, mud and waterfalls, no women",
+ "facts": {
+  "subject": "Baji Prabhu Deshpande",
+  "mode": "history",
+  "source": "https://en.wikipedia.org/wiki/Baji_Prabhu_Deshpande",
+  "confirmed": [
+   "1660: पन्हाला के घेरे से शिवाजी महाराज रात में निकले",
+   "बाजी प्रभु देशपांडे ने घोड़खिंड पर पीछा करती सेना को रोका",
+   "विशालगढ़ पहुँचने की तोप का इशारा मिलने तक लड़ते रहे",
+   "घोड़खिंड का नाम पावन खिंड पड़ा"
+  ],
+  "legends": [
+   "'तीन सौ मावले' — परंपरागत संख्या"
+  ],
+  "avoid": [
+   "घावों की सटीक संख्या को तथ्य बताना"
+  ]
+ },
+ "sceneTitles": [
+  "पन्हाला का घेरा",
+  "बारिश की रात",
+  "घोड़खिंड",
+  "तीन सौ मावले",
+  "दो तलवारें",
+  "दर्रे की लड़ाई",
+  "विशालगढ़ की तोप",
+  "पावन खिंड"
+ ],
+ "imgLook": "epic ancient Indian battlefield and royal forts, painterly cinematic realism, dust storms, burning torches, golden hour and fire glow, armour, chariots, flags, low-angle heroic framing, dramatic clouds",
+ "fx": {
+  "grade": "#ff6a00",
+  "gradeA": 0.22,
+  "gradeMode": "color",
+  "sat": 0.9,
+  "bright": 0.9,
+  "grain": 0.12,
+  "chroma": true,
+  "particles": "embers",
+  "text": "slam",
+  "fonts": [
+   "'Rozha One'",
+   "'Khand'"
+  ],
+  "acc": "#FF8A00",
+  "ink": "#FFF3DC",
+  "cut": 4,
+  "punch": 0.06
+ },
+ "cta": "अगला गाना किस योद्धा पर? 👇",
+ "theme": 2,
+ "category": "itihaas",
+ "scenes": [],
+ "yt": {
+  "title": "Baji Prabhu Deshpande: जब तक तोप ना गरजे, कोई आगे नहीं जाएगा ⚔️",
+  "tags": [
+   "Baji Prabhu Deshpande",
+   "Pavan Khind",
+   "Ghodkhind battle",
+   "Baji Prabhu story in hindi",
+   "Battle of Pavan Khind 1660",
+   "Shivaji Maharaj Panhala",
+   "Maratha history in hindi",
+   "Maratha warrior",
+   "itihaas shorts",
+   "epic war song hindi",
+   "Vishalgad",
+   "maratha song"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#BajiPrabhu",
+   "#PavanKhind",
+   "#MarathaHistory",
+   "#Itihaas",
+   "#EpicSong"
+  ],
+  "playlist": "Itihaas Ke Yodha",
+  "description": "Baji Prabhu Deshpande की कहानी — 1660, घोड़खिंड: राजा को बचाने के लिए एक योद्धा दीवार बन गया।\nजब तक विशालगढ़ से तोप ना गरजी, बाजी पीछे नहीं हटे। Battle of Pavan Khind history in Hindi.\nअगला गाना किस योद्धा पर चाहिए? Comment करो ⚔️\n\n📜 Historical note: ये इतिहास पर आधारित रचनात्मक प्रस्तुति है; लोककथाएँ 'कहते हैं' से अलग बताई गई हैं। Source: Wikipedia – Baji Prabhu Deshpande\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
+ },
+ "imgExplicit": true,
+ "packId": "bajiprabhu"
+}

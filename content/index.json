@@ -396,5 +396,19 @@
   "title": "🎬 Video 20: Jatayu",
   "vibe": "fast",
   "ai": true
+ },
+ {
+  "file": "v021.json",
+  "type": "song",
+  "title": "🎬 Video 21: Baji Prabhu Deshpande",
+  "vibe": "fast",
+  "ai": true
+ },
+ {
+  "file": "v022.json",
+  "type": "song",
+  "title": "🎬 Video 22: Angad ka Paanv",
+  "vibe": "fast",
+  "ai": true
  }
 ]
