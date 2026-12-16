@@ -257,5 +257,9 @@
   "description": "Baji Prabhu Deshpande की कहानी — 1660, घोड़खिंड: राजा को बचाने के लिए एक योद्धा दीवार बन गया।\nजब तक विशालगढ़ से तोप ना गरजी, बाजी पीछे नहीं हटे। Battle of Pavan Khind history in Hindi.\nअगला गाना किस योद्धा पर चाहिए? Comment करो ⚔️\n\n📜 Historical note: ये इतिहास पर आधारित रचनात्मक प्रस्तुति है; लोककथाएँ 'कहते हैं' से अलग बताई गई हैं। Source: Wikipedia – Baji Prabhu Deshpande\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
  },
  "imgExplicit": true,
- "packId": "bajiprabhu"
+ "packId": "bajiprabhu",
+ "clipFrames": {
+  "1": 86
+ },
+ "clipDir": "v021"
 }

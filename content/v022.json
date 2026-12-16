@@ -253,8 +253,19 @@
    "#EpicSong"
   ],
   "playlist": "Mahabharat & Ramayan Ki Kahaniyan",
-  "description": "Angad का पाँव — रावण की सभा में राम के दूत ने पाँव जमाया, और कोई हिला न सका।\nफिर रावण ख़ुद उठा… तो अंगद ने ऐसा जवाब दिया कि लंका शर्म से झुक गई। Angad Ravan story in Hindi.\nअगली कहानी रामायण से या महाभारत से? Comment करो 👇\n\n📜 ये गाना महाकाव्य (रामायण) की कथा पर आधारित रचनात्मक प्रस्तुति है। Source: Wikipedia – Angada\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
+  "description": "Angad का पाँव — रावण की सभा में राम के दूत ने पाँव जमाया, और कोई हिला न सका।\nफिर रावण ख़ुद उठा… तो अंगद ने ऐसा जवाब दिया कि लंका शर्म से झुक गई। Angad Ravan story in Hindi.\nअगली कहानी रामायण से या महाभारत से? Comment करो 👇\n\n📜 ये गाना महाकाव्य (रामायण) की कथा पर आधारित रचनात्मक प्रस्तुति है। Source: Wikipedia – Angada\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original).\n\n🖼 Asli smarak/chitra: Painting of Guru Nanak, Sri Chand, Bhai Bala, Bhai Mardana, and Guru Angad, depicted as Udasis.jpg — Unknown · Public domain · Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Painting_of_Guru_Nanak,_Sri_Chand,_Bhai_Bala,_Bhai_Mardana,_and_Guru_Angad,_depicted_as_Udasis.jpg"
  },
  "imgExplicit": true,
- "packId": "angad"
+ "packId": "angad",
+ "clipFrames": {
+  "0": 86,
+  "1": 86
+ },
+ "clipDir": "v022",
+ "refCard": {
+  "img": "content/img/v022/ref.jpg",
+  "credit": "Unknown · Public domain · Wikimedia Commons",
+  "title": "Angad — ऐतिहासिक चित्र",
+  "source": "https://commons.wikimedia.org/wiki/File:Painting_of_Guru_Nanak,_Sri_Chand,_Bhai_Bala,_Bhai_Mardana,_and_Guru_Angad,_depicted_as_Udasis.jpg"
+ }
 }
