@@ -1,0 +1,260 @@
+{
+ "title": "🎬 Video 23: Shivaji Maharaj",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "male",
+ "fileName": "video-023-shivaji-maharaj-escape-from-agra-itihaas",
+ "songTitle": "छत्रपति शिवाजी महाराज",
+ "songEn": "Shivaji Maharaj",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 136,
+ "key": "D minor",
+ "duration": 105,
+ "lang": "hi",
+ "vibe": "fast",
+ "genre": "itihaas",
+ "caption": "high-energy historical war anthem, thundering dhol and nagada, tutari horns, shehnai riffs, huge male choir, powerful roaring male lead with clear Hindi diction, fast powada-style storytelling verses, emotional bridge, explosive chorus",
+ "captionFull": true,
+ "lyrics": "[Chorus - anthemic]\nजय भवानी! जय शिवाजी!\nकैद में भी शेर था!\n\n[Intro - spoken]\nसोलह सौ छियासठ का साल, आगरा का दरबार\nराजे पहुँचे संधि करने, साथ था छोटा कुमार\n\n[Verse - storytelling]\nपीछे खड़ा किया उनको, हुआ खुला अपमान\nराजे गरजे भरी सभा में, झुका नहीं स्वाभिमान\nघेरा डाला पहरेदारों ने, बन गया घर ही जेल\nराजे ने मन में ठाना, अब खेलूँगा खेल\n\n[Build - building energy]\nबीमारी का बहाना, रोज़ बँटी मिठाई\nपहरेदार भी आदी हुए, किसने सोची चतुराई\n\n[Chorus - anthemic]\nजय भवानी! जय शिवाजी!\nकैद में भी शेर था!\nटोकरी में निकल गया!\nजय भवानी! जय शिवाजी!\n\n[Verse - storytelling]\nबड़ी टोकरी में बैठे, निकले राजे चुपचाप\nहीरोजी लेटा बिस्तर पर, ओढ़ के उनकी छाप\nसाधु बनकर राह चले, सैकड़ों कोस की दौड़\nराजगढ़ में लौटे राजे, गूँजा हर इक मोड़\n\n[Bridge - powerful belting]\nतलवार नहीं, बुद्धि से जीती ये लड़ाई\nस्वराज की ज्योत जली, जो कभी न बुझ पाई\n\n[Chorus - anthemic]\nजय भवानी! जय शिवाजी!\nकैद में भी शेर था!\nटोकरी में निकल गया!\nजय भवानी! जय शिवाजी!",
+ "lines": [
+  {
+   "hi": "जय भवानी! जय शिवाजी!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Jai Bhavani! Jai Shivaji!"
+  },
+  {
+   "hi": "कैद में भी शेर था!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Qaid mein bhi sher tha!"
+  },
+  {
+   "hi": "सोलह सौ छियासठ का साल, आगरा का दरबार",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Solah sau chhiyaasath ka saal, Agra ka darbaar"
+  },
+  {
+   "hi": "राजे पहुँचे संधि करने, साथ था छोटा कुमार",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Raaje pahunche sandhi karne, saath tha chhota kumaar"
+  },
+  {
+   "hi": "पीछे खड़ा किया उनको, हुआ खुला अपमान",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Peechhe khada kiya unko, hua khula apmaan"
+  },
+  {
+   "hi": "राजे गरजे भरी सभा में, झुका नहीं स्वाभिमान",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Raaje garje bhari sabha mein, jhuka nahin swaabhimaan"
+  },
+  {
+   "hi": "घेरा डाला पहरेदारों ने, बन गया घर ही जेल",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Ghera daala pehredaaron ne, ban gaya ghar hi jail"
+  },
+  {
+   "hi": "राजे ने मन में ठाना, अब खेलूँगा खेल",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Raaje ne man mein thaana, ab kheloonga khel"
+  },
+  {
+   "hi": "बीमारी का बहाना, रोज़ बँटी मिठाई",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Beemaari ka bahaana, roz banti mithaai"
+  },
+  {
+   "hi": "पहरेदार भी आदी हुए, किसने सोची चतुराई",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Pehredaar bhi aadi hue, kisne sochi chaturaai"
+  },
+  {
+   "hi": "जय भवानी! जय शिवाजी!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Jai Bhavani! Jai Shivaji!"
+  },
+  {
+   "hi": "कैद में भी शेर था!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Qaid mein bhi sher tha!"
+  },
+  {
+   "hi": "टोकरी में निकल गया!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Tokri mein nikal gaya!"
+  },
+  {
+   "hi": "जय भवानी! जय शिवाजी!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Jai Bhavani! Jai Shivaji!"
+  },
+  {
+   "hi": "बड़ी टोकरी में बैठे, निकले राजे चुपचाप",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Badi tokri mein baithe, nikle Raaje chupchaap"
+  },
+  {
+   "hi": "हीरोजी लेटा बिस्तर पर, ओढ़ के उनकी छाप",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Hiroji leta bistar par, odh ke unki chhaap"
+  },
+  {
+   "hi": "साधु बनकर राह चले, सैकड़ों कोस की दौड़",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Saadhu bankar raah chale, saikdon kos ki daud"
+  },
+  {
+   "hi": "राजगढ़ में लौटे राजे, गूँजा हर इक मोड़",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Raajgad mein laute Raaje, goonja har ik mod"
+  },
+  {
+   "hi": "तलवार नहीं, बुद्धि से जीती ये लड़ाई",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Talwaar nahin, buddhi se jeeti ye ladaai"
+  },
+  {
+   "hi": "स्वराज की ज्योत जली, जो कभी न बुझ पाई",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Swaraj ki jyot jali, jo kabhi na bujh paayi"
+  },
+  {
+   "hi": "जय भवानी! जय शिवाजी!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Jai Bhavani! Jai Shivaji!"
+  },
+  {
+   "hi": "कैद में भी शेर था!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Qaid mein bhi sher tha!"
+  },
+  {
+   "hi": "टोकरी में निकल गया!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Tokri mein nikal gaya!"
+  },
+  {
+   "hi": "जय भवानी! जय शिवाजी!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Jai Bhavani! Jai Shivaji!"
+  }
+ ],
+ "hl": "छत्रपति",
+ "pov": "POV: बादशाह की कैद, और राजा मिठाई की टोकरी में निकल गया",
+ "img": [
+  "file:content/img/v023/0.jpg",
+  "file:content/img/v023/1.jpg",
+  "file:content/img/v023/2.jpg",
+  "file:content/img/v023/3.jpg",
+  "file:content/img/v023/4.jpg",
+  "commons:a loyal man lying on a bed covered with a blanket, only a hand with a royal ring showing, guards peeking at the door, candle light",
+  "file:content/img/v023/6.jpg",
+  "file:content/img/v023/7.jpg"
+ ],
+ "hero": "Shivaji Maharaj: Maratha king in his 30s, sharp eyes, pointed beard and moustache, saffron turban with pearl string, white-and-gold angarkha, sword at waist",
+ "heroName": "छत्रपति शिवाजी महाराज",
+ "depictSymbols": false,
+ "eraLook": "17th century Maratha and Mughal India: Maratha warriors in white angarkha and saffron pheta turbans, swords and shields, Mughal red-sandstone forts and courts, oil lamps, palanquins, no guns in hands, no modern objects",
+ "facts": {
+  "subject": "Shivaji Maharaj escape from Agra",
+  "mode": "history",
+  "source": "https://en.wikipedia.org/wiki/Shivaji",
+  "confirmed": [
+   "1666 में शिवाजी महाराज संभाजी के साथ आगरा गए",
+   "औरंगज़ेब के दरबार में अपमान, फिर नज़रबंदी",
+   "मिठाई/फल की टोकरियों में छुपकर निकले",
+   "हीरोजी फर्जंद बिस्तर पर लेटे रहे"
+  ],
+  "legends": [
+   "साधु वेश में लौटने का सटीक रास्ता — परंपरागत वर्णन"
+  ],
+  "avoid": [
+   "तारीख़ों पर ज़्यादा दावा"
+  ]
+ },
+ "sceneTitles": [
+  "आगरा दरबार",
+  "अपमान",
+  "नज़रबंदी",
+  "मिठाई की टोकरियाँ",
+  "चुपचाप फ़रार",
+  "हीरोजी का बलिदान",
+  "साधु वेश",
+  "राजगढ़ वापसी"
+ ],
+ "imgLook": "epic ancient Indian battlefield and royal forts, painterly cinematic realism, dust storms, burning torches, golden hour and fire glow, armour, chariots, flags, low-angle heroic framing, dramatic clouds",
+ "fx": {
+  "grade": "#ff6a00",
+  "gradeA": 0.22,
+  "gradeMode": "color",
+  "sat": 0.9,
+  "bright": 0.9,
+  "grain": 0.12,
+  "chroma": true,
+  "particles": "embers",
+  "text": "slam",
+  "fonts": [
+   "'Rozha One'",
+   "'Khand'"
+  ],
+  "acc": "#FF8A00",
+  "ink": "#FFF3DC",
+  "cut": 4,
+  "punch": 0.06
+ },
+ "cta": "जय भवानी, जय शिवाजी लिखो 👇",
+ "theme": 2,
+ "category": "itihaas",
+ "scenes": [],
+ "yt": {
+  "title": "Shivaji Maharaj: आगरा की कैद से मिठाई की टोकरी में फ़रार 🧺⚔️ | Itihaas",
+  "tags": [
+   "Shivaji Maharaj",
+   "Shivaji Maharaj Agra escape",
+   "Agra se sutka",
+   "Shivaji story in hindi",
+   "Chhatrapati Shivaji",
+   "Hiroji Farzand",
+   "Maratha history",
+   "itihaas shorts",
+   "history song hindi",
+   "epic song hindi",
+   "Aurangzeb Shivaji"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#ShivajiMaharaj",
+   "#JaiBhavani",
+   "#Maratha",
+   "#Itihaas",
+   "#EpicSong"
+  ],
+  "playlist": "Itihaas Ke Yodha",
+  "description": "1666, आगरा — छत्रपति शिवाजी महाराज नज़रबंद, चारों तरफ़ पहरा। फिर मिठाई की टोकरियाँ… और राजे आज़ाद!\nShivaji Maharaj Agra escape story in Hindi.\nजय भवानी, जय शिवाजी लिखो 👇\n\n📜 Historical note: ये इतिहास पर आधारित रचनात्मक प्रस्तुति है; लोककथाएँ 'कहते हैं' से अलग बताई गई हैं। Source: Wikipedia – Shivaji\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
+ },
+ "imgExplicit": true,
+ "packId": "shivaji_agra"
+}

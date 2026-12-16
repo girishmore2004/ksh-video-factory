@@ -1,0 +1,260 @@
+{
+ "title": "🎬 Video 24: Hanuman",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "male",
+ "fileName": "video-024-hanuman-itihaas",
+ "songTitle": "पवनपुत्र हनुमान",
+ "songEn": "Hanuman",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 134,
+ "key": "D minor",
+ "duration": 105,
+ "lang": "hi",
+ "vibe": "fast",
+ "genre": "itihaas",
+ "caption": "high-energy mythological epic anthem, thundering war drums and nagada, conch shells, sitar and brass riffs, huge male choir, powerful roaring male lead with clear Hindi diction, fast storytelling verses, emotional bridge, explosive stadium chorus",
+ "captionFull": true,
+ "lyrics": "[Chorus - anthemic]\nजय बजरंगी! जय हनुमान!\nएक छलांग, पार समंदर!\n\n[Intro - spoken]\nसीता माँ का पता नहीं, वानर सब हैरान\nजामवंत ने याद दिलाई, तू है शक्ति की खान\n\n[Verse - storytelling]\nपर्वत जैसा रूप बना, उड़ चला आकाश\nसागर गरजा, लहरें काँपीं, थमी न उसकी आस\nअशोक वाटिका पहुँचा, दी राम की अँगूठी\nमाँ की आँखों में आँसू, आस न अब तक टूटी\n\n[Build - building energy]\nरावण ने पूँछ जलाई, सोचा होगा अपमान\nउसी आग से जली लंका, देखता रहा जहान\n\n[Chorus - anthemic]\nजय बजरंगी! जय हनुमान!\nएक छलांग, पार समंदर!\nलंका जली, गूँजा नाम!\nजय बजरंगी! जय हनुमान!\n\n[Verse - storytelling]\nरण में लक्ष्मण मूर्छित, संकट था भारी\nसंजीवनी ना पहचानी, उठा लाया पहाड़ी\nरात ढली न सूरज निकला, लौट आया वीर\nराम ने गले लगाया, भर आया नैनों में नीर\n\n[Bridge - powerful belting]\nसीना चीरा, राम दिखे, ऐसी उसकी भक्ति\nभक्ति में जो शक्ति है, वो बन गई हस्ती\n\n[Chorus - anthemic]\nजय बजरंगी! जय हनुमान!\nएक छलांग, पार समंदर!\nलंका जली, गूँजा नाम!\nजय बजरंगी! जय हनुमान!",
+ "lines": [
+  {
+   "hi": "जय बजरंगी! जय हनुमान!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Jai Bajrangi! Jai Hanuman!"
+  },
+  {
+   "hi": "एक छलांग, पार समंदर!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Ek chhalaang, paar samandar!"
+  },
+  {
+   "hi": "सीता माँ का पता नहीं, वानर सब हैरान",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Sita Maa ka pata nahin, vaanar sab hairaan"
+  },
+  {
+   "hi": "जामवंत ने याद दिलाई, तू है शक्ति की खान",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Jaamvant ne yaad dilaayi, tu hai shakti ki khaan"
+  },
+  {
+   "hi": "पर्वत जैसा रूप बना, उड़ चला आकाश",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Parvat jaisa roop bana, ud chala aakaash"
+  },
+  {
+   "hi": "सागर गरजा, लहरें काँपीं, थमी न उसकी आस",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Saagar garja, lehrein kaanpi, thami na uski aas"
+  },
+  {
+   "hi": "अशोक वाटिका पहुँचा, दी राम की अँगूठी",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Ashok Vaatika pahuncha, di Ram ki angoothi"
+  },
+  {
+   "hi": "माँ की आँखों में आँसू, आस न अब तक टूटी",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Maa ki aankhon mein aansu, aas na ab tak tooti"
+  },
+  {
+   "hi": "रावण ने पूँछ जलाई, सोचा होगा अपमान",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Raavan ne poonchh jalaayi, socha hoga apmaan"
+  },
+  {
+   "hi": "उसी आग से जली लंका, देखता रहा जहान",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Usi aag se jali Lanka, dekhta raha jahaan"
+  },
+  {
+   "hi": "जय बजरंगी! जय हनुमान!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Jai Bajrangi! Jai Hanuman!"
+  },
+  {
+   "hi": "एक छलांग, पार समंदर!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Ek chhalaang, paar samandar!"
+  },
+  {
+   "hi": "लंका जली, गूँजा नाम!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Lanka jali, goonja naam!"
+  },
+  {
+   "hi": "जय बजरंगी! जय हनुमान!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Jai Bajrangi! Jai Hanuman!"
+  },
+  {
+   "hi": "रण में लक्ष्मण मूर्छित, संकट था भारी",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Ran mein Lakshman moorchhit, sankat tha bhaari"
+  },
+  {
+   "hi": "संजीवनी ना पहचानी, उठा लाया पहाड़ी",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Sanjeevani na pehchaani, utha laaya pahaadi"
+  },
+  {
+   "hi": "रात ढली न सूरज निकला, लौट आया वीर",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Raat dhali na sooraj nikla, laut aaya veer"
+  },
+  {
+   "hi": "राम ने गले लगाया, भर आया नैनों में नीर",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Ram ne gale lagaaya, bhar aaya nainon mein neer"
+  },
+  {
+   "hi": "सीना चीरा, राम दिखे, ऐसी उसकी भक्ति",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Seena cheera, Ram dikhe, aisi uski bhakti"
+  },
+  {
+   "hi": "भक्ति में जो शक्ति है, वो बन गई हस्ती",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Bhakti mein jo shakti hai, vo ban gayi hasti"
+  },
+  {
+   "hi": "जय बजरंगी! जय हनुमान!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Jai Bajrangi! Jai Hanuman!"
+  },
+  {
+   "hi": "एक छलांग, पार समंदर!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Ek chhalaang, paar samandar!"
+  },
+  {
+   "hi": "लंका जली, गूँजा नाम!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Lanka jali, goonja naam!"
+  },
+  {
+   "hi": "जय बजरंगी! जय हनुमान!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Jai Bajrangi! Jai Hanuman!"
+  }
+ ],
+ "hl": "पवनपुत्र",
+ "pov": "POV: जब एक छलांग ने पूरा समंदर पार कर दिया",
+ "img": [
+  "commons:a group of worried monkey warriors on a rocky sea shore at dusk, an old wise bear elder (Jambavan) speaking to the mighty Hanuman, ancient epic atmosphere",
+  "file:content/img/v024/1.jpg",
+  "commons:Hanuman kneeling respectfully in a quiet garden of ashoka trees at night, offering a small golden ring to a sad royal lady in a simple modest saree (Sita), soft moonlight",
+  "file:content/img/v024/3.jpg",
+  "file:content/img/v024/4.jpg",
+  "commons:Hanuman flying through a starry night sky carrying an entire green mountain glowing with herbs on one hand",
+  "file:content/img/v024/6.jpg",
+  "file:content/img/v024/7.jpg"
+ ],
+ "hero": "Hanuman: mighty divine monkey-faced warrior, golden-orange fur, golden crown and armbands, red dhoti, holding a golden mace (gada)",
+ "heroName": "पवनपुत्र हनुमान",
+ "depictSymbols": false,
+ "eraLook": "Ramayana era: ancient forests, golden Lanka city with towers, sea coast, bows and maces, no guns, no modern objects",
+ "facts": {
+  "subject": "Hanuman",
+  "mode": "epic",
+  "source": "https://en.wikipedia.org/wiki/Hanuman",
+  "confirmed": [
+   "रामायण (वाल्मीकि): हनुमान ने समुद्र लाँघा",
+   "अशोक वाटिका में सीता को राम की अँगूठी दी",
+   "लंका दहन",
+   "संजीवनी के लिए पर्वत उठा लाए"
+  ],
+  "legends": [
+   "सीना चीरकर राम-सीता दिखाना — लोककथा/बाद की परंपरा"
+  ],
+  "avoid": [
+   "महाकाव्य को इतिहास बताना"
+  ]
+ },
+ "sceneTitles": [
+  "याद आई शक्ति",
+  "समंदर पार",
+  "अशोक वाटिका",
+  "रावण का दरबार",
+  "लंका दहन",
+  "संजीवनी पर्वत",
+  "राम का आलिंगन",
+  "भक्ति की शक्ति"
+ ],
+ "imgLook": "epic ancient Indian battlefield and royal forts, painterly cinematic realism, dust storms, burning torches, golden hour and fire glow, armour, chariots, flags, low-angle heroic framing, dramatic clouds",
+ "fx": {
+  "grade": "#ff6a00",
+  "gradeA": 0.22,
+  "gradeMode": "color",
+  "sat": 0.9,
+  "bright": 0.9,
+  "grain": 0.12,
+  "chroma": true,
+  "particles": "embers",
+  "text": "slam",
+  "fonts": [
+   "'Rozha One'",
+   "'Khand'"
+  ],
+  "acc": "#FF8A00",
+  "ink": "#FFF3DC",
+  "cut": 4,
+  "punch": 0.06
+ },
+ "cta": "जय श्री राम लिखो 👇",
+ "theme": 2,
+ "category": "itihaas",
+ "scenes": [],
+ "yt": {
+  "title": "Hanuman: एक छलांग में पार समंदर 🔥 | Lanka Dahan | Ramayan",
+  "tags": [
+   "Hanuman",
+   "Hanuman story in hindi",
+   "Lanka Dahan",
+   "Sanjeevani parvat",
+   "Ramayan shorts",
+   "Bajrangbali",
+   "Jai Hanuman song",
+   "Ramayan story hindi",
+   "epic song hindi",
+   "itihaas shorts",
+   "mythology song hindi"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#Hanuman",
+   "#JaiShriRam",
+   "#Ramayan",
+   "#Itihaas",
+   "#EpicSong"
+  ],
+  "playlist": "Mahabharat & Ramayan Ki Kahaniyan",
+  "description": "पवनपुत्र हनुमान की कहानी — समंदर लाँघा, लंका जलाई, संजीवनी के लिए पूरा पर्वत उठा लाए।\nHanuman story in Hindi, Ramayan.\nजय श्री राम लिखो 👇\n\n📜 ये गाना महाकाव्य (रामायण) की कथा पर आधारित रचनात्मक प्रस्तुति है। Source: Wikipedia – Hanuman\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
+ },
+ "imgExplicit": true,
+ "packId": "hanuman"
+}

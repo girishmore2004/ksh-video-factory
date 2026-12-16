@@ -410,5 +410,19 @@
   "title": "🎬 Video 22: Angad ka Paanv",
   "vibe": "fast",
   "ai": true
+ },
+ {
+  "file": "v023.json",
+  "type": "song",
+  "title": "🎬 Video 23: Shivaji Maharaj",
+  "vibe": "fast",
+  "ai": true
+ },
+ {
+  "file": "v024.json",
+  "type": "song",
+  "title": "🎬 Video 24: Hanuman",
+  "vibe": "fast",
+  "ai": true
  }
 ]
