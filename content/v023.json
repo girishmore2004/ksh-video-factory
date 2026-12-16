@@ -256,5 +256,10 @@
   "description": "1666, आगरा — छत्रपति शिवाजी महाराज नज़रबंद, चारों तरफ़ पहरा। फिर मिठाई की टोकरियाँ… और राजे आज़ाद!\nShivaji Maharaj Agra escape story in Hindi.\nजय भवानी, जय शिवाजी लिखो 👇\n\n📜 Historical note: ये इतिहास पर आधारित रचनात्मक प्रस्तुति है; लोककथाएँ 'कहते हैं' से अलग बताई गई हैं। Source: Wikipedia – Shivaji\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
  },
  "imgExplicit": true,
- "packId": "shivaji_agra"
+ "packId": "shivaji_agra",
+ "clipFrames": {
+  "1": 86,
+  "6": 86
+ },
+ "clipDir": "v023"
 }

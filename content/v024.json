@@ -253,8 +253,20 @@
    "#EpicSong"
   ],
   "playlist": "Mahabharat & Ramayan Ki Kahaniyan",
-  "description": "पवनपुत्र हनुमान की कहानी — समंदर लाँघा, लंका जलाई, संजीवनी के लिए पूरा पर्वत उठा लाए।\nHanuman story in Hindi, Ramayan.\nजय श्री राम लिखो 👇\n\n📜 ये गाना महाकाव्य (रामायण) की कथा पर आधारित रचनात्मक प्रस्तुति है। Source: Wikipedia – Hanuman\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
+  "description": "पवनपुत्र हनुमान की कहानी — समंदर लाँघा, लंका जलाई, संजीवनी के लिए पूरा पर्वत उठा लाए।\nHanuman story in Hindi, Ramayan.\nजय श्री राम लिखो 👇\n\n📜 ये गाना महाकाव्य (रामायण) की कथा पर आधारित रचनात्मक प्रस्तुति है। Source: Wikipedia – Hanuman\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original).\n\n🖼 Asli smarak/chitra: Hanuman Statue, Batu Caves, Kuala Lumpur, 20250819 1028 1775.jpg — Jakub Hałun · CC BY 4.0 · Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Hanuman_Statue,_Batu_Caves,_Kuala_Lumpur,_20250819_1028_1775.jpg"
  },
  "imgExplicit": true,
- "packId": "hanuman"
+ "packId": "hanuman",
+ "clipFrames": {
+  "3": 86,
+  "6": 86,
+  "7": 86
+ },
+ "clipDir": "v024",
+ "refCard": {
+  "img": "content/img/v024/ref.jpg",
+  "credit": "Jakub Hałun · CC BY 4.0 · Wikimedia Commons",
+  "title": "Hanuman का स्मारक",
+  "source": "https://commons.wikimedia.org/wiki/File:Hanuman_Statue,_Batu_Caves,_Kuala_Lumpur,_20250819_1028_1775.jpg"
+ }
 }
