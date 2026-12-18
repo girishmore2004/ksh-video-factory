@@ -1,0 +1,257 @@
+{
+ "title": "🎬 Video 25: Rani Durgavati",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "female",
+ "fileName": "video-025-rani-durgavati-itihaas",
+ "songTitle": "रानी दुर्गावती",
+ "songEn": "Rani Durgavati",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 134,
+ "key": "D minor",
+ "duration": 105,
+ "lang": "hi",
+ "vibe": "fast",
+ "genre": "itihaas",
+ "caption": "high-energy historical war anthem, thundering dhol and nagada, tutari horns, shehnai riffs, huge male choir, powerful fierce female lead with clear Hindi diction, fast powada-style storytelling verses, emotional bridge, explosive chorus",
+ "captionFull": true,
+ "lyrics": "[Chorus - anthemic]\nदुर्गावती! गोंडवाना की शान!\nहाथी पे सवार रानी!\n\n[Intro - spoken]\nचंदेलों की बेटी थी वो, गोंडों की महारानी\nपति गए तो राज सँभाला, लिखी नई कहानी\n\n[Verse - storytelling]\nसोलह साल राज चलाया, खेत हुए आबाद\nतालाब बनवाए गाँवों में, प्रजा रही आज़ाद\nमुग़ल सेना चढ़ आई, माँगा उसका राज\nरानी बोली झुकना नहीं, ये है मेरी लाज\n\n[Build - building energy]\nनरई नाले की घाटी में, घेरा दुश्मन को\nपहले दिन ही भगा दिया, मुग़लों के दल को\n\n[Chorus - anthemic]\nदुर्गावती! गोंडवाना की शान!\nहाथी पे सवार रानी!\nझुकी नहीं, लड़ी अंत तक!\nदुर्गावती! गोंडवाना की शान!\n\n[Verse - storytelling]\nदूसरे दिन तोपें आईं, बढ़ा भारी ज़ोर\nतीर लगे पर डटी रही, रण का था वो शोर\nघायल होकर भी न झुकी, न दी अपनी शान\nअपनी कटार उठा ली, दे दी अपनी जान\n\n[Bridge - powerful belting]\nचौबीस जून आए जब, याद करे ये देश\nबलिदान दिवस रानी का, अमर उसका संदेश\n\n[Chorus - anthemic]\nदुर्गावती! गोंडवाना की शान!\nहाथी पे सवार रानी!\nझुकी नहीं, लड़ी अंत तक!\nदुर्गावती! गोंडवाना की शान!",
+ "lines": [
+  {
+   "hi": "दुर्गावती! गोंडवाना की शान!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Durgavati! Gondwana ki shaan!"
+  },
+  {
+   "hi": "हाथी पे सवार रानी!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Haathi pe savaar Rani!"
+  },
+  {
+   "hi": "चंदेलों की बेटी थी वो, गोंडों की महारानी",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Chandelon ki beti thi vo, Gondon ki Mahaarani"
+  },
+  {
+   "hi": "पति गए तो राज सँभाला, लिखी नई कहानी",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Pati gaye to raaj sambhaala, likhi nayi kahaani"
+  },
+  {
+   "hi": "सोलह साल राज चलाया, खेत हुए आबाद",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Solah saal raaj chalaaya, khet hue aabaad"
+  },
+  {
+   "hi": "तालाब बनवाए गाँवों में, प्रजा रही आज़ाद",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Taalaab banvaaye gaanvon mein, praja rahi aazaad"
+  },
+  {
+   "hi": "मुग़ल सेना चढ़ आई, माँगा उसका राज",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Mughal sena chadh aayi, maanga uska raaj"
+  },
+  {
+   "hi": "रानी बोली झुकना नहीं, ये है मेरी लाज",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Rani boli jhukna nahin, ye hai meri laaj"
+  },
+  {
+   "hi": "नरई नाले की घाटी में, घेरा दुश्मन को",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Narai naale ki ghaati mein, ghera dushman ko"
+  },
+  {
+   "hi": "पहले दिन ही भगा दिया, मुग़लों के दल को",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Pehle din hi bhaga diya, Mughalon ke dal ko"
+  },
+  {
+   "hi": "दुर्गावती! गोंडवाना की शान!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Durgavati! Gondwana ki shaan!"
+  },
+  {
+   "hi": "हाथी पे सवार रानी!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Haathi pe savaar Rani!"
+  },
+  {
+   "hi": "झुकी नहीं, लड़ी अंत तक!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Jhuki nahin, ladi ant tak!"
+  },
+  {
+   "hi": "दुर्गावती! गोंडवाना की शान!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Durgavati! Gondwana ki shaan!"
+  },
+  {
+   "hi": "दूसरे दिन तोपें आईं, बढ़ा भारी ज़ोर",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Doosre din topein aayin, badha bhaari zor"
+  },
+  {
+   "hi": "तीर लगे पर डटी रही, रण का था वो शोर",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Teer lage par dati rahi, ran ka tha vo shor"
+  },
+  {
+   "hi": "घायल होकर भी न झुकी, न दी अपनी शान",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Ghaayal hokar bhi na jhuki, na di apni shaan"
+  },
+  {
+   "hi": "अपनी कटार उठा ली, दे दी अपनी जान",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Apni kataar utha li, de di apni jaan"
+  },
+  {
+   "hi": "चौबीस जून आए जब, याद करे ये देश",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Chaubees June aaye jab, yaad kare ye desh"
+  },
+  {
+   "hi": "बलिदान दिवस रानी का, अमर उसका संदेश",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Balidaan Divas Rani ka, amar uska sandesh"
+  },
+  {
+   "hi": "दुर्गावती! गोंडवाना की शान!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Durgavati! Gondwana ki shaan!"
+  },
+  {
+   "hi": "हाथी पे सवार रानी!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Haathi pe savaar Rani!"
+  },
+  {
+   "hi": "झुकी नहीं, लड़ी अंत तक!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Jhuki nahin, ladi ant tak!"
+  },
+  {
+   "hi": "दुर्गावती! गोंडवाना की शान!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Durgavati! Gondwana ki shaan!"
+  }
+ ],
+ "hl": "रानी",
+ "pov": "POV: वो रानी जो हाथी पर चढ़कर ख़ुद रण में उतरी",
+ "img": [
+  "file:content/img/v025/0.jpg",
+  "file:content/img/v025/1.jpg",
+  "commons:villagers working in green fields beside a large stone water tank built by the queen, the fort on a hill behind, peaceful morning",
+  "file:content/img/v025/3.jpg",
+  "file:content/img/v025/4.jpg",
+  "file:content/img/v025/5.jpg",
+  "file:content/img/v025/6.jpg",
+  "file:content/img/v025/7.jpg"
+ ],
+ "hero": "Rani Durgavati: brave queen in her 30s, fully covered modest royal attire with long sleeves, traditional saree draped as armour with metal breastplate, crown-like headpiece, sword in hand, fierce eyes",
+ "heroName": "रानी दुर्गावती",
+ "depictSymbols": false,
+ "eraLook": "16th century Gondwana central India: hill forests, stone forts, war elephants, warriors with swords, spears, bows and shields, no guns in hands, no modern objects",
+ "facts": {
+  "subject": "Rani Durgavati",
+  "mode": "history",
+  "source": "https://en.wikipedia.org/wiki/Rani_Durgavati",
+  "confirmed": [
+   "दुर्गावती चंदेल राजवंश की बेटी, गोंड राजा दलपत शाह से विवाह",
+   "पति की मृत्यु के बाद गढ़ा-कटंगा पर शासन",
+   "1564 में आसफ़ ख़ान के नेतृत्व में मुग़ल हमला",
+   "नरई नाला युद्ध में घायल होकर स्वयं प्राण दिए; 24 जून बलिदान दिवस"
+  ],
+  "legends": [
+   "सटीक संवाद काव्यात्मक"
+  ],
+  "avoid": []
+ },
+ "sceneTitles": [
+  "गोंडवाना की रानी",
+  "राजदरबार",
+  "प्रजा का राज",
+  "झुकेंगे नहीं",
+  "हाथी पर रानी",
+  "नरई घाटी",
+  "आख़िरी लड़ाई",
+  "बलिदान"
+ ],
+ "imgLook": "epic ancient Indian battlefield and royal forts, painterly cinematic realism, dust storms, burning torches, golden hour and fire glow, armour, chariots, flags, low-angle heroic framing, dramatic clouds",
+ "fx": {
+  "grade": "#ff6a00",
+  "gradeA": 0.22,
+  "gradeMode": "color",
+  "sat": 0.9,
+  "bright": 0.9,
+  "grain": 0.12,
+  "chroma": true,
+  "particles": "embers",
+  "text": "slam",
+  "fonts": [
+   "'Rozha One'",
+   "'Khand'"
+  ],
+  "acc": "#FF8A00",
+  "ink": "#FFF3DC",
+  "cut": 4,
+  "punch": 0.06
+ },
+ "cta": "रानी दुर्गावती को सलाम लिखो 👇",
+ "theme": 2,
+ "category": "itihaas",
+ "scenes": [],
+ "yt": {
+  "title": "Rani Durgavati: हाथी पर चढ़कर लड़ी वो रानी ⚔️🐘 | Itihaas",
+  "tags": [
+   "Rani Durgavati",
+   "Rani Durgavati story in hindi",
+   "Gondwana",
+   "Durgavati balidan diwas",
+   "Narai nala yuddh",
+   "Indian queens history",
+   "itihaas shorts",
+   "history song hindi",
+   "epic song hindi",
+   "veer naari"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#RaniDurgavati",
+   "#Gondwana",
+   "#VeerNaari",
+   "#Itihaas",
+   "#EpicSong"
+  ],
+  "playlist": "Itihaas Ke Yodha",
+  "description": "गोंडवाना की रानी दुर्गावती — 16 साल प्रजा का राज चलाया, और 1564 में मुग़ल सेना से हाथी पर चढ़कर ख़ुद लड़ीं।\nRani Durgavati story in Hindi.\nरानी दुर्गावती को सलाम लिखो 👇\n\n📜 Historical note: ये इतिहास पर आधारित रचनात्मक प्रस्तुति है; लोककथाएँ 'कहते हैं' से अलग बताई गई हैं। Source: Wikipedia – Rani Durgavati\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
+ },
+ "imgExplicit": true,
+ "packId": "durgavati"
+}

@@ -424,5 +424,19 @@
   "title": "🎬 Video 24: Hanuman",
   "vibe": "fast",
   "ai": true
+ },
+ {
+  "file": "v025.json",
+  "type": "song",
+  "title": "🎬 Video 25: Rani Durgavati",
+  "vibe": "fast",
+  "ai": true
+ },
+ {
+  "file": "v026.json",
+  "type": "song",
+  "title": "🎬 Video 26: Bhishma Pitamah",
+  "vibe": "fast",
+  "ai": true
  }
 ]

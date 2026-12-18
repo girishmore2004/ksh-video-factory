@@ -1,0 +1,257 @@
+{
+ "title": "🎬 Video 26: Bhishma Pitamah",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "male",
+ "fileName": "video-026-bhishma-itihaas",
+ "songTitle": "भीष्म पितामह",
+ "songEn": "Bhishma Pitamah",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 128,
+ "key": "D minor",
+ "duration": 105,
+ "lang": "hi",
+ "vibe": "fast",
+ "genre": "itihaas",
+ "caption": "high-energy mythological epic anthem, thundering war drums and nagada, conch shells, sitar and brass riffs, huge male choir, powerful roaring male lead with clear Hindi diction, fast storytelling verses, emotional bridge, explosive stadium chorus",
+ "captionFull": true,
+ "lyrics": "[Chorus - anthemic]\nभीष्म! भीष्म पितामह!\nएक वचन, पूरा जीवन!\n\n[Intro - spoken]\nगंगा का बेटा देवव्रत, सूरज जैसा तेज\nराजगद्दी का वारिस था, क़िस्मत ने लिखा कुछ और\n\n[Verse - storytelling]\nपिता के सुख की ख़ातिर, छोड़ दिया सिंहासन\nआजीवन ब्रह्मचारी रहूँगा, गूँजा उसका वचन\nदेवता भी फूल बरसाए, नाम मिला भीष्म\nइच्छा मृत्यु का वर मिला, ऐसी थी वो क़सम\n\n[Build - building energy]\nहस्तिनापुर की रक्षा में, बीत गई हर उमर\nअपनों के बीच युद्ध आया, टूटा उसका जिगर\n\n[Chorus - anthemic]\nभीष्म! भीष्म पितामह!\nएक वचन, पूरा जीवन!\nतीरों की सेज पे भी अटल!\nभीष्म! भीष्म पितामह!\n\n[Verse - storytelling]\nकुरुक्षेत्र में दस दिन तक, रोका पूरा तूफ़ान\nअर्जुन के तीरों से छलनी, गिरा वो बलवान\nतीरों की शैया पर लेटा, देखा सूरज का मोड़\nउत्तरायण तक प्राण रखे, वचन न पाया तोड़\n\n[Bridge - powerful belting]\nजो कहा, वही जिया, ऐसा था वो वीर\nवचन की जब बात चले, आए भीष्म की तस्वीर\n\n[Chorus - anthemic]\nभीष्म! भीष्म पितामह!\nएक वचन, पूरा जीवन!\nतीरों की सेज पे भी अटल!\nभीष्म! भीष्म पितामह!",
+ "lines": [
+  {
+   "hi": "भीष्म! भीष्म पितामह!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Bheeshm! Bheeshm Pitaamah!"
+  },
+  {
+   "hi": "एक वचन, पूरा जीवन!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Ek vachan, poora jeevan!"
+  },
+  {
+   "hi": "गंगा का बेटा देवव्रत, सूरज जैसा तेज",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Ganga ka beta Devvrat, sooraj jaisa tej"
+  },
+  {
+   "hi": "राजगद्दी का वारिस था, क़िस्मत ने लिखा कुछ और",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Raajgaddi ka vaaris tha, kismat ne likha kuchh aur"
+  },
+  {
+   "hi": "पिता के सुख की ख़ातिर, छोड़ दिया सिंहासन",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Pita ke sukh ki khaatir, chhod diya sinhaasan"
+  },
+  {
+   "hi": "आजीवन ब्रह्मचारी रहूँगा, गूँजा उसका वचन",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Aajeevan brahmachaari rahoonga, goonja uska vachan"
+  },
+  {
+   "hi": "देवता भी फूल बरसाए, नाम मिला भीष्म",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Devta bhi phool barsaaye, naam mila Bheeshm"
+  },
+  {
+   "hi": "इच्छा मृत्यु का वर मिला, ऐसी थी वो क़सम",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Ichchha mrityu ka var mila, aisi thi vo kasam"
+  },
+  {
+   "hi": "हस्तिनापुर की रक्षा में, बीत गई हर उमर",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Hastinapur ki raksha mein, beet gayi har umar"
+  },
+  {
+   "hi": "अपनों के बीच युद्ध आया, टूटा उसका जिगर",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Apnon ke beech yuddh aaya, toota uska jigar"
+  },
+  {
+   "hi": "भीष्म! भीष्म पितामह!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Bheeshm! Bheeshm Pitaamah!"
+  },
+  {
+   "hi": "एक वचन, पूरा जीवन!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Ek vachan, poora jeevan!"
+  },
+  {
+   "hi": "तीरों की सेज पे भी अटल!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Teeron ki sej pe bhi atal!"
+  },
+  {
+   "hi": "भीष्म! भीष्म पितामह!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Bheeshm! Bheeshm Pitaamah!"
+  },
+  {
+   "hi": "कुरुक्षेत्र में दस दिन तक, रोका पूरा तूफ़ान",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Kurukshetra mein das din tak, roka poora toofaan"
+  },
+  {
+   "hi": "अर्जुन के तीरों से छलनी, गिरा वो बलवान",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Arjun ke teeron se chhalni, gira vo balvaan"
+  },
+  {
+   "hi": "तीरों की शैया पर लेटा, देखा सूरज का मोड़",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Teeron ki shaiya par leta, dekha sooraj ka mod"
+  },
+  {
+   "hi": "उत्तरायण तक प्राण रखे, वचन न पाया तोड़",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Uttarayan tak praan rakhe, vachan na paaya tod"
+  },
+  {
+   "hi": "जो कहा, वही जिया, ऐसा था वो वीर",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Jo kaha, wahi jiya, aisa tha vo veer"
+  },
+  {
+   "hi": "वचन की जब बात चले, आए भीष्म की तस्वीर",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Vachan ki jab baat chale, aaye Bheeshm ki tasveer"
+  },
+  {
+   "hi": "भीष्म! भीष्म पितामह!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Bheeshm! Bheeshm Pitaamah!"
+  },
+  {
+   "hi": "एक वचन, पूरा जीवन!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Ek vachan, poora jeevan!"
+  },
+  {
+   "hi": "तीरों की सेज पे भी अटल!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Teeron ki sej pe bhi atal!"
+  },
+  {
+   "hi": "भीष्म! भीष्म पितामह!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Bheeshm! Bheeshm Pitaamah!"
+  }
+ ],
+ "hl": "भीष्म",
+ "pov": "POV: एक प्रतिज्ञा, जिसने पूरी ज़िंदगी बदल दी",
+ "img": [
+  "commons:a divine river goddess in modest white robes rising from the glowing Ganga river holding a young prince's hand, ancient epic dawn",
+  "commons:a young prince (Devavrata) raising his hand to take a solemn vow before an old king and a royal court, divine light from the sky, flower petals falling",
+  "file:content/img/v026/2.jpg",
+  "file:content/img/v026/3.jpg",
+  "file:content/img/v026/4.jpg",
+  "file:content/img/v026/5.jpg",
+  "file:content/img/v026/6.jpg",
+  "file:content/img/v026/7.jpg"
+ ],
+ "hero": "Bhishma: tall old warrior with long white hair and white beard, silver armour, white robes, calm stern face, holding a great bow",
+ "heroName": "भीष्म पितामह",
+ "depictSymbols": false,
+ "eraLook": "ancient Indian epic era: bronze and gold armour, crowns and armbands, horse-drawn wooden chariots, bows, maces and swords, no turbans, no guns, no cannons, no modern objects, dusty Kurukshetra battlefield",
+ "facts": {
+  "subject": "Bhishma",
+  "mode": "epic",
+  "source": "https://en.wikipedia.org/wiki/Bhishma",
+  "confirmed": [
+   "महाभारत: देवव्रत गंगा और शांतनु के पुत्र",
+   "आजीवन ब्रह्मचर्य की प्रतिज्ञा, नाम भीष्म",
+   "इच्छा मृत्यु का वरदान",
+   "शरशैया पर उत्तरायण की प्रतीक्षा"
+  ],
+  "legends": [],
+  "avoid": [
+   "महाकाव्य को इतिहास बताना"
+  ]
+ },
+ "sceneTitles": [
+  "गंगापुत्र",
+  "भीष्म प्रतिज्ञा",
+  "देवताओं का आशीर्वाद",
+  "हस्तिनापुर का रक्षक",
+  "कुरुक्षेत्र",
+  "अर्जुन के तीर",
+  "तीरों की शैया",
+  "उत्तरायण"
+ ],
+ "imgLook": "epic ancient Indian battlefield and royal forts, painterly cinematic realism, dust storms, burning torches, golden hour and fire glow, armour, chariots, flags, low-angle heroic framing, dramatic clouds",
+ "fx": {
+  "grade": "#ff6a00",
+  "gradeA": 0.22,
+  "gradeMode": "color",
+  "sat": 0.9,
+  "bright": 0.9,
+  "grain": 0.12,
+  "chroma": true,
+  "particles": "embers",
+  "text": "slam",
+  "fonts": [
+   "'Rozha One'",
+   "'Khand'"
+  ],
+  "acc": "#FF8A00",
+  "ink": "#FFF3DC",
+  "cut": 4,
+  "punch": 0.06
+ },
+ "cta": "भीष्म की प्रतिज्ञा सही थी? 👇",
+ "theme": 2,
+ "category": "itihaas",
+ "scenes": [],
+ "yt": {
+  "title": "Bhishma Pitamah: एक वचन, जिसके लिए पूरी ज़िंदगी दे दी 🏹 | Mahabharat",
+  "tags": [
+   "Bhishma",
+   "Bhishma Pitamah",
+   "Bhishma pratigya",
+   "Bhishma story in hindi",
+   "Mahabharat shorts",
+   "Baan shaiya",
+   "Mahabharat story hindi",
+   "epic song hindi",
+   "itihaas shorts",
+   "mythology song hindi"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#Bhishma",
+   "#Mahabharat",
+   "#BhishmaPitamah",
+   "#Itihaas",
+   "#EpicSong"
+  ],
+  "playlist": "Mahabharat & Ramayan Ki Kahaniyan",
+  "description": "भीष्म पितामह — जिसने पिता के सुख के लिए राजगद्दी और पूरा जीवन दे दिया, और तीरों की शैया पर भी वचन नहीं तोड़ा।\nBhishma story in Hindi, Mahabharat.\nभीष्म की प्रतिज्ञा सही थी? Comment करो 👇\n\n📜 ये गाना महाकाव्य (महाभारत) की कथा पर आधारित रचनात्मक प्रस्तुति है। Source: Wikipedia – Bhishma\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
+ },
+ "imgExplicit": true,
+ "packId": "bhishma"
+}
