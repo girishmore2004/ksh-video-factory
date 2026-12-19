@@ -12,3 +12,5 @@ shivaji_agra
 hanuman
 durgavati
 bhishma
+durgadas
+ghatotkach

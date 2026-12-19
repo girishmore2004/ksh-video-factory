@@ -438,5 +438,19 @@
   "title": "🎬 Video 26: Bhishma Pitamah",
   "vibe": "fast",
   "ai": true
+ },
+ {
+  "file": "v027.json",
+  "type": "song",
+  "title": "🎬 Video 27: Durgadas Rathore",
+  "vibe": "fast",
+  "ai": true
+ },
+ {
+  "file": "v028.json",
+  "type": "song",
+  "title": "🎬 Video 28: Ghatotkach",
+  "vibe": "fast",
+  "ai": true
  }
 ]

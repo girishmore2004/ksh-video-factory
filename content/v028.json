@@ -1,0 +1,257 @@
+{
+ "title": "🎬 Video 28: Ghatotkach",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "male",
+ "fileName": "video-028-ghatotkacha-itihaas",
+ "songTitle": "वीर घटोत्कच",
+ "songEn": "Ghatotkach",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 136,
+ "key": "D minor",
+ "duration": 105,
+ "lang": "hi",
+ "vibe": "fast",
+ "genre": "itihaas",
+ "caption": "high-energy mythological epic anthem, thundering war drums and nagada, conch shells, sitar and brass riffs, huge male choir, powerful roaring male lead with clear Hindi diction, fast storytelling verses, emotional bridge, explosive stadium chorus",
+ "captionFull": true,
+ "lyrics": "[Chorus - anthemic]\nघटोत्कच! भीम का लाल!\nरात का रण, उसका राज!\n\n[Intro - spoken]\nजंगल की रानी हिडिंबा, भीम से जुड़ा नाता\nजन्मा एक विशाल बालक, माया का था ज्ञाता\n\n[Verse - storytelling]\nपिता ने कहा जब ज़रूरत हो, आ जाना तुम पास\nकुरुक्षेत्र में युद्ध छिड़ा, पूरी हुई वो आस\nचौदहवीं रात अँधेरी, मशालें थीं जलती\nघटोत्कच की माया से, कौरव सेना हिलती\n\n[Build - building energy]\nआसमान से पत्थर बरसे, गूँजी उसकी हुँकार\nदुर्योधन घबरा उठा, कर्ण से करी पुकार\n\n[Chorus - anthemic]\nघटोत्कच! भीम का लाल!\nरात का रण, उसका राज!\nगिरा तो भी सेना दबी!\nघटोत्कच! भीम का लाल!\n\n[Verse - storytelling]\nकर्ण ने वो शक्ति चलाई, जो अर्जुन को थी रखी\nघटोत्कच ने सीना ताना, मौत की राह चखी\nगिरते-गिरते बड़ा बना, कुचली दुश्मन फ़ौज\nबेटे ने बचाया चाचा, पांडव रोए रोज़\n\n[Bridge - powerful belting]\nजो अपनों के लिए मिटे, वो सच्चा है वीर\nघटोत्कच का नाम रहे, जब तक बहे नीर\n\n[Chorus - anthemic]\nघटोत्कच! भीम का लाल!\nरात का रण, उसका राज!\nगिरा तो भी सेना दबी!\nघटोत्कच! भीम का लाल!",
+ "lines": [
+  {
+   "hi": "घटोत्कच! भीम का लाल!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Ghatotkach! Bheem ka laal!"
+  },
+  {
+   "hi": "रात का रण, उसका राज!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Raat ka ran, uska raaj!"
+  },
+  {
+   "hi": "जंगल की रानी हिडिंबा, भीम से जुड़ा नाता",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Jangal ki Rani Hidimba, Bheem se juda naata"
+  },
+  {
+   "hi": "जन्मा एक विशाल बालक, माया का था ज्ञाता",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Janma ek vishaal baalak, maaya ka tha gyaata"
+  },
+  {
+   "hi": "पिता ने कहा जब ज़रूरत हो, आ जाना तुम पास",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Pita ne kaha jab zaroorat ho, aa jaana tum paas"
+  },
+  {
+   "hi": "कुरुक्षेत्र में युद्ध छिड़ा, पूरी हुई वो आस",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Kurukshetra mein yuddh chhida, poori hui vo aas"
+  },
+  {
+   "hi": "चौदहवीं रात अँधेरी, मशालें थीं जलती",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Chaudahvi raat andheri, mashaalein thi jalti"
+  },
+  {
+   "hi": "घटोत्कच की माया से, कौरव सेना हिलती",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Ghatotkach ki maaya se, Kaurav sena hilti"
+  },
+  {
+   "hi": "आसमान से पत्थर बरसे, गूँजी उसकी हुँकार",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Aasmaan se patthar barse, goonji uski hunkaar"
+  },
+  {
+   "hi": "दुर्योधन घबरा उठा, कर्ण से करी पुकार",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Duryodhan ghabra utha, Karn se kari pukaar"
+  },
+  {
+   "hi": "घटोत्कच! भीम का लाल!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Ghatotkach! Bheem ka laal!"
+  },
+  {
+   "hi": "रात का रण, उसका राज!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Raat ka ran, uska raaj!"
+  },
+  {
+   "hi": "गिरा तो भी सेना दबी!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Gira to bhi sena dabi!"
+  },
+  {
+   "hi": "घटोत्कच! भीम का लाल!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Ghatotkach! Bheem ka laal!"
+  },
+  {
+   "hi": "कर्ण ने वो शक्ति चलाई, जो अर्जुन को थी रखी",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Karn ne vo shakti chalaayi, jo Arjun ko thi rakhi"
+  },
+  {
+   "hi": "घटोत्कच ने सीना ताना, मौत की राह चखी",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Ghatotkach ne seena taana, maut ki raah chakhi"
+  },
+  {
+   "hi": "गिरते-गिरते बड़ा बना, कुचली दुश्मन फ़ौज",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Girte-girte bada bana, kuchli dushman fauj"
+  },
+  {
+   "hi": "बेटे ने बचाया चाचा, पांडव रोए रोज़",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Bete ne bachaaya chaacha, Paandav roye roz"
+  },
+  {
+   "hi": "जो अपनों के लिए मिटे, वो सच्चा है वीर",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Jo apnon ke liye mite, vo sachcha hai veer"
+  },
+  {
+   "hi": "घटोत्कच का नाम रहे, जब तक बहे नीर",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Ghatotkach ka naam rahe, jab tak bahe neer"
+  },
+  {
+   "hi": "घटोत्कच! भीम का लाल!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Ghatotkach! Bheem ka laal!"
+  },
+  {
+   "hi": "रात का रण, उसका राज!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Raat ka ran, uska raaj!"
+  },
+  {
+   "hi": "गिरा तो भी सेना दबी!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Gira to bhi sena dabi!"
+  },
+  {
+   "hi": "घटोत्कच! भीम का लाल!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Ghatotkach! Bheem ka laal!"
+  }
+ ],
+ "hl": "वीर",
+ "pov": "POV: भीम का बेटा, जिसने अपनी मौत से पांडवों को बचाया",
+ "img": [
+  "file:content/img/v028/0.jpg",
+  "file:content/img/v028/1.jpg",
+  "file:content/img/v028/2.jpg",
+  "file:content/img/v028/3.jpg",
+  "file:content/img/v028/4.jpg",
+  "file:content/img/v028/5.jpg",
+  "commons:the warrior Karna in a chariot hurling a glowing divine spear of light into the night sky toward the giant Ghatotkacha",
+  "file:content/img/v028/7.jpg"
+ ],
+ "hero": "Ghatotkacha: giant young warrior, huge muscular build fully covered by dark bronze armour, wild dark hair, bald-ish head with topknot, fierce but kind face, holding a giant mace",
+ "heroName": "वीर घटोत्कच",
+ "depictSymbols": false,
+ "eraLook": "ancient Indian epic era: bronze and gold armour, crowns and armbands, horse-drawn wooden chariots, bows, maces and swords, no turbans, no guns, no cannons, no modern objects, dark night battlefield lit by torches",
+ "facts": {
+  "subject": "Ghatotkacha",
+  "mode": "epic",
+  "source": "https://en.wikipedia.org/wiki/Ghatotkacha",
+  "confirmed": [
+   "महाभारत: घटोत्कच भीम और हिडिंबा के पुत्र",
+   "कुरुक्षेत्र युद्ध की रात में भयंकर युद्ध",
+   "कर्ण ने अर्जुन के लिए रखी वासवी शक्ति घटोत्कच पर चलाई",
+   "गिरते समय शरीर बड़ा कर कौरव सेना को दबाया"
+  ],
+  "legends": [],
+  "avoid": [
+   "महाकाव्य को इतिहास बताना"
+  ]
+ },
+ "sceneTitles": [
+  "जंगल का बालक",
+  "पिता का वचन",
+  "रण में आगमन",
+  "रात का युद्ध",
+  "माया की बारिश",
+  "दुर्योधन घबराया",
+  "कर्ण की शक्ति",
+  "अंतिम बलिदान"
+ ],
+ "imgLook": "epic ancient Indian battlefield and royal forts, painterly cinematic realism, dust storms, burning torches, golden hour and fire glow, armour, chariots, flags, low-angle heroic framing, dramatic clouds",
+ "fx": {
+  "grade": "#ff6a00",
+  "gradeA": 0.22,
+  "gradeMode": "color",
+  "sat": 0.9,
+  "bright": 0.9,
+  "grain": 0.12,
+  "chroma": true,
+  "particles": "embers",
+  "text": "slam",
+  "fonts": [
+   "'Rozha One'",
+   "'Khand'"
+  ],
+  "acc": "#FF8A00",
+  "ink": "#FFF3DC",
+  "cut": 4,
+  "punch": 0.06
+ },
+ "cta": "घटोत्कच को सलाम लिखो 👇",
+ "theme": 2,
+ "category": "itihaas",
+ "scenes": [],
+ "yt": {
+  "title": "Ghatotkach: जिसकी मौत ने अर्जुन को बचा लिया 🌑⚔️ | Mahabharat",
+  "tags": [
+   "Ghatotkach",
+   "Ghatotkacha story in hindi",
+   "Bheem ka beta",
+   "Ghatotkach Karna",
+   "Vasavi shakti",
+   "Mahabharat shorts",
+   "Mahabharat story hindi",
+   "epic song hindi",
+   "itihaas shorts",
+   "mythology song hindi"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#Ghatotkach",
+   "#Mahabharat",
+   "#Bheem",
+   "#Itihaas",
+   "#EpicSong"
+  ],
+  "playlist": "Mahabharat & Ramayan Ki Kahaniyan",
+  "description": "भीम का बेटा घटोत्कच — कुरुक्षेत्र की रात का राजा, जिसने अपनी जान देकर अर्जुन को कर्ण की शक्ति से बचा लिया।\nGhatotkach story in Hindi, Mahabharat.\nघटोत्कच को सलाम लिखो 👇\n\n📜 ये गाना महाकाव्य (महाभारत) की कथा पर आधारित रचनात्मक प्रस्तुति है। Source: Wikipedia – Ghatotkacha\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
+ },
+ "imgExplicit": true,
+ "packId": "ghatotkach"
+}
