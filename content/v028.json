@@ -253,5 +253,12 @@
   "description": "भीम का बेटा घटोत्कच — कुरुक्षेत्र की रात का राजा, जिसने अपनी जान देकर अर्जुन को कर्ण की शक्ति से बचा लिया।\nGhatotkach story in Hindi, Mahabharat.\nघटोत्कच को सलाम लिखो 👇\n\n📜 ये गाना महाकाव्य (महाभारत) की कथा पर आधारित रचनात्मक प्रस्तुति है। Source: Wikipedia – Ghatotkacha\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
  },
  "imgExplicit": true,
- "packId": "ghatotkach"
+ "packId": "ghatotkach",
+ "clipFrames": {
+  "0": 86,
+  "1": 86,
+  "2": 86,
+  "5": 86
+ },
+ "clipDir": "v028"
 }
