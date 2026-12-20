@@ -91,12 +91,12 @@
  "hl": "पीछे मत देखना",
  "pov": "POV: PG में रात 3:33 पर ‘Typing…’",
  "img": [
-  "commons:A dim Indian PG corridor at 3:33 AM, one flickering tube light, a young woman frozen in dread, cinematic cold blue shadows",
-  "commons:Close-up of a phone glowing in a dark shared room, a blank chat screen with an implied typing indicator but no visible text, trembling hand, eerie light",
-  "commons:A narrow corridor leading to a closed bathroom door, faint anklet-shaped shadow near the floor, unsettling stillness, Indian PG details",
-  "commons:A frightened woman listening beside her bed, phone light on her face, shadow stretching behind her, cinematic horror framing",
-  "commons:Sudden darkness in the corridor, a barely visible silhouette behind a half-open door, suspended breath, deep black and cold grey palette",
-  "commons:An old toy music box on a hostel desk at dawn, lid slowly open, pale winter light through barred window, lingering ghostly mood"
+  "file:content/img/song270/0.jpg",
+  "file:content/img/song270/1.jpg",
+  "file:content/img/song270/2.jpg",
+  "file:content/img/song270/3.jpg",
+  "file:content/img/song270/4.jpg",
+  "file:content/img/song270/5.jpg"
  ],
  "imgLook": "eerie horror film still, dark teal-green night, single practical light (diya, phone torch, flickering tube light), mist, empty doorway in background, unsettling, crushed blacks",
  "fx": {
