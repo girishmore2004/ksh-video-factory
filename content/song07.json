@@ -83,5 +83,10 @@
   "file:content/img/song07/3.jpg"
  ],
  "cta": "बारिश में किसके साथ भीगना है? टैग करो",
- "scenes": []
+ "scenes": [],
+ "clipFrames": {
+  "0": 86,
+  "3": 86
+ },
+ "clipDir": "song07"
 }
