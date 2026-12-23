@@ -452,5 +452,19 @@
   "title": "🎬 Video 28: Ghatotkach",
   "vibe": "fast",
   "ai": true
+ },
+ {
+  "file": "v035.json",
+  "type": "song",
+  "title": "🎬 Video 35: Payo Ji (पायो जी)",
+  "vibe": "slow",
+  "ai": true
+ },
+ {
+  "file": "v036.json",
+  "type": "song",
+  "title": "🎬 Video 36: Veer Ras: The Flame of Sacrifice (बलिदान की ज्वाला)",
+  "vibe": "fast",
+  "ai": true
  }
 ]

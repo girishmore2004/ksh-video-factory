@@ -1,0 +1,214 @@
+{
+ "title": "🎬 Video 35: Payo Ji (पायो जी)",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "female",
+ "fileName": "video-035-payo-ji-itihaas",
+ "songTitle": "पायो जी",
+ "songEn": "Payo Ji",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 86,
+ "key": "D minor",
+ "duration": 84,
+ "lang": "hi",
+ "vibe": "slow",
+ "genre": "itihaas",
+ "caption": "devotional Indian folk fusion, ektara, harmonium, manjira, tanpura drone, soulful female vocal, rising choir, peaceful yet powerful",
+ "captionFull": true,
+ "lyrics": "[Hook - devotional]\nपायो जी मैं राम रतन\nकृष्ण संग संग\n\n[Intro - spoken]\nपायो जी मैं राम रतन\n\n[Verse - soft]\nकुंडी के घर में जन्मी, राजघराने की बेटी\nश्रृंगार किया, मुरलीधर के नाम समर्पित\nचांदी की पायल, घुंघरू की खनक\nचित्तौड़ के दरबार में, रोज़ नई कहानी\n\n[Chorus - devotional]\nपायो जी मैं राम रतन\nकृष्ण संग संग\nपायो जी मैं राम रतन\nमेरा ही मन\n\n[Bridge - powerful]\nबोलो राधे, कान्हा सुने\nमीरा की पुकार, अमर धुन\n\n[Chorus - devotional]\nपायो जी मैं राम रतन\nकृष्ण संग संग\nपायो जी मैं राम रतन\nमेरा ही मन",
+ "lines": [
+  {
+   "hi": "पायो जी मैं राम रतन",
+   "sec": "Chorus",
+   "img": -1,
+   "ro": "payo ji main ram ratan"
+  },
+  {
+   "hi": "कृष्ण संग संग",
+   "sec": "Chorus",
+   "img": -1,
+   "ro": "krishna sang sang"
+  },
+  {
+   "hi": "पायो जी मैं राम रतन",
+   "sec": "Intro",
+   "img": -1,
+   "ro": "payo ji main ram ratan"
+  },
+  {
+   "hi": "कुंडी के घर में जन्मी, राजघराने की बेटी",
+   "sec": "Verse",
+   "img": -1,
+   "ro": "kundi ke ghar mein janhi, rajgharane ki beti"
+  },
+  {
+   "hi": "श्रृंगार किया, मुरलीधर के नाम समर्पित",
+   "sec": "Verse",
+   "img": -1,
+   "ro": "shringar kiya, murli dhare ke naam samarpit"
+  },
+  {
+   "hi": "चांदी की पायल, घुंघरू की खनक",
+   "sec": "Verse",
+   "img": -1,
+   "ro": "chandi ki payal, ghungaru ki khank"
+  },
+  {
+   "hi": "चित्तौड़ के दरबार में, रोज़ नई कहानी",
+   "sec": "Verse",
+   "img": -1,
+   "ro": "chitto ke darbar mein, roz nai kahani"
+  },
+  {
+   "hi": "पायो जी मैं राम रतन",
+   "sec": "Chorus",
+   "img": -1,
+   "ro": "payo ji main ram ratan"
+  },
+  {
+   "hi": "कृष्ण संग संग",
+   "sec": "Chorus",
+   "img": -1,
+   "ro": "krishna sang sang"
+  },
+  {
+   "hi": "पायो जी मैं राम रतन",
+   "sec": "Chorus",
+   "img": -1,
+   "ro": "payo ji main ram ratan"
+  },
+  {
+   "hi": "मेरा ही मन",
+   "sec": "Chorus",
+   "img": -1,
+   "ro": "mera hi man"
+  },
+  {
+   "hi": "बोलो राधे, कान्हा सुने",
+   "sec": "Bridge",
+   "img": -1,
+   "ro": "bolo radhe, kanha sune"
+  },
+  {
+   "hi": "मीरा की पुकार, अमर धुन",
+   "sec": "Bridge",
+   "img": -1,
+   "ro": "meera ki paak, amar dhun"
+  },
+  {
+   "hi": "पायो जी मैं राम रतन",
+   "sec": "Chorus",
+   "img": -1,
+   "ro": "payo ji main ram ratan"
+  },
+  {
+   "hi": "कृष्ण संग संग",
+   "sec": "Chorus",
+   "img": -1,
+   "ro": "krishna sang sang"
+  },
+  {
+   "hi": "पायो जी मैं राम रतन",
+   "sec": "Chorus",
+   "img": -1,
+   "ro": "payo ji main ram ratan"
+  },
+  {
+   "hi": "मेरा ही मन",
+   "sec": "Chorus",
+   "img": -1,
+   "ro": "mera hi man"
+  }
+ ],
+ "hl": "पायो",
+ "pov": "POV: मीराबाई के आँगन में",
+ "img": [],
+ "hero": "Mirabai: Traditional Rajput noblewoman attire: heavy silver jewelry, nose ring, bangles, flowing sarees or lehengas, bindi, sindoor, reflecting her royal Rathore lineage, fully clothed in era-correct attire",
+ "heroName": "मीराबाई",
+ "depictSymbols": false,
+ "eraLook": "16th-century Rajasthan: woman in modest Rajasthani poshak and odhni, ektara, Chittor/Mewar palaces, temple courtyard, peacocks",
+ "facts": {
+  "subject": "Mirabai",
+  "mode": "devotion",
+  "confirmed": [
+   "Mirabai was born in 1498 into a Rathore Rajput royal family in Kudki, Rajasthan",
+   "She married Bhoj Raj, crown prince of Mewar, in 1516",
+   "Her husband Bhoj Raj died of battle wounds in 1521",
+   "Rana Sanga (father-in-law) died days after defeat at Battle of Khanwa (1527) against Babur",
+   "After Rana Sanga's death, Vikram Singh became ruler of Mewar",
+   "Legends state Mirabai's in-laws persecuted her for her devotion to Krishna",
+   "Millions of devotional hymns are attributed to Mirabai, but only a few hundred are considered authentic by scholars"
+  ],
+  "legends": [
+   "When in-laws tried to kill her with poison, she tied a sacred thread on Krishna's murti and was saved by divine intervention",
+   "In some versions, a basket of snakes sent by in-laws turned into a Krishna idol or garland of flowers",
+   "Vikram Singh allegedly asked Mirabai to drown herself; she floated on water unharmed",
+   "According to popular legend, Mughal Emperor Akbar and Tansen visited Mirabai and she received a pearl necklace (scholars doubt this as Tansen joined Akbar's court in 1562, 15 years after Mirabai's death)",
+   "In her last years, Mirabai lived in Dwarka or Vrindavan and miraculously disappeared by merging into a Krishna idol after being poisoned by her brother-in-law in 1547"
+  ],
+  "avoid": [
+   "Specific dialogue or letters between historical figures",
+   "Exact dates of persecution attempts beyond the legends",
+   "Claim that Ravidas was her guru (no corroborating evidence)",
+   "Portraying persecution as purely religious/social; treat it as likely political chaos between Rajputs and Mughals",
+   "Inventing new conversations, relationships or battle details",
+   "Treating legends as historical fact (use 'कहते हैं…' framing only)"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Meera"
+ },
+ "sceneTitles": [
+  "चित्रकूट हिल्स",
+  "मन्दिर आँगन",
+  "राजा भोजराज",
+  "कृष्ण मूरत"
+ ],
+ "imgLook": "epic ancient Indian battlefield and royal forts, painterly cinematic realism, dust storms, burning torches, golden hour and fire glow, armour, chariots, flags, low-angle heroic framing, dramatic clouds",
+ "fx": {
+  "grade": "#ff6a00",
+  "gradeA": 0.22,
+  "gradeMode": "color",
+  "sat": 0.9,
+  "bright": 0.9,
+  "grain": 0.12,
+  "chroma": true,
+  "particles": "embers",
+  "text": "slam",
+  "fonts": [
+   "'Rozha One'",
+   "'Khand'"
+  ],
+  "acc": "#FF8A00",
+  "ink": "#FFF3DC",
+  "cut": 4,
+  "punch": 0.06
+ },
+ "cta": "कौन है तेरा भगवान? Comment करो",
+ "theme": 0,
+ "category": "itihaas",
+ "scenes": [],
+ "yt": {
+  "tags": [
+   "meera bai history",
+   "meera bai ki kahani",
+   "bhakti sangeet",
+   "hindu devotional music",
+   "mirabai krishna",
+   "16th century india",
+   "bhakti movement",
+   "meera bai bhajan",
+   "krishna bhakti",
+   "rajasthan history"
+  ],
+  "title": "मीराबाई की भक्ति 🔥 | Payo Ji Kahani | Epic Hindi Song",
+  "description": "मीराबाई: devotion that survived persecution | Krishna bhakti | Bhakti saint history in hindi | Mirabai devotional song\n\n📜 Historical note: ye gaana Mirabai ki itihaas-par-aadharit kalpanatmak (creative) prastuti hai.  Many episodes of her life are legend. Source: Wikipedia – Meera",
+  "hashtags": [
+   "#shorts",
+   "#meera",
+   "#bhakti",
+   "#hinduism",
+   "#indianhistory",
+   "#epicsong"
+  ],
+  "playlist": "Kya Scene Hai? · Itihaas Ki Kahaniyan (Epic Songs)"
+ }
+}
