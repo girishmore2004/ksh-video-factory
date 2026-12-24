@@ -1,0 +1,219 @@
+{
+ "title": "🎬 Video 37: Veeron Ki Rani (वीरों की रानी)",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "female",
+ "fileName": "video-037-veeron-ki-rani-itihaas",
+ "songTitle": "वीरों की रानी",
+ "songEn": "Veeron Ki Rani",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 92,
+ "key": "E minor",
+ "duration": 87,
+ "lang": "hi",
+ "vibe": "normal",
+ "genre": "itihaas",
+ "caption": "inspiring Indian folk-orchestral anthem, shehnai, dholak, strings, warm powerful female vocal, uplifting chorus, grand ending",
+ "captionFull": true,
+ "lyrics": "[Hook - anthemic]\nआजादी की रानी\nमंदिरों की रानी\n\n[Intro - spoken]\nछोटी उमर में विधवा\nमहेश्वर के किनारे\n\n[Verse]\nचन्दी के घर बेटी हुई\nमल्हार राव ने देखा\nकुंहेर के किले का शोर\nपति गया युद्ध में\nविधवा हुई जवानी में\n\n[Chorus - anthemic]\nआजादी की रानी\nमंदिरों की रानी\nनारी की शौर्य गाथा\nबनाया इतिहास हमारा\n\n[Bridge - soft]\nजिया तो जीकर दिखाया\nनहीं गई आग्नेय राह में\n\n[Chorus - anthemic]\nआजादी की रानी\nमंदिरों की रानी\nनारी की शौर्य गाथा\nबनाया इतिहास हमारा",
+ "lines": [
+  {
+   "hi": "आजादी की रानी",
+   "sec": "Chorus",
+   "img": -1,
+   "ro": "aajadi ki rani"
+  },
+  {
+   "hi": "मंदिरों की रानी",
+   "sec": "Chorus",
+   "img": -1,
+   "ro": "mandiron ki rani"
+  },
+  {
+   "hi": "छोटी उमर में विधवा",
+   "sec": "Intro",
+   "img": -1,
+   "ro": "choti Umar ma vidhava"
+  },
+  {
+   "hi": "महेश्वर के किनारे",
+   "sec": "Intro",
+   "img": -1,
+   "ro": "maheshwar ke kinare"
+  },
+  {
+   "hi": "चन्दी के घर बेटी हुई",
+   "sec": "Verse",
+   "img": -1,
+   "ro": "chandi ke ghar beti hui"
+  },
+  {
+   "hi": "मल्हार राव ने देखा",
+   "sec": "Verse",
+   "img": -1,
+   "ro": "malhar rao ne dekha"
+  },
+  {
+   "hi": "कुंहेर के किले का शोर",
+   "sec": "Verse",
+   "img": -1,
+   "ro": "kuhner ke kilhe ka shor"
+  },
+  {
+   "hi": "पति गया युद्ध में",
+   "sec": "Verse",
+   "img": -1,
+   "ro": "pati gaya yudh mein"
+  },
+  {
+   "hi": "विधवा हुई जवानी में",
+   "sec": "Verse",
+   "img": -1,
+   "ro": "vidhava hui jawani mein"
+  },
+  {
+   "hi": "आजादी की रानी",
+   "sec": "Chorus",
+   "img": -1,
+   "ro": "aajadi ki rani"
+  },
+  {
+   "hi": "मंदिरों की रानी",
+   "sec": "Chorus",
+   "img": -1,
+   "ro": "mandiron ki rani"
+  },
+  {
+   "hi": "नारी की शौर्य गाथा",
+   "sec": "Chorus",
+   "img": -1,
+   "ro": "nari ki shourya gatha"
+  },
+  {
+   "hi": "बनाया इतिहास हमारा",
+   "sec": "Chorus",
+   "img": -1,
+   "ro": "banaya itihas hamara"
+  },
+  {
+   "hi": "जिया तो जीकर दिखाया",
+   "sec": "Bridge",
+   "img": -1,
+   "ro": "jia to jikar dikhaya"
+  },
+  {
+   "hi": "नहीं गई आग्नेय राह में",
+   "sec": "Bridge",
+   "img": -1,
+   "ro": "nahi gayi agney raah mein"
+  },
+  {
+   "hi": "आजादी की रानी",
+   "sec": "Chorus",
+   "img": -1,
+   "ro": "aajadi ki rani"
+  },
+  {
+   "hi": "मंदिरों की रानी",
+   "sec": "Chorus",
+   "img": -1,
+   "ro": "mandiron ki rani"
+  },
+  {
+   "hi": "नारी की शौर्य गाथा",
+   "sec": "Chorus",
+   "img": -1,
+   "ro": "nari ki shourya gatha"
+  },
+  {
+   "hi": "बनाया इतिहास हमारा",
+   "sec": "Chorus",
+   "img": -1,
+   "ro": "banaya itihas hamara"
+  }
+ ],
+ "hl": "वीरों की रानी",
+ "pov": "POV: रानी 21वर्ष की, तलवार थामे किले पर",
+ "img": [],
+ "hero": "Ahilyabai Holkar: traditional Marathi Maharashtrian saree, modest jewelry, regal yet approachable demeanor, often depicted with a temple or ghat; Malhar Rao Holkar: military commander attire, armor, royal Maratha regalia, fully clothed in era-correct attire",
+ "heroName": "आहिल्या बाई",
+ "depictSymbols": false,
+ "eraLook": "18th-century Malwa: white saree, Maheshwar ghats on the Narmada, temples, handloom, lamps",
+ "facts": {
+  "subject": "Ahilyabai Holkar",
+  "mode": "legacy",
+  "confirmed": [
+   "Born on 31 May 1725 in Chandi village, Maharashtra, to a Marathi Dhangar family",
+   "Married Khanderao Holkar in 1733 at a young age (7-8 years)",
+   "Widowed at age 29 when Khanderao died during the siege of Kumher Fort in 1754",
+   "Faced pressure to commit sati but chose to live at her father-in-law Malhar Rao's urging",
+   "Became de facto ruler of the Holkar dynasty in 1767 after son Male Rao's death, with Tukoji Rao as Subedar",
+   "Commissioned temples, ghats, pathasalas and dharmashalas across India; rebuilt Kashi Vishwanath Temple in Varanasi"
+  ],
+  "legends": [
+   "Legend of Malhar Rao Holkar spotting young Ahilyabai at a temple service and arranging her marriage due to her piety",
+   "Legends of her being an incarnation of Goddess Ahilya or a Sadhvi",
+   "Folk tales of her personally leading armies and winning battles despite being a woman ruler"
+  ],
+  "avoid": [
+   "Invented conversations between Ahilyabai and Khanderao",
+   "Invented letters or quotes from Ahilyabai not present in source text",
+   "Specific battle casualty numbers or detailed battle tactics beyond what is documented",
+   "Claims about her personal religious conversion or atheism",
+   "Relationships or events not supported by the provided research text"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Ahilyabai_Holkar"
+ },
+ "sceneTitles": [
+  "चण्डी गाँव",
+  "कुमेर किला",
+  "मंदिर निर्माण",
+  "धर्मशाला सेवा",
+  "नर्मदा घाट",
+  "राजगादी स्थापना",
+  "शासन दर्शन",
+  "वीरों की स्मृति"
+ ],
+ "imgLook": "epic ancient Indian battlefield and royal forts, painterly cinematic realism, dust storms, burning torches, golden hour and fire glow, armour, chariots, flags, low-angle heroic framing, dramatic clouds",
+ "fx": {
+  "grade": "#ff6a00",
+  "gradeA": 0.22,
+  "gradeMode": "color",
+  "sat": 0.9,
+  "bright": 0.9,
+  "grain": 0.12,
+  "chroma": true,
+  "particles": "embers",
+  "text": "slam",
+  "fonts": [
+   "'Rozha One'",
+   "'Khand'"
+  ],
+  "acc": "#FF8A00",
+  "ink": "#FFF3DC",
+  "cut": 4,
+  "punch": 0.06
+ },
+ "cta": "विरंगना ने इतिहास रचा, उसकी कहानी पर अपना अनुभव साझा करें",
+ "theme": 0,
+ "category": "itihaas",
+ "scenes": [],
+ "yt": {
+  "tags": [
+   "आहिल्या बाई इतिहास",
+   "आहिल्या बाई की कहानी",
+   "18वीं शताब्दी इतिहास",
+   "होलकर महारानी",
+   "वीरों की रानी",
+   "इतिहास गाथा",
+   "मंदिर निर्माण इतिहास",
+   "महिला योद्धा",
+   "इतिhaas गीत",
+   "भारतीय इतिहास"
+  ],
+  "title": "आहिल्या बाई इतिहास | Veeron Ki Rani | 18th Century Queen",
+  "description": "आहिल्या बाई की कहानी | 18th Century Queen history in hindi | Holkar Queen temple building | Veeron Ki Rani kahani\n\n📜 Historical note: ye gaana Ahilyabai Holkar ki itihaas-par-aadharit kalpanatmak (creative) prastuti hai.  Source: Wikipedia – Ahilyabai Holkar",
+  "hashtags": "#shorts #आहिल्या #इतिहास #वीरोंकीरानी #इति_हास #भारतीय_इतिहास",
+  "playlist": "Kya Scene Hai? · Itihaas Ki Kahaniyan (Epic Songs)"
+ }
+}
