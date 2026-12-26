@@ -473,5 +473,12 @@
   "title": "🎬 Video 37: Veeron Ki Rani (वीरों की रानी)",
   "vibe": "normal",
   "ai": true
+ },
+ {
+  "file": "v041.json",
+  "type": "song",
+  "title": "🎬 Video 41: Sahas (साहस)",
+  "vibe": "fast",
+  "ai": true
  }
 ]

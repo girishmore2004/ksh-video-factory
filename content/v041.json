@@ -1,0 +1,222 @@
+{
+ "title": "🎬 Video 41: Sahas (साहस)",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "male",
+ "fileName": "video-041-sahas-itihaas",
+ "songTitle": "साहस",
+ "songEn": "Sahas",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 138,
+ "key": "D minor",
+ "duration": 60,
+ "lang": "hi",
+ "vibe": "fast",
+ "genre": "itihaas",
+ "caption": "emotional cinematic Indian ballad that builds from restrained piano and sarangi to massive drums and choir, expressive heartfelt male vocal, goosebumps climax, soft emotional outro",
+ "captionFull": true,
+ "lyrics": "[Hook - powerful]\nइंकलाब ज़िंदाबाद\nजय हिन्द एकता का संदेश\n\n[Intro - soft]\nसरहद की ठंडी हवा\n\n[Verse - storytelling]\nबंगे की माटी खुशबू\n90 बरस के नौजवान का जुनून\nगोली की आवाज़ शाम को\nलाहौर की अदालत की दीवार\n\n[Build - building energy]\nवक्त बदलता है\nनई उमंग लिए\n\n[Chorus - powerful belting]\nइंकलाब ज़िंदाबाद\nजय हिन्द एकता का संदेश\nआज़ादी की लौ\nतेरे नाम का दीपक\n\n[Break - spoken]\n\n[Chorus - powerful belting]\nइंकलाब ज़िंदाबाद\nजय हिन्द एकता का संदेश\nआज़ादी की लौ\nतेरे नाम का दीपक",
+ "lines": [
+  {
+   "hi": "इंकलाब ज़िंदाबाद",
+   "sec": "Chorus",
+   "img": 0,
+   "ro": "Inqlab zindabad"
+  },
+  {
+   "hi": "जय हिन्द एकता का संदेश",
+   "sec": "Chorus",
+   "img": 0,
+   "ro": "Jai Hind ekta ka sandesh"
+  },
+  {
+   "hi": "सरहद की ठंडी हवा",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Sarhad ki thandi hawa"
+  },
+  {
+   "hi": "बंगे की माटी खुशबू",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Bengi ki mati khushbu"
+  },
+  {
+   "hi": "90 बरस के नौजवान का जुनून",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "90 baar ke naujaavan ka junoon"
+  },
+  {
+   "hi": "गोली की आवाज़ शाम को",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Goli ki avaaz shaam ko"
+  },
+  {
+   "hi": "लाहौर की अदालत की दीवार",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Lahore ki adalat diwar"
+  },
+  {
+   "hi": "वक्त बदलता है",
+   "sec": "Build-up",
+   "img": 2,
+   "ro": "Vakt badalta hai"
+  },
+  {
+   "hi": "नई उमंग लिए",
+   "sec": "Build-up",
+   "img": 2,
+   "ro": "Nai umang liye"
+  },
+  {
+   "hi": "इंकलाब ज़िंदाबाद",
+   "sec": "Chorus",
+   "img": 3,
+   "ro": "Inqlab zindabad"
+  },
+  {
+   "hi": "जय हिन्द एकता का संदेश",
+   "sec": "Chorus",
+   "img": 3,
+   "ro": "Jai Hind ekta ka sandesh"
+  },
+  {
+   "hi": "आज़ादी की लौ",
+   "sec": "Chorus",
+   "img": 3,
+   "ro": "Azadi ki laune"
+  },
+  {
+   "hi": "तेरे नाम का दीपक",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Tere naam ka dipak"
+  },
+  {
+   "hi": "इंकलाब ज़िंदाबाद",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Inqlab zindabad"
+  },
+  {
+   "hi": "जय हिन्द एकता का संदेश",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Jai Hind ekta ka sandesh"
+  },
+  {
+   "hi": "आज़ादी की लौ",
+   "sec": "Chorus",
+   "img": 5,
+   "ro": "Azadi ki laune"
+  },
+  {
+   "hi": "तेरे नाम का दीपक",
+   "sec": "Chorus",
+   "img": 5,
+   "ro": "Tere naam ka dipak"
+  }
+ ],
+ "hl": "इंकलाब",
+ "pov": "POV: क्रांति की आग में जलते सपने",
+ "img": [
+  "file:content/img/v041/0.jpg",
+  "file:content/img/v041/1.jpg",
+  "file:content/img/v041/2.jpg",
+  "file:content/img/v041/3.jpg",
+  "file:content/img/v041/4.jpg",
+  "file:content/img/v041/5.jpg",
+  "file:content/img/v041/6.jpg",
+  "file:content/img/v041/7.jpg"
+ ],
+ "hero": "Bhagat Singh: White kurta-pajama, revolutionary scarf, intense gaze; typical Punjabi Jat Sikh appearance of the late 1920s; Shivaram Rajguru: Simple kurta, tactical positioning attire of HSRA operatives, fully clothed in era-correct attire",
+ "heroName": "भगत सिंह",
+ "depictSymbols": false,
+ "eraLook": "1920s Punjab/Lahore: hat or turban, kurta, printing press, jail bars, morning light; no violence shown",
+ "facts": {
+  "subject": "Shaheed Bhagat Singh",
+  "mode": "sacrifice",
+  "confirmed": [
+   "Bhagat Singh born 27 September 1907 in Banga village, Lyallpur district, Punjab",
+   "Shot dead John P. Saunders on 17 December 1928 in Lahore, mistaking him for James Scott",
+   "Lala Lajpat Rai died on 17 November 1928 after lathi charge by police during Simon Commission protest",
+   "Bhagat Singh and Batukeshwar Dutt bombed Central Legislative Assembly on 8 April 1929",
+   "Bhagat Singh hanged on 23 March 1931 at age 23 in Lahore jail",
+   "Jawaharlal Nehru called him a symbol who vindicated Lala Lajpat Rai's honour"
+  ],
+  "legends": [
+   "Popularly remembered as 'Shaheed-e-Azam' (Great martyr) in Urdu/Punjabi",
+   "Legend of his fearless 'Inquilab Zindabad' slogan becoming a national cry",
+   "Folk tales of his smiling face at the gallows",
+   "Legend that he wrote his final words 'Down with Imperialism' before hanging"
+  ],
+  "avoid": [
+   "Never claim Bhagat Singh personally met or conversed with Lala Lajpat Rai",
+   "Avoid inventing specific dialogue between revolutionaries",
+   "Do not state exact number of bullets beyond confirmed postmortem facts",
+   "Avoid claiming he was the sole founder of HSRA name change",
+   "Do not portray the British officer as purely evil; acknowledge political context",
+   "Never use disputed dates or figures not in the source text"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Bhagat_Singh"
+ },
+ "sceneTitles": [
+  "आज़ादी का सूरज",
+  "बग़ी़यों की माटी",
+  "शहीदी का क्षण",
+  "अमर स्मृति"
+ ],
+ "imgLook": "epic ancient Indian battlefield and royal forts, painterly cinematic realism, dust storms, burning torches, golden hour and fire glow, armour, chariots, flags, low-angle heroic framing, dramatic clouds",
+ "fx": {
+  "grade": "#ff6a00",
+  "gradeA": 0.22,
+  "gradeMode": "color",
+  "sat": 0.9,
+  "bright": 0.9,
+  "grain": 0.12,
+  "chroma": true,
+  "particles": "embers",
+  "text": "slam",
+  "fonts": [
+   "'Rozha One'",
+   "'Khand'"
+  ],
+  "acc": "#FF8A00",
+  "ink": "#FFF3DC",
+  "cut": 4,
+  "punch": 0.06
+ },
+ "cta": "अगर शहीदों को याद करें तो कमेंट में नाम लिखो",
+ "theme": 0,
+ "category": "itihaas",
+ "scenes": [],
+ "yt": {
+  "tags": [
+   "भगत सिंह इतिहास",
+   "भगत सिंह की कहानी",
+   "शहीद भगत सिंह",
+   "23 मार्च 1931",
+   "इंकलाब ज़िंदाबाद",
+   "आज़ादी की कहानी",
+   "स्वतंत्रता संग्राम",
+   "क्रांति गीत",
+   "भारतीय इतिहास",
+   "शहीद स्मृति",
+   "वीर गाथा"
+  ],
+  "title": "भगत सिंह की कहानी 🔥 | Shaheed-e-Azam Hindi Song | Inquilab Zindabad",
+  "description": "भगत सिंह की शहादत की कहानी | Shaheed Bhagat Singh history in hindi | 23 मार्च 1931 को फाँसी | Amar shahid ki kahani\n\n📜 Historical note: ye gaana Shaheed Bhagat Singh ki itihaas-par-aadharit kalpanatmak (creative) prastuti hai.  Source: Wikipedia – Bhagat Singh",
+  "hashtags": [
+   "#shorts",
+   "#भगतसिंह",
+   "#इंकलाबज़िंदाबाद",
+   "#आज़ादी",
+   "#शहीद",
+   "#भारतीयतंत्र"
+  ],
+  "playlist": "Kya Scene Hai? · Itihaas Ki Kahaniyan (Epic Songs)"
+ }
+}
