@@ -1,0 +1,227 @@
+{
+ "title": "🎬 Video 44: Veera (वीरा)",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "male",
+ "fileName": "video-044-veera-itihaas",
+ "songTitle": "वीरा",
+ "songEn": "Veera",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 136,
+ "key": "D minor",
+ "duration": 60,
+ "lang": "hi",
+ "vibe": "fast",
+ "genre": "itihaas",
+ "caption": "veer ras epic, bansuri and strings intro, pakhawaj and nagada build, choir swells, intense expressive male vocal declaiming like a bard, tragic yet proud",
+ "captionFull": true,
+ "lyrics": "[Hook - powerful]\nवीरा, सिंह गया\nवीरा, सिंह गया\n\n[Intro - soft]\nये है वीरता की कहानी\nसिंदूर छूट गया, सिंह गया\n\n[Verse - storytelling]\nकंधे पर डाली, तलवार संग\nसोयी रात सिन्हागढ़ की\nमुगल पहरे, बर्फीली दीवार\nचढ़ा रोए, तेज़ धूप न थी\n\n[Build - building energy]\nढ़ल पड़ी चोटी\nटूटा सहारा\n\n[Chorus - powerful belting]\nवीरा, सिंह गया\nवीरा, सिंह गया\nवीरा, सिंह गया\nवीरा, सिंह गया\n\n[Break - spoken]\n\n[Chorus - powerful belting]\nवीरा, सिंह गया\nवीरा, सिंह गया\nवीरा, सिंह गया\nवीरा, सिंह गया",
+ "lines": [
+  {
+   "hi": "वीरा, सिंह गया",
+   "sec": "Chorus",
+   "img": 0,
+   "ro": "Veera, Singh gaya"
+  },
+  {
+   "hi": "वीरा, सिंह गया",
+   "sec": "Chorus",
+   "img": 0,
+   "ro": "Veera, Singh gaya"
+  },
+  {
+   "hi": "ये है वीरता की कहानी",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Ye hai veerta ki kahani"
+  },
+  {
+   "hi": "सिंदूर छूट गया, सिंह गया",
+   "sec": "Intro",
+   "img": 1,
+   "ro": "Sindoor chhoot gaya, Singh gaya"
+  },
+  {
+   "hi": "कंधे पर डाली, तलवार संग",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Kandhe par dali, talwar sang"
+  },
+  {
+   "hi": "सोयी रात सिन्हागढ़ की",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Soi raat Sinhaagadh ki"
+  },
+  {
+   "hi": "मुगल पहरे, बर्फीली दीवार",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Mugal paarhe, bhoorfili divar"
+  },
+  {
+   "hi": "चढ़ा रोए, तेज़ धूप न थी",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Chadha roe, teez dhup na thi"
+  },
+  {
+   "hi": "ढ़ल पड़ी चोटी",
+   "sec": "Build-up",
+   "img": 2,
+   "ro": "Dhal padi chotii"
+  },
+  {
+   "hi": "टूटा सहारा",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Tuta sahara"
+  },
+  {
+   "hi": "वीरा, सिंह गया",
+   "sec": "Chorus",
+   "img": 3,
+   "ro": "Veera, Singh gaya"
+  },
+  {
+   "hi": "वीरा, सिंह गया",
+   "sec": "Chorus",
+   "img": 3,
+   "ro": "Veera, Singh gaya"
+  },
+  {
+   "hi": "वीरा, सिंह गया",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Veera, Singh gaya"
+  },
+  {
+   "hi": "वीरा, सिंह गया",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Veera, Singh gaya"
+  },
+  {
+   "hi": "वीरा, सिंह गया",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Veera, Singh gaya"
+  },
+  {
+   "hi": "वीरा, सिंह गया",
+   "sec": "Chorus",
+   "img": 5,
+   "ro": "Veera, Singh gaya"
+  },
+  {
+   "hi": "वीरा, सिंह गया",
+   "sec": "Chorus",
+   "img": 5,
+   "ro": "Veera, Singh gaya"
+  },
+  {
+   "hi": "वीरा, सिंह गया",
+   "sec": "Chorus",
+   "img": 5,
+   "ro": "Veera, Singh gaya"
+  }
+ ],
+ "hl": "वीरा",
+ "pov": "POV: रात की चोटी पर तलवार लिये",
+ "img": [
+  "commons:[object Object]",
+  "commons:[object Object]",
+  "file:content/img/v044/2.jpg",
+  "file:content/img/v044/3.jpg",
+  "file:content/img/v044/4.jpg",
+  "file:content/img/v044/5.jpg",
+  "commons:[object Object]",
+  "commons:[object Object]"
+ ],
+ "hero": "Tanaji Malusare: 17th century Maratha armor, red sash, turban with feathers, riding a horse, fully clothed in era-correct attire",
+ "heroName": "तनाजी मलुसरे",
+ "depictSymbols": false,
+ "eraLook": "17th-century Maratha: white/saffron angarkha, pheta turban, dhal-talwar, Sahyadri hill fort cliffs at night, rope ladders, torches",
+ "facts": {
+  "subject": "Tanaji Malusare",
+  "mode": "sacrifice",
+  "confirmed": [
+   "Tanaji Malusare was a military commander of the Maratha kingdom and a close companion of Shivaji Maharaj",
+   "Tanaji's father's name was Kaloji Malusare",
+   "Tanaji captured the fort of Singhad (Sinhagad) from the Mughals",
+   "Tanaji lost his life during the recapture of the fort of Sinhagad",
+   "After Tanaji's death, Shivaji Maharaj famously said, 'Gad aala pan sinh gela' (We won the fort but we lost the lion)"
+  ],
+  "legends": [
+   "Tulsidas wrote a powada describing Tanaji's heroics and sacrifice",
+   "The monitor-lizard rope story is a popular legend and must be referenced only as 'kahein hain' (they say/legend)"
+  ],
+  "avoid": [
+   "Invented conversations between Tanaji and Shivaji",
+   "Invented letters or quotes from Tanaji",
+   "Specific battle casualty numbers not in the text",
+   "Relationship details not mentioned in source",
+   "Claiming the monitor-lizard rope story as factual history"
+  ],
+  "source": "https://en.wikipedia.org/wiki/Tanaji_Malusare"
+ },
+ "sceneTitles": [
+  "सिन्हागढ़ रात",
+  "चढ़ाई का रोमाँ",
+  "सिंह गया",
+  "राजगीर सुबह",
+  "स्मारक पर श्रद्धांजलि",
+  "वीरता की याद",
+  "शिवाजी का एहसास",
+  "साहित्य की अमरता"
+ ],
+ "imgLook": "epic ancient Indian battlefield and royal forts, painterly cinematic realism, dust storms, burning torches, golden hour and fire glow, armour, chariots, flags, low-angle heroic framing, dramatic clouds",
+ "fx": {
+  "grade": "#ff6a00",
+  "gradeA": 0.22,
+  "gradeMode": "color",
+  "sat": 0.9,
+  "bright": 0.9,
+  "grain": 0.12,
+  "chroma": true,
+  "particles": "embers",
+  "text": "slam",
+  "fonts": [
+   "'Rozha One'",
+   "'Khand'"
+  ],
+  "acc": "#FF8A00",
+  "ink": "#FFF3DC",
+  "cut": 4,
+  "punch": 0.06
+ },
+ "cta": "वीरों को याद करो, Comment करो",
+ "theme": 1,
+ "category": "itihaas",
+ "scenes": [],
+ "yt": {
+  "tags": [
+   "Tanaji Malusare history",
+   "Tanaji ki kahani",
+   "Sinhagad fort history",
+   "Maratha history hindi",
+   "Veer Ras hindi song",
+   "17वीं शताब्दी इतिहास",
+   "Tanaji Malusare song",
+   "Indian warrior song",
+   "Shivaji Maharaj Tanaji",
+   "वीर गाथा"
+  ],
+  "title": "Tanaji Malusare | वीर तेरा बलिदान अमर 🔥",
+  "description": "Tanaji Malusare | 17वीं शताब्दी की वीर गाथा | Sinhagad fort battle history in hindi | Tanaji ki kahani | Watch the epic ballad of the lion of Maratha empire\n\n📜 Historical note: ye gaana Tanaji Malusare ki itihaas-par-aadharit kalpanatmak (creative) prastuti hai.  The monitor-lizard rope story is a legend. Source: Wikipedia – Tanaji Malusare",
+  "hashtags": [
+   "#shorts",
+   "#TanajiMalusare",
+   "#SinhagadFort",
+   "#Itihaas",
+   "#Mahabharat",
+   "#IndianHistory"
+  ],
+  "playlist": "Kya Scene Hai? · Itihaas Ki Kahaniyan (Epic Songs)"
+ }
+}
