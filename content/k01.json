@@ -167,12 +167,12 @@
  "img": [
   "commons:Gappu the cute baby elephant smiling and holding a big green leaf umbrella over his head with his trunk in light rain, happy face, rainbow colours, close-up",
   "commons:Gappu the baby elephant walking happily through a bright colourful Indian jungle village path holding a big green leaf umbrella, sunny with a few clouds",
-  "commons:dark cute cartoon clouds rumbling over the jungle and rain starting, a small white bunny rabbit with a blue bow (Tuktuk) wet and sad under a small bush",
+  "file:content/img/k01/2.jpg",
   "commons:a tiny brown sparrow (Chinki) with wet feathers shivering on a branch, and a small green tortoise (Dheemu) walking slowly in the rain beside a pond, cute",
   "commons:Gappu the baby elephant calling his friends with his trunk raised, kind smile, big green leaf umbrella, rain around, warm and friendly",
   "commons:Gappu sharing: the bunny under the big leaf umbrella, the sparrow sheltering under Gappu's big ear, the tortoise under his curled trunk, all smiling in the rain",
-  "commons:Gappu and his three animal friends laughing together, all dry, rain stopping, drops sparkling, joyful",
-  "commons:Gappu and his friends looking at a big bright rainbow over the pond after the rain, sunshine, happy ending"
+  "file:content/img/k01/6.jpg",
+  "file:content/img/k01/7.jpg"
  ],
  "hero": "Gappu: an ORIGINAL cute baby elephant cartoon character, light blue-grey skin, very big round ears with pink inside, big shiny brown eyes, tiny tuft of hair on the head, wearing a small yellow cap and a red scarf",
  "heroName": "गप्पू हाथी",
@@ -205,7 +205,7 @@
   "gradeMode": "soft-light",
   "sat": 1.2,
   "bright": 1.05,
-  "grain": 0.0,
+  "grain": 0,
   "particles": "emoji",
   "text": "bouncy",
   "fonts": [
