@@ -1,0 +1,251 @@
+{
+ "title": "🧒 Kids sample: Gappu Haathi",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "female",
+ "fileName": "video-K01-gappu-haathi-kids",
+ "songTitle": "गप्पू हाथी",
+ "songEn": "गप्पू हाथी और बारिश की छतरी ☔🐘 | Hindi Kids Song | बाँटना सीखो",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 104,
+ "key": "D minor",
+ "duration": 80,
+ "lang": "hi",
+ "vibe": "fast",
+ "genre": "family",
+ "caption": "cheerful Hindi nursery-rhyme style kids song, bright ukulele, xylophone, claps, light dholak, playful flute, simple catchy melody, warm sweet female lead singing slowly with very clear Hindi diction, happy kids chorus repeating the hook, gentle rain sound effects",
+ "captionFull": true,
+ "lyrics": "[Chorus - anthemic]\nगप्पू हाथी, छतरी वाला!\nबड़े कान, दिल भी बड़ा!\n\n[Intro - spoken]\nजंगल में था नन्हा गप्पू, पीली टोपी लाल रुमाल\nबड़ा सा पत्ता छतरी बनाई, चलता था वो मस्त चाल\n\n[Verse - storytelling]\nकाले बादल गड़गड़ आए, टप-टप गिरने लगा पानी\nटुकटुक खरगोश भीग गया, बोला कहाँ जाऊँ रानी\nचिंकी चिड़िया काँप रही थी, पंख हो गए गीले\nधीमू कछुआ धीरे-धीरे, आया मेंढक के टीले\n\n[Build - building energy]\nगप्पू बोला आओ दोस्तों, मेरे पास है जगह\nछोटी छतरी, बड़ा दिल, बाँटेंगे हर तरह\n\n[Chorus - anthemic]\nगप्पू हाथी, छतरी वाला!\nबड़े कान, दिल भी बड़ा!\nरिमझिम-रिमझिम बारिश आई!\nगप्पू हाथी, छतरी वाला!\n\n[Verse - storytelling]\nपत्ते के नीचे टुकटुक, कान के नीचे चिंकी\nसूँड़ उठा के धीमू को, दी छतरी एक झलक की\nसब सूखे सब खुश हुए, हँसे खिलखिल सारे\nबारिश थमी, इंद्रधनुष, चमके रंग प्यारे\n\n[Bridge - powerful belting]\nजो बाँटे वो सबसे प्यारा, ये है सीधी बात\nगप्पू जैसा दिल रखो, दोस्त रहें सदा साथ\n\n[Chorus - anthemic]\nगप्पू हाथी, छतरी वाला!\nबड़े कान, दिल भी बड़ा!\nरिमझिम-रिमझिम बारिश आई!\nगप्पू हाथी, छतरी वाला!",
+ "lines": [
+  {
+   "hi": "गप्पू हाथी, छतरी वाला!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Gappu haathi, chhatri waala!"
+  },
+  {
+   "hi": "बड़े कान, दिल भी बड़ा!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Bade kaan, dil bhi bada!"
+  },
+  {
+   "hi": "जंगल में था नन्हा गप्पू, पीली टोपी लाल रुमाल",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Jangal mein tha nanha Gappu, peeli topi laal rumaal"
+  },
+  {
+   "hi": "बड़ा सा पत्ता छतरी बनाई, चलता था वो मस्त चाल",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Bada sa patta chhatri banaayi, chalta tha vo mast chaal"
+  },
+  {
+   "hi": "काले बादल गड़गड़ आए, टप-टप गिरने लगा पानी",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Kaale baadal gadgad aaye, tap-tap girne laga paani"
+  },
+  {
+   "hi": "टुकटुक खरगोश भीग गया, बोला कहाँ जाऊँ रानी",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Tuktuk khargosh bheeg gaya, bola kahaan jaaoon raani"
+  },
+  {
+   "hi": "चिंकी चिड़िया काँप रही थी, पंख हो गए गीले",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Chinki chidiya kaanp rahi thi, pankh ho gaye geele"
+  },
+  {
+   "hi": "धीमू कछुआ धीरे-धीरे, आया मेंढक के टीले",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Dheemu kachhua dheere-dheere, aaya mendhak ke teele"
+  },
+  {
+   "hi": "गप्पू बोला आओ दोस्तों, मेरे पास है जगह",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Gappu bola aao doston, mere paas hai jagah"
+  },
+  {
+   "hi": "छोटी छतरी, बड़ा दिल, बाँटेंगे हर तरह",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Chhoti chhatri, bada dil, baantenge har tarah"
+  },
+  {
+   "hi": "गप्पू हाथी, छतरी वाला!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Gappu haathi, chhatri waala!"
+  },
+  {
+   "hi": "बड़े कान, दिल भी बड़ा!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Bade kaan, dil bhi bada!"
+  },
+  {
+   "hi": "रिमझिम-रिमझिम बारिश आई!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Rimjhim-rimjhim baarish aayi!"
+  },
+  {
+   "hi": "गप्पू हाथी, छतरी वाला!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Gappu haathi, chhatri waala!"
+  },
+  {
+   "hi": "पत्ते के नीचे टुकटुक, कान के नीचे चिंकी",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Patte ke neeche Tuktuk, kaan ke neeche Chinki"
+  },
+  {
+   "hi": "सूँड़ उठा के धीमू को, दी छतरी एक झलक की",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Soond utha ke Dheemu ko, di chhatri ek jhalak ki"
+  },
+  {
+   "hi": "सब सूखे सब खुश हुए, हँसे खिलखिल सारे",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Sab sookhe sab khush hue, hanse khilkhil saare"
+  },
+  {
+   "hi": "बारिश थमी, इंद्रधनुष, चमके रंग प्यारे",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Baarish thami, indradhanush, chamke rang pyaare"
+  },
+  {
+   "hi": "जो बाँटे वो सबसे प्यारा, ये है सीधी बात",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Jo baante vo sabse pyaara, ye hai seedhi baat"
+  },
+  {
+   "hi": "गप्पू जैसा दिल रखो, दोस्त रहें सदा साथ",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Gappu jaisa dil rakho, dost rahein sada saath"
+  },
+  {
+   "hi": "गप्पू हाथी, छतरी वाला!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Gappu haathi, chhatri waala!"
+  },
+  {
+   "hi": "बड़े कान, दिल भी बड़ा!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Bade kaan, dil bhi bada!"
+  },
+  {
+   "hi": "रिमझिम-रिमझिम बारिश आई!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Rimjhim-rimjhim baarish aayi!"
+  },
+  {
+   "hi": "गप्पू हाथी, छतरी वाला!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Gappu haathi, chhatri waala!"
+  }
+ ],
+ "hl": "गप्पू",
+ "pov": "बच्चों, बारिश में गप्पू ने क्या किया? 🐘☔",
+ "img": [
+  "commons:Gappu the cute baby elephant smiling and holding a big green leaf umbrella over his head with his trunk in light rain, happy face, rainbow colours, close-up",
+  "commons:Gappu the baby elephant walking happily through a bright colourful Indian jungle village path holding a big green leaf umbrella, sunny with a few clouds",
+  "commons:dark cute cartoon clouds rumbling over the jungle and rain starting, a small white bunny rabbit with a blue bow (Tuktuk) wet and sad under a small bush",
+  "commons:a tiny brown sparrow (Chinki) with wet feathers shivering on a branch, and a small green tortoise (Dheemu) walking slowly in the rain beside a pond, cute",
+  "commons:Gappu the baby elephant calling his friends with his trunk raised, kind smile, big green leaf umbrella, rain around, warm and friendly",
+  "commons:Gappu sharing: the bunny under the big leaf umbrella, the sparrow sheltering under Gappu's big ear, the tortoise under his curled trunk, all smiling in the rain",
+  "commons:Gappu and his three animal friends laughing together, all dry, rain stopping, drops sparkling, joyful",
+  "commons:Gappu and his friends looking at a big bright rainbow over the pond after the rain, sunshine, happy ending"
+ ],
+ "hero": "Gappu: an ORIGINAL cute baby elephant cartoon character, light blue-grey skin, very big round ears with pink inside, big shiny brown eyes, tiny tuft of hair on the head, wearing a small yellow cap and a red scarf",
+ "heroName": "गप्पू हाथी",
+ "depictSymbols": false,
+ "eraLook": "bright colourful Indian jungle village for kids: big green banyan tree, pond with lotus, small mud huts with red roofs, rainbow, puffy clouds, soft rain drops; cute preschool 3D cartoon, rounded shapes, pastel and bright colours, nothing scary",
+ "facts": {
+  "subject": "Gappu",
+  "mode": "fiction",
+  "source": "https://en.wikipedia.org/wiki/",
+  "confirmed": [
+   "मूल काल्पनिक बाल-कहानी — Kya Scene Hai? Kids"
+  ],
+  "legends": [],
+  "avoid": []
+ },
+ "sceneTitles": [
+  "गप्पू की छतरी",
+  "जंगल की सैर",
+  "बारिश आई",
+  "भीगे दोस्त",
+  "आओ दोस्तों",
+  "सबको जगह",
+  "सब ख़ुश",
+  "इंद्रधनुष"
+ ],
+ "imgLook": "cute preschool 3D cartoon animation style, soft rounded shapes, bright pastel colours, big expressive eyes, soft daylight, friendly and safe",
+ "fx": {
+  "grade": "#ffd27a",
+  "gradeA": 0.1,
+  "gradeMode": "soft-light",
+  "sat": 1.2,
+  "bright": 1.05,
+  "grain": 0.0,
+  "particles": "emoji",
+  "text": "bouncy",
+  "fonts": [
+   "'Yatra One'",
+   "'Hind'"
+  ],
+  "acc": "#FF8A00",
+  "ink": "#FFFFFF",
+  "cut": 5
+ },
+ "cta": "तुम भी अपने दोस्तों के साथ चीज़ें बाँटते हो? 👇",
+ "theme": 2,
+ "category": "family",
+ "scenes": [],
+ "yt": {
+  "title": "गप्पू हाथी और बारिश की छतरी ☔🐘 | Hindi Kids Song | बाँटना सीखो",
+  "tags": [
+   "Hindi kids song",
+   "bachon ke gaane",
+   "Hindi rhymes",
+   "elephant song for kids",
+   "baarish song",
+   "kids story hindi",
+   "moral story for kids",
+   "sharing song",
+   "cartoon song hindi",
+   "Gappu Haathi"
+  ],
+  "hashtags": [
+   "#KidsSong",
+   "#HindiRhymes",
+   "#BachonKeGaane",
+   "#MoralStory",
+   "#GappuHaathi"
+  ],
+  "playlist": "Mahabharat & Ramayan Ki Kahaniyan",
+  "description": "नन्हा गप्पू हाथी बारिश में अपनी पत्ते वाली छतरी और बड़े कान दोस्तों के साथ बाँटता है ☔🐘 — बच्चों के लिए बाँटने की सीख वाला गाना।\nHindi kids song & story — sharing is caring.\nOriginal characters & song by Kya Scene Hai?\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
+ },
+ "imgExplicit": true,
+ "packId": "gappu_chhatri",
+ "style3d": true,
+ "madeForKids": true
+}
