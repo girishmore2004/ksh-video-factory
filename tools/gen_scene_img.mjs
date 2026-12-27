@@ -4,6 +4,7 @@ process.on("unhandledRejection", (e) => console.log("ignored async error:", Stri
 import fs from "fs"; import { spawnSync } from "child_process";
 const [file, kStr] = process.argv.slice(2), k = +kStr;
 const c = JSON.parse(fs.readFileSync("content/" + file, "utf8")), item = (c.img || [])[k];
+const BADMAX = c.animalCast ? 0.95 : 0.4; // animal-only cartoons: CLIP "shirtless" check misfires on animals; the NSFW check still applies
 if (!item) { console.log("no image", k); process.exit(0); }
 const shot = item.slice(item.indexOf(":") + 1);
 if (item.startsWith("file:")) { console.log("scene", k, "already has an HQ image"); if (process.env.CLIPS) { fs.mkdirSync("imgout", { recursive: true }); await makeClip(item.slice(5)); } process.exit(0); }
@@ -26,8 +27,8 @@ for (const sp of ["Tongyi-MAI/Z-Image-Turbo", "mrfakename/Z-Image-Turbo"]) {
       if (v.status !== 0 && !v.stdout) console.log("checker error:", (v.stderr || "").slice(-400));
       const j = JSON.parse((v.stdout || "{}").trim().split("\n").pop() || "{}");
       console.log(`image ${k} from ${sp}: nsfw ${(j.nsfw ?? -1).toFixed?.(2)} bad ${(j.bad ?? -1).toFixed?.(2)} match ${(j.match ?? -1).toFixed?.(2)}`);
-      if (j.nsfw < 0.25 && j.bad < 0.4 && j.match > 0.25) { console.log("✓ accepted"); if (process.env.CLIPS) await makeClip(out); process.exit(0); }
-      if (j.nsfw < 0.25 && j.bad < 0.4 && (!bestSafe || j.match > bestSafe.m)) bestSafe = { m: j.match, b: fs.readFileSync(out) };
+      if (j.nsfw < 0.25 && j.bad < BADMAX && j.match > 0.25) { console.log("✓ accepted"); if (process.env.CLIPS) await makeClip(out); process.exit(0); }
+      if (j.nsfw < 0.25 && j.bad < BADMAX && (!bestSafe || j.match > bestSafe.m)) bestSafe = { m: j.match, b: fs.readFileSync(out) };
       fs.unlinkSync(out); console.log("✗ rejected, retry");
     } catch (e) { console.log(`${sp} try ${t + 1}: ${String(e.message || e).slice(0, 160)}`); }
   }
