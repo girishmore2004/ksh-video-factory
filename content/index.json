@@ -487,5 +487,12 @@
   "title": "🎬 Video 44: Veera (वीरा)",
   "vibe": "fast",
   "ai": true
+ },
+ {
+  "file": "k01.json",
+  "type": "song",
+  "title": "🧒 Kids sample: Gappu Haathi",
+  "vibe": "fast",
+  "ai": true
  }
 ]
