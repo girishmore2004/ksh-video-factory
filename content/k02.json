@@ -242,5 +242,12 @@
  "madeForKids": true,
  "animalCast": true,
  "ytLane": "kids_song",
- "seed": "sg_gappu_snan"
+ "seed": "sg_gappu_snan",
+ "clipFrames": {
+  "2": 86,
+  "3": 86,
+  "6": 86,
+  "7": 86
+ },
+ "clipDir": "k02"
 }
