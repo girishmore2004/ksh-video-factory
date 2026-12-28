@@ -1,0 +1,184 @@
+{
+ "title": "🧒 Kids story: Bholu Bandar aur Kele ki Chori",
+ "fileName": "kids-story-02-bholu-bandar",
+ "style": "kidsstory",
+ "genre": "family",
+ "category": "family",
+ "style3d": true,
+ "animalCast": true,
+ "hero": "a cheeky little brown monkey with a green cap and a tiny blue vest",
+ "heroName": "भोलू",
+ "eraLook": "cute preschool 3D cartoon animation, Pixar-like rounded shapes, big expressive eyes, bright cheerful colours, soft cinematic lighting, depth of field, mango and banana orchard near a village, Indian setting, nothing scary, all characters fully clothed or animal characters",
+ "imgLook": "cute preschool 3D cartoon animation, Pixar-like rounded shapes, big expressive eyes, bright cheerful colours, soft cinematic lighting, depth of field, mango and banana orchard near a village, Indian setting, nothing scary, all characters fully clothed or animal characters",
+ "facts": {
+  "subject": "Bholu",
+  "mode": "fiction"
+ },
+ "img": [
+  "file:content/img/ks02/0.jpg",
+  "file:content/img/ks02/1.jpg",
+  "file:content/img/ks02/2.jpg",
+  "commons:Close-up of the elephant grandmother's round glasses and kind eyes as she looks down at the monkey, warm lighting ",
+  "file:content/img/ks02/4.jpg",
+  "file:content/img/ks02/5.jpg",
+  "file:content/img/ks02/6.jpg",
+  "file:content/img/ks02/7.jpg"
+ ],
+ "story": [
+  {
+   "lines": [
+    [
+     "narrator",
+     "वन में एक चंचल बंदर रहता था।",
+     "Van mein ek chanchal bandar rehta tha."
+    ],
+    [
+     "bholu",
+     "मैं भोलू हूँ! केलों को चुराना मेरा शौक है।",
+     "Main Bholu ho! Kele churna mera shauk hai."
+    ]
+   ],
+   "title": true
+  },
+  {
+   "lines": [
+    [
+     "narrator",
+     "एक दिन उसने एक पीला केला देखा।",
+     "Ek din usne ek peela kela dekha."
+    ],
+    [
+     "bholu",
+     "उन्हें उठाऊं, कोई देखेगा नहीं।",
+     "Uthaoon, koi dekhega nahi."
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     "narrator",
+     "तभी नानी ने उसे देख लिया।",
+     "Tabi Nani usko dekh liya."
+    ],
+    [
+     "nani",
+     "भोलू, केलें नहीं, सच बोलना सीख।",
+     "Bholu, keleen nahi, sach bolna sikh."
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     "narrator",
+     "भोलू ने केला नीचे रखा और नज़रें झुका लीं।",
+     "Bholu ne kela neeche rakha aur nzarein ghuma li."
+    ],
+    [
+     "bholu",
+     "मैं केला चुराने गया था।",
+     "Main kela churane gaya tha."
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     "narrator",
+     "नानी ने प्यार से सिर पर हाथ रखा।",
+     "Nani pyar se sir par haath rakha."
+    ],
+    [
+     "nani",
+     "सच्चाई से दोस्ती गहरी होती है।",
+     "Sachchai dosti gehri hoti hai."
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     "narrator",
+     "भोलू मुस्कुराया और नानी को गले लगा लिया।",
+     "Bholu muskuraaya aur Nani ko gale laga liya."
+    ],
+    [
+     "bholu",
+     "तुम मुझे सच बताना सिखाती हो नानी।",
+     "Tum mujhko sach batana sikhaati ho Nani."
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     "narrator",
+     "उसके बाद भोलू ने कभी केलें नहीं चुराईं।",
+     "Uske baad Bholu ne kabhi keleen nahi churayi."
+    ],
+    [
+     "bholu",
+     "मैं सच बोलूंगा, हमेशा।",
+     "Main sach bolunga, always."
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     "narrator",
+     "और हरे-भरे पेड़ों के बीच सच की धूप खिली।",
+     "Aur hare-bare pedon ke beech Sach ki dhup khili."
+    ]
+   ],
+   "end": true
+  }
+ ],
+ "voices": {
+  "narrator": {
+   "voice": "hi-IN-SwaraNeural",
+   "rate": -6,
+   "pitch": 0,
+   "name": "कहानी",
+   "emoji": "📖",
+   "color": "#7C4DFF"
+  },
+  "bholu": {
+   "voice": "hi-IN-MadhurNeural",
+   "rate": 0,
+   "pitch": 32,
+   "name": "भोलू",
+   "color": "#2E9BFF"
+  },
+  "nani": {
+   "voice": "hi-IN-SwaraNeural",
+   "rate": -15,
+   "pitch": -12,
+   "name": "नानी",
+   "color": "#FF5DA2"
+  }
+ },
+ "moral": "सीख: सच्चाई से दोस्ती गहरी होती है",
+ "storyTitle": [
+  "बोलू का राज",
+  "Cheeky Bholu"
+ ],
+ "madeForKids": true,
+ "ytLane": "kids_story",
+ "seed": "st_bholu_bandar",
+ "yt": {
+  "title": "Bholu Bandar aur Sach bolna | Hindi Kids Story 🐒🐘",
+  "description": "भोलू ने केला चुराया, फिर सच बोला।\nनानी ने सिखाया सच्चाई का महत्व।\nतुम सच बोलना पसंद करते हो?\n\nHindi kids story | Bachchon ki kahani | Original characters & story by Kya Scene Hai?\n\n#HindiKahani #KidsStory #BachonKiKahani #MoralStory",
+  "tags": [
+   "hindi kids story",
+   "moral story for children",
+   "bholu monkey",
+   "honesty story",
+   "animated stories for kids",
+   "panchatantra style",
+   "bedtime story hindi",
+   "values for kids"
+  ]
+ }
+}
