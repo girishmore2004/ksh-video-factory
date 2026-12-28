@@ -6,6 +6,9 @@ const Q = "yt/queue.json", LEAD_MIN = 15; // Zapier checks the feed every ~15 mi
 // lanes: each kind of video has its own daily reach-time slots (IST) and its own feed (kids → a Zap with "Made for kids = Yes")
 const LANES = { main: { slots: ["18:00", "20:00"], feed: "yt/feed.xml" }, kids_song: { slots: ["13:00"], feed: "yt/feed_kids.xml" }, kids_story: { slots: ["17:00"], feed: "yt/feed_kids.xml" } };
 const laneOf = x => LANES[x.lane] ? x.lane : "main";
+// From 13 Jan 2027 (Zapier free plan, 100 uploads/month): 3 videos a day — 2 yodha + 1 kids video (story/song alternate) at 5 PM
+const THREE_A_DAY_FROM = "2027-01-13";
+const slotsFor = (lane, day) => (day >= THREE_A_DAY_FROM && lane === "kids_song") ? ["17:00"] : LANES[lane].slots;
 const norm = s => String(s || "").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
 const load = () => (fs.existsSync(Q) ? JSON.parse(fs.readFileSync(Q, "utf8")) : []);
 const save = q => { fs.mkdirSync("yt", { recursive: true }); fs.writeFileSync(Q, JSON.stringify(q, null, 1)); };
@@ -25,7 +28,7 @@ if (cmd === "add") {
     const lane = LANES[it.lane] ? it.lane : "main";
     let when = null;
     for (let d = 0; d < 60 && !when; d++) { const day = istDate(now + d * 864e5);
-      for (const hm of LANES[lane].slots) { const t = slotMs(day, hm); if (t > now + 20 * 60e3 && !q.find(x => x.at === t && laneOf(x) === lane)) { when = t; break; } } }
+      for (const hm of slotsFor(lane, day)) { const t = slotMs(day, hm); if (t > now + 20 * 60e3 && !q.find(x => x.at === t && LANES[laneOf(x)].feed === LANES[lane].feed)) { when = t; break; } } }
     q.push({ id: it.id, lane, title: clean(it.title).slice(0, 100), description: clean(it.description).slice(0, 4900), tags: (it.tags || []).map(clean).filter(Boolean), asset: it.asset, at: when, atIST: new Date(when + 19800e3).toISOString().slice(0, 16).replace("T", " ") + " IST", posted: null });
     console.log(`📅 YouTube queue: "${it.title}" → ${q[q.length - 1].atIST}`);
   }
