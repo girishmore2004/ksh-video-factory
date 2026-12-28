@@ -1,0 +1,13 @@
+name: "Probe: AI writer endpoint"
+on: { workflow_dispatch: {} }
+permissions: { contents: read, models: read }
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - env: { GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: |
+          B='{"model":"openai/gpt-4.1","messages":[{"role":"user","content":"Reply with JSON {\"ok\":1}"}]}'
+          for V in 2022-11-28 2026-03-10 none; do for A in "application/json" "application/vnd.github+json"; do
+            H=(-H "Authorization: Bearer $GITHUB_TOKEN" -H "Content-Type: application/json" -H "Accept: $A"); [ $V != none ] && H+=(-H "X-GitHub-Api-Version: $V")
+            echo "== $V $A"; curl -s -i "${H[@]}" https://models.github.ai/inference/chat/completions -d "$B" | head -c 700; echo; done; done
