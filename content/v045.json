@@ -252,8 +252,21 @@
    "#EpicSong"
   ],
   "playlist": "Itihaas Ke Yodha",
-  "description": "छत्रपति संभाजी महाराज — कवि भी, योद्धा भी। 9 साल चारों ओर के दुश्मनों से लड़े और स्वराज के लिए प्राण दे दिए।\nSambhaji Maharaj history in Hindi.\nधर्मवीर संभाजी महाराज को सलाम लिखो 👇\n\n📜 Historical note: ये इतिहास पर आधारित रचनात्मक प्रस्तुति है; लोककथाएँ 'कहते हैं' से अलग बताई गई हैं। Source: Wikipedia – Sambhaji\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
+  "description": "छत्रपति संभाजी महाराज — कवि भी, योद्धा भी। 9 साल चारों ओर के दुश्मनों से लड़े और स्वराज के लिए प्राण दे दिए।\nSambhaji Maharaj history in Hindi.\nधर्मवीर संभाजी महाराज को सलाम लिखो 👇\n\n📜 Historical note: ये इतिहास पर आधारित रचनात्मक प्रस्तुति है; लोककथाएँ 'कहते हैं' से अलग बताई गई हैं। Source: Wikipedia – Sambhaji\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original).\n\n🖼 Asli smarak/chitra: Chhatrapati Sambhaji Maharaj.png — Himanshu ahire · CC0 · Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Chhatrapati_Sambhaji_Maharaj.png"
  },
  "imgExplicit": true,
- "packId": "sambhaji"
+ "packId": "sambhaji",
+ "clipFrames": {
+  "0": 86,
+  "3": 86,
+  "4": 86,
+  "5": 86
+ },
+ "clipDir": "v045",
+ "refCard": {
+  "img": "content/img/v045/ref.jpg",
+  "credit": "Himanshu ahire · CC0 · Wikimedia Commons",
+  "title": "Chhatrapati Sambhaji Maharaj — ऐतिहासिक चित्र",
+  "source": "https://commons.wikimedia.org/wiki/File:Chhatrapati_Sambhaji_Maharaj.png"
+ }
 }
