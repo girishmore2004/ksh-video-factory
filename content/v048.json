@@ -250,8 +250,19 @@
    "#EpicSong"
   ],
   "playlist": "Mahabharat & Ramayan Ki Kahaniyan",
-  "description": "भरत — जिसके सामने पूरा राज था, पर उसने भाई राम की खड़ाऊँ को राजा बनाया और 14 साल तपस्वी बनकर इंतज़ार किया।\nBharat story in Hindi, Ramayan.\nभरत जैसा त्याग? 'जय भरत' लिखो 👇\n\n📜 ये गाना महाकाव्य (रामायण) की कथा पर आधारित रचनात्मक प्रस्तुति है। Source: Wikipedia – Bharata (Ramayana)\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
+  "description": "भरत — जिसके सामने पूरा राज था, पर उसने भाई राम की खड़ाऊँ को राजा बनाया और 14 साल तपस्वी बनकर इंतज़ार किया।\nBharat story in Hindi, Ramayan.\nभरत जैसा त्याग? 'जय भरत' लिखो 👇\n\n📜 ये गाना महाकाव्य (रामायण) की कथा पर आधारित रचनात्मक प्रस्तुति है। Source: Wikipedia – Bharata (Ramayana)\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original).\n\n🖼 Asli smarak/chitra: Bharat Mata statue 2.jpg — Krishna Kumar (Kris Kumar) · CC BY-SA 2.0 · Wikimedia Commons (licence: CC BY-SA 2.0, share-alike). https://commons.wikimedia.org/wiki/File:Bharat_Mata_statue_2.jpg"
  },
  "imgExplicit": true,
- "packId": "bharat"
+ "packId": "bharat",
+ "clipFrames": {
+  "1": 86,
+  "2": 86
+ },
+ "clipDir": "v048",
+ "refCard": {
+  "img": "content/img/v048/ref.jpg",
+  "credit": "Krishna Kumar (Kris Kumar) · CC BY-SA 2.0 · Wikimedia Commons",
+  "title": "Bharat का स्मारक",
+  "source": "https://commons.wikimedia.org/wiki/File:Bharat_Mata_statue_2.jpg"
+ }
 }
