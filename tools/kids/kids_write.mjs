@@ -8,6 +8,8 @@ const kind = process.argv[2] === "song" ? "song" : "story";
 const seeds = JSON.parse(fs.readFileSync("tools/kids/seeds.json", "utf8"))[kind === "song" ? "songs" : "stories"];
 const usedF = "content/kids_used.txt";
 const used = new Set((fs.existsSync(usedF) ? fs.readFileSync(usedF, "utf8") : "").split(/\s+/).filter(Boolean));
+// also count seeds already used by any made video (safety net if kids_used.txt was not saved)
+for (const f of fs.readdirSync("content").filter(f => /^(ks|k)\d+\.json$/.test(f))) { try { const x = JSON.parse(fs.readFileSync("content/" + f, "utf8")).seed; if (x) used.add(x); } catch {} }
 let S = seeds.find(s => !used.has(s.id));
 
 const VOICES = { narrator: { voice: "hi-IN-SwaraNeural", rate: -6, pitch: 0 }, boy: { voice: "hi-IN-MadhurNeural", rate: 0, pitch: 32 }, girl: { voice: "hi-IN-SwaraNeural", rate: 4, pitch: 38 },

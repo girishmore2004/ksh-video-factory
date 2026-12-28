@@ -65,7 +65,7 @@ jobs:
           [ -f got/kidsidea/extra_ideas.txt ] && cp got/kidsidea/extra_ideas.txt tools/kids/ || true
           for i in 1 2 3 4 5 6; do
             git fetch -q origin main && git reset -q --hard origin/main
-            [ -f got/kidsidea/kids_used.txt ] && sort -u got/kidsidea/kids_used.txt content/kids_used.txt 2>/dev/null > /tmp/u && cp /tmp/u content/kids_used.txt
+            touch content/kids_used.txt; [ -f got/kidsidea/kids_used.txt ] && cat got/kidsidea/kids_used.txt content/kids_used.txt | sort -u > /tmp/u && cp /tmp/u content/kids_used.txt
             [ -f got/kidsidea/extra_ideas.txt ] && cp got/kidsidea/extra_ideas.txt tools/kids/ || true
             STORY=""; SONG=""
             for f in got/kidsidea/*.json; do [ -f "$f" ] || continue; b=$(basename $f .json); cp "$f" content/; mkdir -p content/img/$b
