@@ -59,7 +59,10 @@ Write a catchy nursery-rhyme style Hindi kids song (like the songs kids sing at 
     if (!o.yt || !o.yt.title || !Array.isArray(o.yt.tags)) e.push("yt incomplete"); return e; };
 }
 let O = null, note = "";
-for (let k = 0; k < 4 && !O; k++) {
+// 1st choice: text written in advance by Claude (tools/kids/inbox/<seed id>.json, same JSON as the AI is asked for)
+const inboxF = `tools/kids/inbox/${S.id}.json`;
+if (fs.existsSync(inboxF)) { const o = JSON.parse(fs.readFileSync(inboxF, "utf8")); const e = need(o); if (!e.length) { O = o; console.error("✍ using pre-written", inboxF); } else console.error("inbox file has problems:", e.slice(0, 5)); }
+for (let k = 0; k < (O ? 0 : 4) && !O; k++) {
   try { const o = await ask(SYS, user + note); const e = need(o);
     if (!e.length && usedTitles.has(titleNorm(o.yt.title))) e.push("this title was already used, write a different title");
     if (e.length) { console.error("try", k, e.slice(0, 6)); note = "\n\nFix these problems: " + e.slice(0, 8).join("; "); continue; } O = o;

@@ -24,7 +24,7 @@ const c = Object.assign(base, {
   img: P.scenes.map(s => "commons:" + s), hero: P.hero, heroName: P.heroName, sceneTitles: P.sceneTitles, eraLook: P.eraLook,
   facts: { subject: P.subject, mode: P.legend ? "epic" : "history", source: "https://en.wikipedia.org/wiki/" + P.wiki, ...P.facts },
   yt: { title: P.yt.title, tags: P.yt.tags, hashtags: P.yt.hashtags, playlist: P.legend ? "Mahabharat & Ramayan Ki Kahaniyan" : "Itihaas Ke Yodha",
-    description: P.yt.desc + `\n\n📜 ${P.legend ? "ये गाना महाकाव्य (" + (/Ram|Jatayu|Angad/.test(P.subject + P.eraLook) ? "रामायण" : "महाभारत") + ") की कथा पर आधारित रचनात्मक प्रस्तुति है।" : "Historical note: ये इतिहास पर आधारित रचनात्मक प्रस्तुति है; लोककथाएँ 'कहते हैं' से अलग बताई गई हैं।"} Source: Wikipedia – ${P.wiki.replace(/_/g, " ")}\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original).` },
+    description: P.yt.desc + `\n\n📜 ${P.legend ? "ये गाना महाकाव्य (" + (/Ram|Jatayu|Angad|Ayodhya|Lanka|Lakshman|Shabari|Sugriv|Vibhish|Hanuman|Ramayan/.test(P.subject + P.eraLook + (P.wiki || "")) ? "रामायण" : "महाभारत") + ") की कथा पर आधारित रचनात्मक प्रस्तुति है।" : "Historical note: ये इतिहास पर आधारित रचनात्मक प्रस्तुति है; लोककथाएँ 'कहते हैं' से अलग बताई गई हैं।"} Source: Wikipedia – ${P.wiki.replace(/_/g, " ")}\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original).` },
   packId: P.id,
 });
 fs.writeFileSync(`content/v${V}.json`, JSON.stringify(c, null, 1));

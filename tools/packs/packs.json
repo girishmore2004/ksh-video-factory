@@ -2489,5 +2489,933 @@
    ],
    "desc": "वीर दुर्गादास राठौड़ — जिसने नन्हे राजा अजीत सिंह को दिल्ली से बचाया और सालों घोड़े की पीठ पर लड़कर मारवाड़ लौटाया, बदले में कुछ नहीं माँगा।\nDurgadas Rathore story in Hindi.\nदुर्गादास को सलाम लिखो 👇"
   }
+ },
+ {
+  "id": "sambhaji",
+  "subject": "Chhatrapati Sambhaji Maharaj",
+  "wiki": "Sambhaji",
+  "legend": false,
+  "bpm": 136,
+  "caption": "high-energy historical war anthem, thundering dhol and nagada, tutari horns, shehnai riffs, huge male choir, powerful roaring male lead with clear Hindi diction, fast powada-style storytelling verses, emotional bridge, explosive chorus",
+  "eraLook": "late 17th century Maratha Deccan: Sahyadri hill forts, Maratha warriors in white angarkha and saffron pheta, swords, spears and shields, saffron flags, Konkan coast; no guns in hands, no modern objects",
+  "hero": "Chhatrapati Sambhaji Maharaj: young Maratha king in his late 20s, sharp fierce eyes, thin moustache, saffron turban with pearl string, white-and-gold angarkha, sword in hand",
+  "heroName": "छत्रपति संभाजी महाराज",
+  "pov": "POV: 9 साल, 100 से ज़्यादा लड़ाइयाँ, और एक राजा जो कभी झुका नहीं",
+  "cta": "धर्मवीर संभाजी महाराज को सलाम लिखो 👇",
+  "hook": [
+   [
+    "शंभू राजे! शंभू राजे!",
+    "Shambhu Raaje! Shambhu Raaje!"
+   ],
+   [
+    "सिंह का छावा, गरजा रण में!",
+    "Sinh ka chhaava, garja ran mein!"
+   ],
+   [
+    "झुका नहीं, रुका नहीं!",
+    "Jhuka nahin, ruka nahin!"
+   ],
+   [
+    "शंभू राजे! शंभू राजे!",
+    "Shambhu Raaje! Shambhu Raaje!"
+   ]
+  ],
+  "intro": [
+   [
+    "शिवाजी राजे का बेटा, पुरंदर पे जन्मा वीर",
+    "Shivaji Raaje ka beta, Purandar pe janma veer"
+   ],
+   [
+    "कलम भी चलाई उसने, और चलाई शमशीर",
+    "Kalam bhi chalaayi usne, aur chalaayi shamsheer"
+   ]
+  ],
+  "v1": [
+   [
+    "सोलह सौ इक्यासी में, सिर पे सजा ताज",
+    "Solah sau ikyaasi mein, sir pe saja taaj"
+   ],
+   [
+    "चारों ओर से दुश्मन थे, अकेला था स्वराज",
+    "Chaaron or se dushman the, akela tha Swaraj"
+   ],
+   [
+    "मुग़ल फ़ौज चढ़ आई, लाखों का था दल",
+    "Mughal fauj chadh aayi, laakhon ka tha dal"
+   ],
+   [
+    "सह्याद्रि के शेरों ने, रोका हर इक पल",
+    "Sahyadri ke sheron ne, roka har ik pal"
+   ]
+  ],
+  "build": [
+   [
+    "गोवा तक धावा बोला, सागर तक ललकार",
+    "Goa tak dhaava bola, saagar tak lalkaar"
+   ],
+   [
+    "नौ बरस लड़ा अकेला, थमी नहीं तलवार",
+    "Nau baras lada akela, thami nahin talwaar"
+   ]
+  ],
+  "v2": [
+   [
+    "संगमेश्वर में धोखे से, घेरे गए राजे",
+    "Sangameshwar mein dhokhe se, ghere gaye Raaje"
+   ],
+   [
+    "कवि कलश साथ खड़ा था, दोनों रहे आगे",
+    "Kavi Kalash saath khada tha, dono rahe aage"
+   ],
+   [
+    "किले माँगे, सिर झुकाना, बोले ये ना होगा",
+    "Kile maange, sir jhukaana, bole ye na hoga"
+   ],
+   [
+    "स्वराज की आन पे राजे, प्राण दे गए योगा",
+    "Swaraj ki aan pe Raaje, praan de gaye yoga"
+   ]
+  ],
+  "bridge": [
+   [
+    "धर्मवीर कहलाया वो, अमर हुई कहानी",
+    "Dharmaveer kehlaaya vo, amar hui kahaani"
+   ],
+   [
+    "मराठों के दिल में धड़के, शंभू की जवानी",
+    "Marathon ke dil mein dhadke, Shambhu ki jawaani"
+   ]
+  ],
+  "scenes": [
+   "a young prince Sambhaji Maharaj reading a palm-leaf manuscript and holding a sword in a Maratha fort chamber at sunrise, scholar and warrior, Purandar fort in background",
+   "coronation of Chhatrapati Sambhaji Maharaj on a fort throne at Raigad, saffron flags, nobles bowing, 1681, golden light",
+   "a huge Mughal army camp spread across the Deccan plateau with tents and elephants, seen from a hill fort, ominous dusk",
+   "Maratha warriors in saffron turbans ambushing an army in a narrow Sahyadri mountain pass, led by Sambhaji Maharaj with sword raised",
+   "heroic low-angle shot of Chhatrapati Sambhaji Maharaj on a black horse charging along the Konkan coast, sea waves, saffron flag, dust and sparks",
+   "Sambhaji Maharaj and the poet Kavi Kalash standing back to back surrounded by soldiers in a village at Sangameshwar at dusk, tense but fearless",
+   "Sambhaji Maharaj standing in chains but head held high in a dim stone hall, refusing, calm proud expression, no violence shown",
+   "a saffron flag waving over a Sahyadri fort at sunrise, Maratha warriors kneeling in tribute before a shrine with a lit lamp, legacy"
+  ],
+  "sceneTitles": [
+   "कवि और योद्धा",
+   "राज्याभिषेक",
+   "चारों ओर दुश्मन",
+   "सह्याद्रि की घाटी",
+   "कोंकण की दौड़",
+   "संगमेश्वर",
+   "झुकेंगे नहीं",
+   "धर्मवीर"
+  ],
+  "facts": {
+   "confirmed": [
+    "संभाजी महाराज, शिवाजी महाराज के बड़े पुत्र; पुरंदर किले पर जन्म (1657)",
+    "1681 में राज्याभिषेक",
+    "लगभग 9 साल मुग़लों, सिद्दियों और पुर्तगालियों से संघर्ष",
+    "1689 में संगमेश्वर में कवि कलश के साथ पकड़े गए और बलिदान हुआ",
+    "संस्कृत ग्रंथ 'बुधभूषण' के रचयिता"
+   ],
+   "legends": [],
+   "avoid": [
+    "किसी समुदाय के प्रति नफ़रत",
+    "यातना का विवरण"
+   ]
+  },
+  "yt": {
+   "title": "Sambhaji Maharaj: 9 साल अकेले लड़ा वो राजा 🔥⚔️ | Itihaas",
+   "tags": [
+    "Sambhaji Maharaj",
+    "Chhatrapati Sambhaji Maharaj",
+    "Sambhaji Maharaj history in hindi",
+    "Dharmaveer Sambhaji",
+    "Shambhu Raje",
+    "Maratha history",
+    "Sangameshwar",
+    "itihaas shorts",
+    "history song hindi",
+    "epic song hindi"
+   ],
+   "hashtags": [
+    "#shorts",
+    "#SambhajiMaharaj",
+    "#ShambhuRaje",
+    "#Maratha",
+    "#Itihaas",
+    "#EpicSong"
+   ],
+   "desc": "छत्रपति संभाजी महाराज — कवि भी, योद्धा भी। 9 साल चारों ओर के दुश्मनों से लड़े और स्वराज के लिए प्राण दे दिए।\nSambhaji Maharaj history in Hindi.\nधर्मवीर संभाजी महाराज को सलाम लिखो 👇"
+  }
+ },
+ {
+  "id": "lakshman",
+  "subject": "Lakshman",
+  "wiki": "Lakshmana",
+  "legend": true,
+  "bpm": 130,
+  "caption": "high-energy mythological epic anthem, thundering war drums and nagada, conch shells, sitar and brass riffs, huge male choir, powerful roaring male lead with clear Hindi diction, fast storytelling verses, emotional bridge, explosive stadium chorus",
+  "eraLook": "ancient Indian epic era: forest ashrams, bark-cloth and simple dhoti, bows and arrows, golden Ayodhya palaces, no turbans, no guns, no cannons, no modern objects, dense Dandaka forest, Lanka battlefield with golden towers",
+  "hero": "Lakshman: young warrior prince in his 20s, fair face, sharp loyal eyes, hair tied in a top knot, simple saffron dhoti and bark-cloth upper cloth, bow and quiver of arrows",
+  "heroName": "वीर लक्ष्मण",
+  "pov": "POV: 14 साल, एक भाई, और एक भी रात चैन की नींद नहीं",
+  "cta": "ऐसा भाई चाहिए? 'जय लक्ष्मण' लिखो 👇",
+  "hook": [
+   [
+    "लक्ष्मण! लक्ष्मण! राम का साया!",
+    "Lakshman! Lakshman! Ram ka saaya!"
+   ],
+   [
+    "महल छोड़ा, वन अपनाया!",
+    "Mahal chhoda, van apnaaya!"
+   ],
+   [
+    "भाई के लिए सब कुछ वारा!",
+    "Bhai ke liye sab kuchh vaara!"
+   ],
+   [
+    "लक्ष्मण! लक्ष्मण! राम का साया!",
+    "Lakshman! Lakshman! Ram ka saaya!"
+   ]
+  ],
+  "intro": [
+   [
+    "अयोध्या के राजकुमार, सुख था हर इक ओर",
+    "Ayodhya ke raajkumaar, sukh tha har ik or"
+   ],
+   [
+    "राम चले जब वनवास, लक्ष्मण बोले मैं भी हूँ उस ओर",
+    "Ram chale jab vanvaas, Lakshman bole main bhi hoon us or"
+   ]
+  ],
+  "v1": [
+   [
+    "माँ सुमित्रा बोलीं बेटा, राम को ही पिता मान",
+    "Maa Sumitra boli beta, Ram ko hi pita maan"
+   ],
+   [
+    "सीता को माँ समझना, यही है तेरा मान",
+    "Sita ko maa samajhna, yahi hai tera maan"
+   ],
+   [
+    "जंगल में कुटिया बनाई, पहरा दिया दिन-रात",
+    "Jangal mein kutiya banaayi, pehra diya din-raat"
+   ],
+   [
+    "धनुष लिए खड़ा रहा, जागा हर इक रात",
+    "Dhanush liye khada raha, jaaga har ik raat"
+   ]
+  ],
+  "build": [
+   [
+    "सीता हरण हुआ तो, टूटा उसका मन",
+    "Sita haran hua to, toota uska man"
+   ],
+   [
+    "भाई के संग निकल पड़ा, खोजने हर इक वन",
+    "Bhai ke sang nikal pada, khojne har ik van"
+   ]
+  ],
+  "v2": [
+   [
+    "लंका के रण में आया, मेघनाद का बाण",
+    "Lanka ke ran mein aaya, Meghnaad ka baan"
+   ],
+   [
+    "शक्ति लगी, गिरा लक्ष्मण, रोया हर इक प्राण",
+    "Shakti lagi, gira Lakshman, roya har ik praan"
+   ],
+   [
+    "संजीवनी से जागा तो, फिर उठा वो वीर",
+    "Sanjeevani se jaaga to, phir utha vo veer"
+   ],
+   [
+    "मेघनाद को हराया, चमका रण का तीर",
+    "Meghnaad ko haraaya, chamka ran ka teer"
+   ]
+  ],
+  "bridge": [
+   [
+    "भाई हो तो ऐसा हो, जो साये सा साथ चले",
+    "Bhai ho to aisa ho, jo saaye sa saath chale"
+   ],
+   [
+    "लक्ष्मण का नाम सुनो, तो आँखों में दीप जले",
+    "Lakshman ka naam suno, to aankhon mein deep jale"
+   ]
+  ],
+  "scenes": [
+   "Lakshman and his elder brother Ram leaving the golden gates of Ayodhya in simple clothes, crowds crying, Lakshman carrying a bow, wide shot",
+   "a royal mother (Sumitra) in modest white saree blessing Lakshman with hand on his head in a palace hall, emotional",
+   "Lakshman building a small hut of leaves and bamboo in a forest clearing (Panchavati) beside a river, bow on his back",
+   "Lakshman standing guard at night outside the forest hut with bow and arrow, moonlight, fireflies, alert eyes",
+   "heroic low-angle shot of Lakshman drawing his bow on the Lanka battlefield, golden towers behind, dust, arrows flying",
+   "Lakshman struck by a glowing divine spear of light falling on the battlefield, Ram rushing to him, dramatic sunset, no blood",
+   "Lakshman rising again, glowing with energy, aiming a blazing arrow at a dark warrior prince in a chariot in the sky (Meghnad)",
+   "Ram embracing Lakshman with tears of joy in a forest camp at sunrise, monkey warriors cheering behind, legacy mood"
+  ],
+  "sceneTitles": [
+   "वनवास",
+   "माँ का आशीर्वाद",
+   "पंचवटी",
+   "रात का पहरा",
+   "लंका का रण",
+   "शक्ति बाण",
+   "मेघनाद पर विजय",
+   "भाई का प्यार"
+  ],
+  "facts": {
+   "confirmed": [
+    "रामायण: लक्ष्मण, सुमित्रा और दशरथ के पुत्र",
+    "राम के साथ 14 वर्ष वनवास",
+    "युद्ध में मेघनाद (इंद्रजीत) का वध लक्ष्मण ने किया",
+    "शक्ति से मूर्छित होने पर हनुमान संजीवनी लाए"
+   ],
+   "legends": [
+    "14 साल न सोने की बात लोक-परंपरा है"
+   ],
+   "avoid": [
+    "महाकाव्य को इतिहास बताना"
+   ]
+  },
+  "yt": {
+   "title": "Lakshman: भाई के लिए छोड़ दिया महल 🏹 | Ramayan Song",
+   "tags": [
+    "Lakshman",
+    "Lakshman story in hindi",
+    "Ram Lakshman",
+    "Ramayan shorts",
+    "Lakshman Meghnad yuddh",
+    "bhai ka pyaar",
+    "Ramayan story hindi",
+    "epic song hindi",
+    "itihaas shorts",
+    "mythology song hindi"
+   ],
+   "hashtags": [
+    "#shorts",
+    "#Lakshman",
+    "#Ramayan",
+    "#JaiShriRam",
+    "#Itihaas",
+    "#EpicSong"
+   ],
+   "desc": "वीर लक्ष्मण — जिसने भाई राम के लिए महल छोड़ा, 14 साल पहरा दिया और लंका में मेघनाद को हराया।\nLakshman story in Hindi, Ramayan.\nऐसा भाई चाहिए? कमेंट में 'जय लक्ष्मण' लिखो 👇"
+  }
+ },
+ {
+  "id": "bajirao",
+  "subject": "Peshwa Bajirao I",
+  "wiki": "Baji_Rao_I",
+  "legend": false,
+  "bpm": 138,
+  "caption": "high-energy historical war anthem, thundering dhol and nagada, tutari horns, shehnai riffs, huge male choir, powerful roaring male lead with clear Hindi diction, fast powada-style storytelling verses, emotional bridge, explosive chorus",
+  "eraLook": "early 18th century Maratha India: Maratha light cavalry on fast horses, white angarkha and saffron pheta, swords, spears and shields, Narmada river, Deccan plateau, saffron flags; no guns in hands, no modern objects",
+  "hero": "Peshwa Bajirao: tall Maratha general in his 30s, sharp eyes, thick curled moustache, saffron pheta turban, white angarkha with chest armour, sword at waist, riding a brown horse",
+  "heroName": "पेशवा बाजीराव",
+  "pov": "POV: वो सेनापति जिसकी घुड़सवार फ़ौज हवा से तेज़ थी",
+  "cta": "बाजीराव की रफ़्तार को सलाम लिखो 👇",
+  "hook": [
+   [
+    "बाजीराव! बाजीराव!",
+    "Bajirao! Bajirao!"
+   ],
+   [
+    "घोड़े पे तूफ़ान आया!",
+    "Ghode pe toofaan aaya!"
+   ],
+   [
+    "हवा से तेज़ मराठा!",
+    "Hawa se tez Maratha!"
+   ],
+   [
+    "बाजीराव! बाजीराव!",
+    "Bajirao! Bajirao!"
+   ]
+  ],
+  "intro": [
+   [
+    "सत्रह सौ बीस का साल, उम्र थी बस बीस",
+    "Satrah sau bees ka saal, umr thi bas bees"
+   ],
+   [
+    "पेशवा बना वो बाजी, देखे दुनिया तीस-चालीस",
+    "Peshwa bana vo Baaji, dekhe duniya tees-chaalees"
+   ]
+  ],
+  "v1": [
+   [
+    "बोला जड़ पे वार करो, डालियाँ गिर जाएँगी",
+    "Bola jad pe vaar karo, daaliyaan gir jaayengi"
+   ],
+   [
+    "घोड़े पे रोटी खाई, फ़ौजें थर्राएँगी",
+    "Ghode pe roti khaayi, faujein tharraayengi"
+   ],
+   [
+    "पालखेड़ में निज़ाम को, घेरा चारों ओर",
+    "Paalkhed mein Nizaam ko, ghera chaaron or"
+   ],
+   [
+    "पानी बिना हार गया वो, बिना लड़े ही शोर",
+    "Paani bina haar gaya vo, bina lade hi shor"
+   ]
+  ],
+  "build": [
+   [
+    "बुंदेलखंड से आई चिट्ठी, छत्रसाल की पुकार",
+    "Bundelkhand se aayi chitthi, Chhatrasaal ki pukaar"
+   ],
+   [
+    "बाजी उड़ के पहुँच गया, बचा लिया दरबार",
+    "Baaji ud ke pahunch gaya, bacha liya darbaar"
+   ]
+  ],
+  "v2": [
+   [
+    "दिल्ली तक घोड़े दौड़े, सत्रह सौ सैंतीस",
+    "Dilli tak ghode daude, satrah sau saintees"
+   ],
+   [
+    "भोपाल में फिर जीता, मानी सबने टीस",
+    "Bhopal mein phir jeeta, maani sabne tees"
+   ],
+   [
+    "नर्मदा के तट पर जाके, थम गई वो साँस",
+    "Narmada ke tat par jaake, tham gayi vo saans"
+   ],
+   [
+    "उनतालीस की उम्र में, छोड़ गया इतिहास",
+    "Untaalees ki umr mein, chhod gaya itihaas"
+   ]
+  ],
+  "bridge": [
+   [
+    "कहते हैं हारा नहीं वो, एक भी बड़ी लड़ाई",
+    "Kehte hain haara nahin vo, ek bhi badi ladaai"
+   ],
+   [
+    "मराठा रफ़्तार की उसने, दुनिया को दी गवाही",
+    "Maratha raftaar ki usne, duniya ko di gawaahi"
+   ]
+  ],
+  "scenes": [
+   "a young Bajirao being given the Peshwa robe and sword in a Maratha royal court at Satara, nobles watching, 1720",
+   "Bajirao riding at full gallop eating bread on horseback with Maratha cavalry behind him across the Deccan plateau, dust trails",
+   "Maratha cavalry encircling an enemy army camp near Palkhed in dry land, enemy soldiers looking thirsty and trapped, wide aerial shot",
+   "a messenger handing a letter to Bajirao in a tent by lamplight, an old king's seal on the letter, urgent mood",
+   "heroic low-angle shot of Peshwa Bajirao on a rearing brown horse with sword raised, saffron flags and cavalry charge behind, sunset sparks",
+   "Maratha cavalry riding fast toward the walls of Delhi in the distance, 1737, dust clouds, Bajirao leading",
+   "Bajirao standing alone on the bank of the Narmada river at dusk, tired but proud, horse beside him",
+   "a saffron flag on a fort over the Narmada at sunrise, a sword resting on a stone memorial with flowers, legacy"
+  ],
+  "sceneTitles": [
+   "पेशवा बना",
+   "घोड़े पे रोटी",
+   "पालखेड़",
+   "छत्रसाल की पुकार",
+   "बाजी का धावा",
+   "दिल्ली तक",
+   "नर्मदा तट",
+   "अमर रफ़्तार"
+  ],
+  "facts": {
+   "confirmed": [
+    "1720 में लगभग 20 वर्ष की उम्र में पेशवा बने",
+    "1728 में पालखेड़ में निज़ाम को घेरकर हराया",
+    "1729 में बुंदेलखंड में छत्रसाल की मदद की",
+    "1737 में दिल्ली तक अभियान, 1738 भोपाल की लड़ाई",
+    "1740 में नर्मदा तट पर रावेरखेड़ी में निधन"
+   ],
+   "legends": [
+    "'एक भी बड़ी लड़ाई नहीं हारे' — प्रचलित कथन"
+   ],
+   "avoid": [
+    "फ़िल्मी रोमांस वाले हिस्से"
+   ]
+  },
+  "yt": {
+   "title": "Peshwa Bajirao: हवा से तेज़ मराठा घुड़सवार 🐎⚔️ | Itihaas",
+   "tags": [
+    "Bajirao",
+    "Peshwa Bajirao",
+    "Bajirao Peshwa history hindi",
+    "Palkhed battle",
+    "Maratha cavalry",
+    "Maratha history",
+    "Bajirao story",
+    "itihaas shorts",
+    "history song hindi",
+    "epic song hindi"
+   ],
+   "hashtags": [
+    "#shorts",
+    "#Bajirao",
+    "#Peshwa",
+    "#Maratha",
+    "#Itihaas",
+    "#EpicSong"
+   ],
+   "desc": "पेशवा बाजीराव — 20 साल की उम्र में सेनापति, घोड़े की पीठ पर बिजली जैसी फ़ौज, पालखेड़ से दिल्ली तक।\nPeshwa Bajirao history in Hindi.\nबाजीराव की रफ़्तार को सलाम लिखो 👇"
+  }
+ },
+ {
+  "id": "bharat",
+  "subject": "Bharat",
+  "wiki": "Bharata_(Ramayana)",
+  "legend": true,
+  "bpm": 126,
+  "caption": "emotional high-energy mythological epic anthem, thundering war drums and nagada, conch shells, sitar and brass riffs, huge male choir, powerful roaring male lead with clear Hindi diction, fast storytelling verses, emotional bridge, explosive stadium chorus",
+  "eraLook": "ancient Indian epic era: forest ashrams, bark-cloth and simple dhoti, bows and arrows, golden Ayodhya palaces, no turbans, no guns, no cannons, no modern objects, Chitrakoot hills and river, Nandigram village hut",
+  "hero": "Bharat: young prince in his 20s, gentle face with tears of devotion, hair in matted locks, simple bark-cloth and saffron dhoti, carrying a pair of wooden sandals (paduka) on his head",
+  "heroName": "भरत",
+  "pov": "POV: राजगद्दी मिली… और उसने ठुकरा दी",
+  "cta": "भरत जैसा त्याग? 'जय भरत' लिखो 👇",
+  "hook": [
+   [
+    "भरत! भरत! त्याग की मूरत!",
+    "Bharat! Bharat! Tyaag ki moorat!"
+   ],
+   [
+    "ताज मिला, ठुकरा दिया!",
+    "Taaj mila, thukra diya!"
+   ],
+   [
+    "खड़ाऊँ को राजा बना दिया!",
+    "Khadaaoon ko raja bana diya!"
+   ],
+   [
+    "भरत! भरत! त्याग की मूरत!",
+    "Bharat! Bharat! Tyaag ki moorat!"
+   ]
+  ],
+  "intro": [
+   [
+    "ननिहाल से लौटा भरत, सूनी थी अयोध्या",
+    "Nanihaal se lauta Bharat, sooni thi Ayodhya"
+   ],
+   [
+    "पिता गए, भाई वन में, किसने ये सब किया",
+    "Pita gaye, bhai van mein, kisne ye sab kiya"
+   ]
+  ],
+  "v1": [
+   [
+    "माँ बोली राज संभालो, ये गद्दी है तुम्हारी",
+    "Maa boli raaj sambhaalo, ye gaddi hai tumhaari"
+   ],
+   [
+    "भरत रोया, बोला माँ, ये गद्दी है भैया की प्यारी",
+    "Bharat roya, bola maa, ye gaddi hai bhaiya ki pyaari"
+   ],
+   [
+    "सेना लेकर निकल पड़ा, चित्रकूट की राह",
+    "Sena lekar nikal pada, Chitrakoot ki raah"
+   ],
+   [
+    "भैया को लौटा लाऊँगा, बस इतनी सी चाह",
+    "Bhaiya ko lauta laaoonga, bas itni si chaah"
+   ]
+  ],
+  "build": [
+   [
+    "राम बोले वचन पिता का, तोड़ नहीं मैं सकता",
+    "Ram bole vachan pita ka, tod nahin main sakta"
+   ],
+   [
+    "भरत ने माँगी खड़ाऊँ, सिर पे रखा सजता",
+    "Bharat ne maangi khadaaoon, sir pe rakha sajta"
+   ]
+  ],
+  "v2": [
+   [
+    "नंदीग्राम में कुटिया बनाई, जटा बढ़ाई सिर पर",
+    "Nandigram mein kutiya banaayi, jata badhaayi sir par"
+   ],
+   [
+    "खड़ाऊँ गद्दी पे रखीं, राज किया भूमि पर",
+    "Khadaaoon gaddi pe rakhin, raaj kiya bhoomi par"
+   ],
+   [
+    "चौदह बरस गिन-गिन काटे, आँसू बहते रहे",
+    "Chaudah baras gin-gin kaate, aansoo behte rahe"
+   ],
+   [
+    "राम लौटे तो चरणों में, भरत के प्राण रहे",
+    "Ram laute to charnon mein, Bharat ke praan rahe"
+   ]
+  ],
+  "bridge": [
+   [
+    "जिसको मिला सारा जग, उसने कुछ ना लिया",
+    "Jisko mila saara jag, usne kuchh na liya"
+   ],
+   [
+    "भाई के प्रेम में भरत ने, जीवन वार दिया",
+    "Bhai ke prem mein Bharat ne, jeevan vaar diya"
+   ]
+  ],
+  "scenes": [
+   "Bharat arriving at a silent mourning Ayodhya palace on a chariot, people in white, shocked expression, wide shot",
+   "Bharat refusing the crown with folded hands and tears in a palace hall while a queen in modest royal saree offers it",
+   "Bharat leading an army and the people of Ayodhya through forests toward Chitrakoot hills, banners, dust",
+   "Bharat kneeling at Ram's feet in a forest hermitage at Chitrakoot, Ram lifting him, river behind, emotional",
+   "heroic shot of Bharat walking back carrying Ram's wooden sandals (paduka) on his head, people bowing on both sides, golden light",
+   "Bharat placing the wooden sandals on the royal throne in a simple hut court at Nandigram, ministers bowing",
+   "Bharat with matted hair sitting on the ground counting days on a palm leaf by lamplight, 14 years passing, moon phases",
+   "Ram returning and embracing Bharat at Nandigram, flowers falling, people celebrating with lamps, legacy"
+  ],
+  "sceneTitles": [
+   "सूनी अयोध्या",
+   "ताज ठुकराया",
+   "चित्रकूट की राह",
+   "भैया के चरण",
+   "खड़ाऊँ",
+   "नंदीग्राम",
+   "चौदह बरस",
+   "मिलन"
+  ],
+  "facts": {
+   "confirmed": [
+    "रामायण: भरत, कैकेयी और दशरथ के पुत्र",
+    "राजगद्दी स्वीकार नहीं की, राम को मनाने चित्रकूट गए",
+    "राम की पादुका सिंहासन पर रखकर नंदीग्राम से शासन किया"
+   ],
+   "legends": [],
+   "avoid": [
+    "महाकाव्य को इतिहास बताना",
+    "कैकेयी का अपमान"
+   ]
+  },
+  "yt": {
+   "title": "भरत: जिसने राजगद्दी ठुकरा दी 👑🙏 | Ramayan Song",
+   "tags": [
+    "Bharat",
+    "Bharat Ramayan",
+    "Bharat milap",
+    "Ram Bharat",
+    "paduka",
+    "Ramayan shorts",
+    "Ramayan story hindi",
+    "epic song hindi",
+    "itihaas shorts",
+    "mythology song hindi"
+   ],
+   "hashtags": [
+    "#shorts",
+    "#Bharat",
+    "#Ramayan",
+    "#BharatMilap",
+    "#Itihaas",
+    "#EpicSong"
+   ],
+   "desc": "भरत — जिसके सामने पूरा राज था, पर उसने भाई राम की खड़ाऊँ को राजा बनाया और 14 साल तपस्वी बनकर इंतज़ार किया।\nBharat story in Hindi, Ramayan.\nभरत जैसा त्याग? 'जय भरत' लिखो 👇"
+  }
+ },
+ {
+  "id": "rana_sanga",
+  "subject": "Rana Sanga",
+  "wiki": "Rana_Sanga",
+  "legend": false,
+  "bpm": 134,
+  "caption": "high-energy historical war anthem, thundering dhol and nagada, Rajasthani nagaada and karna horns, shehnai riffs, huge male choir, powerful roaring male lead with clear Hindi diction, fast powada-style storytelling verses, emotional bridge, explosive chorus",
+  "eraLook": "early 16th century Mewar, Rajasthan: Chittorgarh fort, Rajput warriors in saffron safa and chainmail, curved swords, spears, shields, war elephants and horses, desert hills; no guns in hands, no modern objects",
+  "hero": "Rana Sanga: Rajput king in his 40s, battle-scarred face with one eye closed by an old wound, thick moustache, saffron safa turban, chainmail and armour, missing left forearm covered by armour, sword in right hand",
+  "heroName": "राणा सांगा",
+  "pov": "POV: 80 घाव, एक आँख, एक हाथ… फिर भी सबसे आगे",
+  "cta": "राणा सांगा के साहस को सलाम लिखो 👇",
+  "hook": [
+   [
+    "राणा सांगा! राणा सांगा!",
+    "Rana Sanga! Rana Sanga!"
+   ],
+   [
+    "अस्सी घाव, फिर भी आगे!",
+    "Assi ghaav, phir bhi aage!"
+   ],
+   [
+    "मेवाड़ का शेर जागे!",
+    "Mewar ka sher jaage!"
+   ],
+   [
+    "राणा सांगा! राणा सांगा!",
+    "Rana Sanga! Rana Sanga!"
+   ]
+  ],
+  "intro": [
+   [
+    "चित्तौड़ के किले पर, गूँजा एक नाम",
+    "Chittor ke kile par, goonja ek naam"
+   ],
+   [
+    "संग्राम सिंह राणा, मेवाड़ की शान",
+    "Sangram Singh Rana, Mewar ki shaan"
+   ]
+  ],
+  "v1": [
+   [
+    "एक आँख गई लड़ाई में, फिर भी देखा दूर",
+    "Ek aankh gayi ladaai mein, phir bhi dekha door"
+   ],
+   [
+    "एक हाथ भी चला गया, हौसला था भरपूर",
+    "Ek haath bhi chala gaya, hausla tha bharpoor"
+   ],
+   [
+    "खातोली के मैदान में, दिल्ली की फ़ौज हारी",
+    "Khatoli ke maidaan mein, Dilli ki fauj haari"
+   ],
+   [
+    "राणा की तलवार चली, गूँजी जीत की सवारी",
+    "Rana ki talwaar chali, goonji jeet ki savaari"
+   ]
+  ],
+  "build": [
+   [
+    "राजपूतों को एक किया, बाँधी सबकी डोर",
+    "Rajputon ko ek kiya, baandhi sabki dor"
+   ],
+   [
+    "एक झंडे के नीचे आए, राजा चारों ओर",
+    "Ek jhande ke neeche aaye, raja chaaron or"
+   ]
+  ],
+  "v2": [
+   [
+    "खानवा के मैदान में, आया बड़ा तूफ़ान",
+    "Khanwa ke maidaan mein, aaya bada toofaan"
+   ],
+   [
+    "तोपों की गरज थी नई, घायल हुआ बलवान",
+    "Topon ki garaj thi nayi, ghaayal hua balvaan"
+   ],
+   [
+    "हार मिली उस दिन पर, झुका न उसका माथा",
+    "Haar mili us din par, jhuka na uska maatha"
+   ],
+   [
+    "फिर लड़ने की कसम ली, ऐसा था वो राणा",
+    "Phir ladne ki kasam li, aisa tha vo Rana"
+   ]
+  ],
+  "bridge": [
+   [
+    "अस्सी घाव तन पर थे, कहते हैं गिन-गिन",
+    "Assi ghaav tan par the, kehte hain gin-gin"
+   ],
+   [
+    "हिम्मत का दूसरा नाम, सांगा हर इक दिन",
+    "Himmat ka doosra naam, Sanga har ik din"
+   ]
+  ],
+  "scenes": [
+   "the majestic Chittorgarh fort on a hill at sunrise with saffron flags, Rajput warriors on the walls, wide establishing shot",
+   "Rana Sanga with a scarred face and one closed eye standing proudly in his court, armour on, warriors bowing",
+   "Rana Sanga leading a cavalry charge at Khatoli, sword in his right hand, dust and banners, enemy fleeing",
+   "Rajput kings in colourful safas joining hands around a war map in a tent with Rana Sanga at the centre, lamplight",
+   "heroic low-angle shot of Rana Sanga on a war elephant with sword raised, saffron banners and a huge Rajput army behind, dramatic sky",
+   "the battlefield of Khanwa with smoke from cannons in the distance, Rajput cavalry charging into the smoke, dramatic",
+   "a wounded Rana Sanga being helped onto a horse by his warriors, determined face, sunset, no blood",
+   "Rana Sanga standing on Chittorgarh's walls at dusk looking at the horizon, swearing to fight again, saffron flag waving, legacy"
+  ],
+  "sceneTitles": [
+   "चित्तौड़",
+   "घावों वाला राजा",
+   "खातोली",
+   "एक झंडा",
+   "राणा का धावा",
+   "खानवा",
+   "घायल शेर",
+   "फिर लड़ेंगे"
+  ],
+  "facts": {
+   "confirmed": [
+    "राणा सांगा (संग्राम सिंह), मेवाड़ के शासक 1508–1528",
+    "युद्धों में एक आँख और एक हाथ गँवाया",
+    "खातोली में इब्राहिम लोदी की सेना को हराया",
+    "1527 में खानवा के युद्ध में बाबर से हार"
+   ],
+   "legends": [
+    "'80 घाव' — परंपरागत कथन"
+   ],
+   "avoid": [
+    "किसी समुदाय के प्रति नफ़रत"
+   ]
+  },
+  "yt": {
+   "title": "Rana Sanga: 80 घाव, एक आँख, एक हाथ… फिर भी सबसे आगे ⚔️ | Itihaas",
+   "tags": [
+    "Rana Sanga",
+    "Rana Sanga history in hindi",
+    "Mewar",
+    "Chittorgarh",
+    "Battle of Khanwa",
+    "Khatoli",
+    "Rajput history",
+    "itihaas shorts",
+    "history song hindi",
+    "epic song hindi"
+   ],
+   "hashtags": [
+    "#shorts",
+    "#RanaSanga",
+    "#Mewar",
+    "#Rajput",
+    "#Itihaas",
+    "#EpicSong"
+   ],
+   "desc": "राणा सांगा — युद्धों में एक आँख, एक हाथ गँवाया, फिर भी राजपूतों को एक झंडे के नीचे लाकर सबसे आगे लड़े।\nRana Sanga history in Hindi.\nराणा सांगा के साहस को सलाम लिखो 👇"
+  }
+ },
+ {
+  "id": "shabari",
+  "subject": "Shabari",
+  "wiki": "Shabari",
+  "legend": true,
+  "bpm": 124,
+  "caption": "devotional high-energy mythological epic anthem, thundering war drums and nagada, conch shells, sitar and brass riffs, huge choir, soulful powerful female lead with clear Hindi diction, fast storytelling verses, emotional bridge, explosive stadium chorus",
+  "eraLook": "ancient Indian epic era: forest ashrams, bark-cloth and simple dhoti, bows and arrows, golden Ayodhya palaces, no turbans, no guns, no cannons, no modern objects, Matanga rishi's forest ashram near Pampa lake",
+  "hero": "Shabari: elderly tribal woman devotee with kind wrinkled face and white hair, fully covered in a simple brown saree, a basket of wild berries (ber) in her hands",
+  "heroName": "माता शबरी",
+  "pov": "POV: सालों का इंतज़ार… और फिर राम ख़ुद आए",
+  "cta": "शबरी की भक्ति को प्रणाम — 'जय श्री राम' लिखो 👇",
+  "hook": [
+   [
+    "शबरी के राम आए!",
+    "Shabari ke Ram aaye!"
+   ],
+   [
+    "बरसों की आस पूरी!",
+    "Barson ki aas poori!"
+   ],
+   [
+    "बेरों में बसी भक्ति!",
+    "Beron mein basi bhakti!"
+   ],
+   [
+    "शबरी के राम आए!",
+    "Shabari ke Ram aaye!"
+   ]
+  ],
+  "intro": [
+   [
+    "जंगल की बेटी शबरी, मन में थी इक लगन",
+    "Jangal ki beti Shabari, man mein thi ik lagan"
+   ],
+   [
+    "मतंग ऋषि के आश्रम में, बीता सारा जीवन",
+    "Matang rishi ke aashram mein, beeta saara jeevan"
+   ]
+  ],
+  "v1": [
+   [
+    "गुरु बोले राम आएँगे, इंतज़ार तू करना",
+    "Guru bole Ram aayenge, intezaar tu karna"
+   ],
+   [
+    "रोज़ सुबह राह बुहारी, फूलों से भरना",
+    "Roz subah raah buhaari, phoolon se bharna"
+   ],
+   [
+    "बाल हो गए सफ़ेद पर, आस न टूटी उसकी",
+    "Baal ho gaye safed par, aas na tooti uski"
+   ],
+   [
+    "हर आहट पे दौड़ी वो, आँखें रहीं प्यासी",
+    "Har aahat pe daudi vo, aankhen rahin pyaasi"
+   ]
+  ],
+  "build": [
+   [
+    "एक दिन जंगल में गूँजा, धनुष वाले दो वीर",
+    "Ek din jangal mein goonja, dhanush waale do veer"
+   ],
+   [
+    "शबरी की आँखों से बह गया, बरसों का नीर",
+    "Shabari ki aankhon se beh gaya, barson ka neer"
+   ]
+  ],
+  "v2": [
+   [
+    "बेर चुने थे प्रेम से, चख-चख के मीठे",
+    "Ber chune the prem se, chakh-chakh ke meethe"
+   ],
+   [
+    "राम ने बड़े प्यार से खाए, भक्ति के वो टीके",
+    "Ram ne bade pyaar se khaaye, bhakti ke vo teeke"
+   ],
+   [
+    "बोली सुग्रीव से मिलना, पंपा की है राह",
+    "Boli Sugreev se milna, Pampa ki hai raah"
+   ],
+   [
+    "भक्त ने भगवान को भी, दिखा दी सही राह",
+    "Bhakt ne bhagwaan ko bhi, dikha di sahi raah"
+   ]
+  ],
+  "bridge": [
+   [
+    "ना जात देखी, ना धन देखा, देखा बस मन",
+    "Na jaat dekhi, na dhan dekha, dekha bas man"
+   ],
+   [
+    "शबरी की भक्ति से, महका सारा वन",
+    "Shabari ki bhakti se, mehka saara van"
+   ]
+  ],
+  "scenes": [
+   "a young tribal woman (Shabari) in a modest simple saree arriving at a peaceful forest ashram of an old sage, deer and birds around, morning light",
+   "the old sage Matanga blessing Shabari, telling her to wait for Ram, ashram huts, sacred fire",
+   "Shabari sweeping the forest path and spreading flowers every morning, years passing, seasons changing",
+   "elderly Shabari with white hair looking down the forest path with hopeful eyes, sunset, birds flying",
+   "heroic wide shot of two princes with bows (Ram and Lakshman) walking into Shabari's ashram in golden light, Shabari running toward them with tears of joy",
+   "Shabari offering wild berries from a basket to Ram who eats them happily while sitting on a mat, Lakshman watching, warm light",
+   "Shabari pointing the way toward a lake (Pampa) and hills while Ram and Lakshman listen respectfully",
+   "Shabari sitting peacefully with folded hands in glowing divine light in the forest ashram, flowers falling, legacy"
+  ],
+  "sceneTitles": [
+   "आश्रम में",
+   "गुरु का वचन",
+   "रोज़ की राह",
+   "बरसों की आस",
+   "राम आए",
+   "प्रेम के बेर",
+   "सही राह",
+   "अमर भक्ति"
+  ],
+  "facts": {
+   "confirmed": [
+    "रामायण: शबरी, मतंग ऋषि के आश्रम की भक्त",
+    "राम और लक्ष्मण उसके आश्रम आए, उसने आदर से फल दिए",
+    "शबरी ने उन्हें सुग्रीव से मिलने का मार्ग बताया"
+   ],
+   "legends": [
+    "जूठे (चखे हुए) बेर का प्रसंग — बाद की भक्ति-परंपरा"
+   ],
+   "avoid": [
+    "महाकाव्य को इतिहास बताना"
+   ]
+  },
+  "yt": {
+   "title": "शबरी के राम: बरसों का इंतज़ार और प्रेम के बेर 🙏 | Ramayan Song",
+   "tags": [
+    "Shabari",
+    "Shabari ke Ram",
+    "Shabari ber",
+    "Shabari story in hindi",
+    "Ram bhakti song",
+    "Ramayan shorts",
+    "Ramayan story hindi",
+    "bhakti song hindi",
+    "itihaas shorts",
+    "epic song hindi"
+   ],
+   "hashtags": [
+    "#shorts",
+    "#Shabari",
+    "#Ramayan",
+    "#JaiShriRam",
+    "#Bhakti",
+    "#EpicSong"
+   ],
+   "desc": "माता शबरी — सालों रोज़ राह बुहारी, और एक दिन राम ख़ुद उसके आश्रम आए। भक्ति में जात-पात नहीं, बस मन देखा जाता है।\nShabari story in Hindi, Ramayan.\n'जय श्री राम' लिखो 👇"
+  }
  }
 ]

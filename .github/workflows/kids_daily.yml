@@ -1,6 +1,8 @@
 name: "Kids daily: 1 new 3D story + 1 new 3D song"
 on:
   workflow_dispatch:
+    inputs:
+      kinds: { description: "what to make today", required: false, default: "story song" }
 permissions: { contents: write, actions: write, models: read }
 concurrency: { group: kids-daily, cancel-in-progress: false }
 jobs:
@@ -14,9 +16,7 @@ jobs:
         env: { GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
         run: |
           mkdir -p idea
-          S=$(node tools/kids/kids_write.mjs story | tail -1) && cp content/$S idea/ || true
-          sleep 20
-          G=$(node tools/kids/kids_write.mjs song | tail -1) && cp content/$G idea/ || true
+          for K in ${{ inputs.kinds || 'story song' }}; do F=$(node tools/kids/kids_write.mjs $K | tail -1) && cp content/$F idea/ || true; done
           cp content/kids_used.txt idea/ 2>/dev/null || true; [ -f tools/kids/extra_ideas.txt ] && cp tools/kids/extra_ideas.txt idea/ || true
           ls idea
       - uses: actions/upload-artifact@v4
