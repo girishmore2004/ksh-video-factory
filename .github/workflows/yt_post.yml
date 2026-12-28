@@ -33,3 +33,10 @@ jobs:
           git add yt; git diff --cached --quiet && exit 0
           git commit -qm "youtube feed: due videos"
           for i in 1 2 3 4 5 6; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 7; done
+      - name: Kids videos → their YouTube playlists (API, needs one-time secrets)
+        if: always()
+        env:
+          YT_CLIENT_ID: "${{ secrets.YT_CLIENT_ID }}"
+          YT_CLIENT_SECRET: "${{ secrets.YT_CLIENT_SECRET }}"
+          YT_REFRESH_TOKEN: "${{ secrets.YT_REFRESH_TOKEN }}"
+        run: node tools/yt_playlist.mjs
