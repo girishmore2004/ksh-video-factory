@@ -1,0 +1,221 @@
+{
+ "title": "🧒 Kids story: Gappu aur Baarish ki Chhatri",
+ "fileName": "kids-story-01-gappu-baarish",
+ "style": "kidsstory",
+ "hero": "Gappu: an ORIGINAL cute baby elephant cartoon character, light blue-grey skin, very big round ears with pink inside, big shiny brown eyes, tiny tuft of hair on the head, wearing a small yellow cap and a red scarf",
+ "heroName": "गप्पू हाथी",
+ "eraLook": "lush Indian jungle beside a lotus pond, big banyan tree, small red-roof mud huts; cinematic 3D animated film look like a big-studio animated movie, volumetric light, soft rain where the scene says rain, depth of field, rounded cute characters, bright but moody lighting, nothing scary",
+ "imgLook": "cinematic 3D animated feature-film still, dramatic soft lighting, depth of field, rich colours, cute rounded characters, big expressive eyes, wide 9:16 composition with the characters in the middle",
+ "genre": "family",
+ "category": "family",
+ "style3d": true,
+ "animalCast": true,
+ "facts": {
+  "subject": "Gappu",
+  "mode": "fiction",
+  "source": "https://en.wikipedia.org/wiki/",
+  "confirmed": [
+   "मूल काल्पनिक बाल-कहानी — Kya Scene Hai? Kids"
+  ],
+  "legends": [],
+  "avoid": []
+ },
+ "img": [
+  "commons:Gappu the cute baby elephant smiling under a big green leaf umbrella held in his trunk, gentle sunlight through the banyan tree, wide cinematic establishing shot of the jungle pond",
+  "commons:Gappu the baby elephant proudly lifting a big green leaf umbrella with his trunk, walking on a jungle path, low-angle hero shot, sunbeams",
+  "commons:dark grey cartoon rain clouds rolling over the jungle, heavy rain starting, a small white bunny rabbit with a blue bow standing wet and sad under a tiny bush, raindrops splashing, cinematic",
+  "commons:close-up of a tiny brown sparrow with wet feathers shivering on a branch in the rain, and a small green tortoise walking very slowly through puddles below, cinematic rain lighting",
+  "commons:Gappu the baby elephant in the rain with the leaf umbrella, raising his trunk and calling his friends with a warm kind smile, rain drops glowing in backlight, medium shot",
+  "commons:Gappu the baby elephant sheltering his friends in the rain: a white bunny under the big leaf umbrella, a little sparrow under Gappu's big ear, a small tortoise under his curled trunk, all smiling, cosy warm light",
+  "commons:Gappu the baby elephant and his friends the bunny, the sparrow and the tortoise laughing together as the rain stops, sparkling drops, sun breaking through clouds",
+  "commons:wide shot of Gappu the baby elephant and his three animal friends from behind looking at a huge bright rainbow over the lotus pond after rain, golden light, happy ending"
+ ],
+ "story": [
+  {
+   "lines": [
+    [
+     "narrator",
+     "एक हरे-भरे जंगल में रहता था नन्हा हाथी… गप्पू!",
+     "Ek hare-bhare jangal mein rehta tha nanha haathi… Gappu!"
+    ],
+    [
+     "narrator",
+     "उसके कान थे बड़े-बड़े… और दिल उससे भी बड़ा!",
+     "Uske kaan the bade-bade… aur dil usse bhi bada!"
+    ]
+   ],
+   "title": true
+  },
+  {
+   "lines": [
+    [
+     "gappu",
+     "आहा! आज मैंने बनाई है अपनी पत्ते वाली छतरी!",
+     "Aaha! Aaj maine banaayi hai apni patte waali chhatri!"
+    ],
+    [
+     "narrator",
+     "तभी आसमान में… गड़-गड़-गड़!",
+     "Tabhi aasmaan mein… gad-gad-gad!"
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     "narrator",
+     "रिमझिम-रिमझिम बारिश शुरू हो गई।",
+     "Rimjhim-rimjhim baarish shuru ho gayi."
+    ],
+    [
+     "tuktuk",
+     "अरे बाप रे! मैं तो पूरा भीग गया!",
+     "Are baap re! Main to poora bheeg gaya!"
+    ]
+   ],
+   "rain": true
+  },
+  {
+   "lines": [
+    [
+     "chinki",
+     "मेरे पंख गीले हो गए… अब मैं उड़ूँगी कैसे?",
+     "Mere pankh geele ho gaye… ab main udoongi kaise?"
+    ],
+    [
+     "dheemu",
+     "मैं… धीरे-धीरे… घर पहुँचूँगा… कल तक!",
+     "Main… dheere-dheere… ghar pahunchoonga… kal tak!"
+    ]
+   ],
+   "rain": true
+  },
+  {
+   "lines": [
+    [
+     "narrator",
+     "गप्पू ने सोचा… छतरी तो छोटी है, पर मेरा दिल तो बड़ा है!",
+     "Gappu ne socha… chhatri to chhoti hai, par mera dil to bada hai!"
+    ],
+    [
+     "gappu",
+     "आओ दोस्तों! मेरे पास सबके लिए जगह है!",
+     "Aao doston! Mere paas sabke liye jagah hai!"
+    ]
+   ],
+   "rain": true
+  },
+  {
+   "lines": [
+    [
+     "narrator",
+     "टुकटुक पत्ते के नीचे, चिंकी बड़े कान के नीचे, और धीमू… सूँड़ के नीचे!",
+     "Tuktuk patte ke neeche, Chinki bade kaan ke neeche, aur Dheemu… soond ke neeche!"
+    ],
+    [
+     "chinki",
+     "वाह गप्पू! तुम्हारा कान तो मेरी छतरी बन गया!",
+     "Waah Gappu! Tumhaara kaan to meri chhatri ban gaya!"
+    ]
+   ],
+   "rain": true
+  },
+  {
+   "lines": [
+    [
+     "narrator",
+     "सब हँसे, खिलखिलाए… और देखते ही देखते बारिश रुक गई।",
+     "Sab hanse, khilkhilaaye… aur dekhte hi dekhte baarish ruk gayi."
+    ],
+    [
+     "dheemu",
+     "हा हा हा… मैं भी… सूखा हूँ!",
+     "Ha ha ha… main bhi… sookha hoon!"
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     "tuktuk",
+     "देखो देखो! इंद्रधनुष!",
+     "Dekho dekho! Indradhanush!"
+    ],
+    [
+     "narrator",
+     "बच्चों, जो दूसरों के साथ बाँटता है, उसकी खुशी भी बढ़ जाती है।",
+     "Bachchon, jo doosron ke saath baant'ta hai, uski khushi bhi badh jaati hai."
+    ],
+    [
+     "narrator",
+     "तो आप भी बाँटोगे ना? बताओ कमेंट में!",
+     "To aap bhi baantoge na? Batao comment mein!"
+    ]
+   ],
+   "end": true
+  }
+ ],
+ "voices": {
+  "narrator": {
+   "voice": "hi-IN-SwaraNeural",
+   "rate": -6,
+   "pitch": 0,
+   "name": "कहानी",
+   "emoji": "📖",
+   "color": "#7C4DFF"
+  },
+  "gappu": {
+   "voice": "hi-IN-MadhurNeural",
+   "rate": 0,
+   "pitch": 32,
+   "name": "गप्पू",
+   "emoji": "🐘",
+   "color": "#2E9BFF"
+  },
+  "tuktuk": {
+   "voice": "hi-IN-SwaraNeural",
+   "rate": 14,
+   "pitch": 45,
+   "name": "टुकटुक",
+   "emoji": "🐰",
+   "color": "#FF5DA2"
+  },
+  "chinki": {
+   "voice": "hi-IN-SwaraNeural",
+   "rate": 8,
+   "pitch": 85,
+   "name": "चिंकी",
+   "emoji": "🐦",
+   "color": "#FF8A00"
+  },
+  "dheemu": {
+   "voice": "hi-IN-MadhurNeural",
+   "rate": -28,
+   "pitch": -12,
+   "name": "धीमू",
+   "emoji": "🐢",
+   "color": "#2BB673"
+  }
+ },
+ "moral": "सीख: बाँटने से खुशी बढ़ती है 💛",
+ "storyTitle": [
+  "गप्पू हाथी",
+  "और बारिश की छतरी"
+ ],
+ "yt": {
+  "title": "गप्पू हाथी और बारिश की छतरी ☔🐘 | Hindi Kids Story | बाँटने की सीख",
+  "description": "नन्हा गप्पू हाथी बारिश में भीगते दोस्तों — टुकटुक खरगोश, चिंकी चिड़िया और धीमू कछुए — को अपनी पत्ते वाली छतरी, बड़े कान और सूँड़ के नीचे जगह देता है ☔🐘\nसीख: बाँटने से खुशी बढ़ती है।\n\nHindi moral story for kids | Bachchon ki kahani\nOriginal characters & story by Kya Scene Hai?\n\n#HindiKahani #KidsStory #MoralStory #BachonKiKahani #GappuHaathi",
+  "tags": [
+   "hindi kids story",
+   "bachon ki kahani",
+   "moral story for kids",
+   "hindi kahani",
+   "cartoon story hindi",
+   "elephant story",
+   "baarish story",
+   "sharing story for kids",
+   "Gappu Haathi",
+   "kids cartoon hindi"
+  ]
+ }
+}
