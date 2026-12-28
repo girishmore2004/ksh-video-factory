@@ -17,7 +17,17 @@ jobs:
         run: |
           mkdir -p _site/v
           node tools/yt_queue.mjs site | while read url name; do curl -sSfL -o "_site/v/$name" "$url"; done
-          echo '<meta charset="utf-8"><p>Kya Scene Hai? video files for YouTube upload.</p>' > _site/index.html
+          cat > _site/index.html <<'HTML'
+          <!doctype html><meta charset="utf-8"><title>KSH Playlist — Kya Scene Hai?</title>
+          <h1>Kya Scene Hai? — KSH Playlist</h1><p>Personal tool of the YouTube channel "Kya Scene Hai?". It adds the channel's own kids videos to the channel's own playlists. <a href="privacy.html">Privacy policy</a></p>
+          HTML
+          cat > _site/privacy.html <<'HTML'
+          <!doctype html><meta charset="utf-8"><title>Privacy policy — KSH Playlist</title>
+          <h1>Privacy policy — KSH Playlist</h1>
+          <p>KSH Playlist is a private tool used only by the owner of the YouTube channel "Kya Scene Hai?". It uses the YouTube Data API only to list the channel's own videos and playlists and to add the channel's own videos to its own playlists.</p>
+          <p>It does not collect, store, sell or share any personal data of anyone. No data is shown to third parties. Access can be removed at any time at https://myaccount.google.com/permissions.</p>
+          <p>Contact: kyascenehai.y@gmail.com</p>
+          HTML
           ls -la _site/v
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
