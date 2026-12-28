@@ -1,0 +1,257 @@
+{
+ "title": "🎬 Video 48: भरत",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "male",
+ "fileName": "video-048-bharat-itihaas",
+ "songTitle": "भरत",
+ "songEn": "भरत",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 126,
+ "key": "D minor",
+ "duration": 105,
+ "lang": "hi",
+ "vibe": "fast",
+ "genre": "itihaas",
+ "caption": "emotional high-energy mythological epic anthem, thundering war drums and nagada, conch shells, sitar and brass riffs, huge male choir, powerful roaring male lead with clear Hindi diction, fast storytelling verses, emotional bridge, explosive stadium chorus",
+ "captionFull": true,
+ "lyrics": "[Chorus - anthemic]\nभरत! भरत! त्याग की मूरत!\nताज मिला, ठुकरा दिया!\n\n[Intro - spoken]\nननिहाल से लौटा भरत, सूनी थी अयोध्या\nपिता गए, भाई वन में, किसने ये सब किया\n\n[Verse - storytelling]\nमाँ बोली राज संभालो, ये गद्दी है तुम्हारी\nभरत रोया, बोला माँ, ये गद्दी है भैया की प्यारी\nसेना लेकर निकल पड़ा, चित्रकूट की राह\nभैया को लौटा लाऊँगा, बस इतनी सी चाह\n\n[Build - building energy]\nराम बोले वचन पिता का, तोड़ नहीं मैं सकता\nभरत ने माँगी खड़ाऊँ, सिर पे रखा सजता\n\n[Chorus - anthemic]\nभरत! भरत! त्याग की मूरत!\nताज मिला, ठुकरा दिया!\nखड़ाऊँ को राजा बना दिया!\nभरत! भरत! त्याग की मूरत!\n\n[Verse - storytelling]\nनंदीग्राम में कुटिया बनाई, जटा बढ़ाई सिर पर\nखड़ाऊँ गद्दी पे रखीं, राज किया भूमि पर\nचौदह बरस गिन-गिन काटे, आँसू बहते रहे\nराम लौटे तो चरणों में, भरत के प्राण रहे\n\n[Bridge - powerful belting]\nजिसको मिला सारा जग, उसने कुछ ना लिया\nभाई के प्रेम में भरत ने, जीवन वार दिया\n\n[Chorus - anthemic]\nभरत! भरत! त्याग की मूरत!\nताज मिला, ठुकरा दिया!\nखड़ाऊँ को राजा बना दिया!\nभरत! भरत! त्याग की मूरत!",
+ "lines": [
+  {
+   "hi": "भरत! भरत! त्याग की मूरत!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Bharat! Bharat! Tyaag ki moorat!"
+  },
+  {
+   "hi": "ताज मिला, ठुकरा दिया!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Taaj mila, thukra diya!"
+  },
+  {
+   "hi": "ननिहाल से लौटा भरत, सूनी थी अयोध्या",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Nanihaal se lauta Bharat, sooni thi Ayodhya"
+  },
+  {
+   "hi": "पिता गए, भाई वन में, किसने ये सब किया",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Pita gaye, bhai van mein, kisne ye sab kiya"
+  },
+  {
+   "hi": "माँ बोली राज संभालो, ये गद्दी है तुम्हारी",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Maa boli raaj sambhaalo, ye gaddi hai tumhaari"
+  },
+  {
+   "hi": "भरत रोया, बोला माँ, ये गद्दी है भैया की प्यारी",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Bharat roya, bola maa, ye gaddi hai bhaiya ki pyaari"
+  },
+  {
+   "hi": "सेना लेकर निकल पड़ा, चित्रकूट की राह",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Sena lekar nikal pada, Chitrakoot ki raah"
+  },
+  {
+   "hi": "भैया को लौटा लाऊँगा, बस इतनी सी चाह",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Bhaiya ko lauta laaoonga, bas itni si chaah"
+  },
+  {
+   "hi": "राम बोले वचन पिता का, तोड़ नहीं मैं सकता",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Ram bole vachan pita ka, tod nahin main sakta"
+  },
+  {
+   "hi": "भरत ने माँगी खड़ाऊँ, सिर पे रखा सजता",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Bharat ne maangi khadaaoon, sir pe rakha sajta"
+  },
+  {
+   "hi": "भरत! भरत! त्याग की मूरत!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Bharat! Bharat! Tyaag ki moorat!"
+  },
+  {
+   "hi": "ताज मिला, ठुकरा दिया!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Taaj mila, thukra diya!"
+  },
+  {
+   "hi": "खड़ाऊँ को राजा बना दिया!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Khadaaoon ko raja bana diya!"
+  },
+  {
+   "hi": "भरत! भरत! त्याग की मूरत!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Bharat! Bharat! Tyaag ki moorat!"
+  },
+  {
+   "hi": "नंदीग्राम में कुटिया बनाई, जटा बढ़ाई सिर पर",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Nandigram mein kutiya banaayi, jata badhaayi sir par"
+  },
+  {
+   "hi": "खड़ाऊँ गद्दी पे रखीं, राज किया भूमि पर",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Khadaaoon gaddi pe rakhin, raaj kiya bhoomi par"
+  },
+  {
+   "hi": "चौदह बरस गिन-गिन काटे, आँसू बहते रहे",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Chaudah baras gin-gin kaate, aansoo behte rahe"
+  },
+  {
+   "hi": "राम लौटे तो चरणों में, भरत के प्राण रहे",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Ram laute to charnon mein, Bharat ke praan rahe"
+  },
+  {
+   "hi": "जिसको मिला सारा जग, उसने कुछ ना लिया",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Jisko mila saara jag, usne kuchh na liya"
+  },
+  {
+   "hi": "भाई के प्रेम में भरत ने, जीवन वार दिया",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Bhai ke prem mein Bharat ne, jeevan vaar diya"
+  },
+  {
+   "hi": "भरत! भरत! त्याग की मूरत!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Bharat! Bharat! Tyaag ki moorat!"
+  },
+  {
+   "hi": "ताज मिला, ठुकरा दिया!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Taaj mila, thukra diya!"
+  },
+  {
+   "hi": "खड़ाऊँ को राजा बना दिया!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Khadaaoon ko raja bana diya!"
+  },
+  {
+   "hi": "भरत! भरत! त्याग की मूरत!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Bharat! Bharat! Tyaag ki moorat!"
+  }
+ ],
+ "hl": "भरत",
+ "pov": "POV: राजगद्दी मिली… और उसने ठुकरा दी",
+ "img": [
+  "file:content/img/v048/0.jpg",
+  "file:content/img/v048/1.jpg",
+  "file:content/img/v048/2.jpg",
+  "file:content/img/v048/3.jpg",
+  "commons:heroic shot of Bharat walking back carrying Ram's wooden sandals (paduka) on his head, people bowing on both sides, golden light",
+  "file:content/img/v048/5.jpg",
+  "file:content/img/v048/6.jpg",
+  "file:content/img/v048/7.jpg"
+ ],
+ "hero": "Bharat: young prince in his 20s, gentle face with tears of devotion, hair in matted locks, simple bark-cloth and saffron dhoti, carrying a pair of wooden sandals (paduka) on his head",
+ "heroName": "भरत",
+ "depictSymbols": false,
+ "eraLook": "ancient Indian epic era: forest ashrams, bark-cloth and simple dhoti, bows and arrows, golden Ayodhya palaces, no turbans, no guns, no cannons, no modern objects, Chitrakoot hills and river, Nandigram village hut",
+ "facts": {
+  "subject": "Bharat",
+  "mode": "epic",
+  "source": "https://en.wikipedia.org/wiki/Bharata_(Ramayana)",
+  "confirmed": [
+   "रामायण: भरत, कैकेयी और दशरथ के पुत्र",
+   "राजगद्दी स्वीकार नहीं की, राम को मनाने चित्रकूट गए",
+   "राम की पादुका सिंहासन पर रखकर नंदीग्राम से शासन किया"
+  ],
+  "legends": [],
+  "avoid": [
+   "महाकाव्य को इतिहास बताना",
+   "कैकेयी का अपमान"
+  ]
+ },
+ "sceneTitles": [
+  "सूनी अयोध्या",
+  "ताज ठुकराया",
+  "चित्रकूट की राह",
+  "भैया के चरण",
+  "खड़ाऊँ",
+  "नंदीग्राम",
+  "चौदह बरस",
+  "मिलन"
+ ],
+ "imgLook": "epic ancient Indian battlefield and royal forts, painterly cinematic realism, dust storms, burning torches, golden hour and fire glow, armour, chariots, flags, low-angle heroic framing, dramatic clouds",
+ "fx": {
+  "grade": "#ff6a00",
+  "gradeA": 0.22,
+  "gradeMode": "color",
+  "sat": 0.9,
+  "bright": 0.9,
+  "grain": 0.12,
+  "chroma": true,
+  "particles": "embers",
+  "text": "slam",
+  "fonts": [
+   "'Rozha One'",
+   "'Khand'"
+  ],
+  "acc": "#FF8A00",
+  "ink": "#FFF3DC",
+  "cut": 4,
+  "punch": 0.06
+ },
+ "cta": "भरत जैसा त्याग? 'जय भरत' लिखो 👇",
+ "theme": 2,
+ "category": "itihaas",
+ "scenes": [],
+ "yt": {
+  "title": "भरत: जिसने राजगद्दी ठुकरा दी 👑🙏 | Ramayan Song",
+  "tags": [
+   "Bharat",
+   "Bharat Ramayan",
+   "Bharat milap",
+   "Ram Bharat",
+   "paduka",
+   "Ramayan shorts",
+   "Ramayan story hindi",
+   "epic song hindi",
+   "itihaas shorts",
+   "mythology song hindi"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#Bharat",
+   "#Ramayan",
+   "#BharatMilap",
+   "#Itihaas",
+   "#EpicSong"
+  ],
+  "playlist": "Mahabharat & Ramayan Ki Kahaniyan",
+  "description": "भरत — जिसके सामने पूरा राज था, पर उसने भाई राम की खड़ाऊँ को राजा बनाया और 14 साल तपस्वी बनकर इंतज़ार किया।\nBharat story in Hindi, Ramayan.\nभरत जैसा त्याग? 'जय भरत' लिखो 👇\n\n📜 ये गाना महाकाव्य (रामायण) की कथा पर आधारित रचनात्मक प्रस्तुति है। Source: Wikipedia – Bharata (Ramayana)\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
+ },
+ "imgExplicit": true,
+ "packId": "bharat"
+}

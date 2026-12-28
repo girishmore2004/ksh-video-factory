@@ -1,0 +1,260 @@
+{
+ "title": "🎬 Video 47: Peshwa Bajirao",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "male",
+ "fileName": "video-047-peshwa-bajirao-i-itihaas",
+ "songTitle": "पेशवा बाजीराव",
+ "songEn": "Peshwa Bajirao",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 138,
+ "key": "D minor",
+ "duration": 105,
+ "lang": "hi",
+ "vibe": "fast",
+ "genre": "itihaas",
+ "caption": "high-energy historical war anthem, thundering dhol and nagada, tutari horns, shehnai riffs, huge male choir, powerful roaring male lead with clear Hindi diction, fast powada-style storytelling verses, emotional bridge, explosive chorus",
+ "captionFull": true,
+ "lyrics": "[Chorus - anthemic]\nबाजीराव! बाजीराव!\nघोड़े पे तूफ़ान आया!\n\n[Intro - spoken]\nसत्रह सौ बीस का साल, उम्र थी बस बीस\nपेशवा बना वो बाजी, देखे दुनिया तीस-चालीस\n\n[Verse - storytelling]\nबोला जड़ पे वार करो, डालियाँ गिर जाएँगी\nघोड़े पे रोटी खाई, फ़ौजें थर्राएँगी\nपालखेड़ में निज़ाम को, घेरा चारों ओर\nपानी बिना हार गया वो, बिना लड़े ही शोर\n\n[Build - building energy]\nबुंदेलखंड से आई चिट्ठी, छत्रसाल की पुकार\nबाजी उड़ के पहुँच गया, बचा लिया दरबार\n\n[Chorus - anthemic]\nबाजीराव! बाजीराव!\nघोड़े पे तूफ़ान आया!\nहवा से तेज़ मराठा!\nबाजीराव! बाजीराव!\n\n[Verse - storytelling]\nदिल्ली तक घोड़े दौड़े, सत्रह सौ सैंतीस\nभोपाल में फिर जीता, मानी सबने टीस\nनर्मदा के तट पर जाके, थम गई वो साँस\nउनतालीस की उम्र में, छोड़ गया इतिहास\n\n[Bridge - powerful belting]\nकहते हैं हारा नहीं वो, एक भी बड़ी लड़ाई\nमराठा रफ़्तार की उसने, दुनिया को दी गवाही\n\n[Chorus - anthemic]\nबाजीराव! बाजीराव!\nघोड़े पे तूफ़ान आया!\nहवा से तेज़ मराठा!\nबाजीराव! बाजीराव!",
+ "lines": [
+  {
+   "hi": "बाजीराव! बाजीराव!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Bajirao! Bajirao!"
+  },
+  {
+   "hi": "घोड़े पे तूफ़ान आया!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Ghode pe toofaan aaya!"
+  },
+  {
+   "hi": "सत्रह सौ बीस का साल, उम्र थी बस बीस",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Satrah sau bees ka saal, umr thi bas bees"
+  },
+  {
+   "hi": "पेशवा बना वो बाजी, देखे दुनिया तीस-चालीस",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Peshwa bana vo Baaji, dekhe duniya tees-chaalees"
+  },
+  {
+   "hi": "बोला जड़ पे वार करो, डालियाँ गिर जाएँगी",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Bola jad pe vaar karo, daaliyaan gir jaayengi"
+  },
+  {
+   "hi": "घोड़े पे रोटी खाई, फ़ौजें थर्राएँगी",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Ghode pe roti khaayi, faujein tharraayengi"
+  },
+  {
+   "hi": "पालखेड़ में निज़ाम को, घेरा चारों ओर",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Paalkhed mein Nizaam ko, ghera chaaron or"
+  },
+  {
+   "hi": "पानी बिना हार गया वो, बिना लड़े ही शोर",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Paani bina haar gaya vo, bina lade hi shor"
+  },
+  {
+   "hi": "बुंदेलखंड से आई चिट्ठी, छत्रसाल की पुकार",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Bundelkhand se aayi chitthi, Chhatrasaal ki pukaar"
+  },
+  {
+   "hi": "बाजी उड़ के पहुँच गया, बचा लिया दरबार",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Baaji ud ke pahunch gaya, bacha liya darbaar"
+  },
+  {
+   "hi": "बाजीराव! बाजीराव!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Bajirao! Bajirao!"
+  },
+  {
+   "hi": "घोड़े पे तूफ़ान आया!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Ghode pe toofaan aaya!"
+  },
+  {
+   "hi": "हवा से तेज़ मराठा!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Hawa se tez Maratha!"
+  },
+  {
+   "hi": "बाजीराव! बाजीराव!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Bajirao! Bajirao!"
+  },
+  {
+   "hi": "दिल्ली तक घोड़े दौड़े, सत्रह सौ सैंतीस",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Dilli tak ghode daude, satrah sau saintees"
+  },
+  {
+   "hi": "भोपाल में फिर जीता, मानी सबने टीस",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Bhopal mein phir jeeta, maani sabne tees"
+  },
+  {
+   "hi": "नर्मदा के तट पर जाके, थम गई वो साँस",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Narmada ke tat par jaake, tham gayi vo saans"
+  },
+  {
+   "hi": "उनतालीस की उम्र में, छोड़ गया इतिहास",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Untaalees ki umr mein, chhod gaya itihaas"
+  },
+  {
+   "hi": "कहते हैं हारा नहीं वो, एक भी बड़ी लड़ाई",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Kehte hain haara nahin vo, ek bhi badi ladaai"
+  },
+  {
+   "hi": "मराठा रफ़्तार की उसने, दुनिया को दी गवाही",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Maratha raftaar ki usne, duniya ko di gawaahi"
+  },
+  {
+   "hi": "बाजीराव! बाजीराव!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Bajirao! Bajirao!"
+  },
+  {
+   "hi": "घोड़े पे तूफ़ान आया!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Ghode pe toofaan aaya!"
+  },
+  {
+   "hi": "हवा से तेज़ मराठा!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Hawa se tez Maratha!"
+  },
+  {
+   "hi": "बाजीराव! बाजीराव!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Bajirao! Bajirao!"
+  }
+ ],
+ "hl": "पेशवा",
+ "pov": "POV: वो सेनापति जिसकी घुड़सवार फ़ौज हवा से तेज़ थी",
+ "img": [
+  "file:content/img/v047/0.jpg",
+  "file:content/img/v047/1.jpg",
+  "file:content/img/v047/2.jpg",
+  "file:content/img/v047/3.jpg",
+  "file:content/img/v047/4.jpg",
+  "commons:Maratha cavalry riding fast toward the walls of Delhi in the distance, 1737, dust clouds, Bajirao leading",
+  "commons:Bajirao standing alone on the bank of the Narmada river at dusk, tired but proud, horse beside him",
+  "file:content/img/v047/7.jpg"
+ ],
+ "hero": "Peshwa Bajirao: tall Maratha general in his 30s, sharp eyes, thick curled moustache, saffron pheta turban, white angarkha with chest armour, sword at waist, riding a brown horse",
+ "heroName": "पेशवा बाजीराव",
+ "depictSymbols": false,
+ "eraLook": "early 18th century Maratha India: Maratha light cavalry on fast horses, white angarkha and saffron pheta, swords, spears and shields, Narmada river, Deccan plateau, saffron flags; no guns in hands, no modern objects",
+ "facts": {
+  "subject": "Peshwa Bajirao I",
+  "mode": "history",
+  "source": "https://en.wikipedia.org/wiki/Baji_Rao_I",
+  "confirmed": [
+   "1720 में लगभग 20 वर्ष की उम्र में पेशवा बने",
+   "1728 में पालखेड़ में निज़ाम को घेरकर हराया",
+   "1729 में बुंदेलखंड में छत्रसाल की मदद की",
+   "1737 में दिल्ली तक अभियान, 1738 भोपाल की लड़ाई",
+   "1740 में नर्मदा तट पर रावेरखेड़ी में निधन"
+  ],
+  "legends": [
+   "'एक भी बड़ी लड़ाई नहीं हारे' — प्रचलित कथन"
+  ],
+  "avoid": [
+   "फ़िल्मी रोमांस वाले हिस्से"
+  ]
+ },
+ "sceneTitles": [
+  "पेशवा बना",
+  "घोड़े पे रोटी",
+  "पालखेड़",
+  "छत्रसाल की पुकार",
+  "बाजी का धावा",
+  "दिल्ली तक",
+  "नर्मदा तट",
+  "अमर रफ़्तार"
+ ],
+ "imgLook": "epic ancient Indian battlefield and royal forts, painterly cinematic realism, dust storms, burning torches, golden hour and fire glow, armour, chariots, flags, low-angle heroic framing, dramatic clouds",
+ "fx": {
+  "grade": "#ff6a00",
+  "gradeA": 0.22,
+  "gradeMode": "color",
+  "sat": 0.9,
+  "bright": 0.9,
+  "grain": 0.12,
+  "chroma": true,
+  "particles": "embers",
+  "text": "slam",
+  "fonts": [
+   "'Rozha One'",
+   "'Khand'"
+  ],
+  "acc": "#FF8A00",
+  "ink": "#FFF3DC",
+  "cut": 4,
+  "punch": 0.06
+ },
+ "cta": "बाजीराव की रफ़्तार को सलाम लिखो 👇",
+ "theme": 2,
+ "category": "itihaas",
+ "scenes": [],
+ "yt": {
+  "title": "Peshwa Bajirao: हवा से तेज़ मराठा घुड़सवार 🐎⚔️ | Itihaas",
+  "tags": [
+   "Bajirao",
+   "Peshwa Bajirao",
+   "Bajirao Peshwa history hindi",
+   "Palkhed battle",
+   "Maratha cavalry",
+   "Maratha history",
+   "Bajirao story",
+   "itihaas shorts",
+   "history song hindi",
+   "epic song hindi"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#Bajirao",
+   "#Peshwa",
+   "#Maratha",
+   "#Itihaas",
+   "#EpicSong"
+  ],
+  "playlist": "Itihaas Ke Yodha",
+  "description": "पेशवा बाजीराव — 20 साल की उम्र में सेनापति, घोड़े की पीठ पर बिजली जैसी फ़ौज, पालखेड़ से दिल्ली तक।\nPeshwa Bajirao history in Hindi.\nबाजीराव की रफ़्तार को सलाम लिखो 👇\n\n📜 Historical note: ये इतिहास पर आधारित रचनात्मक प्रस्तुति है; लोककथाएँ 'कहते हैं' से अलग बताई गई हैं। Source: Wikipedia – Baji Rao I\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
+ },
+ "imgExplicit": true,
+ "packId": "bajirao"
+}
