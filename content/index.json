@@ -501,5 +501,19 @@
   "title": "🧒 Kids song: Gappu Haathi ka Snan",
   "vibe": "normal",
   "ai": true
+ },
+ {
+  "file": "v045.json",
+  "type": "song",
+  "title": "🎬 Video 45: Sambhaji Maharaj",
+  "vibe": "fast",
+  "ai": true
+ },
+ {
+  "file": "v046.json",
+  "type": "song",
+  "title": "🎬 Video 46: Lakshman",
+  "vibe": "fast",
+  "ai": true
  }
 ]

@@ -1,0 +1,259 @@
+{
+ "title": "🎬 Video 45: Sambhaji Maharaj",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "male",
+ "fileName": "video-045-chhatrapati-sambhaji-maharaj-itihaas",
+ "songTitle": "छत्रपति संभाजी महाराज",
+ "songEn": "Sambhaji Maharaj",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 136,
+ "key": "D minor",
+ "duration": 105,
+ "lang": "hi",
+ "vibe": "fast",
+ "genre": "itihaas",
+ "caption": "high-energy historical war anthem, thundering dhol and nagada, tutari horns, shehnai riffs, huge male choir, powerful roaring male lead with clear Hindi diction, fast powada-style storytelling verses, emotional bridge, explosive chorus",
+ "captionFull": true,
+ "lyrics": "[Chorus - anthemic]\nशंभू राजे! शंभू राजे!\nसिंह का छावा, गरजा रण में!\n\n[Intro - spoken]\nशिवाजी राजे का बेटा, पुरंदर पे जन्मा वीर\nकलम भी चलाई उसने, और चलाई शमशीर\n\n[Verse - storytelling]\nसोलह सौ इक्यासी में, सिर पे सजा ताज\nचारों ओर से दुश्मन थे, अकेला था स्वराज\nमुग़ल फ़ौज चढ़ आई, लाखों का था दल\nसह्याद्रि के शेरों ने, रोका हर इक पल\n\n[Build - building energy]\nगोवा तक धावा बोला, सागर तक ललकार\nनौ बरस लड़ा अकेला, थमी नहीं तलवार\n\n[Chorus - anthemic]\nशंभू राजे! शंभू राजे!\nसिंह का छावा, गरजा रण में!\nझुका नहीं, रुका नहीं!\nशंभू राजे! शंभू राजे!\n\n[Verse - storytelling]\nसंगमेश्वर में धोखे से, घेरे गए राजे\nकवि कलश साथ खड़ा था, दोनों रहे आगे\nकिले माँगे, सिर झुकाना, बोले ये ना होगा\nस्वराज की आन पे राजे, प्राण दे गए योगा\n\n[Bridge - powerful belting]\nधर्मवीर कहलाया वो, अमर हुई कहानी\nमराठों के दिल में धड़के, शंभू की जवानी\n\n[Chorus - anthemic]\nशंभू राजे! शंभू राजे!\nसिंह का छावा, गरजा रण में!\nझुका नहीं, रुका नहीं!\nशंभू राजे! शंभू राजे!",
+ "lines": [
+  {
+   "hi": "शंभू राजे! शंभू राजे!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Shambhu Raaje! Shambhu Raaje!"
+  },
+  {
+   "hi": "सिंह का छावा, गरजा रण में!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Sinh ka chhaava, garja ran mein!"
+  },
+  {
+   "hi": "शिवाजी राजे का बेटा, पुरंदर पे जन्मा वीर",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Shivaji Raaje ka beta, Purandar pe janma veer"
+  },
+  {
+   "hi": "कलम भी चलाई उसने, और चलाई शमशीर",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Kalam bhi chalaayi usne, aur chalaayi shamsheer"
+  },
+  {
+   "hi": "सोलह सौ इक्यासी में, सिर पे सजा ताज",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Solah sau ikyaasi mein, sir pe saja taaj"
+  },
+  {
+   "hi": "चारों ओर से दुश्मन थे, अकेला था स्वराज",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Chaaron or se dushman the, akela tha Swaraj"
+  },
+  {
+   "hi": "मुग़ल फ़ौज चढ़ आई, लाखों का था दल",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Mughal fauj chadh aayi, laakhon ka tha dal"
+  },
+  {
+   "hi": "सह्याद्रि के शेरों ने, रोका हर इक पल",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Sahyadri ke sheron ne, roka har ik pal"
+  },
+  {
+   "hi": "गोवा तक धावा बोला, सागर तक ललकार",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Goa tak dhaava bola, saagar tak lalkaar"
+  },
+  {
+   "hi": "नौ बरस लड़ा अकेला, थमी नहीं तलवार",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Nau baras lada akela, thami nahin talwaar"
+  },
+  {
+   "hi": "शंभू राजे! शंभू राजे!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Shambhu Raaje! Shambhu Raaje!"
+  },
+  {
+   "hi": "सिंह का छावा, गरजा रण में!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Sinh ka chhaava, garja ran mein!"
+  },
+  {
+   "hi": "झुका नहीं, रुका नहीं!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Jhuka nahin, ruka nahin!"
+  },
+  {
+   "hi": "शंभू राजे! शंभू राजे!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Shambhu Raaje! Shambhu Raaje!"
+  },
+  {
+   "hi": "संगमेश्वर में धोखे से, घेरे गए राजे",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Sangameshwar mein dhokhe se, ghere gaye Raaje"
+  },
+  {
+   "hi": "कवि कलश साथ खड़ा था, दोनों रहे आगे",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Kavi Kalash saath khada tha, dono rahe aage"
+  },
+  {
+   "hi": "किले माँगे, सिर झुकाना, बोले ये ना होगा",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Kile maange, sir jhukaana, bole ye na hoga"
+  },
+  {
+   "hi": "स्वराज की आन पे राजे, प्राण दे गए योगा",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Swaraj ki aan pe Raaje, praan de gaye yoga"
+  },
+  {
+   "hi": "धर्मवीर कहलाया वो, अमर हुई कहानी",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Dharmaveer kehlaaya vo, amar hui kahaani"
+  },
+  {
+   "hi": "मराठों के दिल में धड़के, शंभू की जवानी",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Marathon ke dil mein dhadke, Shambhu ki jawaani"
+  },
+  {
+   "hi": "शंभू राजे! शंभू राजे!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Shambhu Raaje! Shambhu Raaje!"
+  },
+  {
+   "hi": "सिंह का छावा, गरजा रण में!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Sinh ka chhaava, garja ran mein!"
+  },
+  {
+   "hi": "झुका नहीं, रुका नहीं!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Jhuka nahin, ruka nahin!"
+  },
+  {
+   "hi": "शंभू राजे! शंभू राजे!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Shambhu Raaje! Shambhu Raaje!"
+  }
+ ],
+ "hl": "छत्रपति",
+ "pov": "POV: 9 साल, 100 से ज़्यादा लड़ाइयाँ, और एक राजा जो कभी झुका नहीं",
+ "img": [
+  "file:content/img/v045/0.jpg",
+  "file:content/img/v045/1.jpg",
+  "file:content/img/v045/2.jpg",
+  "file:content/img/v045/3.jpg",
+  "file:content/img/v045/4.jpg",
+  "file:content/img/v045/5.jpg",
+  "file:content/img/v045/6.jpg",
+  "commons:a saffron flag waving over a Sahyadri fort at sunrise, Maratha warriors kneeling in tribute before a shrine with a lit lamp, legacy"
+ ],
+ "hero": "Chhatrapati Sambhaji Maharaj: young Maratha king in his late 20s, sharp fierce eyes, thin moustache, saffron turban with pearl string, white-and-gold angarkha, sword in hand",
+ "heroName": "छत्रपति संभाजी महाराज",
+ "depictSymbols": false,
+ "eraLook": "late 17th century Maratha Deccan: Sahyadri hill forts, Maratha warriors in white angarkha and saffron pheta, swords, spears and shields, saffron flags, Konkan coast; no guns in hands, no modern objects",
+ "facts": {
+  "subject": "Chhatrapati Sambhaji Maharaj",
+  "mode": "history",
+  "source": "https://en.wikipedia.org/wiki/Sambhaji",
+  "confirmed": [
+   "संभाजी महाराज, शिवाजी महाराज के बड़े पुत्र; पुरंदर किले पर जन्म (1657)",
+   "1681 में राज्याभिषेक",
+   "लगभग 9 साल मुग़लों, सिद्दियों और पुर्तगालियों से संघर्ष",
+   "1689 में संगमेश्वर में कवि कलश के साथ पकड़े गए और बलिदान हुआ",
+   "संस्कृत ग्रंथ 'बुधभूषण' के रचयिता"
+  ],
+  "legends": [],
+  "avoid": [
+   "किसी समुदाय के प्रति नफ़रत",
+   "यातना का विवरण"
+  ]
+ },
+ "sceneTitles": [
+  "कवि और योद्धा",
+  "राज्याभिषेक",
+  "चारों ओर दुश्मन",
+  "सह्याद्रि की घाटी",
+  "कोंकण की दौड़",
+  "संगमेश्वर",
+  "झुकेंगे नहीं",
+  "धर्मवीर"
+ ],
+ "imgLook": "epic ancient Indian battlefield and royal forts, painterly cinematic realism, dust storms, burning torches, golden hour and fire glow, armour, chariots, flags, low-angle heroic framing, dramatic clouds",
+ "fx": {
+  "grade": "#ff6a00",
+  "gradeA": 0.22,
+  "gradeMode": "color",
+  "sat": 0.9,
+  "bright": 0.9,
+  "grain": 0.12,
+  "chroma": true,
+  "particles": "embers",
+  "text": "slam",
+  "fonts": [
+   "'Rozha One'",
+   "'Khand'"
+  ],
+  "acc": "#FF8A00",
+  "ink": "#FFF3DC",
+  "cut": 4,
+  "punch": 0.06
+ },
+ "cta": "धर्मवीर संभाजी महाराज को सलाम लिखो 👇",
+ "theme": 2,
+ "category": "itihaas",
+ "scenes": [],
+ "yt": {
+  "title": "Sambhaji Maharaj: 9 साल अकेले लड़ा वो राजा 🔥⚔️ | Itihaas",
+  "tags": [
+   "Sambhaji Maharaj",
+   "Chhatrapati Sambhaji Maharaj",
+   "Sambhaji Maharaj history in hindi",
+   "Dharmaveer Sambhaji",
+   "Shambhu Raje",
+   "Maratha history",
+   "Sangameshwar",
+   "itihaas shorts",
+   "history song hindi",
+   "epic song hindi"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#SambhajiMaharaj",
+   "#ShambhuRaje",
+   "#Maratha",
+   "#Itihaas",
+   "#EpicSong"
+  ],
+  "playlist": "Itihaas Ke Yodha",
+  "description": "छत्रपति संभाजी महाराज — कवि भी, योद्धा भी। 9 साल चारों ओर के दुश्मनों से लड़े और स्वराज के लिए प्राण दे दिए।\nSambhaji Maharaj history in Hindi.\nधर्मवीर संभाजी महाराज को सलाम लिखो 👇\n\n📜 Historical note: ये इतिहास पर आधारित रचनात्मक प्रस्तुति है; लोककथाएँ 'कहते हैं' से अलग बताई गई हैं। Source: Wikipedia – Sambhaji\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
+ },
+ "imgExplicit": true,
+ "packId": "sambhaji"
+}

@@ -1,0 +1,259 @@
+{
+ "title": "🎬 Video 46: Lakshman",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "male",
+ "fileName": "video-046-lakshman-itihaas",
+ "songTitle": "वीर लक्ष्मण",
+ "songEn": "Lakshman",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 130,
+ "key": "D minor",
+ "duration": 105,
+ "lang": "hi",
+ "vibe": "fast",
+ "genre": "itihaas",
+ "caption": "high-energy mythological epic anthem, thundering war drums and nagada, conch shells, sitar and brass riffs, huge male choir, powerful roaring male lead with clear Hindi diction, fast storytelling verses, emotional bridge, explosive stadium chorus",
+ "captionFull": true,
+ "lyrics": "[Chorus - anthemic]\nलक्ष्मण! लक्ष्मण! राम का साया!\nमहल छोड़ा, वन अपनाया!\n\n[Intro - spoken]\nअयोध्या के राजकुमार, सुख था हर इक ओर\nराम चले जब वनवास, लक्ष्मण बोले मैं भी हूँ उस ओर\n\n[Verse - storytelling]\nमाँ सुमित्रा बोलीं बेटा, राम को ही पिता मान\nसीता को माँ समझना, यही है तेरा मान\nजंगल में कुटिया बनाई, पहरा दिया दिन-रात\nधनुष लिए खड़ा रहा, जागा हर इक रात\n\n[Build - building energy]\nसीता हरण हुआ तो, टूटा उसका मन\nभाई के संग निकल पड़ा, खोजने हर इक वन\n\n[Chorus - anthemic]\nलक्ष्मण! लक्ष्मण! राम का साया!\nमहल छोड़ा, वन अपनाया!\nभाई के लिए सब कुछ वारा!\nलक्ष्मण! लक्ष्मण! राम का साया!\n\n[Verse - storytelling]\nलंका के रण में आया, मेघनाद का बाण\nशक्ति लगी, गिरा लक्ष्मण, रोया हर इक प्राण\nसंजीवनी से जागा तो, फिर उठा वो वीर\nमेघनाद को हराया, चमका रण का तीर\n\n[Bridge - powerful belting]\nभाई हो तो ऐसा हो, जो साये सा साथ चले\nलक्ष्मण का नाम सुनो, तो आँखों में दीप जले\n\n[Chorus - anthemic]\nलक्ष्मण! लक्ष्मण! राम का साया!\nमहल छोड़ा, वन अपनाया!\nभाई के लिए सब कुछ वारा!\nलक्ष्मण! लक्ष्मण! राम का साया!",
+ "lines": [
+  {
+   "hi": "लक्ष्मण! लक्ष्मण! राम का साया!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Lakshman! Lakshman! Ram ka saaya!"
+  },
+  {
+   "hi": "महल छोड़ा, वन अपनाया!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Mahal chhoda, van apnaaya!"
+  },
+  {
+   "hi": "अयोध्या के राजकुमार, सुख था हर इक ओर",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Ayodhya ke raajkumaar, sukh tha har ik or"
+  },
+  {
+   "hi": "राम चले जब वनवास, लक्ष्मण बोले मैं भी हूँ उस ओर",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Ram chale jab vanvaas, Lakshman bole main bhi hoon us or"
+  },
+  {
+   "hi": "माँ सुमित्रा बोलीं बेटा, राम को ही पिता मान",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Maa Sumitra boli beta, Ram ko hi pita maan"
+  },
+  {
+   "hi": "सीता को माँ समझना, यही है तेरा मान",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Sita ko maa samajhna, yahi hai tera maan"
+  },
+  {
+   "hi": "जंगल में कुटिया बनाई, पहरा दिया दिन-रात",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Jangal mein kutiya banaayi, pehra diya din-raat"
+  },
+  {
+   "hi": "धनुष लिए खड़ा रहा, जागा हर इक रात",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Dhanush liye khada raha, jaaga har ik raat"
+  },
+  {
+   "hi": "सीता हरण हुआ तो, टूटा उसका मन",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Sita haran hua to, toota uska man"
+  },
+  {
+   "hi": "भाई के संग निकल पड़ा, खोजने हर इक वन",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Bhai ke sang nikal pada, khojne har ik van"
+  },
+  {
+   "hi": "लक्ष्मण! लक्ष्मण! राम का साया!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Lakshman! Lakshman! Ram ka saaya!"
+  },
+  {
+   "hi": "महल छोड़ा, वन अपनाया!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Mahal chhoda, van apnaaya!"
+  },
+  {
+   "hi": "भाई के लिए सब कुछ वारा!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Bhai ke liye sab kuchh vaara!"
+  },
+  {
+   "hi": "लक्ष्मण! लक्ष्मण! राम का साया!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Lakshman! Lakshman! Ram ka saaya!"
+  },
+  {
+   "hi": "लंका के रण में आया, मेघनाद का बाण",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Lanka ke ran mein aaya, Meghnaad ka baan"
+  },
+  {
+   "hi": "शक्ति लगी, गिरा लक्ष्मण, रोया हर इक प्राण",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Shakti lagi, gira Lakshman, roya har ik praan"
+  },
+  {
+   "hi": "संजीवनी से जागा तो, फिर उठा वो वीर",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Sanjeevani se jaaga to, phir utha vo veer"
+  },
+  {
+   "hi": "मेघनाद को हराया, चमका रण का तीर",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Meghnaad ko haraaya, chamka ran ka teer"
+  },
+  {
+   "hi": "भाई हो तो ऐसा हो, जो साये सा साथ चले",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Bhai ho to aisa ho, jo saaye sa saath chale"
+  },
+  {
+   "hi": "लक्ष्मण का नाम सुनो, तो आँखों में दीप जले",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Lakshman ka naam suno, to aankhon mein deep jale"
+  },
+  {
+   "hi": "लक्ष्मण! लक्ष्मण! राम का साया!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Lakshman! Lakshman! Ram ka saaya!"
+  },
+  {
+   "hi": "महल छोड़ा, वन अपनाया!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Mahal chhoda, van apnaaya!"
+  },
+  {
+   "hi": "भाई के लिए सब कुछ वारा!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Bhai ke liye sab kuchh vaara!"
+  },
+  {
+   "hi": "लक्ष्मण! लक्ष्मण! राम का साया!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Lakshman! Lakshman! Ram ka saaya!"
+  }
+ ],
+ "hl": "वीर",
+ "pov": "POV: 14 साल, एक भाई, और एक भी रात चैन की नींद नहीं",
+ "img": [
+  "file:content/img/v046/0.jpg",
+  "file:content/img/v046/1.jpg",
+  "file:content/img/v046/2.jpg",
+  "file:content/img/v046/3.jpg",
+  "file:content/img/v046/4.jpg",
+  "commons:Lakshman struck by a glowing divine spear of light falling on the battlefield, Ram rushing to him, dramatic sunset, no blood",
+  "file:content/img/v046/6.jpg",
+  "commons:Ram embracing Lakshman with tears of joy in a forest camp at sunrise, monkey warriors cheering behind, legacy mood"
+ ],
+ "hero": "Lakshman: young warrior prince in his 20s, fair face, sharp loyal eyes, hair tied in a top knot, simple saffron dhoti and bark-cloth upper cloth, bow and quiver of arrows",
+ "heroName": "वीर लक्ष्मण",
+ "depictSymbols": false,
+ "eraLook": "ancient Indian epic era: forest ashrams, bark-cloth and simple dhoti, bows and arrows, golden Ayodhya palaces, no turbans, no guns, no cannons, no modern objects, dense Dandaka forest, Lanka battlefield with golden towers",
+ "facts": {
+  "subject": "Lakshman",
+  "mode": "epic",
+  "source": "https://en.wikipedia.org/wiki/Lakshmana",
+  "confirmed": [
+   "रामायण: लक्ष्मण, सुमित्रा और दशरथ के पुत्र",
+   "राम के साथ 14 वर्ष वनवास",
+   "युद्ध में मेघनाद (इंद्रजीत) का वध लक्ष्मण ने किया",
+   "शक्ति से मूर्छित होने पर हनुमान संजीवनी लाए"
+  ],
+  "legends": [
+   "14 साल न सोने की बात लोक-परंपरा है"
+  ],
+  "avoid": [
+   "महाकाव्य को इतिहास बताना"
+  ]
+ },
+ "sceneTitles": [
+  "वनवास",
+  "माँ का आशीर्वाद",
+  "पंचवटी",
+  "रात का पहरा",
+  "लंका का रण",
+  "शक्ति बाण",
+  "मेघनाद पर विजय",
+  "भाई का प्यार"
+ ],
+ "imgLook": "epic ancient Indian battlefield and royal forts, painterly cinematic realism, dust storms, burning torches, golden hour and fire glow, armour, chariots, flags, low-angle heroic framing, dramatic clouds",
+ "fx": {
+  "grade": "#ff6a00",
+  "gradeA": 0.22,
+  "gradeMode": "color",
+  "sat": 0.9,
+  "bright": 0.9,
+  "grain": 0.12,
+  "chroma": true,
+  "particles": "embers",
+  "text": "slam",
+  "fonts": [
+   "'Rozha One'",
+   "'Khand'"
+  ],
+  "acc": "#FF8A00",
+  "ink": "#FFF3DC",
+  "cut": 4,
+  "punch": 0.06
+ },
+ "cta": "ऐसा भाई चाहिए? 'जय लक्ष्मण' लिखो 👇",
+ "theme": 2,
+ "category": "itihaas",
+ "scenes": [],
+ "yt": {
+  "title": "Lakshman: भाई के लिए छोड़ दिया महल 🏹 | Ramayan Song",
+  "tags": [
+   "Lakshman",
+   "Lakshman story in hindi",
+   "Ram Lakshman",
+   "Ramayan shorts",
+   "Lakshman Meghnad yuddh",
+   "bhai ka pyaar",
+   "Ramayan story hindi",
+   "epic song hindi",
+   "itihaas shorts",
+   "mythology song hindi"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#Lakshman",
+   "#Ramayan",
+   "#JaiShriRam",
+   "#Itihaas",
+   "#EpicSong"
+  ],
+  "playlist": "Mahabharat & Ramayan Ki Kahaniyan",
+  "description": "वीर लक्ष्मण — जिसने भाई राम के लिए महल छोड़ा, 14 साल पहरा दिया और लंका में मेघनाद को हराया।\nLakshman story in Hindi, Ramayan.\nऐसा भाई चाहिए? कमेंट में 'जय लक्ष्मण' लिखो 👇\n\n📜 ये गाना महाकाव्य (रामायण) की कथा पर आधारित रचनात्मक प्रस्तुति है। Source: Wikipedia – Lakshmana\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
+ },
+ "imgExplicit": true,
+ "packId": "lakshman"
+}
