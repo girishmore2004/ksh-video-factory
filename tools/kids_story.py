@@ -203,7 +203,13 @@ def source_for(k):
 
 parts = []
 for sc in timeline:
-    k, L = sc["i"], sc["len"]; ins = source_for(min(k, len(C["img"]) - 1)); ov = []
+    k, L = sc["i"], sc["len"]; ov = []
+    ins = None
+    for kk in [k, k - 1, k + 1, k - 2, k + 2]:      # a scene whose picture failed borrows its neighbour's
+        if 0 <= kk < len(C["img"]):
+            try: ins = source_for(kk); break
+            except SystemExit: continue
+    if ins is None: raise SystemExit(f"no picture near scene {k}")
     for j, l in enumerate(sc["lines"]):
         p = f"{WORK}/cap{k}_{j}.png"; caption_png(l, p); ov.append((p, l["a"], l["a"] + l["d"] + 0.25))
     if sc["title"]: p = f"{WORK}/title.png"; title_png(p); ov.append((p, 0.2, (sc["lines"][0]["a"] + sc["lines"][0]["d"] + 0.6) if sc["lines"] else 4))
