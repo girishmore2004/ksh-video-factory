@@ -494,5 +494,12 @@
   "title": "🧒 Kids sample: Gappu Haathi",
   "vibe": "fast",
   "ai": true
+ },
+ {
+  "file": "k02.json",
+  "type": "song",
+  "title": "🧒 Kids song: Gappu Haathi ka Snan",
+  "vibe": "normal",
+  "ai": true
  }
 ]

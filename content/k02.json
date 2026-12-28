@@ -1,0 +1,246 @@
+{
+ "title": "🧒 Kids song: Gappu Haathi ka Snan",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "female",
+ "fileName": "kids-song-02-gappu-snan",
+ "songTitle": "गप्पू",
+ "songEn": "Gappu Haathi ka Snan",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 102,
+ "key": "D minor",
+ "duration": 80,
+ "lang": "hi",
+ "vibe": "normal",
+ "genre": "family",
+ "caption": "cheerful Hindi nursery-rhyme kids song, bright ukulele, xylophone, claps, light dholak, playful flute, simple catchy melody, warm sweet female lead singing slowly with very clear Hindi diction, happy kids chorus repeating the hook",
+ "captionFull": true,
+ "lyrics": "[Chorus - happy singalong]\nगप्पू हाथी छप-छप करे!\nसूँड़ से पानी फव्वारा!\n\n[Intro]\nसुबह-सुबह नदी किनारे, आया गप्पू प्यारा\nपीली टोपी लाल रुमाल, बोला चलो नहाना\n\n[Verse]\nपहले डाला पैर ज़रा सा, ठंडा-ठंडा पानी\nफिर कूदा धम्म से गप्पू, हँस पड़ी सब रानी\nसूँड़ भरी और ऊपर छोड़ी, बारिश हो गई भाई\nमछली बोली गप्पू भैया, क्या मस्ती है आई\n\n[Build]\nकान के पीछे, पैरों के नीचे, अच्छे से रगड़ो\nगंदगी को बाय-बाय बोलो, साफ़ रहो सब पकड़ो\n\n[Chorus - happy singalong]\nगप्पू हाथी छप-छप करे!\nसूँड़ से पानी फव्वारा!\nसाबुन लगाओ, झाग बनाओ!\nगप्पू हाथी छप-छप करे!\n\n[Verse]\nझाग के बुलबुले उड़े, गोल-गोल चमकीले\nचिड़िया बोली मैं भी नहाऊँ, पंख करूँ गीले\nपानी से निकला गप्पू, चम-चम चमके सारा\nतौलिया लेकर पोंछा तन, लगा बड़ा ही प्यारा\n\n[Bridge]\nरोज़ नहाओ, खुश रहो, बीमारी भागे दूर\nगप्पू जैसे साफ़ रहो, मस्ती हो भरपूर\n\n[Chorus - happy singalong]\nगप्पू हाथी छप-छप करे!\nसूँड़ से पानी फव्वारा!\nसाबुन लगाओ, झाग बनाओ!\nगप्पू हाथी छप-छप करे!",
+ "lines": [
+  {
+   "hi": "गप्पू हाथी छप-छप करे!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Gappu haathi chhap-chhap kare!"
+  },
+  {
+   "hi": "सूँड़ से पानी फव्वारा!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Soond se paani phavvaara!"
+  },
+  {
+   "hi": "सुबह-सुबह नदी किनारे, आया गप्पू प्यारा",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Subah-subah nadi kinaare, aaya Gappu pyaara"
+  },
+  {
+   "hi": "पीली टोपी लाल रुमाल, बोला चलो नहाना",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Peeli topi laal rumaal, bola chalo nahaana"
+  },
+  {
+   "hi": "पहले डाला पैर ज़रा सा, ठंडा-ठंडा पानी",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Pehle daala pair zara sa, thanda-thanda paani"
+  },
+  {
+   "hi": "फिर कूदा धम्म से गप्पू, हँस पड़ी सब रानी",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Phir kooda dhamm se Gappu, hans padi sab raani"
+  },
+  {
+   "hi": "सूँड़ भरी और ऊपर छोड़ी, बारिश हो गई भाई",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Soond bhari aur oopar chhodi, baarish ho gayi bhai"
+  },
+  {
+   "hi": "मछली बोली गप्पू भैया, क्या मस्ती है आई",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Machhli boli Gappu bhaiya, kya masti hai aayi"
+  },
+  {
+   "hi": "कान के पीछे, पैरों के नीचे, अच्छे से रगड़ो",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Kaan ke peechhe, pairon ke neeche, achhe se ragdo"
+  },
+  {
+   "hi": "गंदगी को बाय-बाय बोलो, साफ़ रहो सब पकड़ो",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Gandagi ko bye-bye bolo, saaf raho sab pakdo"
+  },
+  {
+   "hi": "गप्पू हाथी छप-छप करे!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Gappu haathi chhap-chhap kare!"
+  },
+  {
+   "hi": "सूँड़ से पानी फव्वारा!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Soond se paani phavvaara!"
+  },
+  {
+   "hi": "साबुन लगाओ, झाग बनाओ!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Saabun lagaao, jhaag banaao!"
+  },
+  {
+   "hi": "गप्पू हाथी छप-छप करे!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Gappu haathi chhap-chhap kare!"
+  },
+  {
+   "hi": "झाग के बुलबुले उड़े, गोल-गोल चमकीले",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Jhaag ke bulbule ude, gol-gol chamkeele"
+  },
+  {
+   "hi": "चिड़िया बोली मैं भी नहाऊँ, पंख करूँ गीले",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Chidiya boli main bhi nahaaoon, pankh karoon geele"
+  },
+  {
+   "hi": "पानी से निकला गप्पू, चम-चम चमके सारा",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Paani se nikla Gappu, cham-cham chamke saara"
+  },
+  {
+   "hi": "तौलिया लेकर पोंछा तन, लगा बड़ा ही प्यारा",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Tauliya lekar ponchha tan, laga bada hi pyaara"
+  },
+  {
+   "hi": "रोज़ नहाओ, खुश रहो, बीमारी भागे दूर",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Roz nahaao, khush raho, beemaari bhaage door"
+  },
+  {
+   "hi": "गप्पू जैसे साफ़ रहो, मस्ती हो भरपूर",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Gappu jaise saaf raho, masti ho bharpoor"
+  },
+  {
+   "hi": "गप्पू हाथी छप-छप करे!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Gappu haathi chhap-chhap kare!"
+  },
+  {
+   "hi": "सूँड़ से पानी फव्वारा!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Soond se paani phavvaara!"
+  },
+  {
+   "hi": "साबुन लगाओ, झाग बनाओ!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Saabun lagaao, jhaag banaao!"
+  },
+  {
+   "hi": "गप्पू हाथी छप-छप करे!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Gappu haathi chhap-chhap kare!"
+  }
+ ],
+ "hl": "गप्पू",
+ "pov": "गप्पू हाथी छप-छप करे 🐘🛁",
+ "img": [
+  "commons:gappu the baby elephant walking happily to a sparkling river bank at sunrise, towel on his shoulder, wide shot (gappu: a cute baby elephant with light blue-grey skin, big pink-lined ears, yellow cap and red scarf)",
+  "file:content/img/k02/1.jpg",
+  "file:content/img/k02/2.jpg",
+  "file:content/img/k02/3.jpg",
+  "file:content/img/k02/4.jpg",
+  "file:content/img/k02/5.jpg",
+  "file:content/img/k02/6.jpg",
+  "file:content/img/k02/7.jpg"
+ ],
+ "hero": "a cute baby elephant with light blue-grey skin, big pink-lined ears, yellow cap and red scarf",
+ "heroName": "गप्पू",
+ "depictSymbols": false,
+ "eraLook": "cute preschool 3D cartoon animation, Pixar-like rounded shapes, big expressive eyes, bright cheerful colours, soft cinematic lighting, depth of field, river with splashing water, Indian setting, nothing scary, all characters fully clothed or animal characters",
+ "facts": {
+  "subject": "Gappu",
+  "mode": "fiction"
+ },
+ "sceneTitles": [
+  "नदी किनारे",
+  "ठंडा पानी",
+  "धम्म से छप्पाक",
+  "साबुन-झाग",
+  "सूँड़ का फव्वारा",
+  "बुलबुले",
+  "चमकता गप्पू",
+  "साफ़-सुथरे दोस्त"
+ ],
+ "imgLook": "cute preschool 3D cartoon animation, Pixar-like rounded shapes, big expressive eyes, bright cheerful colours, soft cinematic lighting, depth of field, river with splashing water, Indian setting, nothing scary, all characters fully clothed or animal characters",
+ "fx": {
+  "grade": "#ffd27a",
+  "gradeA": 0.1,
+  "gradeMode": "soft-light",
+  "sat": 1.15,
+  "bright": 1.08,
+  "grain": 0,
+  "particles": "kidsemoji",
+  "text": "bouncy",
+  "fonts": [
+   "'Yatra One'",
+   "'Hind'"
+  ],
+  "acc": "#FF8A00",
+  "ink": "#FFFFFF",
+  "cut": 5
+ },
+ "cta": "गाना पसंद आया? कमेंट में बताओ 👇",
+ "theme": 2,
+ "category": "family",
+ "scenes": [],
+ "yt": {
+  "title": "गप्पू हाथी छप-छप करे 🐘🛁 | Hindi Kids Song | नहाने का गाना",
+  "tags": [
+   "hindi kids song",
+   "nahane ka gaana",
+   "bath song for kids hindi",
+   "hindi rhymes",
+   "bachon ke gaane",
+   "elephant song",
+   "nursery rhymes hindi",
+   "good habits song",
+   "Gappu haathi",
+   "kids cartoon song"
+  ],
+  "hashtags": [
+   "#KidsSong",
+   "#HindiRhymes",
+   "#BachonKeGaane",
+   "#NurseryRhymes"
+  ],
+  "playlist": "Kids Songs – Kya Scene Hai?",
+  "description": "नन्हा गप्पू हाथी नदी में छप-छप करके नहाता है, साबुन-झाग और सूँड़ का फव्वारा! 🛁\nबच्चों के लिए रोज़ नहाने और साफ़ रहने का गाना।\nआप रोज़ नहाते हो ना? कमेंट में बताओ 👇\n\nHindi kids song | Bachchon ke gaane | Original characters & song by Kya Scene Hai?"
+ },
+ "imgExplicit": true,
+ "style3d": true,
+ "madeForKids": true,
+ "animalCast": true,
+ "ytLane": "kids_song",
+ "seed": "sg_gappu_snan"
+}
