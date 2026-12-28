@@ -4,7 +4,7 @@ on:
     - cron: "17 10 * * *"  # 15:47 IST backup — runs only if GitHub skipped/failed the 14:17 run (it has skipped once)
     - cron: "47 8 * * *"   # 14:17 IST — writing + images + 3D clips + singing + render take ~80-100 min, so both videos are ready well before 6 PM (GitHub may start a little late)
   workflow_dispatch:
-permissions: { contents: write, actions: write }
+permissions: { contents: write, actions: write, models: read }
 concurrency: { group: daily-videos, cancel-in-progress: false }
 jobs:
   plan:
@@ -48,8 +48,10 @@ jobs:
           V=$( [ "${{ matrix.slot }}" = "0" ] && echo fast || ([ "${{ matrix.slot }}" = "1" ] && echo normal || echo slow) )
           # 1st choice: hand-crafted yodha library (same recipe as the Tanaji video); when it runs out: AI writers' room
           F=$(node tools/build_pack.mjs ${{ matrix.slot }} $VIDEO_NO | tail -1) || F=""
+          # library ran out → write a NEW hero's pack from Wikipedia facts (never a hero already used), then build it
+          if [ -z "$F" ]; then node tools/pack_gen.mjs ${{ matrix.slot }} && F=$(node tools/build_pack.mjs 0 $VIDEO_NO | tail -1) || F=""; fi
           [ -z "$F" ] && F=$(node tools/new_idea.mjs song $V ${{ matrix.slot }} | tail -1)
-          echo "file=$F"; mkdir -p idea && cp "content/$F" idea/ && grep -h . content/packs_used.txt 2>/dev/null | tail -1 > idea/pack.txt || true
+          echo "file=$F"; mkdir -p idea && cp "content/$F" idea/ && node -e 'const c=JSON.parse(require("fs").readFileSync("content/"+process.argv[1],"utf8")); if(c.packId) console.log(c.packId)' "$F" > idea/pack.txt || true
       - uses: actions/upload-artifact@v4
         with: { name: "idea-${{ matrix.slot }}", path: idea/ }
   imgs:    # 2) 8 HQ story images per song, one fresh server per image

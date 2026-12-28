@@ -1,0 +1,1146 @@
+{
+ "stories": [
+  {
+   "id": "st_bholu_bandar",
+   "kind": "story",
+   "idea": "Bholu Bandar aur Kele ki Chori",
+   "setting": "mango and banana orchard near a village",
+   "moral": "sach bolna",
+   "cast": [
+    {
+     "key": "bholu",
+     "name": "भोलू",
+     "look": "a cheeky little brown monkey with a green cap and a tiny blue vest",
+     "voice": "boy"
+    },
+    {
+     "key": "nani",
+     "name": "नानी",
+     "look": "a kind old grey elephant grandmother with round glasses and a purple shawl",
+     "voice": "oldwoman"
+    }
+   ],
+   "animal": true
+  },
+  {
+   "id": "st_chiku_titli",
+   "kind": "story",
+   "idea": "Chiku Khargosh ki Daud",
+   "setting": "flower meadow with a racing track of pebbles",
+   "moral": "ghamand mat karo, mehnat karo",
+   "cast": [
+    {
+     "key": "chiku",
+     "name": "चीकू",
+     "look": "a fast white bunny with long pink ears and an orange sports band",
+     "voice": "squeaky"
+    },
+    {
+     "key": "kachhu",
+     "name": "कछुआ काका",
+     "look": "a calm old green tortoise with a straw hat",
+     "voice": "oldman"
+    }
+   ],
+   "animal": true
+  },
+  {
+   "id": "st_moti_kutta",
+   "kind": "story",
+   "idea": "Moti Pilla aur Khoya Hua Gubbara",
+   "setting": "small Indian town lane with colourful houses",
+   "moral": "madad karna",
+   "cast": [
+    {
+     "key": "moti",
+     "name": "मोती",
+     "look": "a fluffy cream-coloured puppy with floppy ears and a red collar with a bell",
+     "voice": "boy"
+    },
+    {
+     "key": "pinky",
+     "name": "पिंकी",
+     "look": "a little girl about 6 in a yellow frock with two ponytails",
+     "voice": "girl"
+    }
+   ],
+   "animal": false
+  },
+  {
+   "id": "st_raju_robot",
+   "kind": "story",
+   "idea": "Raju Robot ka Pehla Din",
+   "setting": "bright school classroom in India",
+   "moral": "naye dost banana",
+   "cast": [
+    {
+     "key": "raju",
+     "name": "राजू रोबो",
+     "look": "a small round friendly blue robot with big glowing eyes and antenna",
+     "voice": "tiny"
+    },
+    {
+     "key": "meera",
+     "name": "मीरा",
+     "look": "a girl about 8 in school uniform with glasses and braided hair",
+     "voice": "girl"
+    }
+   ],
+   "animal": false
+  },
+  {
+   "id": "st_gattu_ped",
+   "kind": "story",
+   "idea": "Gattu aur Boodha Peepal",
+   "setting": "village square with a huge old peepal tree",
+   "moral": "prakriti ki raksha",
+   "cast": [
+    {
+     "key": "gattu",
+     "name": "गट्टू",
+     "look": "a boy about 8 in a striped t-shirt and shorts with messy hair",
+     "voice": "boy"
+    },
+    {
+     "key": "peepal",
+     "name": "पीपल दादा",
+     "look": "a giant old peepal tree with a gentle wise face in the bark",
+     "voice": "deep"
+    }
+   ],
+   "animal": false
+  },
+  {
+   "id": "st_lalli_gai",
+   "kind": "story",
+   "idea": "Lalli Gaay aur Tooti Ghanti",
+   "setting": "green farm with a cowshed and mustard fields",
+   "moral": "dhairya rakhna",
+   "cast": [
+    {
+     "key": "lalli",
+     "name": "लल्ली",
+     "look": "a sweet white cow calf with brown spots and a small brass bell",
+     "voice": "girl"
+    },
+    {
+     "key": "kalu",
+     "name": "कालू",
+     "look": "a playful black goat kid with tiny horns",
+     "voice": "squeaky"
+    }
+   ],
+   "animal": true
+  },
+  {
+   "id": "st_tinku_taara",
+   "kind": "story",
+   "idea": "Tinku aur Gira Hua Taara",
+   "setting": "rooftop at night in a small town, starry sky",
+   "moral": "sapne poore karne ki koshish",
+   "cast": [
+    {
+     "key": "tinku",
+     "name": "टिंकू",
+     "look": "a boy about 7 in blue night pyjamas with stars",
+     "voice": "boy"
+    },
+    {
+     "key": "taara",
+     "name": "तारू",
+     "look": "a tiny glowing golden star with a cute smiling face",
+     "voice": "tiny"
+    }
+   ],
+   "animal": false
+  },
+  {
+   "id": "st_pappu_panda",
+   "kind": "story",
+   "idea": "Pappu Panda ka Gussa",
+   "setting": "bamboo forest with a stream",
+   "moral": "gussa shant karna",
+   "cast": [
+    {
+     "key": "pappu",
+     "name": "पप्पू",
+     "look": "a chubby baby panda with a red bandana",
+     "voice": "boy"
+    },
+    {
+     "key": "guru",
+     "name": "गुरु कछुआ",
+     "look": "a wise old tortoise with a long white beard",
+     "voice": "oldman"
+    }
+   ],
+   "animal": true
+  },
+  {
+   "id": "st_chhotu_chuha",
+   "kind": "story",
+   "idea": "Chhotu Chuha aur Sher",
+   "setting": "dense jungle with tall grass and a big rock",
+   "moral": "chhota bhi bada kaam kar sakta hai",
+   "cast": [
+    {
+     "key": "chhotu",
+     "name": "छोटू",
+     "look": "a tiny grey mouse with big round ears and a blue scarf",
+     "voice": "tiny"
+    },
+    {
+     "key": "sheru",
+     "name": "शेरू",
+     "look": "a big but friendly lion with a fluffy golden mane",
+     "voice": "deep"
+    }
+   ],
+   "animal": true
+  },
+  {
+   "id": "st_mini_machhli",
+   "kind": "story",
+   "idea": "Mini Machhli ka Saaf Talaab",
+   "setting": "village pond with lotus flowers",
+   "moral": "safai rakhna",
+   "cast": [
+    {
+     "key": "mini",
+     "name": "मिनी",
+     "look": "a little orange fish with sparkly fins and big eyes",
+     "voice": "tiny"
+    },
+    {
+     "key": "mendak",
+     "name": "मेंढक मामा",
+     "look": "a funny green frog with a yellow bow tie",
+     "voice": "squeaky"
+    }
+   ],
+   "animal": true
+  },
+  {
+   "id": "st_golu_patang",
+   "kind": "story",
+   "idea": "Golu ki Patang",
+   "setting": "rooftops during the kite festival, blue sky full of kites",
+   "moral": "haar se seekhna",
+   "cast": [
+    {
+     "key": "golu",
+     "name": "गोलू",
+     "look": "a chubby boy about 8 in a red kurta and cap",
+     "voice": "boy"
+    },
+    {
+     "key": "dadaji",
+     "name": "दादाजी",
+     "look": "a smiling grandfather with white moustache and a white kurta",
+     "voice": "oldman"
+    }
+   ],
+   "animal": false
+  },
+  {
+   "id": "st_bittu_billi",
+   "kind": "story",
+   "idea": "Bittu Billi aur Doodh ka Katora",
+   "setting": "cosy Indian kitchen with steel utensils",
+   "moral": "dusron ki cheez bina pooche na lena",
+   "cast": [
+    {
+     "key": "bittu",
+     "name": "बिट्टू",
+     "look": "a fluffy orange kitten with a pink nose and green eyes",
+     "voice": "squeaky"
+    },
+    {
+     "key": "chotu_c",
+     "name": "चूँ-चूँ",
+     "look": "a tiny brown mouse friend with a red cap",
+     "voice": "tiny"
+    }
+   ],
+   "animal": true
+  },
+  {
+   "id": "st_hathi_snan",
+   "kind": "story",
+   "idea": "Hathi ka Pehla Swimming Class",
+   "setting": "river bank with rocks and water lilies",
+   "moral": "darr ka saamna",
+   "cast": [
+    {
+     "key": "dumbo",
+     "name": "डंबू",
+     "look": "a small pink baby elephant with a yellow swim ring",
+     "voice": "boy"
+    },
+    {
+     "key": "magar",
+     "name": "मगर मास्टर",
+     "look": "a friendly green crocodile coach with a whistle and cap",
+     "voice": "deep"
+    }
+   ],
+   "animal": true
+  },
+  {
+   "id": "st_ullu_raat",
+   "kind": "story",
+   "idea": "Ullu Dada ki Raat ki Class",
+   "setting": "forest at night with fireflies",
+   "moral": "padhai mazedaar hai",
+   "cast": [
+    {
+     "key": "ullu",
+     "name": "उल्लू दादा",
+     "look": "an old brown owl with big round spectacles and a teacher's cap",
+     "voice": "oldman"
+    },
+    {
+     "key": "chinku",
+     "name": "चिंकू",
+     "look": "a curious baby squirrel with a bushy tail",
+     "voice": "squeaky"
+    }
+   ],
+   "animal": true
+  },
+  {
+   "id": "st_rani_titli",
+   "kind": "story",
+   "idea": "Rani Titli aur Baarish",
+   "setting": "rainy garden with big leaves and flowers",
+   "moral": "ek doosre ka saath",
+   "cast": [
+    {
+     "key": "rani",
+     "name": "रानी",
+     "look": "a beautiful blue-and-yellow butterfly with a tiny crown",
+     "voice": "girl"
+    },
+    {
+     "key": "keechu",
+     "name": "कीचू",
+     "look": "a slow friendly snail with a striped shell",
+     "voice": "oldman"
+    }
+   ],
+   "animal": true
+  },
+  {
+   "id": "st_ganu_ganesh_chuha",
+   "kind": "story",
+   "idea": "Ganu aur Laddoo ki Party",
+   "setting": "village festival with lights and sweets stalls",
+   "moral": "milkar baantna",
+   "cast": [
+    {
+     "key": "ganu",
+     "name": "गणु",
+     "look": "a cute grey mouse with a tiny orange turban",
+     "voice": "boy"
+    },
+    {
+     "key": "laddu",
+     "name": "लड्डू",
+     "look": "a round cheerful dog with a curly tail",
+     "voice": "squeaky"
+    }
+   ],
+   "animal": true
+  },
+  {
+   "id": "st_anu_dadi",
+   "kind": "story",
+   "idea": "Anu aur Dadi ki Kahani",
+   "setting": "grandmother's house in a village, courtyard with tulsi plant",
+   "moral": "bado ka aadar",
+   "cast": [
+    {
+     "key": "anu",
+     "name": "अनु",
+     "look": "a girl about 7 in a green frock with a pink hairband",
+     "voice": "girl"
+    },
+    {
+     "key": "dadi",
+     "name": "दादी",
+     "look": "a sweet grandmother in a modest cotton saree with glasses",
+     "voice": "oldwoman"
+    }
+   ],
+   "animal": false
+  },
+  {
+   "id": "st_bunty_cycle",
+   "kind": "story",
+   "idea": "Bunty ki Nayi Cycle",
+   "setting": "colony park with trees and a path",
+   "moral": "niyam maanna (traffic rules)",
+   "cast": [
+    {
+     "key": "bunty",
+     "name": "बंटी",
+     "look": "a boy about 9 in a red helmet and a green t-shirt",
+     "voice": "boy"
+    },
+    {
+     "key": "tota",
+     "name": "मिट्ठू",
+     "look": "a talking green parrot with a red beak",
+     "voice": "squeaky"
+    }
+   ],
+   "animal": false
+  },
+  {
+   "id": "st_kaku_kauwa",
+   "kind": "story",
+   "idea": "Kaku Kauwa ki Chaturai",
+   "setting": "dry summer village with an old clay pot",
+   "moral": "dimaag se kaam lo",
+   "cast": [
+    {
+     "key": "kaku",
+     "name": "काकू",
+     "look": "a clever black crow with shiny eyes and a tiny red scarf",
+     "voice": "boy"
+    },
+    {
+     "key": "gilu",
+     "name": "गिलू",
+     "look": "a small striped squirrel friend",
+     "voice": "tiny"
+    }
+   ],
+   "animal": true
+  },
+  {
+   "id": "st_moon_bear",
+   "kind": "story",
+   "idea": "Bhalu aur Chanda Mama",
+   "setting": "snowy mountain cave at night under a big moon",
+   "moral": "maa ki baat maanna",
+   "cast": [
+    {
+     "key": "bhalu",
+     "name": "भालू",
+     "look": "a small brown bear cub with a blue woolly hat",
+     "voice": "boy"
+    },
+    {
+     "key": "maa",
+     "name": "माँ भालू",
+     "look": "a gentle big brown mother bear with a shawl",
+     "voice": "oldwoman"
+    }
+   ],
+   "animal": true
+  },
+  {
+   "id": "st_ziggy_zebra",
+   "kind": "story",
+   "idea": "Ziggy Zebra ke Rang",
+   "setting": "grassland with colourful flowers",
+   "moral": "jaise ho waise acche ho",
+   "cast": [
+    {
+     "key": "ziggy",
+     "name": "ज़िग्गी",
+     "look": "a little zebra foal with bright black and white stripes and a pink bow",
+     "voice": "girl"
+    },
+    {
+     "key": "jiraf",
+     "name": "जिराफ़ जी",
+     "look": "a tall kind giraffe with spots and a yellow scarf",
+     "voice": "deep"
+    }
+   ],
+   "animal": true
+  },
+  {
+   "id": "st_chintu_bagicha",
+   "kind": "story",
+   "idea": "Chintu ka Chhota Bagicha",
+   "setting": "house balcony garden with pots in a city",
+   "moral": "dhairya aur dekhbhaal",
+   "cast": [
+    {
+     "key": "chintu",
+     "name": "चिंटू",
+     "look": "a boy about 6 in dungarees holding a small watering can",
+     "voice": "boy"
+    },
+    {
+     "key": "beej",
+     "name": "बीजू",
+     "look": "a tiny talking seed sprout with two leaves and a smiling face",
+     "voice": "tiny"
+    }
+   ],
+   "animal": false
+  },
+  {
+   "id": "st_dolly_dinosaur",
+   "kind": "story",
+   "idea": "Dolly Dino ka Daant",
+   "setting": "prehistoric cartoon valley with volcanoes and ferns",
+   "moral": "doctor se mat daro",
+   "cast": [
+    {
+     "key": "dolly",
+     "name": "डॉली",
+     "look": "a small purple baby dinosaur with a wobbly tooth",
+     "voice": "girl"
+    },
+    {
+     "key": "doc",
+     "name": "डॉक्टर उल्लू",
+     "look": "a kind owl doctor with a stethoscope and white coat",
+     "voice": "oldman"
+    }
+   ],
+   "animal": true
+  },
+  {
+   "id": "st_tommy_train",
+   "kind": "story",
+   "idea": "Toofani Express ki Seekh",
+   "setting": "toy town with a little railway track and station",
+   "moral": "jaldi mein galti",
+   "cast": [
+    {
+     "key": "tommy",
+     "name": "टॉमी",
+     "look": "a small red cartoon toy train engine with big eyes",
+     "voice": "boy"
+    },
+    {
+     "key": "signal",
+     "name": "सिग्नल चाचा",
+     "look": "a friendly old signal pole with a face and green-red lights",
+     "voice": "oldman"
+    }
+   ],
+   "animal": false
+  },
+  {
+   "id": "st_bulbul_gaana",
+   "kind": "story",
+   "idea": "Bulbul ka Khoya Sur",
+   "setting": "spring garden with mango blossoms",
+   "moral": "khud par vishwas",
+   "cast": [
+    {
+     "key": "bulbul",
+     "name": "बुलबुल",
+     "look": "a little bulbul bird with a black crest and red cheeks",
+     "voice": "tiny"
+    },
+    {
+     "key": "koyal",
+     "name": "कोयल दीदी",
+     "look": "a black koel bird with red eyes and a gentle smile",
+     "voice": "girl"
+    }
+   ],
+   "animal": true
+  },
+  {
+   "id": "st_lomdi_angoor",
+   "kind": "story",
+   "idea": "Lomdi aur Khatte Angoor",
+   "setting": "vineyard on a hill",
+   "moral": "koshish karte raho",
+   "cast": [
+    {
+     "key": "lomdi",
+     "name": "लोमड़ी",
+     "look": "a small orange fox with a white-tipped tail and a blue scarf",
+     "voice": "squeaky"
+    },
+    {
+     "key": "chidiya",
+     "name": "गौरैया",
+     "look": "a friendly sparrow helper",
+     "voice": "tiny"
+    }
+   ],
+   "animal": true
+  },
+  {
+   "id": "st_nannu_naav",
+   "kind": "story",
+   "idea": "Nannu ki Kaagaz ki Naav",
+   "setting": "rainy lane in an Indian town with puddles",
+   "moral": "dosti",
+   "cast": [
+    {
+     "key": "nannu",
+     "name": "नन्नू",
+     "look": "a boy about 7 in a yellow raincoat",
+     "voice": "boy"
+    },
+    {
+     "key": "guddi",
+     "name": "गुड्डी",
+     "look": "a girl about 7 in a red raincoat with gumboots",
+     "voice": "girl"
+    }
+   ],
+   "animal": false
+  },
+  {
+   "id": "st_sona_hiran",
+   "kind": "story",
+   "idea": "Sona Hiran ki Jaldi",
+   "setting": "forest clearing with a stream and stones",
+   "moral": "dhyan se kaam karna",
+   "cast": [
+    {
+     "key": "sona",
+     "name": "सोना",
+     "look": "a golden baby deer with white spots and big eyes",
+     "voice": "girl"
+    },
+    {
+     "key": "bhaloo",
+     "name": "भालू भैया",
+     "look": "a big friendly bear in a green vest",
+     "voice": "deep"
+    }
+   ],
+   "animal": true
+  },
+  {
+   "id": "st_pinku_suraj",
+   "kind": "story",
+   "idea": "Pinku aur Suraj Dada",
+   "setting": "farm village at sunrise",
+   "moral": "jaldi uthna",
+   "cast": [
+    {
+     "key": "pinku",
+     "name": "पिंकू",
+     "look": "a sleepy little piglet in pink with striped pyjamas",
+     "voice": "squeaky"
+    },
+    {
+     "key": "murga",
+     "name": "मुर्गा मास्टर",
+     "look": "a proud rooster with a red comb and a tiny trumpet",
+     "voice": "deep"
+    }
+   ],
+   "animal": true
+  },
+  {
+   "id": "st_mona_moti_seep",
+   "kind": "story",
+   "idea": "Mona aur Samandar ki Seep",
+   "setting": "sunny beach with shells and waves",
+   "moral": "lalach buri bala",
+   "cast": [
+    {
+     "key": "mona",
+     "name": "मोना",
+     "look": "a girl about 8 in a blue frock and a sun hat",
+     "voice": "girl"
+    },
+    {
+     "key": "kekda",
+     "name": "केकड़ा काका",
+     "look": "a funny red crab with big claws and sunglasses",
+     "voice": "oldman"
+    }
+   ],
+   "animal": false
+  }
+ ],
+ "songs": [
+  {
+   "id": "sg_gappu_snan",
+   "kind": "song",
+   "idea": "Gappu Haathi ka Snan",
+   "setting": "river with splashing water",
+   "theme": "nahana achha hai",
+   "cast": [
+    {
+     "key": "gappu",
+     "name": "गप्पू",
+     "look": "a cute baby elephant with light blue-grey skin, big pink-lined ears, yellow cap and red scarf",
+     "voice": "boy"
+    }
+   ],
+   "animal": true
+  },
+  {
+   "id": "sg_chuchu_rail",
+   "kind": "song",
+   "idea": "Chhuk Chhuk Chhotu Rail",
+   "setting": "toy railway through hills and tunnels",
+   "theme": "safar ki khushi",
+   "cast": [
+    {
+     "key": "chhotu",
+     "name": "छोटू रेल",
+     "look": "a little green cartoon toy train with smiling face",
+     "voice": "boy"
+    }
+   ],
+   "animal": false
+  },
+  {
+   "id": "sg_ginti_bandar",
+   "kind": "song",
+   "idea": "Das Bandar Ginti Gaana",
+   "setting": "jungle trees with ten monkeys",
+   "theme": "1 se 10 ginti",
+   "cast": [
+    {
+     "key": "bandar",
+     "name": "बंटू बंदर",
+     "look": "a playful brown monkey with a yellow cap",
+     "voice": "boy"
+    }
+   ],
+   "animal": true
+  },
+  {
+   "id": "sg_rang_titli",
+   "kind": "song",
+   "idea": "Rangon Wali Titli",
+   "setting": "flower garden full of colours",
+   "theme": "rangon ke naam",
+   "cast": [
+    {
+     "key": "titli",
+     "name": "टिली",
+     "look": "a rainbow-winged butterfly with a happy face",
+     "voice": "girl"
+    }
+   ],
+   "animal": true
+  },
+  {
+   "id": "sg_daant_brush",
+   "kind": "song",
+   "idea": "Brush Karo Chamko",
+   "setting": "bathroom with a cute mirror and toothbrushes",
+   "theme": "daant saaf rakhna",
+   "cast": [
+    {
+     "key": "chamki",
+     "name": "चमकी",
+     "look": "a little girl about 6 with a pink toothbrush and pigtails",
+     "voice": "girl"
+    }
+   ],
+   "animal": false
+  },
+  {
+   "id": "sg_subah_suraj",
+   "kind": "song",
+   "idea": "Suraj Dada Utho",
+   "setting": "village sunrise with rooster and fields",
+   "theme": "subah jaldi uthna",
+   "cast": [
+    {
+     "key": "murgu",
+     "name": "मुर्गू",
+     "look": "a cheerful rooster with a red comb",
+     "voice": "boy"
+    }
+   ],
+   "animal": true
+  },
+  {
+   "id": "sg_haath_dhona",
+   "kind": "song",
+   "idea": "Haath Dhoye Saabun Se",
+   "setting": "home sink with bubbles and soap",
+   "theme": "haath dhona",
+   "cast": [
+    {
+     "key": "bubbly",
+     "name": "बबली",
+     "look": "a cute bubble character with big eyes made of soap foam",
+     "voice": "tiny"
+    }
+   ],
+   "animal": false
+  },
+  {
+   "id": "sg_chanda_lori",
+   "kind": "song",
+   "idea": "Chanda Mama Lori",
+   "setting": "night sky over a village with a smiling moon",
+   "theme": "neend ki lori",
+   "cast": [
+    {
+     "key": "chanda",
+     "name": "चंदा मामा",
+     "look": "a gentle smiling full moon with sleepy eyes",
+     "voice": "oldman"
+    }
+   ],
+   "animal": false
+  },
+  {
+   "id": "sg_phal_gaana",
+   "kind": "song",
+   "idea": "Phalon ka Mela",
+   "setting": "colourful fruit market",
+   "theme": "phal khana",
+   "cast": [
+    {
+     "key": "aamu",
+     "name": "आमू",
+     "look": "a cheerful mango character with tiny arms and a leaf hat",
+     "voice": "boy"
+    }
+   ],
+   "animal": false
+  },
+  {
+   "id": "sg_janwar_awaaz",
+   "kind": "song",
+   "idea": "Jungle ki Awaazein",
+   "setting": "jungle with many animals",
+   "theme": "janwaron ki awaazein",
+   "cast": [
+    {
+     "key": "sheru",
+     "name": "शेरू",
+     "look": "a friendly lion cub with a small golden mane",
+     "voice": "boy"
+    }
+   ],
+   "animal": true
+  },
+  {
+   "id": "sg_mausam_baarish",
+   "kind": "song",
+   "idea": "Barso Re Megha Chhotu",
+   "setting": "rainy village with puddles and paper boats",
+   "theme": "baarish ka maza",
+   "cast": [
+    {
+     "key": "megha",
+     "name": "मेघू",
+     "look": "a fluffy little rain cloud with rosy cheeks",
+     "voice": "tiny"
+    }
+   ],
+   "animal": false
+  },
+  {
+   "id": "sg_hafta_din",
+   "kind": "song",
+   "idea": "Saat Din ka Gaana",
+   "setting": "school week calendar with cartoon days",
+   "theme": "hafte ke din",
+   "cast": [
+    {
+     "key": "piku",
+     "name": "पीकू",
+     "look": "a smart little owl with glasses and a school bag",
+     "voice": "squeaky"
+    }
+   ],
+   "animal": true
+  },
+  {
+   "id": "sg_ped_lagao",
+   "kind": "song",
+   "idea": "Ek Ped Lagao",
+   "setting": "park where kids plant saplings",
+   "theme": "ped lagana",
+   "cast": [
+    {
+     "key": "hara",
+     "name": "हरू",
+     "look": "a happy little sapling with leaf hands",
+     "voice": "tiny"
+    }
+   ],
+   "animal": false
+  },
+  {
+   "id": "sg_machhli_jal",
+   "kind": "song",
+   "idea": "Machhli Jal ki Rani",
+   "setting": "clear blue pond with lotus",
+   "theme": "paani bachao",
+   "cast": [
+    {
+     "key": "jalpari",
+     "name": "जलपरी मछली",
+     "look": "a small shiny golden fish with a pink bow",
+     "voice": "girl"
+    }
+   ],
+   "animal": true
+  },
+  {
+   "id": "sg_dost_gaana",
+   "kind": "song",
+   "idea": "Dosti ka Gaana",
+   "setting": "school playground with swings",
+   "theme": "dosti",
+   "cast": [
+    {
+     "key": "tinku",
+     "name": "टिंकू",
+     "look": "a boy about 7 with a blue cap",
+     "voice": "boy"
+    }
+   ],
+   "animal": false
+  },
+  {
+   "id": "sg_hathi_raja",
+   "kind": "song",
+   "idea": "Hathi Raja Kahan Chale",
+   "setting": "jungle path to a city fair",
+   "theme": "sair aur khushi",
+   "cast": [
+    {
+     "key": "raja",
+     "name": "राजा हाथी",
+     "look": "a grand but cute elephant with a small golden crown and a red saddle cloth",
+     "voice": "deep"
+    }
+   ],
+   "animal": true
+  },
+  {
+   "id": "sg_alphabet_aa",
+   "kind": "song",
+   "idea": "Aa se Anaar",
+   "setting": "classroom with Hindi letters floating",
+   "theme": "hindi varnmala",
+   "cast": [
+    {
+     "key": "akshar",
+     "name": "अक्षरू",
+     "look": "a cute talking pencil with a big smile",
+     "voice": "boy"
+    }
+   ],
+   "animal": false
+  },
+  {
+   "id": "sg_paani_piyo",
+   "kind": "song",
+   "idea": "Paani Piyo Healthy Raho",
+   "setting": "sunny park with water bottles",
+   "theme": "paani peena",
+   "cast": [
+    {
+     "key": "boondi",
+     "name": "बूँदी",
+     "look": "a cute water drop character with big eyes",
+     "voice": "tiny"
+    }
+   ],
+   "animal": false
+  },
+  {
+   "id": "sg_cycle_gaana",
+   "kind": "song",
+   "idea": "Tring Tring Cycle",
+   "setting": "colony lane with trees",
+   "theme": "cycle chalana aur suraksha",
+   "cast": [
+    {
+     "key": "rinku",
+     "name": "रिंकू",
+     "look": "a girl about 8 with a red helmet on a small cycle",
+     "voice": "girl"
+    }
+   ],
+   "animal": false
+  },
+  {
+   "id": "sg_bandar_mama",
+   "kind": "song",
+   "idea": "Bandar Mama Pehan Pajama",
+   "setting": "village market with a monkey in pyjamas",
+   "theme": "hasi-mazak",
+   "cast": [
+    {
+     "key": "mama",
+     "name": "बंदर मामा",
+     "look": "a funny monkey uncle in striped pyjamas and a cap",
+     "voice": "deep"
+    }
+   ],
+   "animal": true
+  },
+  {
+   "id": "sg_mor_naach",
+   "kind": "song",
+   "idea": "Mor Naache Jungle Mein",
+   "setting": "rainy forest with a dancing peacock",
+   "theme": "prakriti ki sundarta",
+   "cast": [
+    {
+     "key": "mor",
+     "name": "मोरू",
+     "look": "a beautiful peacock with shining blue feathers and a tiny crown",
+     "voice": "boy"
+    }
+   ],
+   "animal": true
+  },
+  {
+   "id": "sg_school_chalo",
+   "kind": "song",
+   "idea": "School Chalo Re",
+   "setting": "village road to a colourful school",
+   "theme": "padhai",
+   "cast": [
+    {
+     "key": "munni",
+     "name": "मुन्नी",
+     "look": "a girl about 7 with two braids and a school bag",
+     "voice": "girl"
+    }
+   ],
+   "animal": false
+  },
+  {
+   "id": "sg_khilone",
+   "kind": "song",
+   "idea": "Khilonon ki Duniya",
+   "setting": "toy room at night where toys come alive",
+   "theme": "milkar khelna",
+   "cast": [
+    {
+     "key": "teddy",
+     "name": "टेडू",
+     "look": "a brown teddy bear with a red bow tie",
+     "voice": "boy"
+    }
+   ],
+   "animal": false
+  },
+  {
+   "id": "sg_tara_tara",
+   "kind": "song",
+   "idea": "Timtim Taare",
+   "setting": "rooftop under a starry night",
+   "theme": "sapne",
+   "cast": [
+    {
+     "key": "tara",
+     "name": "तारा रानी",
+     "look": "a tiny twinkling star with a smiling face",
+     "voice": "girl"
+    }
+   ],
+   "animal": false
+  },
+  {
+   "id": "sg_kachhua_dheere",
+   "kind": "song",
+   "idea": "Dheere Dheere Kachhua",
+   "setting": "garden path with flowers",
+   "theme": "dhairya",
+   "cast": [
+    {
+     "key": "kachhu",
+     "name": "कछुआ कालू",
+     "look": "a small green tortoise with a red cap",
+     "voice": "oldman"
+    }
+   ],
+   "animal": true
+  },
+  {
+   "id": "sg_sabzi",
+   "kind": "song",
+   "idea": "Sabzi Khao Taakat Paao",
+   "setting": "kitchen garden with vegetables",
+   "theme": "sabzi khana",
+   "cast": [
+    {
+     "key": "gajru",
+     "name": "गाजरू",
+     "look": "a cheerful carrot character with leafy hair",
+     "voice": "squeaky"
+    }
+   ],
+   "animal": false
+  },
+  {
+   "id": "sg_chidiya_ghonsla",
+   "kind": "song",
+   "idea": "Chidiya ka Ghonsla",
+   "setting": "tree in a village courtyard",
+   "theme": "mehnat",
+   "cast": [
+    {
+     "key": "chiu",
+     "name": "चीऊ",
+     "look": "a little sparrow with a brown cap carrying twigs",
+     "voice": "tiny"
+    }
+   ],
+   "animal": true
+  },
+  {
+   "id": "sg_rail_gaadi",
+   "kind": "song",
+   "idea": "Rail Gaadi Chhuk Chhuk",
+   "setting": "train through India's mountains, desert and sea",
+   "theme": "bharat ki sair",
+   "cast": [
+    {
+     "key": "express",
+     "name": "एक्सप्रेस",
+     "look": "a cheerful blue cartoon train with big round eyes",
+     "voice": "boy"
+    }
+   ],
+   "animal": false
+  },
+  {
+   "id": "sg_holi_rang",
+   "kind": "song",
+   "idea": "Rang Barse Masti",
+   "setting": "village holi celebration with colours",
+   "theme": "tyohaar ki khushi (safely)",
+   "cast": [
+    {
+     "key": "guddu",
+     "name": "गुड्डू",
+     "look": "a boy about 7 in white kurta with colour on cheeks",
+     "voice": "boy"
+    }
+   ],
+   "animal": false
+  },
+  {
+   "id": "sg_good_night",
+   "kind": "song",
+   "idea": "Shubh Raatri Sab Ko",
+   "setting": "bedroom at night with moon at window",
+   "theme": "sone se pehle",
+   "cast": [
+    {
+     "key": "neendu",
+     "name": "नींदू",
+     "look": "a sleepy baby lamb with a night cap",
+     "voice": "tiny"
+    }
+   ],
+   "animal": true
+  }
+ ]
+}

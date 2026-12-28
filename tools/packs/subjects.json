@@ -1,0 +1,520 @@
+[
+ {
+  "id": "sambhaji",
+  "name": "Chhatrapati Sambhaji Maharaj",
+  "wiki": "Sambhaji",
+  "legend": false,
+  "female": false
+ },
+ {
+  "id": "bajirao",
+  "name": "Peshwa Bajirao I",
+  "wiki": "Baji_Rao_I",
+  "legend": false,
+  "female": false
+ },
+ {
+  "id": "rana_sanga",
+  "name": "Rana Sanga",
+  "wiki": "Rana_Sanga",
+  "legend": false,
+  "female": false
+ },
+ {
+  "id": "hemu",
+  "name": "Hemu Vikramaditya",
+  "wiki": "Hemu",
+  "legend": false,
+  "female": false
+ },
+ {
+  "id": "chand_bibi",
+  "name": "Chand Bibi",
+  "wiki": "Chand_Bibi",
+  "legend": false,
+  "female": true
+ },
+ {
+  "id": "tarabai",
+  "name": "Maharani Tarabai",
+  "wiki": "Tarabai",
+  "legend": false,
+  "female": true
+ },
+ {
+  "id": "ahilyabai",
+  "name": "Ahilyabai Holkar",
+  "wiki": "Ahilyabai_Holkar",
+  "legend": false,
+  "female": true
+ },
+ {
+  "id": "kittur_chennamma",
+  "name": "Kittur Rani Chennamma",
+  "wiki": "Kittur_Chennamma",
+  "legend": false,
+  "female": true
+ },
+ {
+  "id": "velu_nachiyar",
+  "name": "Rani Velu Nachiyar",
+  "wiki": "Velu_Nachiyar",
+  "legend": false,
+  "female": true
+ },
+ {
+  "id": "avantibai",
+  "name": "Rani Avantibai Lodhi",
+  "wiki": "Avantibai",
+  "legend": false,
+  "female": true
+ },
+ {
+  "id": "jhalkari",
+  "name": "Jhalkari Bai",
+  "wiki": "Jhalkari_Bai",
+  "legend": false,
+  "female": true
+ },
+ {
+  "id": "tatya_tope",
+  "name": "Tatya Tope",
+  "wiki": "Tatya_Tope",
+  "legend": false,
+  "female": false
+ },
+ {
+  "id": "kunwar_singh",
+  "name": "Veer Kunwar Singh",
+  "wiki": "Kunwar_Singh",
+  "legend": false,
+  "female": false
+ },
+ {
+  "id": "mangal_pandey",
+  "name": "Mangal Pandey",
+  "wiki": "Mangal_Pandey",
+  "legend": false,
+  "female": false
+ },
+ {
+  "id": "birsa_munda",
+  "name": "Birsa Munda",
+  "wiki": "Birsa_Munda",
+  "legend": false,
+  "female": false
+ },
+ {
+  "id": "tirot_sing",
+  "name": "U Tirot Sing",
+  "wiki": "U_Tirot_Sing",
+  "legend": false,
+  "female": false
+ },
+ {
+  "id": "alluri",
+  "name": "Alluri Sitarama Raju",
+  "wiki": "Alluri_Sitarama_Raju",
+  "legend": false,
+  "female": false
+ },
+ {
+  "id": "azad",
+  "name": "Chandrashekhar Azad",
+  "wiki": "Chandra_Shekhar_Azad",
+  "legend": false,
+  "female": false
+ },
+ {
+  "id": "subhas",
+  "name": "Netaji Subhas Chandra Bose",
+  "wiki": "Subhas_Chandra_Bose",
+  "legend": false,
+  "female": false
+ },
+ {
+  "id": "udham_singh",
+  "name": "Shaheed Udham Singh",
+  "wiki": "Udham_Singh",
+  "legend": false,
+  "female": false
+ },
+ {
+  "id": "khudiram",
+  "name": "Khudiram Bose",
+  "wiki": "Khudiram_Bose",
+  "legend": false,
+  "female": false
+ },
+ {
+  "id": "gaidinliu",
+  "name": "Rani Gaidinliu",
+  "wiki": "Rani_Gaidinliu",
+  "legend": false,
+  "female": true
+ },
+ {
+  "id": "matangini",
+  "name": "Matangini Hazra",
+  "wiki": "Matangini_Hazra",
+  "legend": false,
+  "female": true
+ },
+ {
+  "id": "kanaklata",
+  "name": "Kanaklata Barua",
+  "wiki": "Kanaklata_Barua",
+  "legend": false,
+  "female": true
+ },
+ {
+  "id": "nalwa",
+  "name": "Hari Singh Nalwa",
+  "wiki": "Hari_Singh_Nalwa",
+  "legend": false,
+  "female": false
+ },
+ {
+  "id": "banda_singh",
+  "name": "Banda Singh Bahadur",
+  "wiki": "Banda_Singh_Bahadur",
+  "legend": false,
+  "female": false
+ },
+ {
+  "id": "ranjit_singh",
+  "name": "Maharaja Ranjit Singh",
+  "wiki": "Ranjit_Singh",
+  "legend": false,
+  "female": false
+ },
+ {
+  "id": "rajaraja",
+  "name": "Raja Raja Chola",
+  "wiki": "Raja_Raja_I",
+  "legend": false,
+  "female": false
+ },
+ {
+  "id": "rajendra_chola",
+  "name": "Rajendra Chola",
+  "wiki": "Rajendra_I",
+  "legend": false,
+  "female": false
+ },
+ {
+  "id": "krishnadevaraya",
+  "name": "Krishnadevaraya",
+  "wiki": "Krishnadevaraya",
+  "legend": false,
+  "female": false
+ },
+ {
+  "id": "chandragupta",
+  "name": "Chandragupta Maurya",
+  "wiki": "Chandragupta_Maurya",
+  "legend": false,
+  "female": false
+ },
+ {
+  "id": "samudragupta",
+  "name": "Samudragupta",
+  "wiki": "Samudragupta",
+  "legend": false,
+  "female": false
+ },
+ {
+  "id": "skandagupta",
+  "name": "Skandagupta",
+  "wiki": "Skandagupta",
+  "legend": false,
+  "female": false
+ },
+ {
+  "id": "bappa_rawal",
+  "name": "Bappa Rawal",
+  "wiki": "Bappa_Rawal",
+  "legend": false,
+  "female": false
+ },
+ {
+  "id": "lalitaditya",
+  "name": "Lalitaditya Muktapida",
+  "wiki": "Lalitaditya_Muktapida",
+  "legend": false,
+  "female": false
+ },
+ {
+  "id": "rudrama",
+  "name": "Rani Rudrama Devi",
+  "wiki": "Rudrama_Devi",
+  "legend": false,
+  "female": true
+ },
+ {
+  "id": "naiki_devi",
+  "name": "Rani Naiki Devi",
+  "wiki": "Naiki_Devi",
+  "legend": false,
+  "female": true
+ },
+ {
+  "id": "murarbaji",
+  "name": "Murarbaji Deshpande",
+  "wiki": "Murarbaji_Deshpande",
+  "legend": false,
+  "female": false
+ },
+ {
+  "id": "kanhoji",
+  "name": "Sarkhel Kanhoji Angre",
+  "wiki": "Kanhoji_Angre",
+  "legend": false,
+  "female": false
+ },
+ {
+  "id": "pazhassi",
+  "name": "Pazhassi Raja",
+  "wiki": "Pazhassi_Raja",
+  "legend": false,
+  "female": false
+ },
+ {
+  "id": "kattabomman",
+  "name": "Veerapandiya Kattabomman",
+  "wiki": "Veerapandiya_Kattabomman",
+  "legend": false,
+  "female": false
+ },
+ {
+  "id": "mahadji",
+  "name": "Mahadji Shinde",
+  "wiki": "Mahadaji_Shinde",
+  "legend": false,
+  "female": false
+ },
+ {
+  "id": "somnath_sharma",
+  "name": "Major Somnath Sharma",
+  "wiki": "Somnath_Sharma",
+  "legend": false,
+  "female": false
+ },
+ {
+  "id": "abdul_hamid",
+  "name": "Havildar Abdul Hamid",
+  "wiki": "Abdul_Hamid_(soldier)",
+  "legend": false,
+  "female": false
+ },
+ {
+  "id": "vikram_batra",
+  "name": "Captain Vikram Batra",
+  "wiki": "Vikram_Batra",
+  "legend": false,
+  "female": false
+ },
+ {
+  "id": "rani_chennabhairadevi",
+  "name": "Rani Chennabhairadevi",
+  "wiki": "Chennabhairadevi",
+  "legend": false,
+  "female": true
+ },
+ {
+  "id": "lakshman",
+  "name": "Lakshman",
+  "wiki": "Lakshmana",
+  "legend": true,
+  "female": false
+ },
+ {
+  "id": "bharat",
+  "name": "Bharat",
+  "wiki": "Bharata_(Ramayana)",
+  "legend": true,
+  "female": false
+ },
+ {
+  "id": "shabari",
+  "name": "Shabari",
+  "wiki": "Shabari",
+  "legend": true,
+  "female": true
+ },
+ {
+  "id": "vibhishan",
+  "name": "Vibhishan",
+  "wiki": "Vibhishana",
+  "legend": true,
+  "female": false
+ },
+ {
+  "id": "sugriva",
+  "name": "Sugriva",
+  "wiki": "Sugriva",
+  "legend": true,
+  "female": false
+ },
+ {
+  "id": "nala_nila",
+  "name": "Nal-Neel aur Ram Setu",
+  "wiki": "Nala_(Ramayana)",
+  "legend": true,
+  "female": false
+ },
+ {
+  "id": "ram",
+  "name": "Shri Ram",
+  "wiki": "Rama",
+  "legend": true,
+  "female": false
+ },
+ {
+  "id": "luv_kush",
+  "name": "Luv-Kush",
+  "wiki": "Lava_and_Kusha",
+  "legend": true,
+  "female": false
+ },
+ {
+  "id": "arjun",
+  "name": "Arjun",
+  "wiki": "Arjuna",
+  "legend": true,
+  "female": false
+ },
+ {
+  "id": "bhima",
+  "name": "Bhima",
+  "wiki": "Bhima",
+  "legend": true,
+  "female": false
+ },
+ {
+  "id": "draupadi",
+  "name": "Draupadi",
+  "wiki": "Draupadi",
+  "legend": true,
+  "female": true
+ },
+ {
+  "id": "krishna",
+  "name": "Shri Krishna",
+  "wiki": "Krishna",
+  "legend": true,
+  "female": false
+ },
+ {
+  "id": "yudhishthir",
+  "name": "Yudhishthir",
+  "wiki": "Yudhishthira",
+  "legend": true,
+  "female": false
+ },
+ {
+  "id": "barbarik",
+  "name": "Barbarik",
+  "wiki": "Barbarika",
+  "legend": true,
+  "female": false
+ },
+ {
+  "id": "drona",
+  "name": "Dronacharya",
+  "wiki": "Drona",
+  "legend": true,
+  "female": false
+ },
+ {
+  "id": "ashwatthama",
+  "name": "Ashwatthama",
+  "wiki": "Ashwatthama",
+  "legend": true,
+  "female": false
+ },
+ {
+  "id": "vidur",
+  "name": "Vidur",
+  "wiki": "Vidura",
+  "legend": true,
+  "female": false
+ },
+ {
+  "id": "satyaki",
+  "name": "Satyaki",
+  "wiki": "Satyaki",
+  "legend": true,
+  "female": false
+ },
+ {
+  "id": "iravan",
+  "name": "Iravan",
+  "wiki": "Iravan",
+  "legend": true,
+  "female": false
+ },
+ {
+  "id": "prahlad",
+  "name": "Bhakt Prahlad",
+  "wiki": "Prahlada",
+  "legend": true,
+  "female": false
+ },
+ {
+  "id": "dhruv",
+  "name": "Dhruv",
+  "wiki": "Dhruva",
+  "legend": true,
+  "female": false
+ },
+ {
+  "id": "parashuram",
+  "name": "Parashuram",
+  "wiki": "Parashurama",
+  "legend": true,
+  "female": false
+ },
+ {
+  "id": "bhagirath",
+  "name": "Bhagirath",
+  "wiki": "Bhagiratha",
+  "legend": true,
+  "female": false
+ },
+ {
+  "id": "savitri",
+  "name": "Savitri",
+  "wiki": "Savitri_and_Satyavan",
+  "legend": true,
+  "female": true
+ },
+ {
+  "id": "nachiketa",
+  "name": "Nachiketa",
+  "wiki": "Nachiketa",
+  "legend": true,
+  "female": false
+ },
+ {
+  "id": "harishchandra",
+  "name": "Raja Harishchandra",
+  "wiki": "Harishchandra",
+  "legend": true,
+  "female": false
+ },
+ {
+  "id": "shikhandi",
+  "name": "Shikhandi",
+  "wiki": "Shikhandi",
+  "legend": true,
+  "female": false
+ },
+ {
+  "id": "markandeya",
+  "name": "Markandeya",
+  "wiki": "Markandeya",
+  "legend": true,
+  "female": false
+ }
+]

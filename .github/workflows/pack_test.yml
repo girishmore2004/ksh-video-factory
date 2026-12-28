@@ -1,0 +1,13 @@
+name: "Test: write the next yodha packs (no commit)"
+on: { workflow_dispatch: {} }
+permissions: { contents: read, models: read }
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - env: { GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: |
+          for s in 0 1; do node tools/pack_gen.mjs $s && node tools/build_pack.mjs 0 999 && python3 -c "import json;c=json.load(open('content/v999.json'));print(c['yt']['title']);print(c['lyrics'][:900]);print(c['img'][4][:300]);print(c['eraLook'])"; git checkout -q tools/packs/packs.json; rm -f content/v999.json; git checkout -q content/packs_used.txt; done

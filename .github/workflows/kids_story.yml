@@ -34,3 +34,21 @@ jobs:
         run: |
           T="kids-$(basename ${{ inputs.file }} .json)-${{ github.run_number }}"
           gh release create "$T" "$N.mp4" --title "🧒 $N" --notes "Kids story video (not part of the daily automation)." --prerelease
+      - name: YouTube queue (kids story lane, 5 PM IST)
+        env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: |
+          T="kids-$(basename ${{ inputs.file }} .json)-${{ github.run_number }}"
+          URL=$(gh release view "$T" --json assets -q '.assets[0].url')
+          node -e '
+            const fs=require("fs"), c=JSON.parse(fs.readFileSync("content/"+process.argv[1],"utf8"));
+            if (!c.ytLane) process.exit(0);
+            fs.writeFileSync("yt_items.json", JSON.stringify([{ id: process.argv[3], lane: c.ytLane, title: c.yt.title, description: c.yt.description, tags: c.yt.tags || [], asset: process.argv[2] }]));' "${{ inputs.file }}" "$URL" "$T"
+          [ -s yt_items.json ] || exit 0
+          git config user.name "video-bot"; git config user.email "video-bot@users.noreply.github.com"
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            node tools/yt_queue.mjs add yt_items.json && git add yt
+            git diff --cached --quiet && break
+            git commit -qm "youtube queue: kids story" && git push -q origin HEAD:main && break
+            sleep $((RANDOM % 15 + 5))
+          done

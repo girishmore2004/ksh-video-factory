@@ -1,0 +1,86 @@
+name: "Kids daily: 1 new 3D story + 1 new 3D song"
+on:
+  workflow_dispatch:
+permissions: { contents: write, actions: write, models: read }
+concurrency: { group: kids-daily, cancel-in-progress: false }
+jobs:
+  write:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Write today's story + song (new seeds only)
+        env: { GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: |
+          mkdir -p idea
+          S=$(node tools/kids/kids_write.mjs story | tail -1) && cp content/$S idea/ || true
+          sleep 20
+          G=$(node tools/kids/kids_write.mjs song | tail -1) && cp content/$G idea/ || true
+          cp content/kids_used.txt idea/ 2>/dev/null || true; [ -f tools/kids/extra_ideas.txt ] && cp tools/kids/extra_ideas.txt idea/ || true
+          ls idea
+      - uses: actions/upload-artifact@v4
+        with: { name: kidsidea, path: idea/ }
+  imgs:
+    needs: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy: { fail-fast: false, matrix: { which: [ks, k], k: [0, 1, 2, 3, 4, 5, 6, 7] } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: kidsidea, path: idea }
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - uses: actions/cache@v4
+        with: { path: ~/.cache/huggingface, key: imgcheck-v1 }
+      - run: |
+          F=$(ls idea/${{ matrix.which }}[0-9]*.json 2>/dev/null | head -1); [ -z "$F" ] && exit 0; cp "$F" content/
+          npm i @gradio/client@1 && pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q transformers pillow
+          CLIPS=1 node tools/gen_scene_img.mjs "$(basename $F)" ${{ matrix.k }} || true
+          B=$(basename $F .json); mkdir -p im cl
+          [ -f imgout/${{ matrix.k }}.jpg ] && cp imgout/${{ matrix.k }}.jpg "im/$B-${{ matrix.k }}.jpg" || true
+          [ -f imgout/${{ matrix.k }}.mp4 ] && cp imgout/${{ matrix.k }}.mp4 cl/ || true
+          echo "B=$B" >> $GITHUB_ENV
+      - uses: actions/upload-artifact@v4
+        if: env.B != ''
+        with: { name: "img-${{ env.B }}-${{ matrix.k }}", path: im/, if-no-files-found: ignore }
+      - uses: actions/upload-artifact@v4
+        if: env.B != ''
+        with: { name: "clip-${{ env.B }}-${{ matrix.k }}", path: "cl/*.mp4", if-no-files-found: ignore }
+  save:
+    needs: imgs
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: got, pattern: "{kidsidea,img-*}" }
+      - name: Save story/song + images, start rendering
+        env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: |
+          git config user.name "video-bot"; git config user.email "video-bot@users.noreply.github.com"
+          [ -f got/kidsidea/extra_ideas.txt ] && cp got/kidsidea/extra_ideas.txt tools/kids/ || true
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            [ -f got/kidsidea/kids_used.txt ] && sort -u got/kidsidea/kids_used.txt content/kids_used.txt 2>/dev/null > /tmp/u && cp /tmp/u content/kids_used.txt
+            [ -f got/kidsidea/extra_ideas.txt ] && cp got/kidsidea/extra_ideas.txt tools/kids/ || true
+            STORY=""; SONG=""
+            for f in got/kidsidea/*.json; do [ -f "$f" ] || continue; b=$(basename $f .json); cp "$f" content/; mkdir -p content/img/$b
+              for im in got/img-$b-*/$b-*.jpg; do [ -f "$im" ] && cp "$im" "content/img/$b/$(basename $im | sed "s/^$b-//")"; done
+              node -e '
+                const fs=require("fs"), b=process.argv[1], f="content/"+b+".json", c=JSON.parse(fs.readFileSync(f,"utf8"));
+                c.img=c.img.map((x,k)=>fs.existsSync(`content/img/${b}/${k}.jpg`)?`file:content/img/${b}/${k}.jpg`:x);
+                fs.writeFileSync(f,JSON.stringify(c,null,1));
+                if (c.style==="song") { const idx=JSON.parse(fs.readFileSync("content/index.json","utf8")); if(!idx.find(e=>e.file===b+".json")) idx.push({file:b+".json",type:"song",title:c.title,vibe:c.vibe,ai:true}); fs.writeFileSync("content/index.json",JSON.stringify(idx,null,1)); }
+                console.log(b, c.title, "images:", c.img.filter(x=>x.startsWith("file:")).length+"/"+c.img.length);' "$b"
+              case $b in ks*) STORY=$b.json;; k*) SONG=$b.json;; esac
+            done
+            git add content tools/kids; git commit -qm "kids daily: $STORY $SONG" || true
+            git push -q origin HEAD:main && break; sleep $((RANDOM % 10 + 5))
+          done
+          [ -n "$STORY" ] && gh workflow run kids_story.yml -R ${{ github.repository }} -f "file=$STORY" -f "assets_run=${{ github.run_id }}"
+          [ -n "$SONG" ] && gh workflow run make.yml -R ${{ github.repository }} -f type=song -f category=family -f "prefab=$SONG" -f "assets_run=${{ github.run_id }}"
+          echo "story=$STORY song=$SONG"
