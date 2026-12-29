@@ -3417,5 +3417,629 @@
    ],
    "desc": "माता शबरी — सालों रोज़ राह बुहारी, और एक दिन राम ख़ुद उसके आश्रम आए। भक्ति में जात-पात नहीं, बस मन देखा जाता है।\nShabari story in Hindi, Ramayan.\n'जय श्री राम' लिखो 👇"
   }
+ },
+ {
+  "id": "hemu",
+  "subject": "Hemu Vikramaditya",
+  "wiki": "Hemu",
+  "legend": false,
+  "bpm": 132,
+  "caption": "high-energy historical war anthem, thundering dhol and nagada, war horns, shehnai riffs, huge male choir, powerful roaring male lead with clear Hindi diction, fast storytelling verses, emotional bridge, explosive chorus",
+  "eraLook": "mid 16th century North India: Delhi and Purana Qila, Rewari bazaars, armoured war elephants with howdahs, cavalry with lances and curved swords, shields, banners, dusty plains of Panipat; no guns in hands, no modern objects",
+  "hero": "Hemu: Indian general and king in his 50s, sharp determined eyes, neat moustache and short beard, white-and-gold turban with a jewel, armour over an angarkha, riding a huge armoured war elephant",
+  "heroName": "हेमू विक्रमादित्य",
+  "pov": "POV: रेवाड़ी का एक व्यापारी… जो दिल्ली का राजा बना",
+  "cta": "हेमू विक्रमादित्य की हिम्मत को सलाम लिखो 👇",
+  "hook": [
+   [
+    "हेमू! हेमू! विक्रमादित्य!",
+    "Hemu! Hemu! Vikramaditya!"
+   ],
+   [
+    "बाज़ार से उठा, बना राजा!",
+    "Bazaar se utha, bana raja!"
+   ],
+   [
+    "दिल्ली में बजा उसका बाजा!",
+    "Dilli mein baja uska baaja!"
+   ],
+   [
+    "हेमू! हेमू! विक्रमादित्य!",
+    "Hemu! Hemu! Vikramaditya!"
+   ]
+  ],
+  "intro": [
+   [
+    "रेवाड़ी की गलियों में, पला था एक लड़का",
+    "Rewari ki galiyon mein, pala tha ek ladka"
+   ],
+   [
+    "सपनों में था तख़्त-ओ-ताज, दिल में शोला भड़का",
+    "Sapnon mein tha takht-o-taaj, dil mein shola bhadka"
+   ]
+  ],
+  "v1": [
+   [
+    "शोरा बेचा, हिसाब रखा, फिर बना वो दरोगा",
+    "Shora becha, hisaab rakha, phir bana vo daroga"
+   ],
+   [
+    "दिल्ली के बाज़ारों का, रखवाला था वो जोगा",
+    "Dilli ke baazaaron ka, rakhwaala tha vo joga"
+   ],
+   [
+    "आदिल शाह का वज़ीर बना, सेना की कमान",
+    "Aadil Shah ka wazeer bana, sena ki kamaan"
+   ],
+   [
+    "बाईस लड़ाइयाँ जीतीं उसने, ऐसा था बलवान",
+    "Baais ladaaiyaan jeetin usne, aisa tha balvaan"
+   ]
+  ],
+  "build": [
+   [
+    "तुग़लक़ाबाद के मैदान में, गरजा उसका हाथी",
+    "Tughlaqabad ke maidaan mein, garja uska haathi"
+   ],
+   [
+    "दिल्ली जीती हेमू ने, संग थे सारे साथी",
+    "Dilli jeeti Hemu ne, sang the saare saathi"
+   ]
+  ],
+  "v2": [
+   [
+    "सन छप्पन में दिल्ली में, सजा उसका दरबार",
+    "San chhappan mein Dilli mein, saja uska darbaar"
+   ],
+   [
+    "विक्रमादित्य नाम लिया, गूँजी जय-जयकार",
+    "Vikramaditya naam liya, goonji jai-jaikaar"
+   ],
+   [
+    "पानीपत में हवाई हाथी पे, लड़ा वो सबसे आगे",
+    "Panipat mein Hawai haathi pe, lada vo sabse aage"
+   ],
+   [
+    "एक तीर आँख में लगा, क़िस्मत के टूटे धागे",
+    "Ek teer aankh mein laga, kismat ke toote dhaage"
+   ]
+  ],
+  "bridge": [
+   [
+    "जीत के इतने पास था, बस इक तीर ने रोका",
+    "Jeet ke itne paas tha, bas ik teer ne roka"
+   ],
+   [
+    "मेहनत से तख़्त तक पहुँचा, ऐसा था वो मौक़ा",
+    "Mehnat se takht tak pahuncha, aisa tha vo mauka"
+   ]
+  ],
+  "scenes": [
+   "a busy 16th century Rewari bazaar with spice and saltpetre sacks, a young sharp-eyed trader Hemu keeping accounts on a ledger, warm morning light, wide shot",
+   "Hemu as a market superintendent walking through a grand Delhi bazaar with guards, merchants greeting him respectfully",
+   "Hemu as chief minister and general studying a war map in a royal tent with commanders, oil lamps, banners",
+   "Hemu on a huge armoured war elephant leading an army across dusty plains, cavalry and banners behind, dramatic sky",
+   "heroic low-angle shot of Hemu entering Delhi's Purana Qila gate on his elephant, crowds cheering, flags waving, golden light",
+   "Hemu crowned in a royal court in Delhi, sitting on a throne with a jewelled turban, courtiers bowing, title Vikramaditya",
+   "the vast battlefield of Panipat, Hemu on his armoured elephant Hawai charging ahead of thousands of soldiers, dust and banners, no blood",
+   "the memorial of Hemu at Panipat at sunset with marigold flowers, saffron sky, quiet legacy shot"
+  ],
+  "sceneTitles": [
+   "रेवाड़ी",
+   "दिल्ली का दरोगा",
+   "वज़ीर हेमू",
+   "22 जीतें",
+   "दिल्ली विजय",
+   "विक्रमादित्य",
+   "पानीपत",
+   "अमर नाम"
+  ],
+  "facts": {
+   "confirmed": [
+    "हेमू (हेमचंद्र), जन्म 1501, बचपन रेवाड़ी में",
+    "शुरुआत में शोरा व्यापारी, फिर दिल्ली के बाज़ार अधीक्षक",
+    "आदिल शाह सूरी के वज़ीर और सेनापति, कई लड़ाइयाँ जीतीं",
+    "7 अक्टूबर 1556 तुग़लक़ाबाद की लड़ाई जीतकर दिल्ली ली, 'विक्रमादित्य' उपाधि",
+    "5 नवंबर 1556 पानीपत की दूसरी लड़ाई में हवाई हाथी पर, आँख में तीर लगा"
+   ],
+   "legends": [
+    "'22 लड़ाइयाँ' — इतिहासकारों का आँकड़ा, स्रोतों में अंतर"
+   ],
+   "avoid": [
+    "किसी समुदाय के प्रति नफ़रत",
+    "मौत का हिंसक चित्रण"
+   ]
+  },
+  "yt": {
+   "title": "Hemu Vikramaditya: बाज़ार का व्यापारी जो दिल्ली का राजा बना 🐘⚔️ | Itihaas",
+   "tags": [
+    "Hemu",
+    "Hemu Vikramaditya",
+    "Hemu history in hindi",
+    "Second Battle of Panipat",
+    "Battle of Tughlaqabad",
+    "Rewari",
+    "Delhi history",
+    "itihaas shorts",
+    "history song hindi",
+    "epic song hindi"
+   ],
+   "hashtags": [
+    "#shorts",
+    "#Hemu",
+    "#Vikramaditya",
+    "#Panipat",
+    "#Itihaas",
+    "#EpicSong"
+   ],
+   "desc": "हेमू — रेवाड़ी का एक साधारण व्यापारी, जो अपनी मेहनत और बहादुरी से 1556 में दिल्ली का राजा 'विक्रमादित्य' बना।\nHemu Vikramaditya history in Hindi.\nहेमू की हिम्मत को सलाम लिखो 👇"
+  }
+ },
+ {
+  "id": "chand_bibi",
+  "subject": "Chand Bibi",
+  "wiki": "Chand_Bibi",
+  "legend": false,
+  "bpm": 130,
+  "caption": "high-energy historical war anthem, thundering dhol and nagada, war horns, sarangi and shehnai riffs, huge choir, powerful fierce female lead with clear Hindi diction, fast storytelling verses, emotional bridge, explosive chorus",
+  "eraLook": "late 16th century Deccan: Ahmednagar Fort with round bastions and a moat, Bijapur palaces, Deccani soldiers with curved swords, spears, round shields, horses, cannons only on distant walls; no modern objects",
+  "hero": "Chand Bibi: Deccani queen in her 40s, calm brave face, fully covered in a modest long dark-green robe with a head covering and veil over hair, armoured breastplate on top, sword at her side",
+  "heroName": "चाँद बीबी",
+  "pov": "POV: अहमदनगर का क़िला… और उसकी दीवार पर एक रानी",
+  "cta": "चाँद बीबी की बहादुरी को सलाम लिखो 👇",
+  "hook": [
+   [
+    "चाँद बीबी! चाँद बीबी!",
+    "Chand Bibi! Chand Bibi!"
+   ],
+   [
+    "क़िले की दीवार पे खड़ी!",
+    "Kile ki deewaar pe khadi!"
+   ],
+   [
+    "दक्कन की रानी लड़ी!",
+    "Deccan ki raani ladi!"
+   ],
+   [
+    "चाँद बीबी! चाँद बीबी!",
+    "Chand Bibi! Chand Bibi!"
+   ]
+  ],
+  "intro": [
+   [
+    "अहमदनगर के क़िले में, जन्मी इक शहज़ादी",
+    "Ahmednagar ke kile mein, janmi ik shahzaadi"
+   ],
+   [
+    "पढ़ी-लिखी, समझदार, हिम्मत की थी आदी",
+    "Padhi-likhi, samajhdaar, himmat ki thi aadi"
+   ]
+  ],
+  "v1": [
+   [
+    "फ़ारसी, अरबी, मराठी, कन्नड़ सब जाने",
+    "Faarsi, Arabi, Marathi, Kannad sab jaane"
+   ],
+   [
+    "सितार बजाए हाथों से, राज-काज भी ठाने",
+    "Sitaar bajaaye haathon se, raaj-kaaj bhi thaane"
+   ],
+   [
+    "बीजापुर की रानी बनी, बच्चे राजा की ढाल",
+    "Bijapur ki raani bani, bachche raja ki dhaal"
+   ],
+   [
+    "सँभाला पूरा राज्य उसने, बरसों तक हर हाल",
+    "Sambhaala poora raajya usne, barson tak har haal"
+   ]
+  ],
+  "build": [
+   [
+    "पंद्रह सौ पंचानवे में, आई मुग़ल सेना भारी",
+    "Pandrah sau pachaanve mein, aayi Mughal sena bhaari"
+   ],
+   [
+    "घेर लिया अहमदनगर, क़िले में थी तैयारी",
+    "Gher liya Ahmednagar, kile mein thi taiyaari"
+   ]
+  ],
+  "v2": [
+   [
+    "दीवार में दरार पड़ी, रानी ख़ुद वहाँ आई",
+    "Deewaar mein daraar padi, raani khud vahaan aayi"
+   ],
+   [
+    "रात भर पत्थर भरवाए, फिर से दीवार उठाई",
+    "Raat bhar patthar bharwaaye, phir se deewaar uthaai"
+   ],
+   [
+    "क़िला न टूटा उस बरस, सेना लौटी पीछे",
+    "Kila na toota us baras, sena lauti peechhe"
+   ],
+   [
+    "समझौते से बचा लिया, अपना शहर नीचे",
+    "Samjhaute se bacha liya, apna shehar neeche"
+   ]
+  ],
+  "bridge": [
+   [
+    "तलवार भी, समझ भी, दोनों थे उसके पास",
+    "Talwaar bhi, samajh bhi, donon the uske paas"
+   ],
+   [
+    "चाँद बीबी का नाम आज भी, दक्कन का विश्वास",
+    "Chand Bibi ka naam aaj bhi, Deccan ka vishwaas"
+   ]
+  ],
+  "scenes": [
+   "the massive Ahmednagar Fort with round stone bastions and a water moat at sunrise, flags on the walls, wide establishing shot",
+   "a young princess Chand Bibi in a modest fully covering robe and head covering reading books with scholars in a palace library, playing a sitar nearby",
+   "Chand Bibi as regent queen fully covered in a modest robe and veil sitting in the Bijapur court, ministers bowing, a child king beside her",
+   "a huge army camp with tents and horses surrounding Ahmednagar Fort, dust clouds, tension, wide shot",
+   "heroic low-angle shot of Chand Bibi in armour over a modest covering robe and head covering standing on the fort wall with sword raised, soldiers cheering, banners, dramatic sky",
+   "night scene: soldiers and townspeople carrying stones to repair a breach in the fort wall by torchlight, Chand Bibi directing them",
+   "Chand Bibi meeting envoys in a tent to negotiate peace, calm and dignified, lamplight",
+   "Chand Bibi silhouette on the Ahmednagar fort wall at sunset, flag waving, legacy shot"
+  ],
+  "sceneTitles": [
+   "अहमदनगर",
+   "पढ़ी-लिखी शहज़ादी",
+   "बीजापुर की रानी",
+   "घेरा",
+   "दीवार पे रानी",
+   "रात की मरम्मत",
+   "समझदारी",
+   "अमर नाम"
+  ],
+  "facts": {
+   "confirmed": [
+    "चाँद बीबी, जन्म 1550 अहमदनगर, मृत्यु 1600",
+    "कई भाषाएँ जानती थीं, सितार बजाती थीं",
+    "बीजापुर की संरक्षिका (रीजेंट) रहीं",
+    "1595–96 में अहमदनगर क़िले की मुग़ल घेराबंदी से रक्षा की",
+    "1596 में बरार देकर समझौते से घेरा हटवाया"
+   ],
+   "legends": [
+    "रातों-रात दीवार की दरार भरवाने का प्रसंग — परंपरागत वर्णन"
+   ],
+   "avoid": [
+    "किसी समुदाय के प्रति नफ़रत",
+    "मौत का हिंसक चित्रण"
+   ]
+  },
+  "yt": {
+   "title": "Chand Bibi: क़िले की दीवार पर खड़ी दक्कन की रानी 🏰⚔️ | Itihaas",
+   "tags": [
+    "Chand Bibi",
+    "Chand Bibi history in hindi",
+    "Ahmednagar Fort",
+    "Deccan history",
+    "Bijapur",
+    "women warriors of India",
+    "itihaas shorts",
+    "history song hindi",
+    "epic song hindi",
+    "veer naari"
+   ],
+   "hashtags": [
+    "#shorts",
+    "#ChandBibi",
+    "#Ahmednagar",
+    "#Deccan",
+    "#Itihaas",
+    "#EpicSong"
+   ],
+   "desc": "चाँद बीबी — अहमदनगर की शहज़ादी और बीजापुर की रानी, जिसने 1595–96 में मुग़ल घेराबंदी के सामने अहमदनगर क़िले की रक्षा की।\nChand Bibi history in Hindi.\nचाँद बीबी की बहादुरी को सलाम लिखो 👇"
+  }
+ },
+ {
+  "id": "vibhishan",
+  "subject": "Vibhishan",
+  "wiki": "Vibhishana",
+  "legend": true,
+  "bpm": 124,
+  "caption": "devotional high-energy mythological epic anthem, thundering war drums and nagada, conch shells, sitar and brass riffs, huge choir, powerful male lead with clear Hindi diction, fast storytelling verses, emotional bridge, explosive stadium chorus",
+  "eraLook": "ancient Indian epic era: golden Lanka palaces by the sea, ornate crowns and silk dhotis, bows and arrows, the vanara army on a beach, no turbans, no guns, no cannons, no modern objects",
+  "hero": "Vibhishan: noble prince of Lanka in his 40s, calm wise face, neat beard, golden crown, silk dhoti and angavastram in deep blue, folded hands, a tilak on his forehead",
+  "heroName": "विभीषण",
+  "pov": "POV: भाई राजा था… पर उसने धर्म का साथ चुना",
+  "cta": "धर्म के साथ खड़े विभीषण को प्रणाम — 'जय श्री राम' लिखो 👇",
+  "hook": [
+   [
+    "विभीषण! धर्म का साथी!",
+    "Vibhishan! Dharm ka saathi!"
+   ],
+   [
+    "सच बोला भरी सभा में!",
+    "Sach bola bhari sabha mein!"
+   ],
+   [
+    "राम की शरण में आया!",
+    "Ram ki sharan mein aaya!"
+   ],
+   [
+    "विभीषण! धर्म का साथी!",
+    "Vibhishan! Dharm ka saathi!"
+   ]
+  ],
+  "intro": [
+   [
+    "सोने की लंका में रहता, रावण का छोटा भाई",
+    "Sone ki Lanka mein rehta, Raavan ka chhota bhaai"
+   ],
+   [
+    "मन में बसते थे नारायण, सच्चाई की परछाई",
+    "Man mein baste the Naaraayan, sachchaai ki parchhaai"
+   ]
+  ],
+  "v1": [
+   [
+    "तप किया ब्रह्मा जी का, माँगा बस इक वर",
+    "Tap kiya Brahma ji ka, maanga bas ik var"
+   ],
+   [
+    "मन धर्म में लगा रहे, यही चाहूँ उम्र भर",
+    "Man dharm mein laga rahe, yahi chaahoon umr bhar"
+   ],
+   [
+    "सीता को जब हर लाया, रावण अहंकारी",
+    "Sita ko jab har laaya, Raavan ahankaari"
+   ],
+   [
+    "विभीषण बोला लौटा दो, ये है भूल भारी",
+    "Vibhishan bola lauta do, ye hai bhool bhaari"
+   ]
+  ],
+  "build": [
+   [
+    "रावण ने ठुकराया उसको, लंका से निकाला",
+    "Raavan ne thukraaya usko, Lanka se nikaala"
+   ],
+   [
+    "सागर पार चला विभीषण, मन में राम उजाला",
+    "Saagar paar chala Vibhishan, man mein Ram ujaala"
+   ]
+  ],
+  "v2": [
+   [
+    "राम ने गले लगाया, बोले तुम हो अपने",
+    "Ram ne gale lagaaya, bole tum ho apne"
+   ],
+   [
+    "लंका के राज़ बताए, पूरे हुए सपने",
+    "Lanka ke raaz bataaye, poore hue sapne"
+   ],
+   [
+    "युद्ध में धर्म जीता, हारा अहंकार",
+    "Yuddh mein dharm jeeta, haara ahankaar"
+   ],
+   [
+    "लंका का राजा बना वो, गूँजी जय-जयकार",
+    "Lanka ka raja bana vo, goonji jai-jaikaar"
+   ]
+  ],
+  "bridge": [
+   [
+    "अपनों से भी लड़ जाना, जब सच हो दाँव पर",
+    "Apnon se bhi lad jaana, jab sach ho daanv par"
+   ],
+   [
+    "विभीषण सिखाता है, चलो धर्म की नाव पर",
+    "Vibhishan sikhaata hai, chalo dharm ki naav par"
+   ]
+  ],
+  "scenes": [
+   "the golden city of Lanka by the sea at sunrise with tall palaces and towers, wide establishing shot",
+   "Vibhishan meditating in a forest with folded hands, a glowing divine light of Brahma appearing above him, blessing",
+   "Vibhishan standing in Ravana's grand golden court with folded hands, advising calmly while Ravana sits angrily on a high throne, courtiers watching",
+   "Vibhishan walking away from the gates of Lanka toward the sea with a few loyal companions, dramatic clouds",
+   "heroic wide shot of Ram warmly embracing Vibhishan on the seashore, Lakshman, Hanuman and the vanara army cheering, golden light",
+   "Vibhishan explaining the plan of Lanka on a map drawn in sand to Ram, Lakshman and Sugriva, evening campfire",
+   "Lakshman placing a golden crown on Vibhishan's head in a coronation in Lanka, Ram blessing, flowers falling",
+   "Vibhishan as king standing on a Lanka palace balcony with folded hands facing the rising sun, peaceful legacy shot"
+  ],
+  "sceneTitles": [
+   "सोने की लंका",
+   "तप का वर",
+   "सभा में सच",
+   "लंका से विदा",
+   "राम की शरण",
+   "लंका के राज़",
+   "राजतिलक",
+   "धर्म का राजा"
+  ],
+  "facts": {
+   "confirmed": [
+    "रामायण: विभीषण, रावण के छोटे भाई",
+    "रावण को सीता लौटाने की सलाह दी, लंका छोड़कर राम की शरण में आए",
+    "राम को लंका के भेद बताए",
+    "रावण के बाद लंका के राजा बने"
+   ],
+   "legends": [
+    "ब्रह्मा से धर्म में मन लगे रहने का वर; चिरंजीवी माने जाते हैं"
+   ],
+   "avoid": [
+    "महाकाव्य को इतिहास बताना"
+   ]
+  },
+  "yt": {
+   "title": "विभीषण: भाई छोड़ा, पर धर्म नहीं छोड़ा 🙏🏹 | Ramayan Song",
+   "tags": [
+    "Vibhishan",
+    "Vibhishana",
+    "Vibhishan story in hindi",
+    "Vibhishan Ram",
+    "Ramayan shorts",
+    "Ramayan story hindi",
+    "Lanka",
+    "bhakti song hindi",
+    "itihaas shorts",
+    "epic song hindi"
+   ],
+   "hashtags": [
+    "#shorts",
+    "#Vibhishan",
+    "#Ramayan",
+    "#JaiShriRam",
+    "#Dharm",
+    "#EpicSong"
+   ],
+   "desc": "विभीषण — रावण का भाई, जिसने भरी सभा में सच कहा और धर्म के लिए राम की शरण ली। रामायण की प्रेरक कथा।\nVibhishan story in Hindi, Ramayan.\n'जय श्री राम' लिखो 👇"
+  }
+ },
+ {
+  "id": "sugriva",
+  "subject": "Sugriva",
+  "wiki": "Sugriva",
+  "legend": true,
+  "bpm": 126,
+  "caption": "devotional high-energy mythological epic anthem, thundering war drums and nagada, conch shells, sitar and brass riffs, huge choir, powerful male lead with clear Hindi diction, fast storytelling verses, emotional bridge, explosive stadium chorus",
+  "eraLook": "ancient Indian epic era: rocky hills and forests of Kishkindha, Rishyamukh mountain, Pampa lake, vanara warriors with maces and trees as weapons, bows and arrows, golden ornaments, no turbans, no guns, no modern objects",
+  "hero": "Sugriva: vanara king with a golden-brown furry monkey-like face, kind brave eyes, golden crown and necklace, red silk dhoti, holding a mace",
+  "heroName": "सुग्रीव",
+  "pov": "POV: पहाड़ पर छिपा एक राजा… और फिर मिला राम का साथ",
+  "cta": "राम-सुग्रीव की दोस्ती को प्रणाम — 'जय श्री राम' लिखो 👇",
+  "hook": [
+   [
+    "सुग्रीव! वानर राजा!",
+    "Sugreev! Vaanar raja!"
+   ],
+   [
+    "राम से मिली दोस्ती!",
+    "Ram se mili dosti!"
+   ],
+   [
+    "किष्किंधा फिर से जागा!",
+    "Kishkindha phir se jaaga!"
+   ],
+   [
+    "सुग्रीव! वानर राजा!",
+    "Sugreev! Vaanar raja!"
+   ]
+  ],
+  "intro": [
+   [
+    "किष्किंधा के जंगल में, दो वानर थे भाई",
+    "Kishkindha ke jangal mein, do vaanar the bhaai"
+   ],
+   [
+    "बाली बड़ा, सुग्रीव छोटा, फिर आई इक खाई",
+    "Baali bada, Sugreev chhota, phir aayi ik khaai"
+   ]
+  ],
+  "v1": [
+   [
+    "ग़लतफ़हमी ऐसी हुई, बाली हुआ नाराज़",
+    "Galatfehmi aisi hui, Baali hua naaraaz"
+   ],
+   [
+    "सुग्रीव को निकाल दिया, छीन लिया सब राज",
+    "Sugreev ko nikaal diya, chheen liya sab raaj"
+   ],
+   [
+    "ऋष्यमूक पर्वत पे जा, छिप गया वो वीर",
+    "Rishyamook parvat pe ja, chhip gaya vo veer"
+   ],
+   [
+    "हनुमान थे साथ उसके, मन में भारी पीर",
+    "Hanuman the saath uske, man mein bhaari peer"
+   ]
+  ],
+  "build": [
+   [
+    "एक दिन आए दो धनुर्धर, ढूँढ रहे थे सीता",
+    "Ek din aaye do dhanurdhar, dhoondh rahe the Sita"
+   ],
+   [
+    "अग्नि को साक्षी मान के, बनी दोस्ती गीता",
+    "Agni ko saakshi maan ke, bani dosti geeta"
+   ]
+  ],
+  "v2": [
+   [
+    "फूलों की माला पहनाई, लड़ने चला सुग्रीव",
+    "Phoolon ki maala pehnaai, ladne chala Sugreev"
+   ],
+   [
+    "राम का बाण चला वहाँ, लौटा उसका नसीब",
+    "Ram ka baan chala vahaan, lauta uska naseeb"
+   ],
+   [
+    "राजा बनके वचन निभाया, भेजी वानर सेना",
+    "Raja banke vachan nibhaaya, bheji vaanar sena"
+   ],
+   [
+    "चारों दिशा में ढूँढो सीता, यही था उसका कहना",
+    "Chaaron disha mein dhoondho Sita, yahi tha uska kehna"
+   ]
+  ],
+  "bridge": [
+   [
+    "दोस्त वही जो मुश्किल में, थाम ले तेरा हाथ",
+    "Dost vahi jo mushkil mein, thaam le tera haath"
+   ],
+   [
+    "राम और सुग्रीव जैसा, हो हर इक का साथ",
+    "Ram aur Sugreev jaisa, ho har ik ka saath"
+   ]
+  ],
+  "scenes": [
+   "the rocky forested kingdom of Kishkindha with caves and waterfalls at sunrise, vanaras on the hills, wide establishing shot",
+   "two vanara brothers Vali and Sugriva standing apart in anger in front of a cave, tense mood, no fighting",
+   "Sugriva sitting sadly on top of Rishyamukh mountain with Hanuman beside him, looking at the valley, sunset",
+   "Hanuman bringing two princes with bows (Ram and Lakshman) up the mountain to meet Sugriva, forest path",
+   "heroic wide shot of Ram and Sugriva shaking hands in friendship before a sacred fire, Lakshman and Hanuman watching, golden light",
+   "Sugriva wearing a flower garland charging forward with a mace in a rocky arena, Ram aiming an arrow from behind a tree, dramatic sky, no blood",
+   "Sugriva crowned king in Kishkindha court with a golden crown, vanaras celebrating, Ram and Lakshman blessing",
+   "Sugriva sending a huge vanara army out in four directions from a hilltop, banners and dust, legacy shot"
+  ],
+  "sceneTitles": [
+   "किष्किंधा",
+   "भाइयों में दरार",
+   "ऋष्यमूक पर",
+   "राम आए",
+   "अग्नि की दोस्ती",
+   "बाली से युद्ध",
+   "राजा सुग्रीव",
+   "सीता की खोज"
+  ],
+  "facts": {
+   "confirmed": [
+    "रामायण: सुग्रीव, किष्किंधा के वानर राजा, बाली के छोटे भाई",
+    "बाली ने निकाला तो ऋष्यमूक पर्वत पर रहे",
+    "राम से मित्रता; राम के बाण से बाली मारा गया, सुग्रीव फिर राजा बने",
+    "सीता की खोज में चारों दिशाओं में वानर भेजे"
+   ],
+   "legends": [
+    "माला पहनाकर पहचान का प्रसंग — कथा परंपरा"
+   ],
+   "avoid": [
+    "महाकाव्य को इतिहास बताना"
+   ]
+  },
+  "yt": {
+   "title": "सुग्रीव: पहाड़ पर छिपे राजा को मिला राम का साथ 🐒🏹 | Ramayan Song",
+   "tags": [
+    "Sugriva",
+    "Sugreev",
+    "Sugreev story in hindi",
+    "Ram Sugreev mitrata",
+    "Kishkindha",
+    "Ramayan shorts",
+    "Ramayan story hindi",
+    "bhakti song hindi",
+    "itihaas shorts",
+    "epic song hindi"
+   ],
+   "hashtags": [
+    "#shorts",
+    "#Sugreev",
+    "#Ramayan",
+    "#JaiShriRam",
+    "#Dosti",
+    "#EpicSong"
+   ],
+   "desc": "सुग्रीव — भाई से बिछड़ा, पहाड़ पर छिपा वानर राजा, जिसे राम की दोस्ती ने फिर किष्किंधा का राजा बनाया।\nSugreev story in Hindi, Ramayan.\n'जय श्री राम' लिखो 👇"
+  }
  }
 ]

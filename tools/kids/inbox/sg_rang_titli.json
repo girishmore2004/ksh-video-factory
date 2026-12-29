@@ -1,0 +1,68 @@
+{
+ "hook": [
+  ["टिली टिली, रंगों वाली!", "Tili Tili, rangon waali!"],
+  ["फूल-फूल पे उड़ने वाली!", "Phool-phool pe udne waali!"],
+  ["रंग गिनो, साथ में गाओ!", "Rang gino, saath mein gaao!"],
+  ["टिली टिली, रंगों वाली!", "Tili Tili, rangon waali!"]
+ ],
+ "intro": [
+  ["बगिया में आई टिली, पंख हैं सतरंगी", "Bagiya mein aayi Tili, pankh hain satrangi"],
+  ["बोली आओ रंग सीखें, बन जाओ मेरे संगी", "Boli aao rang seekhein, ban jaao mere sangi"]
+ ],
+ "v1": [
+  ["लाल गुलाब पे बैठी टिली, लाल-लाल है रंग", "Laal gulaab pe baithi Tili, laal-laal hai rang"],
+  ["पीला सूरजमुखी बोला, आओ मेरे संग", "Peela sooraj-mukhi bola, aao mere sang"],
+  ["नीला-नीला आसमान, हरी-हरी घास", "Neela-neela aasmaan, hari-hari ghaas"],
+  ["नारंगी गेंदा मुस्काए, टिली आई पास", "Naarangi genda muskaaye, Tili aayi paas"]
+ ],
+ "build": [
+  ["बैंगनी फूल ने ताली दी, गुलाबी ने गाया", "Baingani phool ne taali di, gulaabi ne gaaya"],
+  ["सारे रंग मिल के देखो, इंद्रधनुष आया", "Saare rang mil ke dekho, indradhanush aaya"]
+ ],
+ "v2": [
+  ["बारिश की बूँदें आईं, धूप ने किया कमाल", "Baarish ki boondein aayin, dhoop ne kiya kamaal"],
+  ["आसमान में रंग बिखरे, सबका हुआ धमाल", "Aasmaan mein rang bikhre, sabka hua dhamaal"],
+  ["टिली उड़ी सबसे ऊपर, पंखों को फैलाया", "Tili udi sabse oopar, pankhon ko phailaaya"],
+  ["हर इक रंग का नाम बोलो, टिली ने सिखाया", "Har ik rang ka naam bolo, Tili ne sikhaaya"]
+ ],
+ "bridge": [
+  ["लाल, पीला, नीला, हरा, बोलो सब इक साथ", "Laal, peela, neela, hara, bolo sab ik saath"],
+  ["तुम्हें कौन सा रंग पसंद है? बताओ मेरी बात", "Tumhein kaun sa rang pasand hai? Batao meri baat"]
+ ],
+ "shots": [
+  "titli the rainbow-winged butterfly flying into a bright flower garden full of colours, waving hello, wide shot, sunny morning",
+  "titli the butterfly sitting on a big red rose, red petals around, close-up, happy face",
+  "titli the butterfly next to a tall yellow sunflower that smiles, blue sky and green grass behind",
+  "titli the butterfly visiting an orange marigold and a purple flower and a pink flower in a row, playful",
+  "light rain drops and sunshine over the garden, a big rainbow appearing in the sky, titli the butterfly looking up amazed, low angle, bright colours",
+  "titli the butterfly flying high in front of the rainbow with wings spread wide, flowers cheering below",
+  "titli the butterfly pointing at colourful flowers one by one like a teacher, little ladybugs and bees watching",
+  "titli the butterfly resting on a flower at golden sunset, waving goodbye, sparkles, cosy ending"
+ ],
+ "sceneTitles": [
+  "टिली आई",
+  "लाल",
+  "पीला-नीला-हरा",
+  "नारंगी-बैंगनी",
+  "इंद्रधनुष!",
+  "ऊँची उड़ान",
+  "रंग बोलो",
+  "बाय-बाय"
+ ],
+ "yt": {
+  "title": "रंगों वाली टिली 🦋🌈 | Hindi Kids Song | रंगों के नाम सीखो",
+  "desc": "टिली तितली के साथ गाते-गाते सीखो रंगों के नाम — लाल, पीला, नीला, हरा, नारंगी, बैंगनी, गुलाबी! 🦋🌈\nबच्चों के लिए रंगों का मज़ेदार गाना।\nतुम्हारा पसंदीदा रंग कौन सा है? कमेंट में लिखो 👇",
+  "tags": [
+   "hindi kids song",
+   "colours song hindi",
+   "rang song for kids",
+   "rangon ke naam",
+   "butterfly song",
+   "hindi rhymes",
+   "bachon ke gaane",
+   "nursery rhymes hindi",
+   "learning song hindi",
+   "Tili titli"
+  ]
+ }
+}
