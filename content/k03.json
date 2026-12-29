@@ -1,0 +1,246 @@
+{
+ "title": "🧒 Kids song: Chhuk Chhuk Chhotu Rail",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "female",
+ "fileName": "kids-song-03-chuchu-rail",
+ "songTitle": "छोटू रेल",
+ "songEn": "Chhuk Chhuk Chhotu Rail",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 103,
+ "key": "D minor",
+ "duration": 80,
+ "lang": "hi",
+ "vibe": "normal",
+ "genre": "family",
+ "caption": "cheerful Hindi nursery-rhyme kids song, bright ukulele, xylophone, claps, light dholak, playful flute, simple catchy melody, warm sweet female lead singing slowly with very clear Hindi diction, happy kids chorus repeating the hook",
+ "captionFull": true,
+ "lyrics": "[Chorus - happy singalong]\nछुक-छुक छोटू रेल चली!\nसीटी बजाए कू-कू!\n\n[Intro]\nहरा-हरा छोटू इंजन, आँखें गोल-मटोल\nबोला आओ बैठो बच्चों, चलें दुनिया गोल\n\n[Verse]\nपहला डिब्बा भालू वाला, दूसरा खरगोश\nतीसरे में बंदर बैठा, उछले भर के जोश\nखेतों से होकर गुज़री, सरसों पीली-पीली\nगाय बोली मुझे भी ले लो, रेल बड़ी रंगीली\n\n[Build]\nआई लंबी अँधेरी सुरंग, सब बोले ऊऊऊ\nबाहर निकले तो सूरज बोला, हैलो कैसे हो तुम\n\n[Chorus - happy singalong]\nछुक-छुक छोटू रेल चली!\nसीटी बजाए कू-कू!\nपहाड़-सुरंग, सबको ले चली!\nछुक-छुक छोटू रेल चली!\n\n[Verse]\nऊँचे-ऊँचे पहाड़ों पर, चढ़ी धीरे-धीरे\nपुल के ऊपर नदी के, चमके पानी हीरे\nसमंदर के किनारे पहुँची, लहरें बोलीं छप\nसब बच्चों ने ताली बजाई, ताली-ताली टप\n\n[Bridge]\nमिलकर चलें तो सफ़र सुहाना, हर डिब्बा है साथ\nछोटू रेल सिखाए हमको, पकड़ो सबका हाथ\n\n[Chorus - happy singalong]\nछुक-छुक छोटू रेल चली!\nसीटी बजाए कू-कू!\nपहाड़-सुरंग, सबको ले चली!\nछुक-छुक छोटू रेल चली!",
+ "lines": [
+  {
+   "hi": "छुक-छुक छोटू रेल चली!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Chhuk-chhuk Chhotu rail chali!"
+  },
+  {
+   "hi": "सीटी बजाए कू-कू!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Seeti bajaaye koo-koo!"
+  },
+  {
+   "hi": "हरा-हरा छोटू इंजन, आँखें गोल-मटोल",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Hara-hara Chhotu engine, aankhen gol-matol"
+  },
+  {
+   "hi": "बोला आओ बैठो बच्चों, चलें दुनिया गोल",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Bola aao baitho bachchon, chalein duniya gol"
+  },
+  {
+   "hi": "पहला डिब्बा भालू वाला, दूसरा खरगोश",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Pehla dibba bhaalu waala, doosra khargosh"
+  },
+  {
+   "hi": "तीसरे में बंदर बैठा, उछले भर के जोश",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Teesre mein bandar baitha, uchhle bhar ke josh"
+  },
+  {
+   "hi": "खेतों से होकर गुज़री, सरसों पीली-पीली",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Kheton se hokar guzri, sarson peeli-peeli"
+  },
+  {
+   "hi": "गाय बोली मुझे भी ले लो, रेल बड़ी रंगीली",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Gaay boli mujhe bhi le lo, rail badi rangeeli"
+  },
+  {
+   "hi": "आई लंबी अँधेरी सुरंग, सब बोले ऊऊऊ",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Aayi lambi andheri surang, sab bole ooooo"
+  },
+  {
+   "hi": "बाहर निकले तो सूरज बोला, हैलो कैसे हो तुम",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Baahar nikle to sooraj bola, hello kaise ho tum"
+  },
+  {
+   "hi": "छुक-छुक छोटू रेल चली!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Chhuk-chhuk Chhotu rail chali!"
+  },
+  {
+   "hi": "सीटी बजाए कू-कू!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Seeti bajaaye koo-koo!"
+  },
+  {
+   "hi": "पहाड़-सुरंग, सबको ले चली!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Pahaad-surang, sabko le chali!"
+  },
+  {
+   "hi": "छुक-छुक छोटू रेल चली!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Chhuk-chhuk Chhotu rail chali!"
+  },
+  {
+   "hi": "ऊँचे-ऊँचे पहाड़ों पर, चढ़ी धीरे-धीरे",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Oonche-oonche pahaadon par, chadhi dheere-dheere"
+  },
+  {
+   "hi": "पुल के ऊपर नदी के, चमके पानी हीरे",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Pul ke oopar nadi ke, chamke paani heere"
+  },
+  {
+   "hi": "समंदर के किनारे पहुँची, लहरें बोलीं छप",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Samandar ke kinaare pahunchi, lehrein boli chhap"
+  },
+  {
+   "hi": "सब बच्चों ने ताली बजाई, ताली-ताली टप",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Sab bachchon ne taali bajaayi, taali-taali tap"
+  },
+  {
+   "hi": "मिलकर चलें तो सफ़र सुहाना, हर डिब्बा है साथ",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Milkar chalein to safar suhaana, har dibba hai saath"
+  },
+  {
+   "hi": "छोटू रेल सिखाए हमको, पकड़ो सबका हाथ",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Chhotu rail sikhaaye humko, pakdo sabka haath"
+  },
+  {
+   "hi": "छुक-छुक छोटू रेल चली!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Chhuk-chhuk Chhotu rail chali!"
+  },
+  {
+   "hi": "सीटी बजाए कू-कू!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Seeti bajaaye koo-koo!"
+  },
+  {
+   "hi": "पहाड़-सुरंग, सबको ले चली!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Pahaad-surang, sabko le chali!"
+  },
+  {
+   "hi": "छुक-छुक छोटू रेल चली!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Chhuk-chhuk Chhotu rail chali!"
+  }
+ ],
+ "hl": "छोटू",
+ "pov": "छुक-छुक छोटू रेल 🚂",
+ "img": [
+  "file:content/img/k03/0.jpg",
+  "file:content/img/k03/1.jpg",
+  "commons:chhotu the toy train chugging through bright yellow mustard fields with a cow waving, puffs of white steam (chhotu: a little green cartoon toy train with smiling face)",
+  "commons:chhotu the toy train entering a dark tunnel in a green hill, animals in the carriages making funny scared faces (chhotu: a little green cartoon toy train with smiling face)",
+  "file:content/img/k03/4.jpg",
+  "file:content/img/k03/5.jpg",
+  "commons:chhotu the toy train arriving at a sunny beach with blue waves, animals jumping out to play (chhotu: a little green cartoon toy train with smiling face)",
+  "commons:all the animals and children holding hands in front of chhotu the toy train at sunset, happy ending (chhotu: a little green cartoon toy train with smiling face)"
+ ],
+ "hero": "a little green cartoon toy train with smiling face",
+ "heroName": "छोटू रेल",
+ "depictSymbols": false,
+ "eraLook": "cute preschool 3D cartoon animation, Pixar-like rounded shapes, big expressive eyes, bright cheerful colours, soft cinematic lighting, depth of field, toy railway through hills and tunnels, Indian setting, nothing scary, all characters fully clothed or animal characters",
+ "facts": {
+  "subject": "Chhotu",
+  "mode": "fiction"
+ },
+ "sceneTitles": [
+  "छोटू स्टेशन",
+  "सब सवार",
+  "सरसों के खेत",
+  "अँधेरी सुरंग",
+  "सूरज दादा",
+  "पहाड़ और पुल",
+  "समंदर किनारे",
+  "सबका साथ"
+ ],
+ "imgLook": "cute preschool 3D cartoon animation, Pixar-like rounded shapes, big expressive eyes, bright cheerful colours, soft cinematic lighting, depth of field, toy railway through hills and tunnels, Indian setting, nothing scary, all characters fully clothed or animal characters",
+ "fx": {
+  "grade": "#ffd27a",
+  "gradeA": 0.1,
+  "gradeMode": "soft-light",
+  "sat": 1.15,
+  "bright": 1.08,
+  "grain": 0,
+  "particles": "kidsemoji",
+  "text": "bouncy",
+  "fonts": [
+   "'Yatra One'",
+   "'Hind'"
+  ],
+  "acc": "#FF8A00",
+  "ink": "#FFFFFF",
+  "cut": 5
+ },
+ "cta": "गाना पसंद आया? कमेंट में बताओ 👇",
+ "theme": 2,
+ "category": "family",
+ "scenes": [],
+ "yt": {
+  "title": "छुक-छुक छोटू रेल 🚂 | Hindi Kids Song | रेलगाड़ी गाना",
+  "tags": [
+   "hindi kids song",
+   "rail gaadi song",
+   "train song for kids hindi",
+   "chhuk chhuk rail",
+   "hindi rhymes",
+   "bachon ke gaane",
+   "nursery rhymes hindi",
+   "kids cartoon song",
+   "Chhotu rail",
+   "toy train song"
+  ],
+  "hashtags": [
+   "#KidsSong",
+   "#HindiRhymes",
+   "#BachonKeGaane",
+   "#NurseryRhymes"
+  ],
+  "playlist": "Kids Songs – Kya Scene Hai?",
+  "description": "छोटू रेल ले चली भालू, खरगोश और बंदर को — खेत, सुरंग, पहाड़ और समंदर की सैर पर! 🚂\nबच्चों के लिए मज़ेदार रेलगाड़ी गाना।\nआपको कहाँ घूमना है? कमेंट में बताओ 👇\n\nHindi kids song | Bachchon ke gaane | Original characters & song by Kya Scene Hai?"
+ },
+ "imgExplicit": true,
+ "style3d": true,
+ "madeForKids": true,
+ "animalCast": false,
+ "ytLane": "kids_song",
+ "seed": "sg_chuchu_rail"
+}

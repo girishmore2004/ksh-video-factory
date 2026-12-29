@@ -529,5 +529,12 @@
   "title": "🎬 Video 48: भरत",
   "vibe": "fast",
   "ai": true
+ },
+ {
+  "file": "k03.json",
+  "type": "song",
+  "title": "🧒 Kids song: Chhuk Chhuk Chhotu Rail",
+  "vibe": "normal",
+  "ai": true
  }
 ]
