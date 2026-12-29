@@ -242,5 +242,10 @@
  "madeForKids": true,
  "animalCast": false,
  "ytLane": "kids_song",
- "seed": "sg_chuchu_rail"
+ "seed": "sg_chuchu_rail",
+ "clipFrames": {
+  "1": 86,
+  "5": 86
+ },
+ "clipDir": "k03"
 }
