@@ -1,0 +1,48 @@
+{
+ "hook": [
+  ["ब्रश करो, चमको-चमको!", "Brush karo, chamko-chamko!"],
+  ["ऊपर-नीचे, गोल-गोल घुमाओ!", "Upar-neeche, gol-gol ghumaao!"],
+  ["झाग बनाओ, मुस्कुराओ!", "Jhaag banaao, muskuraao!"],
+  ["ब्रश करो, चमको-चमको!", "Brush karo, chamko-chamko!"]
+ ],
+ "intro": [
+  ["सुबह उठी चमकी रानी, आँखें मलती आई", "Subah uthi Chamki rani, aankhen malti aayi"],
+  ["गुलाबी ब्रश हाथ में लेकर, शीशे में मुस्काई", "Gulaabi brush haath mein lekar, sheeshe mein muskaayi"]
+ ],
+ "v1": [
+  ["थोड़ा सा पेस्ट, मटर के दाने जितना", "Thoda sa paste, matar ke daane jitna"],
+  ["ज़्यादा नहीं लगाना, बस इतना-इतना", "Zyaada nahin lagaana, bas itna-itna"],
+  ["आगे के दाँत, पीछे के दाँत", "Aage ke daant, peechhe ke daant"],
+  ["सबको साफ़ करो, यही है बात", "Sabko saaf karo, yahi hai baat"]
+ ],
+ "build": [
+  ["जीभ को भी हल्के से, ब्रश से सहलाओ", "Jeebh ko bhi halke se, brush se sahlaao"],
+  ["कुल्ला करो छप-छप, पानी से नहलाओ", "Kulla karo chhap-chhap, paani se nahlaao"]
+ ],
+ "v2": [
+  ["रात को सोने से पहले, फिर से ब्रश करना", "Raat ko sone se pehle, phir se brush karna"],
+  ["टॉफ़ी-चॉकलेट खाकर, कुल्ला ज़रूर करना", "Toffee-chocolate khaakar, kulla zaroor karna"],
+  ["कीड़े भागें दूर-दूर, दाँत रहें मज़बूत", "Keede bhaagein door-door, daant rahein mazboot"],
+  ["चमकी जैसी स्माइल हो, सबसे प्यारी ख़ूब", "Chamki jaisi smile ho, sabse pyaari khoob"]
+ ],
+ "bridge": [
+  ["सुबह-शाम दो बार, ब्रश है अपना यार", "Subah-shaam do baar, brush hai apna yaar"],
+  ["चमकी के संग गाओ, दाँत चमकें हर बार", "Chamki ke sang gaao, daant chamkein har baar"]
+ ],
+ "shots": [
+  "chamki the little girl with pigtails waking up and walking sleepily into a cute colourful bathroom with a round smiling mirror, morning sunlight",
+  "chamki holding her pink toothbrush and putting a tiny pea-sized blob of toothpaste on it, close-up, cheerful",
+  "chamki brushing her front teeth up and down in front of the mirror, sparkly white foam bubbles floating",
+  "chamki gently brushing her tongue and then rinsing with a cup of water, playful splash, bubbles",
+  "close-up of chamki's big sparkling clean smile with little shining stars around her teeth, bright colours",
+  "chamki dancing with her pink toothbrush like a microphone in the bathroom, toothbrush cup and soap bubbles around",
+  "night time, chamki in pyjamas brushing her teeth before bed, soft moonlight through a small bathroom window",
+  "chamki tucked in bed smiling with a sparkling smile, a little toothbrush cup on the shelf, stars outside, cosy"
+ ],
+ "sceneTitles": ["सुबह-सुबह", "थोड़ा सा पेस्ट", "ऊपर-नीचे", "कुल्ला!", "चमकती स्माइल", "ब्रश डांस", "रात का ब्रश", "शुभ रात्रि"],
+ "yt": {
+  "title": "चमकी का ब्रश गाना 🪥✨ | Hindi Kids Song | दाँत साफ़ रखो",
+  "desc": "चमकी के साथ गाओ और सीखो सही तरीके से ब्रश करना — सुबह और रात दोनों बार! 🪥✨\nबच्चों के लिए दाँतों की सफ़ाई का मज़ेदार गाना।\nआप दिन में कितनी बार ब्रश करते हो? कमेंट में लिखो 👇",
+  "tags": ["hindi kids song", "brush song hindi", "brushing teeth song", "hindi rhymes", "bachon ke gaane", "good habits song", "nursery rhymes hindi", "daant saaf song", "learning song hindi", "Chamki"]
+ }
+}
