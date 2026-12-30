@@ -1,0 +1,259 @@
+{
+ "title": "🎬 Video 49: Rana Sanga",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "male",
+ "fileName": "video-049-rana-sanga-itihaas",
+ "songTitle": "राणा सांगा",
+ "songEn": "Rana Sanga",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 134,
+ "key": "D minor",
+ "duration": 105,
+ "lang": "hi",
+ "vibe": "fast",
+ "genre": "itihaas",
+ "caption": "high-energy historical war anthem, thundering dhol and nagada, Rajasthani nagaada and karna horns, shehnai riffs, huge male choir, powerful roaring male lead with clear Hindi diction, fast powada-style storytelling verses, emotional bridge, explosive chorus",
+ "captionFull": true,
+ "lyrics": "[Chorus - anthemic]\nराणा सांगा! राणा सांगा!\nअस्सी घाव, फिर भी आगे!\n\n[Intro - spoken]\nचित्तौड़ के किले पर, गूँजा एक नाम\nसंग्राम सिंह राणा, मेवाड़ की शान\n\n[Verse - storytelling]\nएक आँख गई लड़ाई में, फिर भी देखा दूर\nएक हाथ भी चला गया, हौसला था भरपूर\nखातोली के मैदान में, दिल्ली की फ़ौज हारी\nराणा की तलवार चली, गूँजी जीत की सवारी\n\n[Build - building energy]\nराजपूतों को एक किया, बाँधी सबकी डोर\nएक झंडे के नीचे आए, राजा चारों ओर\n\n[Chorus - anthemic]\nराणा सांगा! राणा सांगा!\nअस्सी घाव, फिर भी आगे!\nमेवाड़ का शेर जागे!\nराणा सांगा! राणा सांगा!\n\n[Verse - storytelling]\nखानवा के मैदान में, आया बड़ा तूफ़ान\nतोपों की गरज थी नई, घायल हुआ बलवान\nहार मिली उस दिन पर, झुका न उसका माथा\nफिर लड़ने की कसम ली, ऐसा था वो राणा\n\n[Bridge - powerful belting]\nअस्सी घाव तन पर थे, कहते हैं गिन-गिन\nहिम्मत का दूसरा नाम, सांगा हर इक दिन\n\n[Chorus - anthemic]\nराणा सांगा! राणा सांगा!\nअस्सी घाव, फिर भी आगे!\nमेवाड़ का शेर जागे!\nराणा सांगा! राणा सांगा!",
+ "lines": [
+  {
+   "hi": "राणा सांगा! राणा सांगा!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Rana Sanga! Rana Sanga!"
+  },
+  {
+   "hi": "अस्सी घाव, फिर भी आगे!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Assi ghaav, phir bhi aage!"
+  },
+  {
+   "hi": "चित्तौड़ के किले पर, गूँजा एक नाम",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Chittor ke kile par, goonja ek naam"
+  },
+  {
+   "hi": "संग्राम सिंह राणा, मेवाड़ की शान",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Sangram Singh Rana, Mewar ki shaan"
+  },
+  {
+   "hi": "एक आँख गई लड़ाई में, फिर भी देखा दूर",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Ek aankh gayi ladaai mein, phir bhi dekha door"
+  },
+  {
+   "hi": "एक हाथ भी चला गया, हौसला था भरपूर",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Ek haath bhi chala gaya, hausla tha bharpoor"
+  },
+  {
+   "hi": "खातोली के मैदान में, दिल्ली की फ़ौज हारी",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Khatoli ke maidaan mein, Dilli ki fauj haari"
+  },
+  {
+   "hi": "राणा की तलवार चली, गूँजी जीत की सवारी",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Rana ki talwaar chali, goonji jeet ki savaari"
+  },
+  {
+   "hi": "राजपूतों को एक किया, बाँधी सबकी डोर",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Rajputon ko ek kiya, baandhi sabki dor"
+  },
+  {
+   "hi": "एक झंडे के नीचे आए, राजा चारों ओर",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Ek jhande ke neeche aaye, raja chaaron or"
+  },
+  {
+   "hi": "राणा सांगा! राणा सांगा!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Rana Sanga! Rana Sanga!"
+  },
+  {
+   "hi": "अस्सी घाव, फिर भी आगे!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Assi ghaav, phir bhi aage!"
+  },
+  {
+   "hi": "मेवाड़ का शेर जागे!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Mewar ka sher jaage!"
+  },
+  {
+   "hi": "राणा सांगा! राणा सांगा!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Rana Sanga! Rana Sanga!"
+  },
+  {
+   "hi": "खानवा के मैदान में, आया बड़ा तूफ़ान",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Khanwa ke maidaan mein, aaya bada toofaan"
+  },
+  {
+   "hi": "तोपों की गरज थी नई, घायल हुआ बलवान",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Topon ki garaj thi nayi, ghaayal hua balvaan"
+  },
+  {
+   "hi": "हार मिली उस दिन पर, झुका न उसका माथा",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Haar mili us din par, jhuka na uska maatha"
+  },
+  {
+   "hi": "फिर लड़ने की कसम ली, ऐसा था वो राणा",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Phir ladne ki kasam li, aisa tha vo Rana"
+  },
+  {
+   "hi": "अस्सी घाव तन पर थे, कहते हैं गिन-गिन",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Assi ghaav tan par the, kehte hain gin-gin"
+  },
+  {
+   "hi": "हिम्मत का दूसरा नाम, सांगा हर इक दिन",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Himmat ka doosra naam, Sanga har ik din"
+  },
+  {
+   "hi": "राणा सांगा! राणा सांगा!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Rana Sanga! Rana Sanga!"
+  },
+  {
+   "hi": "अस्सी घाव, फिर भी आगे!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Assi ghaav, phir bhi aage!"
+  },
+  {
+   "hi": "मेवाड़ का शेर जागे!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Mewar ka sher jaage!"
+  },
+  {
+   "hi": "राणा सांगा! राणा सांगा!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Rana Sanga! Rana Sanga!"
+  }
+ ],
+ "hl": "राणा",
+ "pov": "POV: 80 घाव, एक आँख, एक हाथ… फिर भी सबसे आगे",
+ "img": [
+  "file:content/img/v049/0.jpg",
+  "file:content/img/v049/1.jpg",
+  "commons:Rana Sanga leading a cavalry charge at Khatoli, sword in his right hand, dust and banners, enemy fleeing",
+  "file:content/img/v049/3.jpg",
+  "file:content/img/v049/4.jpg",
+  "file:content/img/v049/5.jpg",
+  "file:content/img/v049/6.jpg",
+  "file:content/img/v049/7.jpg"
+ ],
+ "hero": "Rana Sanga: Rajput king in his 40s, battle-scarred face with one eye closed by an old wound, thick moustache, saffron safa turban, chainmail and armour, missing left forearm covered by armour, sword in right hand",
+ "heroName": "राणा सांगा",
+ "depictSymbols": false,
+ "eraLook": "early 16th century Mewar, Rajasthan: Chittorgarh fort, Rajput warriors in saffron safa and chainmail, curved swords, spears, shields, war elephants and horses, desert hills; no guns in hands, no modern objects",
+ "facts": {
+  "subject": "Rana Sanga",
+  "mode": "history",
+  "source": "https://en.wikipedia.org/wiki/Rana_Sanga",
+  "confirmed": [
+   "राणा सांगा (संग्राम सिंह), मेवाड़ के शासक 1508–1528",
+   "युद्धों में एक आँख और एक हाथ गँवाया",
+   "खातोली में इब्राहिम लोदी की सेना को हराया",
+   "1527 में खानवा के युद्ध में बाबर से हार"
+  ],
+  "legends": [
+   "'80 घाव' — परंपरागत कथन"
+  ],
+  "avoid": [
+   "किसी समुदाय के प्रति नफ़रत"
+  ]
+ },
+ "sceneTitles": [
+  "चित्तौड़",
+  "घावों वाला राजा",
+  "खातोली",
+  "एक झंडा",
+  "राणा का धावा",
+  "खानवा",
+  "घायल शेर",
+  "फिर लड़ेंगे"
+ ],
+ "imgLook": "epic ancient Indian battlefield and royal forts, painterly cinematic realism, dust storms, burning torches, golden hour and fire glow, armour, chariots, flags, low-angle heroic framing, dramatic clouds",
+ "fx": {
+  "grade": "#ff6a00",
+  "gradeA": 0.22,
+  "gradeMode": "color",
+  "sat": 0.9,
+  "bright": 0.9,
+  "grain": 0.12,
+  "chroma": true,
+  "particles": "embers",
+  "text": "slam",
+  "fonts": [
+   "'Rozha One'",
+   "'Khand'"
+  ],
+  "acc": "#FF8A00",
+  "ink": "#FFF3DC",
+  "cut": 4,
+  "punch": 0.06
+ },
+ "cta": "राणा सांगा के साहस को सलाम लिखो 👇",
+ "theme": 2,
+ "category": "itihaas",
+ "scenes": [],
+ "yt": {
+  "title": "Rana Sanga: 80 घाव, एक आँख, एक हाथ… फिर भी सबसे आगे ⚔️ | Itihaas",
+  "tags": [
+   "Rana Sanga",
+   "Rana Sanga history in hindi",
+   "Mewar",
+   "Chittorgarh",
+   "Battle of Khanwa",
+   "Khatoli",
+   "Rajput history",
+   "itihaas shorts",
+   "history song hindi",
+   "epic song hindi"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#RanaSanga",
+   "#Mewar",
+   "#Rajput",
+   "#Itihaas",
+   "#EpicSong"
+  ],
+  "playlist": "Itihaas Ke Yodha",
+  "description": "राणा सांगा — युद्धों में एक आँख, एक हाथ गँवाया, फिर भी राजपूतों को एक झंडे के नीचे लाकर सबसे आगे लड़े।\nRana Sanga history in Hindi.\nराणा सांगा के साहस को सलाम लिखो 👇\n\n📜 Historical note: ये इतिहास पर आधारित रचनात्मक प्रस्तुति है; लोककथाएँ 'कहते हैं' से अलग बताई गई हैं। Source: Wikipedia – Rana Sanga\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
+ },
+ "imgExplicit": true,
+ "packId": "rana_sanga"
+}

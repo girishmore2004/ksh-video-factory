@@ -543,5 +543,19 @@
   "title": "🧒 Kids song: Das Bandar Ginti Gaana",
   "vibe": "normal",
   "ai": true
+ },
+ {
+  "file": "v049.json",
+  "type": "song",
+  "title": "🎬 Video 49: Rana Sanga",
+  "vibe": "fast",
+  "ai": true
+ },
+ {
+  "file": "v050.json",
+  "type": "song",
+  "title": "🎬 Video 50: शबरी के राम",
+  "vibe": "fast",
+  "ai": true
  }
 ]

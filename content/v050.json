@@ -1,0 +1,258 @@
+{
+ "title": "🎬 Video 50: शबरी के राम",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "female",
+ "fileName": "video-050-shabari-itihaas",
+ "songTitle": "माता शबरी",
+ "songEn": "शबरी के राम",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 124,
+ "key": "D minor",
+ "duration": 105,
+ "lang": "hi",
+ "vibe": "fast",
+ "genre": "itihaas",
+ "caption": "devotional high-energy mythological epic anthem, thundering war drums and nagada, conch shells, sitar and brass riffs, huge choir, soulful powerful female lead with clear Hindi diction, fast storytelling verses, emotional bridge, explosive stadium chorus",
+ "captionFull": true,
+ "lyrics": "[Chorus - anthemic]\nशबरी के राम आए!\nबरसों की आस पूरी!\n\n[Intro - spoken]\nजंगल की बेटी शबरी, मन में थी इक लगन\nमतंग ऋषि के आश्रम में, बीता सारा जीवन\n\n[Verse - storytelling]\nगुरु बोले राम आएँगे, इंतज़ार तू करना\nरोज़ सुबह राह बुहारी, फूलों से भरना\nबाल हो गए सफ़ेद पर, आस न टूटी उसकी\nहर आहट पे दौड़ी वो, आँखें रहीं प्यासी\n\n[Build - building energy]\nएक दिन जंगल में गूँजा, धनुष वाले दो वीर\nशबरी की आँखों से बह गया, बरसों का नीर\n\n[Chorus - anthemic]\nशबरी के राम आए!\nबरसों की आस पूरी!\nबेरों में बसी भक्ति!\nशबरी के राम आए!\n\n[Verse - storytelling]\nबेर चुने थे प्रेम से, चख-चख के मीठे\nराम ने बड़े प्यार से खाए, भक्ति के वो टीके\nबोली सुग्रीव से मिलना, पंपा की है राह\nभक्त ने भगवान को भी, दिखा दी सही राह\n\n[Bridge - powerful belting]\nना जात देखी, ना धन देखा, देखा बस मन\nशबरी की भक्ति से, महका सारा वन\n\n[Chorus - anthemic]\nशबरी के राम आए!\nबरसों की आस पूरी!\nबेरों में बसी भक्ति!\nशबरी के राम आए!",
+ "lines": [
+  {
+   "hi": "शबरी के राम आए!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Shabari ke Ram aaye!"
+  },
+  {
+   "hi": "बरसों की आस पूरी!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Barson ki aas poori!"
+  },
+  {
+   "hi": "जंगल की बेटी शबरी, मन में थी इक लगन",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Jangal ki beti Shabari, man mein thi ik lagan"
+  },
+  {
+   "hi": "मतंग ऋषि के आश्रम में, बीता सारा जीवन",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Matang rishi ke aashram mein, beeta saara jeevan"
+  },
+  {
+   "hi": "गुरु बोले राम आएँगे, इंतज़ार तू करना",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Guru bole Ram aayenge, intezaar tu karna"
+  },
+  {
+   "hi": "रोज़ सुबह राह बुहारी, फूलों से भरना",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Roz subah raah buhaari, phoolon se bharna"
+  },
+  {
+   "hi": "बाल हो गए सफ़ेद पर, आस न टूटी उसकी",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Baal ho gaye safed par, aas na tooti uski"
+  },
+  {
+   "hi": "हर आहट पे दौड़ी वो, आँखें रहीं प्यासी",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Har aahat pe daudi vo, aankhen rahin pyaasi"
+  },
+  {
+   "hi": "एक दिन जंगल में गूँजा, धनुष वाले दो वीर",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Ek din jangal mein goonja, dhanush waale do veer"
+  },
+  {
+   "hi": "शबरी की आँखों से बह गया, बरसों का नीर",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Shabari ki aankhon se beh gaya, barson ka neer"
+  },
+  {
+   "hi": "शबरी के राम आए!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Shabari ke Ram aaye!"
+  },
+  {
+   "hi": "बरसों की आस पूरी!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Barson ki aas poori!"
+  },
+  {
+   "hi": "बेरों में बसी भक्ति!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Beron mein basi bhakti!"
+  },
+  {
+   "hi": "शबरी के राम आए!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Shabari ke Ram aaye!"
+  },
+  {
+   "hi": "बेर चुने थे प्रेम से, चख-चख के मीठे",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Ber chune the prem se, chakh-chakh ke meethe"
+  },
+  {
+   "hi": "राम ने बड़े प्यार से खाए, भक्ति के वो टीके",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Ram ne bade pyaar se khaaye, bhakti ke vo teeke"
+  },
+  {
+   "hi": "बोली सुग्रीव से मिलना, पंपा की है राह",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Boli Sugreev se milna, Pampa ki hai raah"
+  },
+  {
+   "hi": "भक्त ने भगवान को भी, दिखा दी सही राह",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Bhakt ne bhagwaan ko bhi, dikha di sahi raah"
+  },
+  {
+   "hi": "ना जात देखी, ना धन देखा, देखा बस मन",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Na jaat dekhi, na dhan dekha, dekha bas man"
+  },
+  {
+   "hi": "शबरी की भक्ति से, महका सारा वन",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Shabari ki bhakti se, mehka saara van"
+  },
+  {
+   "hi": "शबरी के राम आए!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Shabari ke Ram aaye!"
+  },
+  {
+   "hi": "बरसों की आस पूरी!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Barson ki aas poori!"
+  },
+  {
+   "hi": "बेरों में बसी भक्ति!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Beron mein basi bhakti!"
+  },
+  {
+   "hi": "शबरी के राम आए!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Shabari ke Ram aaye!"
+  }
+ ],
+ "hl": "माता",
+ "pov": "POV: सालों का इंतज़ार… और फिर राम ख़ुद आए",
+ "img": [
+  "file:content/img/v050/0.jpg",
+  "file:content/img/v050/1.jpg",
+  "file:content/img/v050/2.jpg",
+  "file:content/img/v050/3.jpg",
+  "file:content/img/v050/4.jpg",
+  "commons:Shabari offering wild berries from a basket to Ram who eats them happily while sitting on a mat, Lakshman watching, warm light",
+  "file:content/img/v050/6.jpg",
+  "file:content/img/v050/7.jpg"
+ ],
+ "hero": "Shabari: elderly tribal woman devotee with kind wrinkled face and white hair, fully covered in a simple brown saree, a basket of wild berries (ber) in her hands",
+ "heroName": "माता शबरी",
+ "depictSymbols": false,
+ "eraLook": "ancient Indian epic era: forest ashrams, bark-cloth and simple dhoti, bows and arrows, golden Ayodhya palaces, no turbans, no guns, no cannons, no modern objects, Matanga rishi's forest ashram near Pampa lake",
+ "facts": {
+  "subject": "Shabari",
+  "mode": "epic",
+  "source": "https://en.wikipedia.org/wiki/Shabari",
+  "confirmed": [
+   "रामायण: शबरी, मतंग ऋषि के आश्रम की भक्त",
+   "राम और लक्ष्मण उसके आश्रम आए, उसने आदर से फल दिए",
+   "शबरी ने उन्हें सुग्रीव से मिलने का मार्ग बताया"
+  ],
+  "legends": [
+   "जूठे (चखे हुए) बेर का प्रसंग — बाद की भक्ति-परंपरा"
+  ],
+  "avoid": [
+   "महाकाव्य को इतिहास बताना"
+  ]
+ },
+ "sceneTitles": [
+  "आश्रम में",
+  "गुरु का वचन",
+  "रोज़ की राह",
+  "बरसों की आस",
+  "राम आए",
+  "प्रेम के बेर",
+  "सही राह",
+  "अमर भक्ति"
+ ],
+ "imgLook": "epic ancient Indian battlefield and royal forts, painterly cinematic realism, dust storms, burning torches, golden hour and fire glow, armour, chariots, flags, low-angle heroic framing, dramatic clouds",
+ "fx": {
+  "grade": "#ff6a00",
+  "gradeA": 0.22,
+  "gradeMode": "color",
+  "sat": 0.9,
+  "bright": 0.9,
+  "grain": 0.12,
+  "chroma": true,
+  "particles": "embers",
+  "text": "slam",
+  "fonts": [
+   "'Rozha One'",
+   "'Khand'"
+  ],
+  "acc": "#FF8A00",
+  "ink": "#FFF3DC",
+  "cut": 4,
+  "punch": 0.06
+ },
+ "cta": "शबरी की भक्ति को प्रणाम — 'जय श्री राम' लिखो 👇",
+ "theme": 2,
+ "category": "itihaas",
+ "scenes": [],
+ "yt": {
+  "title": "शबरी के राम: बरसों का इंतज़ार और प्रेम के बेर 🙏 | Ramayan Song",
+  "tags": [
+   "Shabari",
+   "Shabari ke Ram",
+   "Shabari ber",
+   "Shabari story in hindi",
+   "Ram bhakti song",
+   "Ramayan shorts",
+   "Ramayan story hindi",
+   "bhakti song hindi",
+   "itihaas shorts",
+   "epic song hindi"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#Shabari",
+   "#Ramayan",
+   "#JaiShriRam",
+   "#Bhakti",
+   "#EpicSong"
+  ],
+  "playlist": "Mahabharat & Ramayan Ki Kahaniyan",
+  "description": "माता शबरी — सालों रोज़ राह बुहारी, और एक दिन राम ख़ुद उसके आश्रम आए। भक्ति में जात-पात नहीं, बस मन देखा जाता है।\nShabari story in Hindi, Ramayan.\n'जय श्री राम' लिखो 👇\n\n📜 ये गाना महाकाव्य (रामायण) की कथा पर आधारित रचनात्मक प्रस्तुति है। Source: Wikipedia – Shabari\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
+ },
+ "imgExplicit": true,
+ "packId": "shabari"
+}
