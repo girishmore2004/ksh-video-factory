@@ -251,8 +251,21 @@
    "#EpicSong"
   ],
   "playlist": "Mahabharat & Ramayan Ki Kahaniyan",
-  "description": "माता शबरी — सालों रोज़ राह बुहारी, और एक दिन राम ख़ुद उसके आश्रम आए। भक्ति में जात-पात नहीं, बस मन देखा जाता है।\nShabari story in Hindi, Ramayan.\n'जय श्री राम' लिखो 👇\n\n📜 ये गाना महाकाव्य (रामायण) की कथा पर आधारित रचनात्मक प्रस्तुति है। Source: Wikipedia – Shabari\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
+  "description": "माता शबरी — सालों रोज़ राह बुहारी, और एक दिन राम ख़ुद उसके आश्रम आए। भक्ति में जात-पात नहीं, बस मन देखा जाता है।\nShabari story in Hindi, Ramayan.\n'जय श्री राम' लिखो 👇\n\n📜 ये गाना महाकाव्य (रामायण) की कथा पर आधारित रचनात्मक प्रस्तुति है। Source: Wikipedia – Shabari\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original).\n\n🖼 Asli smarak/chitra: 12th-century Vishnu Shabari Shivrinarayan temple, Seorinarayan Janjgir Chhattisgarh, archive late 19th century - 1.jpg — Ms Sarah Welch · CC0 · Wikimedia Commons. https://commons.wikimedia.org/wiki/File:12th-century_Vishnu_Shabari_Shivrinarayan_temple,_Seorinarayan_Janjgir_Chhattisgarh,_archive_late_19th_century_-_1.jpg"
  },
  "imgExplicit": true,
- "packId": "shabari"
+ "packId": "shabari",
+ "clipFrames": {
+  "0": 86,
+  "1": 86,
+  "4": 86,
+  "6": 86
+ },
+ "clipDir": "v050",
+ "refCard": {
+  "img": "content/img/v050/ref.jpg",
+  "credit": "Ms Sarah Welch · CC0 · Wikimedia Commons",
+  "title": "Shabari — ऐतिहासिक चित्र",
+  "source": "https://commons.wikimedia.org/wiki/File:12th-century_Vishnu_Shabari_Shivrinarayan_temple,_Seorinarayan_Janjgir_Chhattisgarh,_archive_late_19th_century_-_1.jpg"
+ }
 }
