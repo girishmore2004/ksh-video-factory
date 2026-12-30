@@ -1,0 +1,246 @@
+{
+ "title": "🧒 Kids song: Das Bandar Ginti Gaana",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "female",
+ "fileName": "kids-song-04-ginti-bandar",
+ "songTitle": "बंटू बंदर",
+ "songEn": "Das Bandar Ginti Gaana",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 114,
+ "key": "D minor",
+ "duration": 80,
+ "lang": "hi",
+ "vibe": "normal",
+ "genre": "family",
+ "caption": "cheerful Hindi nursery-rhyme kids song, bright ukulele, xylophone, claps, light dholak, playful flute, simple catchy melody, warm sweet female lead singing slowly with very clear Hindi diction, happy kids chorus repeating the hook",
+ "captionFull": true,
+ "lyrics": "[Chorus - happy singalong]\nएक, दो, तीन… दस बंदर!\nपेड़ पे झूलें मस्त कलंदर!\n\n[Intro]\nजंगल में था बंटू बंदर, पीली टोपी वाला\nबोला आओ गिनती सीखें, खेल है ये निराला\n\n[Verse]\nएक बंदर पेड़ पे बैठा, दो ने खाया केला\nतीन बंदर कूदे नीचे, चार ने लगाया मेला\nपाँच बंदर ढोल बजाएँ, छह ने किया डांस\nसात बंदर ताली बजाएँ, गिनती में है चांस\n\n[Build]\nआठ बंदर झूला झूलें, नौ ने पकड़ी डाली\nदसवाँ बंटू बोला सुनो, गिनती पूरी कर डाली\n\n[Chorus - happy singalong]\nएक, दो, तीन… दस बंदर!\nपेड़ पे झूलें मस्त कलंदर!\nगिनो-गिनो, साथ में गिनो!\nएक, दो, तीन… दस बंदर!\n\n[Verse]\nअब उल्टा गिनो दोस्तों, दस से नीचे आओ\nदस, नौ, आठ, सात, छह, पाँच, ज़ोर से गाओ\nचार, तीन, दो, एक बोलो, सब हो गए गोल\nबंदर सारे सो गए, बजा नींद का ढोल\n\n[Bridge]\nगिनती सीखो खेल-खेल में, उँगली पे गिनो\nबंटू जैसे हँसते-गाते, रोज़ नया कुछ सीखो\n\n[Chorus - happy singalong]\nएक, दो, तीन… दस बंदर!\nपेड़ पे झूलें मस्त कलंदर!\nगिनो-गिनो, साथ में गिनो!\nएक, दो, तीन… दस बंदर!",
+ "lines": [
+  {
+   "hi": "एक, दो, तीन… दस बंदर!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Ek, do, teen… das bandar!"
+  },
+  {
+   "hi": "पेड़ पे झूलें मस्त कलंदर!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Ped pe jhoolein mast kalandar!"
+  },
+  {
+   "hi": "जंगल में था बंटू बंदर, पीली टोपी वाला",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Jangal mein tha Bantu bandar, peeli topi waala"
+  },
+  {
+   "hi": "बोला आओ गिनती सीखें, खेल है ये निराला",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Bola aao ginti seekhein, khel hai ye niraala"
+  },
+  {
+   "hi": "एक बंदर पेड़ पे बैठा, दो ने खाया केला",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Ek bandar ped pe baitha, do ne khaaya kela"
+  },
+  {
+   "hi": "तीन बंदर कूदे नीचे, चार ने लगाया मेला",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Teen bandar koode neeche, chaar ne lagaaya mela"
+  },
+  {
+   "hi": "पाँच बंदर ढोल बजाएँ, छह ने किया डांस",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Paanch bandar dhol bajaayein, chhah ne kiya dance"
+  },
+  {
+   "hi": "सात बंदर ताली बजाएँ, गिनती में है चांस",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Saat bandar taali bajaayein, ginti mein hai chance"
+  },
+  {
+   "hi": "आठ बंदर झूला झूलें, नौ ने पकड़ी डाली",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Aath bandar jhoola jhoolein, nau ne pakdi daali"
+  },
+  {
+   "hi": "दसवाँ बंटू बोला सुनो, गिनती पूरी कर डाली",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Daswaan Bantu bola suno, ginti poori kar daali"
+  },
+  {
+   "hi": "एक, दो, तीन… दस बंदर!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Ek, do, teen… das bandar!"
+  },
+  {
+   "hi": "पेड़ पे झूलें मस्त कलंदर!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Ped pe jhoolein mast kalandar!"
+  },
+  {
+   "hi": "गिनो-गिनो, साथ में गिनो!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Gino-gino, saath mein gino!"
+  },
+  {
+   "hi": "एक, दो, तीन… दस बंदर!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Ek, do, teen… das bandar!"
+  },
+  {
+   "hi": "अब उल्टा गिनो दोस्तों, दस से नीचे आओ",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Ab ulta gino doston, das se neeche aao"
+  },
+  {
+   "hi": "दस, नौ, आठ, सात, छह, पाँच, ज़ोर से गाओ",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Das, nau, aath, saat, chhah, paanch, zor se gaao"
+  },
+  {
+   "hi": "चार, तीन, दो, एक बोलो, सब हो गए गोल",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Chaar, teen, do, ek bolo, sab ho gaye gol"
+  },
+  {
+   "hi": "बंदर सारे सो गए, बजा नींद का ढोल",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Bandar saare so gaye, baja neend ka dhol"
+  },
+  {
+   "hi": "गिनती सीखो खेल-खेल में, उँगली पे गिनो",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Ginti seekho khel-khel mein, ungli pe gino"
+  },
+  {
+   "hi": "बंटू जैसे हँसते-गाते, रोज़ नया कुछ सीखो",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Bantu jaise hanste-gaate, roz naya kuchh seekho"
+  },
+  {
+   "hi": "एक, दो, तीन… दस बंदर!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Ek, do, teen… das bandar!"
+  },
+  {
+   "hi": "पेड़ पे झूलें मस्त कलंदर!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Ped pe jhoolein mast kalandar!"
+  },
+  {
+   "hi": "गिनो-गिनो, साथ में गिनो!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Gino-gino, saath mein gino!"
+  },
+  {
+   "hi": "एक, दो, तीन… दस बंदर!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Ek, do, teen… das bandar!"
+  }
+ ],
+ "hl": "बंटू",
+ "pov": "दस बंदर गिनती गाना 🐒🔢",
+ "img": [
+  "file:content/img/k04/0.jpg",
+  "file:content/img/k04/1.jpg",
+  "file:content/img/k04/2.jpg",
+  "file:content/img/k04/3.jpg",
+  "file:content/img/k04/4.jpg",
+  "file:content/img/k04/5.jpg",
+  "file:content/img/k04/6.jpg",
+  "file:content/img/k04/7.jpg"
+ ],
+ "hero": "a playful brown monkey with a yellow cap",
+ "heroName": "बंटू बंदर",
+ "depictSymbols": false,
+ "eraLook": "cute preschool 3D cartoon animation, Pixar-like rounded shapes, big expressive eyes, bright cheerful colours, soft cinematic lighting, depth of field, jungle trees with ten monkeys, Indian setting, nothing scary, all characters fully clothed or animal characters",
+ "facts": {
+  "subject": "Bandar",
+  "mode": "fiction"
+ },
+ "sceneTitles": [
+  "बंटू और दोस्त",
+  "एक-दो",
+  "तीन-चार",
+  "आठ-नौ",
+  "दस बंदर!",
+  "ढोल-डांस",
+  "उल्टी गिनती",
+  "सो गए बंदर"
+ ],
+ "imgLook": "cute preschool 3D cartoon animation, Pixar-like rounded shapes, big expressive eyes, bright cheerful colours, soft cinematic lighting, depth of field, jungle trees with ten monkeys, Indian setting, nothing scary, all characters fully clothed or animal characters",
+ "fx": {
+  "grade": "#ffd27a",
+  "gradeA": 0.1,
+  "gradeMode": "soft-light",
+  "sat": 1.15,
+  "bright": 1.08,
+  "grain": 0,
+  "particles": "kidsemoji",
+  "text": "bouncy",
+  "fonts": [
+   "'Yatra One'",
+   "'Hind'"
+  ],
+  "acc": "#FF8A00",
+  "ink": "#FFFFFF",
+  "cut": 5
+ },
+ "cta": "गाना पसंद आया? कमेंट में बताओ 👇",
+ "theme": 2,
+ "category": "family",
+ "scenes": [],
+ "yt": {
+  "title": "दस बंदर गिनती गाना 🐒🔢 | Hindi Kids Song | 1 से 10 गिनती",
+  "tags": [
+   "hindi kids song",
+   "ginti song",
+   "counting song hindi",
+   "1 se 10 ginti",
+   "hindi rhymes",
+   "bachon ke gaane",
+   "monkey song for kids",
+   "nursery rhymes hindi",
+   "learning song hindi",
+   "Bantu bandar"
+  ],
+  "hashtags": [
+   "#KidsSong",
+   "#HindiRhymes",
+   "#BachonKeGaane",
+   "#NurseryRhymes"
+  ],
+  "playlist": "Kids Songs – Kya Scene Hai?",
+  "description": "बंटू बंदर के साथ गाते-गाते सीखो 1 से 10 तक गिनती — और फिर उल्टी गिनती भी! 🐒\nबच्चों के लिए गिनती का मज़ेदार गाना।\nआप 10 तक गिन सकते हो? कमेंट में लिखो 👇\n\nHindi kids song | Bachchon ke gaane | Original characters & song by Kya Scene Hai?"
+ },
+ "imgExplicit": true,
+ "style3d": true,
+ "madeForKids": true,
+ "animalCast": true,
+ "ytLane": "kids_song",
+ "seed": "sg_ginti_bandar"
+}
