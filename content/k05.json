@@ -1,0 +1,246 @@
+{
+ "title": "🧒 Kids song: Rangon Wali Titli",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "female",
+ "fileName": "kids-song-05-rang-titli",
+ "songTitle": "टिली",
+ "songEn": "Rangon Wali Titli",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 105,
+ "key": "D minor",
+ "duration": 80,
+ "lang": "hi",
+ "vibe": "normal",
+ "genre": "family",
+ "caption": "cheerful Hindi nursery-rhyme kids song, bright ukulele, xylophone, claps, light dholak, playful flute, simple catchy melody, warm sweet female lead singing slowly with very clear Hindi diction, happy kids chorus repeating the hook",
+ "captionFull": true,
+ "lyrics": "[Chorus - happy singalong]\nटिली टिली, रंगों वाली!\nफूल-फूल पे उड़ने वाली!\n\n[Intro]\nबगिया में आई टिली, पंख हैं सतरंगी\nबोली आओ रंग सीखें, बन जाओ मेरे संगी\n\n[Verse]\nलाल गुलाब पे बैठी टिली, लाल-लाल है रंग\nपीला सूरजमुखी बोला, आओ मेरे संग\nनीला-नीला आसमान, हरी-हरी घास\nनारंगी गेंदा मुस्काए, टिली आई पास\n\n[Build]\nबैंगनी फूल ने ताली दी, गुलाबी ने गाया\nसारे रंग मिल के देखो, इंद्रधनुष आया\n\n[Chorus - happy singalong]\nटिली टिली, रंगों वाली!\nफूल-फूल पे उड़ने वाली!\nरंग गिनो, साथ में गाओ!\nटिली टिली, रंगों वाली!\n\n[Verse]\nबारिश की बूँदें आईं, धूप ने किया कमाल\nआसमान में रंग बिखरे, सबका हुआ धमाल\nटिली उड़ी सबसे ऊपर, पंखों को फैलाया\nहर इक रंग का नाम बोलो, टिली ने सिखाया\n\n[Bridge]\nलाल, पीला, नीला, हरा, बोलो सब इक साथ\nतुम्हें कौन सा रंग पसंद है? बताओ मेरी बात\n\n[Chorus - happy singalong]\nटिली टिली, रंगों वाली!\nफूल-फूल पे उड़ने वाली!\nरंग गिनो, साथ में गाओ!\nटिली टिली, रंगों वाली!",
+ "lines": [
+  {
+   "hi": "टिली टिली, रंगों वाली!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Tili Tili, rangon waali!"
+  },
+  {
+   "hi": "फूल-फूल पे उड़ने वाली!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Phool-phool pe udne waali!"
+  },
+  {
+   "hi": "बगिया में आई टिली, पंख हैं सतरंगी",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Bagiya mein aayi Tili, pankh hain satrangi"
+  },
+  {
+   "hi": "बोली आओ रंग सीखें, बन जाओ मेरे संगी",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Boli aao rang seekhein, ban jaao mere sangi"
+  },
+  {
+   "hi": "लाल गुलाब पे बैठी टिली, लाल-लाल है रंग",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Laal gulaab pe baithi Tili, laal-laal hai rang"
+  },
+  {
+   "hi": "पीला सूरजमुखी बोला, आओ मेरे संग",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Peela sooraj-mukhi bola, aao mere sang"
+  },
+  {
+   "hi": "नीला-नीला आसमान, हरी-हरी घास",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Neela-neela aasmaan, hari-hari ghaas"
+  },
+  {
+   "hi": "नारंगी गेंदा मुस्काए, टिली आई पास",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Naarangi genda muskaaye, Tili aayi paas"
+  },
+  {
+   "hi": "बैंगनी फूल ने ताली दी, गुलाबी ने गाया",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Baingani phool ne taali di, gulaabi ne gaaya"
+  },
+  {
+   "hi": "सारे रंग मिल के देखो, इंद्रधनुष आया",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Saare rang mil ke dekho, indradhanush aaya"
+  },
+  {
+   "hi": "टिली टिली, रंगों वाली!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Tili Tili, rangon waali!"
+  },
+  {
+   "hi": "फूल-फूल पे उड़ने वाली!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Phool-phool pe udne waali!"
+  },
+  {
+   "hi": "रंग गिनो, साथ में गाओ!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Rang gino, saath mein gaao!"
+  },
+  {
+   "hi": "टिली टिली, रंगों वाली!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Tili Tili, rangon waali!"
+  },
+  {
+   "hi": "बारिश की बूँदें आईं, धूप ने किया कमाल",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Baarish ki boondein aayin, dhoop ne kiya kamaal"
+  },
+  {
+   "hi": "आसमान में रंग बिखरे, सबका हुआ धमाल",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Aasmaan mein rang bikhre, sabka hua dhamaal"
+  },
+  {
+   "hi": "टिली उड़ी सबसे ऊपर, पंखों को फैलाया",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Tili udi sabse oopar, pankhon ko phailaaya"
+  },
+  {
+   "hi": "हर इक रंग का नाम बोलो, टिली ने सिखाया",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Har ik rang ka naam bolo, Tili ne sikhaaya"
+  },
+  {
+   "hi": "लाल, पीला, नीला, हरा, बोलो सब इक साथ",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Laal, peela, neela, hara, bolo sab ik saath"
+  },
+  {
+   "hi": "तुम्हें कौन सा रंग पसंद है? बताओ मेरी बात",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Tumhein kaun sa rang pasand hai? Batao meri baat"
+  },
+  {
+   "hi": "टिली टिली, रंगों वाली!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Tili Tili, rangon waali!"
+  },
+  {
+   "hi": "फूल-फूल पे उड़ने वाली!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Phool-phool pe udne waali!"
+  },
+  {
+   "hi": "रंग गिनो, साथ में गाओ!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Rang gino, saath mein gaao!"
+  },
+  {
+   "hi": "टिली टिली, रंगों वाली!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Tili Tili, rangon waali!"
+  }
+ ],
+ "hl": "टिली",
+ "pov": "रंगों वाली टिली 🦋🌈",
+ "img": [
+  "commons:titli the rainbow-winged butterfly flying into a bright flower garden full of colours, waving hello, wide shot, sunny morning (titli: a rainbow-winged butterfly with a happy face)",
+  "file:content/img/k05/1.jpg",
+  "file:content/img/k05/2.jpg",
+  "file:content/img/k05/3.jpg",
+  "commons:light rain drops and sunshine over the garden, a big rainbow appearing in the sky, titli the butterfly looking up amazed, low angle, bright colours (titli: a rainbow-winged butterfly with a happy face)",
+  "file:content/img/k05/5.jpg",
+  "commons:titli the butterfly pointing at colourful flowers one by one like a teacher, little ladybugs and bees watching (titli: a rainbow-winged butterfly with a happy face)",
+  "file:content/img/k05/7.jpg"
+ ],
+ "hero": "a rainbow-winged butterfly with a happy face",
+ "heroName": "टिली",
+ "depictSymbols": false,
+ "eraLook": "cute preschool 3D cartoon animation, Pixar-like rounded shapes, big expressive eyes, bright cheerful colours, soft cinematic lighting, depth of field, flower garden full of colours, Indian setting, nothing scary, all characters fully clothed or animal characters",
+ "facts": {
+  "subject": "Titli",
+  "mode": "fiction"
+ },
+ "sceneTitles": [
+  "टिली आई",
+  "लाल",
+  "पीला-नीला-हरा",
+  "नारंगी-बैंगनी",
+  "इंद्रधनुष!",
+  "ऊँची उड़ान",
+  "रंग बोलो",
+  "बाय-बाय"
+ ],
+ "imgLook": "cute preschool 3D cartoon animation, Pixar-like rounded shapes, big expressive eyes, bright cheerful colours, soft cinematic lighting, depth of field, flower garden full of colours, Indian setting, nothing scary, all characters fully clothed or animal characters",
+ "fx": {
+  "grade": "#ffd27a",
+  "gradeA": 0.1,
+  "gradeMode": "soft-light",
+  "sat": 1.15,
+  "bright": 1.08,
+  "grain": 0,
+  "particles": "kidsemoji",
+  "text": "bouncy",
+  "fonts": [
+   "'Yatra One'",
+   "'Hind'"
+  ],
+  "acc": "#FF8A00",
+  "ink": "#FFFFFF",
+  "cut": 5
+ },
+ "cta": "गाना पसंद आया? कमेंट में बताओ 👇",
+ "theme": 2,
+ "category": "family",
+ "scenes": [],
+ "yt": {
+  "title": "रंगों वाली टिली 🦋🌈 | Hindi Kids Song | रंगों के नाम सीखो",
+  "tags": [
+   "hindi kids song",
+   "colours song hindi",
+   "rang song for kids",
+   "rangon ke naam",
+   "butterfly song",
+   "hindi rhymes",
+   "bachon ke gaane",
+   "nursery rhymes hindi",
+   "learning song hindi",
+   "Tili titli"
+  ],
+  "hashtags": [
+   "#KidsSong",
+   "#HindiRhymes",
+   "#BachonKeGaane",
+   "#NurseryRhymes"
+  ],
+  "playlist": "Kids Songs – Kya Scene Hai?",
+  "description": "टिली तितली के साथ गाते-गाते सीखो रंगों के नाम — लाल, पीला, नीला, हरा, नारंगी, बैंगनी, गुलाबी! 🦋🌈\nबच्चों के लिए रंगों का मज़ेदार गाना।\nतुम्हारा पसंदीदा रंग कौन सा है? कमेंट में लिखो 👇\n\nHindi kids song | Bachchon ke gaane | Original characters & song by Kya Scene Hai?"
+ },
+ "imgExplicit": true,
+ "style3d": true,
+ "madeForKids": true,
+ "animalCast": true,
+ "ytLane": "kids_song",
+ "seed": "sg_rang_titli"
+}

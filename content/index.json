@@ -557,5 +557,12 @@
   "title": "🎬 Video 50: शबरी के राम",
   "vibe": "fast",
   "ai": true
+ },
+ {
+  "file": "k05.json",
+  "type": "song",
+  "title": "🧒 Kids song: Rangon Wali Titli",
+  "vibe": "normal",
+  "ai": true
  }
 ]

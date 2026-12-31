@@ -1,0 +1,191 @@
+{
+ "title": "🧒 Kids story: Raju Robot ka Pehla Din",
+ "fileName": "kids-story-05-raju-robot",
+ "style": "kidsstory",
+ "genre": "family",
+ "category": "family",
+ "style3d": true,
+ "animalCast": false,
+ "hero": "a small round friendly blue robot with big glowing eyes and antenna",
+ "heroName": "राजू रोबो",
+ "eraLook": "cute preschool 3D cartoon animation, Pixar-like rounded shapes, big expressive eyes, bright cheerful colours, soft cinematic lighting, depth of field, bright school classroom in India, Indian setting, nothing scary, all characters fully clothed or animal characters",
+ "imgLook": "cute preschool 3D cartoon animation, Pixar-like rounded shapes, big expressive eyes, bright cheerful colours, soft cinematic lighting, depth of field, bright school classroom in India, Indian setting, nothing scary, all characters fully clothed or animal characters",
+ "facts": {
+  "subject": "Raju",
+  "mode": "fiction"
+ },
+ "img": [
+  "commons:raju the small round blue robot standing at the gate of a bright colourful Indian school with a tiny school bag, nervous face, wide shot (raju: a small round friendly blue robot with big glowing eyes and antenna)",
+  "commons:raju the robot standing at the classroom door while children at desks whisper and stare, raju looking shy, over-the-shoulder shot (raju: a small round friendly blue robot with big glowing eyes and antenna)",
+  "file:content/img/ks05/2.jpg",
+  "commons:close-up of raju the robot with big glowing happy blue eyes sitting next to meera at a desk (raju: a small round friendly blue robot with big glowing eyes and antenna) (meera: a girl about 8 in school uniform with glasses and braided hair)",
+  "file:content/img/ks05/4.jpg",
+  "commons:raju the robot showing colourful lights from his antenna in the school playground while meera claps, magical sparkles (raju: a small round friendly blue robot with big glowing eyes and antenna) (meera: a girl about 8 in school uniform with glasses and braided hair)",
+  "file:content/img/ks05/6.jpg",
+  "file:content/img/ks05/7.jpg"
+ ],
+ "story": [
+  {
+   "lines": [
+    [
+     "narrator",
+     "एक छोटा सा नीला रोबो था… नाम था राजू! आज स्कूल में उसका पहला दिन था।",
+     "Ek chhota sa neela robo tha… naam tha Raju! Aaj school mein uska pehla din tha."
+    ],
+    [
+     "raju",
+     "बीप-बूप! मैं… थोड़ा डरा हुआ हूँ।",
+     "Beep-boop! Main… thoda dara hua hoon."
+    ]
+   ],
+   "title": true
+  },
+  {
+   "lines": [
+    [
+     "narrator",
+     "क्लास में सारे बच्चे उसे देखकर फुसफुसाने लगे।",
+     "Class mein saare bachche use dekhkar phusphusaane lage."
+    ],
+    [
+     "raju",
+     "शायद कोई मेरा दोस्त नहीं बनेगा… बीप…",
+     "Shaayad koi mera dost nahin banega… beep…"
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     "narrator",
+     "तभी चश्मे वाली मीरा उसके पास आई।",
+     "Tabhi chashme waali Meera uske paas aayi."
+    ],
+    [
+     "meera",
+     "हाय! मैं मीरा। तुम मेरे पास बैठोगे?",
+     "Hi! Main Meera. Tum mere paas baithoge?"
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     "raju",
+     "सच में? बीप-बूप! थैंक यू मीरा!",
+     "Sach mein? Beep-boop! Thank you Meera!"
+    ],
+    [
+     "narrator",
+     "राजू की आँखें ख़ुशी से नीली-नीली चमकने लगीं।",
+     "Raju ki aankhen khushi se neeli-neeli chamakne lagin."
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     "narrator",
+     "गणित की क्लास में मीरा एक सवाल पर अटक गई।",
+     "Ganit ki class mein Meera ek sawaal par atak gayi."
+    ],
+    [
+     "raju",
+     "आओ, मैं समझाता हूँ! दो और दो… चार! आसान है ना?",
+     "Aao, main samjhaata hoon! Do aur do… chaar! Aasaan hai na?"
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     "narrator",
+     "छुट्टी में राजू ने अपनी एंटीना से रंग-बिरंगी रोशनी दिखाई।",
+     "Chhutti mein Raju ne apni antenna se rang-birangi roshni dikhaayi."
+    ],
+    [
+     "meera",
+     "वाह! सब आओ, देखो राजू का जादू!",
+     "Waah! Sab aao, dekho Raju ka jaadoo!"
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     "narrator",
+     "सारे बच्चे दौड़कर आए और राजू के साथ खेलने लगे।",
+     "Saare bachche daudkar aaye aur Raju ke saath khelne lage."
+    ],
+    [
+     "raju",
+     "बीप-बूप! आज मेरे इतने सारे दोस्त बन गए!",
+     "Beep-boop! Aaj mere itne saare dost ban gaye!"
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     "meera",
+     "नया होना अजीब नहीं होता, बस पहला ‘हाय’ बोलना होता है!",
+     "Naya hona ajeeb nahin hota, bas pehla 'hi' bolna hota hai!"
+    ],
+    [
+     "narrator",
+     "बच्चों, कोई नया बच्चा आए तो आप भी उसे ‘हाय’ बोलोगे ना? कमेंट में बताओ!",
+     "Bachchon, koi naya bachcha aaye to aap bhi use 'hi' bologe na? Comment mein batao!"
+    ]
+   ],
+   "end": true
+  }
+ ],
+ "voices": {
+  "narrator": {
+   "voice": "hi-IN-SwaraNeural",
+   "rate": -6,
+   "pitch": 0,
+   "name": "कहानी",
+   "emoji": "📖",
+   "color": "#7C4DFF"
+  },
+  "raju": {
+   "voice": "hi-IN-SwaraNeural",
+   "rate": 8,
+   "pitch": 85,
+   "name": "राजू रोबो",
+   "color": "#2E9BFF"
+  },
+  "meera": {
+   "voice": "hi-IN-SwaraNeural",
+   "rate": 4,
+   "pitch": 38,
+   "name": "मीरा",
+   "color": "#FF5DA2"
+  }
+ },
+ "moral": "सीख: नए दोस्त बनाने के लिए बस पहला ‘हाय’ बोलो",
+ "storyTitle": [
+  "राजू रोबो",
+  "का पहला दिन"
+ ],
+ "madeForKids": true,
+ "ytLane": "kids_story",
+ "seed": "st_raju_robot",
+ "yt": {
+  "title": "राजू रोबो का पहला दिन 🤖🏫 | Hindi Kids Story | नए दोस्त",
+  "description": "छोटा नीला रोबो राजू स्कूल के पहले दिन डरा हुआ था… फिर मीरा ने बोला ‘हाय’ और सब बदल गया!\nसीख: नए दोस्त बनाने के लिए बस पहला ‘हाय’ बोलो।\nबच्चों, आप नए बच्चे को ‘हाय’ बोलोगे ना? कमेंट में बताओ 👇\n\nHindi kids story | Bachchon ki kahani | Original characters & story by Kya Scene Hai?\n\n#HindiKahani #KidsStory #BachonKiKahani #MoralStory",
+  "tags": [
+   "hindi kids story",
+   "robot story for kids",
+   "first day at school story",
+   "moral story for kids",
+   "bachon ki kahani",
+   "hindi kahani",
+   "cartoon story hindi",
+   "dosti ki kahani",
+   "kids cartoon hindi",
+   "Raju robo"
+  ]
+ }
+}
