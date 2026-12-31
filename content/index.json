@@ -564,5 +564,19 @@
   "title": "🧒 Kids song: Rangon Wali Titli",
   "vibe": "normal",
   "ai": true
+ },
+ {
+  "file": "v051.json",
+  "type": "song",
+  "title": "🎬 Video 51: Hemu Vikramaditya",
+  "vibe": "fast",
+  "ai": true
+ },
+ {
+  "file": "v052.json",
+  "type": "song",
+  "title": "🎬 Video 52: विभीषण",
+  "vibe": "fast",
+  "ai": true
  }
 ]

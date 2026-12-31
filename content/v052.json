@@ -1,0 +1,259 @@
+{
+ "title": "🎬 Video 52: विभीषण",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "male",
+ "fileName": "video-052-vibhishan-itihaas",
+ "songTitle": "विभीषण",
+ "songEn": "विभीषण",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 124,
+ "key": "D minor",
+ "duration": 105,
+ "lang": "hi",
+ "vibe": "fast",
+ "genre": "itihaas",
+ "caption": "devotional high-energy mythological epic anthem, thundering war drums and nagada, conch shells, sitar and brass riffs, huge choir, powerful male lead with clear Hindi diction, fast storytelling verses, emotional bridge, explosive stadium chorus",
+ "captionFull": true,
+ "lyrics": "[Chorus - anthemic]\nविभीषण! धर्म का साथी!\nसच बोला भरी सभा में!\n\n[Intro - spoken]\nसोने की लंका में रहता, रावण का छोटा भाई\nमन में बसते थे नारायण, सच्चाई की परछाई\n\n[Verse - storytelling]\nतप किया ब्रह्मा जी का, माँगा बस इक वर\nमन धर्म में लगा रहे, यही चाहूँ उम्र भर\nसीता को जब हर लाया, रावण अहंकारी\nविभीषण बोला लौटा दो, ये है भूल भारी\n\n[Build - building energy]\nरावण ने ठुकराया उसको, लंका से निकाला\nसागर पार चला विभीषण, मन में राम उजाला\n\n[Chorus - anthemic]\nविभीषण! धर्म का साथी!\nसच बोला भरी सभा में!\nराम की शरण में आया!\nविभीषण! धर्म का साथी!\n\n[Verse - storytelling]\nराम ने गले लगाया, बोले तुम हो अपने\nलंका के राज़ बताए, पूरे हुए सपने\nयुद्ध में धर्म जीता, हारा अहंकार\nलंका का राजा बना वो, गूँजी जय-जयकार\n\n[Bridge - powerful belting]\nअपनों से भी लड़ जाना, जब सच हो दाँव पर\nविभीषण सिखाता है, चलो धर्म की नाव पर\n\n[Chorus - anthemic]\nविभीषण! धर्म का साथी!\nसच बोला भरी सभा में!\nराम की शरण में आया!\nविभीषण! धर्म का साथी!",
+ "lines": [
+  {
+   "hi": "विभीषण! धर्म का साथी!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Vibhishan! Dharm ka saathi!"
+  },
+  {
+   "hi": "सच बोला भरी सभा में!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Sach bola bhari sabha mein!"
+  },
+  {
+   "hi": "सोने की लंका में रहता, रावण का छोटा भाई",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Sone ki Lanka mein rehta, Raavan ka chhota bhaai"
+  },
+  {
+   "hi": "मन में बसते थे नारायण, सच्चाई की परछाई",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Man mein baste the Naaraayan, sachchaai ki parchhaai"
+  },
+  {
+   "hi": "तप किया ब्रह्मा जी का, माँगा बस इक वर",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Tap kiya Brahma ji ka, maanga bas ik var"
+  },
+  {
+   "hi": "मन धर्म में लगा रहे, यही चाहूँ उम्र भर",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Man dharm mein laga rahe, yahi chaahoon umr bhar"
+  },
+  {
+   "hi": "सीता को जब हर लाया, रावण अहंकारी",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Sita ko jab har laaya, Raavan ahankaari"
+  },
+  {
+   "hi": "विभीषण बोला लौटा दो, ये है भूल भारी",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Vibhishan bola lauta do, ye hai bhool bhaari"
+  },
+  {
+   "hi": "रावण ने ठुकराया उसको, लंका से निकाला",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Raavan ne thukraaya usko, Lanka se nikaala"
+  },
+  {
+   "hi": "सागर पार चला विभीषण, मन में राम उजाला",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Saagar paar chala Vibhishan, man mein Ram ujaala"
+  },
+  {
+   "hi": "विभीषण! धर्म का साथी!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Vibhishan! Dharm ka saathi!"
+  },
+  {
+   "hi": "सच बोला भरी सभा में!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Sach bola bhari sabha mein!"
+  },
+  {
+   "hi": "राम की शरण में आया!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Ram ki sharan mein aaya!"
+  },
+  {
+   "hi": "विभीषण! धर्म का साथी!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Vibhishan! Dharm ka saathi!"
+  },
+  {
+   "hi": "राम ने गले लगाया, बोले तुम हो अपने",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Ram ne gale lagaaya, bole tum ho apne"
+  },
+  {
+   "hi": "लंका के राज़ बताए, पूरे हुए सपने",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Lanka ke raaz bataaye, poore hue sapne"
+  },
+  {
+   "hi": "युद्ध में धर्म जीता, हारा अहंकार",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Yuddh mein dharm jeeta, haara ahankaar"
+  },
+  {
+   "hi": "लंका का राजा बना वो, गूँजी जय-जयकार",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Lanka ka raja bana vo, goonji jai-jaikaar"
+  },
+  {
+   "hi": "अपनों से भी लड़ जाना, जब सच हो दाँव पर",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Apnon se bhi lad jaana, jab sach ho daanv par"
+  },
+  {
+   "hi": "विभीषण सिखाता है, चलो धर्म की नाव पर",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Vibhishan sikhaata hai, chalo dharm ki naav par"
+  },
+  {
+   "hi": "विभीषण! धर्म का साथी!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Vibhishan! Dharm ka saathi!"
+  },
+  {
+   "hi": "सच बोला भरी सभा में!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Sach bola bhari sabha mein!"
+  },
+  {
+   "hi": "राम की शरण में आया!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Ram ki sharan mein aaya!"
+  },
+  {
+   "hi": "विभीषण! धर्म का साथी!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Vibhishan! Dharm ka saathi!"
+  }
+ ],
+ "hl": "विभीषण",
+ "pov": "POV: भाई राजा था… पर उसने धर्म का साथ चुना",
+ "img": [
+  "file:content/img/v052/0.jpg",
+  "file:content/img/v052/1.jpg",
+  "file:content/img/v052/2.jpg",
+  "file:content/img/v052/3.jpg",
+  "commons:heroic wide shot of Ram warmly embracing Vibhishan on the seashore, Lakshman, Hanuman and the vanara army cheering, golden light",
+  "file:content/img/v052/5.jpg",
+  "file:content/img/v052/6.jpg",
+  "file:content/img/v052/7.jpg"
+ ],
+ "hero": "Vibhishan: noble prince of Lanka in his 40s, calm wise face, neat beard, golden crown, silk dhoti and angavastram in deep blue, folded hands, a tilak on his forehead",
+ "heroName": "विभीषण",
+ "depictSymbols": false,
+ "eraLook": "ancient Indian epic era: golden Lanka palaces by the sea, ornate crowns and silk dhotis, bows and arrows, the vanara army on a beach, no turbans, no guns, no cannons, no modern objects",
+ "facts": {
+  "subject": "Vibhishan",
+  "mode": "epic",
+  "source": "https://en.wikipedia.org/wiki/Vibhishana",
+  "confirmed": [
+   "रामायण: विभीषण, रावण के छोटे भाई",
+   "रावण को सीता लौटाने की सलाह दी, लंका छोड़कर राम की शरण में आए",
+   "राम को लंका के भेद बताए",
+   "रावण के बाद लंका के राजा बने"
+  ],
+  "legends": [
+   "ब्रह्मा से धर्म में मन लगे रहने का वर; चिरंजीवी माने जाते हैं"
+  ],
+  "avoid": [
+   "महाकाव्य को इतिहास बताना"
+  ]
+ },
+ "sceneTitles": [
+  "सोने की लंका",
+  "तप का वर",
+  "सभा में सच",
+  "लंका से विदा",
+  "राम की शरण",
+  "लंका के राज़",
+  "राजतिलक",
+  "धर्म का राजा"
+ ],
+ "imgLook": "epic ancient Indian battlefield and royal forts, painterly cinematic realism, dust storms, burning torches, golden hour and fire glow, armour, chariots, flags, low-angle heroic framing, dramatic clouds",
+ "fx": {
+  "grade": "#ff6a00",
+  "gradeA": 0.22,
+  "gradeMode": "color",
+  "sat": 0.9,
+  "bright": 0.9,
+  "grain": 0.12,
+  "chroma": true,
+  "particles": "embers",
+  "text": "slam",
+  "fonts": [
+   "'Rozha One'",
+   "'Khand'"
+  ],
+  "acc": "#FF8A00",
+  "ink": "#FFF3DC",
+  "cut": 4,
+  "punch": 0.06
+ },
+ "cta": "धर्म के साथ खड़े विभीषण को प्रणाम — 'जय श्री राम' लिखो 👇",
+ "theme": 2,
+ "category": "itihaas",
+ "scenes": [],
+ "yt": {
+  "title": "विभीषण: भाई छोड़ा, पर धर्म नहीं छोड़ा 🙏🏹 | Ramayan Song",
+  "tags": [
+   "Vibhishan",
+   "Vibhishana",
+   "Vibhishan story in hindi",
+   "Vibhishan Ram",
+   "Ramayan shorts",
+   "Ramayan story hindi",
+   "Lanka",
+   "bhakti song hindi",
+   "itihaas shorts",
+   "epic song hindi"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#Vibhishan",
+   "#Ramayan",
+   "#JaiShriRam",
+   "#Dharm",
+   "#EpicSong"
+  ],
+  "playlist": "Mahabharat & Ramayan Ki Kahaniyan",
+  "description": "विभीषण — रावण का भाई, जिसने भरी सभा में सच कहा और धर्म के लिए राम की शरण ली। रामायण की प्रेरक कथा।\nVibhishan story in Hindi, Ramayan.\n'जय श्री राम' लिखो 👇\n\n📜 ये गाना महाकाव्य (रामायण) की कथा पर आधारित रचनात्मक प्रस्तुति है। Source: Wikipedia – Vibhishana\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
+ },
+ "imgExplicit": true,
+ "packId": "vibhishan"
+}

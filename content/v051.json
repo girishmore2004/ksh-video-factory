@@ -1,0 +1,261 @@
+{
+ "title": "🎬 Video 51: Hemu Vikramaditya",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "male",
+ "fileName": "video-051-hemu-vikramaditya-itihaas",
+ "songTitle": "हेमू विक्रमादित्य",
+ "songEn": "Hemu Vikramaditya",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 132,
+ "key": "D minor",
+ "duration": 105,
+ "lang": "hi",
+ "vibe": "fast",
+ "genre": "itihaas",
+ "caption": "high-energy historical war anthem, thundering dhol and nagada, war horns, shehnai riffs, huge male choir, powerful roaring male lead with clear Hindi diction, fast storytelling verses, emotional bridge, explosive chorus",
+ "captionFull": true,
+ "lyrics": "[Chorus - anthemic]\nहेमू! हेमू! विक्रमादित्य!\nबाज़ार से उठा, बना राजा!\n\n[Intro - spoken]\nरेवाड़ी की गलियों में, पला था एक लड़का\nसपनों में था तख़्त-ओ-ताज, दिल में शोला भड़का\n\n[Verse - storytelling]\nशोरा बेचा, हिसाब रखा, फिर बना वो दरोगा\nदिल्ली के बाज़ारों का, रखवाला था वो जोगा\nआदिल शाह का वज़ीर बना, सेना की कमान\nबाईस लड़ाइयाँ जीतीं उसने, ऐसा था बलवान\n\n[Build - building energy]\nतुग़लक़ाबाद के मैदान में, गरजा उसका हाथी\nदिल्ली जीती हेमू ने, संग थे सारे साथी\n\n[Chorus - anthemic]\nहेमू! हेमू! विक्रमादित्य!\nबाज़ार से उठा, बना राजा!\nदिल्ली में बजा उसका बाजा!\nहेमू! हेमू! विक्रमादित्य!\n\n[Verse - storytelling]\nसन छप्पन में दिल्ली में, सजा उसका दरबार\nविक्रमादित्य नाम लिया, गूँजी जय-जयकार\nपानीपत में हवाई हाथी पे, लड़ा वो सबसे आगे\nएक तीर आँख में लगा, क़िस्मत के टूटे धागे\n\n[Bridge - powerful belting]\nजीत के इतने पास था, बस इक तीर ने रोका\nमेहनत से तख़्त तक पहुँचा, ऐसा था वो मौक़ा\n\n[Chorus - anthemic]\nहेमू! हेमू! विक्रमादित्य!\nबाज़ार से उठा, बना राजा!\nदिल्ली में बजा उसका बाजा!\nहेमू! हेमू! विक्रमादित्य!",
+ "lines": [
+  {
+   "hi": "हेमू! हेमू! विक्रमादित्य!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Hemu! Hemu! Vikramaditya!"
+  },
+  {
+   "hi": "बाज़ार से उठा, बना राजा!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Bazaar se utha, bana raja!"
+  },
+  {
+   "hi": "रेवाड़ी की गलियों में, पला था एक लड़का",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Rewari ki galiyon mein, pala tha ek ladka"
+  },
+  {
+   "hi": "सपनों में था तख़्त-ओ-ताज, दिल में शोला भड़का",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Sapnon mein tha takht-o-taaj, dil mein shola bhadka"
+  },
+  {
+   "hi": "शोरा बेचा, हिसाब रखा, फिर बना वो दरोगा",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Shora becha, hisaab rakha, phir bana vo daroga"
+  },
+  {
+   "hi": "दिल्ली के बाज़ारों का, रखवाला था वो जोगा",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Dilli ke baazaaron ka, rakhwaala tha vo joga"
+  },
+  {
+   "hi": "आदिल शाह का वज़ीर बना, सेना की कमान",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Aadil Shah ka wazeer bana, sena ki kamaan"
+  },
+  {
+   "hi": "बाईस लड़ाइयाँ जीतीं उसने, ऐसा था बलवान",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Baais ladaaiyaan jeetin usne, aisa tha balvaan"
+  },
+  {
+   "hi": "तुग़लक़ाबाद के मैदान में, गरजा उसका हाथी",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Tughlaqabad ke maidaan mein, garja uska haathi"
+  },
+  {
+   "hi": "दिल्ली जीती हेमू ने, संग थे सारे साथी",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Dilli jeeti Hemu ne, sang the saare saathi"
+  },
+  {
+   "hi": "हेमू! हेमू! विक्रमादित्य!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Hemu! Hemu! Vikramaditya!"
+  },
+  {
+   "hi": "बाज़ार से उठा, बना राजा!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Bazaar se utha, bana raja!"
+  },
+  {
+   "hi": "दिल्ली में बजा उसका बाजा!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Dilli mein baja uska baaja!"
+  },
+  {
+   "hi": "हेमू! हेमू! विक्रमादित्य!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Hemu! Hemu! Vikramaditya!"
+  },
+  {
+   "hi": "सन छप्पन में दिल्ली में, सजा उसका दरबार",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "San chhappan mein Dilli mein, saja uska darbaar"
+  },
+  {
+   "hi": "विक्रमादित्य नाम लिया, गूँजी जय-जयकार",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Vikramaditya naam liya, goonji jai-jaikaar"
+  },
+  {
+   "hi": "पानीपत में हवाई हाथी पे, लड़ा वो सबसे आगे",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Panipat mein Hawai haathi pe, lada vo sabse aage"
+  },
+  {
+   "hi": "एक तीर आँख में लगा, क़िस्मत के टूटे धागे",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Ek teer aankh mein laga, kismat ke toote dhaage"
+  },
+  {
+   "hi": "जीत के इतने पास था, बस इक तीर ने रोका",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Jeet ke itne paas tha, bas ik teer ne roka"
+  },
+  {
+   "hi": "मेहनत से तख़्त तक पहुँचा, ऐसा था वो मौक़ा",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Mehnat se takht tak pahuncha, aisa tha vo mauka"
+  },
+  {
+   "hi": "हेमू! हेमू! विक्रमादित्य!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Hemu! Hemu! Vikramaditya!"
+  },
+  {
+   "hi": "बाज़ार से उठा, बना राजा!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Bazaar se utha, bana raja!"
+  },
+  {
+   "hi": "दिल्ली में बजा उसका बाजा!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Dilli mein baja uska baaja!"
+  },
+  {
+   "hi": "हेमू! हेमू! विक्रमादित्य!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Hemu! Hemu! Vikramaditya!"
+  }
+ ],
+ "hl": "हेमू",
+ "pov": "POV: रेवाड़ी का एक व्यापारी… जो दिल्ली का राजा बना",
+ "img": [
+  "file:content/img/v051/0.jpg",
+  "file:content/img/v051/1.jpg",
+  "file:content/img/v051/2.jpg",
+  "commons:Hemu on a huge armoured war elephant leading an army across dusty plains, cavalry and banners behind, dramatic sky",
+  "file:content/img/v051/4.jpg",
+  "file:content/img/v051/5.jpg",
+  "file:content/img/v051/6.jpg",
+  "file:content/img/v051/7.jpg"
+ ],
+ "hero": "Hemu: Indian general and king in his 50s, sharp determined eyes, neat moustache and short beard, white-and-gold turban with a jewel, armour over an angarkha, riding a huge armoured war elephant",
+ "heroName": "हेमू विक्रमादित्य",
+ "depictSymbols": false,
+ "eraLook": "mid 16th century North India: Delhi and Purana Qila, Rewari bazaars, armoured war elephants with howdahs, cavalry with lances and curved swords, shields, banners, dusty plains of Panipat; no guns in hands, no modern objects",
+ "facts": {
+  "subject": "Hemu Vikramaditya",
+  "mode": "history",
+  "source": "https://en.wikipedia.org/wiki/Hemu",
+  "confirmed": [
+   "हेमू (हेमचंद्र), जन्म 1501, बचपन रेवाड़ी में",
+   "शुरुआत में शोरा व्यापारी, फिर दिल्ली के बाज़ार अधीक्षक",
+   "आदिल शाह सूरी के वज़ीर और सेनापति, कई लड़ाइयाँ जीतीं",
+   "7 अक्टूबर 1556 तुग़लक़ाबाद की लड़ाई जीतकर दिल्ली ली, 'विक्रमादित्य' उपाधि",
+   "5 नवंबर 1556 पानीपत की दूसरी लड़ाई में हवाई हाथी पर, आँख में तीर लगा"
+  ],
+  "legends": [
+   "'22 लड़ाइयाँ' — इतिहासकारों का आँकड़ा, स्रोतों में अंतर"
+  ],
+  "avoid": [
+   "किसी समुदाय के प्रति नफ़रत",
+   "मौत का हिंसक चित्रण"
+  ]
+ },
+ "sceneTitles": [
+  "रेवाड़ी",
+  "दिल्ली का दरोगा",
+  "वज़ीर हेमू",
+  "22 जीतें",
+  "दिल्ली विजय",
+  "विक्रमादित्य",
+  "पानीपत",
+  "अमर नाम"
+ ],
+ "imgLook": "epic ancient Indian battlefield and royal forts, painterly cinematic realism, dust storms, burning torches, golden hour and fire glow, armour, chariots, flags, low-angle heroic framing, dramatic clouds",
+ "fx": {
+  "grade": "#ff6a00",
+  "gradeA": 0.22,
+  "gradeMode": "color",
+  "sat": 0.9,
+  "bright": 0.9,
+  "grain": 0.12,
+  "chroma": true,
+  "particles": "embers",
+  "text": "slam",
+  "fonts": [
+   "'Rozha One'",
+   "'Khand'"
+  ],
+  "acc": "#FF8A00",
+  "ink": "#FFF3DC",
+  "cut": 4,
+  "punch": 0.06
+ },
+ "cta": "हेमू विक्रमादित्य की हिम्मत को सलाम लिखो 👇",
+ "theme": 2,
+ "category": "itihaas",
+ "scenes": [],
+ "yt": {
+  "title": "Hemu Vikramaditya: बाज़ार का व्यापारी जो दिल्ली का राजा बना 🐘⚔️ | Itihaas",
+  "tags": [
+   "Hemu",
+   "Hemu Vikramaditya",
+   "Hemu history in hindi",
+   "Second Battle of Panipat",
+   "Battle of Tughlaqabad",
+   "Rewari",
+   "Delhi history",
+   "itihaas shorts",
+   "history song hindi",
+   "epic song hindi"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#Hemu",
+   "#Vikramaditya",
+   "#Panipat",
+   "#Itihaas",
+   "#EpicSong"
+  ],
+  "playlist": "Itihaas Ke Yodha",
+  "description": "हेमू — रेवाड़ी का एक साधारण व्यापारी, जो अपनी मेहनत और बहादुरी से 1556 में दिल्ली का राजा 'विक्रमादित्य' बना।\nHemu Vikramaditya history in Hindi.\nहेमू की हिम्मत को सलाम लिखो 👇\n\n📜 Historical note: ये इतिहास पर आधारित रचनात्मक प्रस्तुति है; लोककथाएँ 'कहते हैं' से अलग बताई गई हैं। Source: Wikipedia – Hemu\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
+ },
+ "imgExplicit": true,
+ "packId": "hemu"
+}

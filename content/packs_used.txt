@@ -36,3 +36,5 @@ bajirao
 bharat
 rana_sanga
 shabari
+hemu
+vibhishan
