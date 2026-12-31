@@ -4041,5 +4041,321 @@
    ],
    "desc": "सुग्रीव — भाई से बिछड़ा, पहाड़ पर छिपा वानर राजा, जिसे राम की दोस्ती ने फिर किष्किंधा का राजा बनाया।\nSugreev story in Hindi, Ramayan.\n'जय श्री राम' लिखो 👇"
   }
+ },
+ {
+  "id": "tarabai",
+  "subject": "Maharani Tarabai",
+  "wiki": "Tarabai",
+  "legend": false,
+  "bpm": 134,
+  "caption": "high-energy historical war anthem, thundering dhol and nagada, tutari horns, shehnai riffs, huge choir, powerful fierce female lead with clear Hindi diction, fast powada-style storytelling verses, emotional bridge, explosive chorus",
+  "eraLook": "around 1700 Maratha Deccan: Sahyadri hill forts, Satara and Panhala forts, Maratha warriors in white angarkha and saffron pheta, swords, spears and shields, saffron flags, horses; no guns in hands, no modern objects",
+  "hero": "Maharani Tarabai: Maratha queen in her late 20s, determined fierce eyes, fully covered in a nine-yard saffron-and-maroon Paithani saree with the pallu over her head, gold nose ring, pearl necklace, sword in hand, riding a white horse",
+  "heroName": "महारानी ताराबाई",
+  "pov": "POV: पति गए, बेटा छोटा, और सामने औरंगज़ेब की पूरी फ़ौज",
+  "cta": "मराठों की रानी को सलाम लिखो 👇",
+  "hook": [
+   [
+    "ताराराणी! ताराराणी!",
+    "Taaraaraani! Taaraaraani!"
+   ],
+   [
+    "घोड़े पे रानी, हाथ में तलवार!",
+    "Ghode pe raani, haath mein talwaar!"
+   ],
+   [
+    "झुकी नहीं, रुकी नहीं!",
+    "Jhuki nahin, ruki nahin!"
+   ],
+   [
+    "ताराराणी! ताराराणी!",
+    "Taaraaraani! Taaraaraani!"
+   ]
+  ],
+  "intro": [
+   [
+    "हंबीरराव की बेटी थी, सातारा में जन्मी वीर",
+    "Hambirrao ki beti thi, Satara mein janmi veer"
+   ],
+   [
+    "बचपन से सीखी उसने, घोड़ा, भाला और तीर",
+    "Bachpan se seekhi usne, ghoda, bhaala aur teer"
+   ]
+  ],
+  "v1": [
+   [
+    "सत्रह सौ में राजाराम, छोड़ गए संसार",
+    "Satrah sau mein Rajaram, chhod gaye sansaar"
+   ],
+   [
+    "बेटा था बस छोटा सा, सिर पे था सब भार",
+    "Beta tha bas chhota sa, sir pe tha sab bhaar"
+   ],
+   [
+    "औरंगज़ेब की फ़ौज खड़ी, दक्खन था घेरे में",
+    "Aurangzeb ki fauj khadi, Dakkhan tha ghere mein"
+   ],
+   [
+    "रानी बोली संधि नहीं, लड़ेंगे हर डेरे में",
+    "Raani boli sandhi nahin, ladenge har dere mein"
+   ]
+  ],
+  "build": [
+   [
+    "खुद चलाया रण सारा, खुद ही दी ललकार",
+    "Khud chalaaya ran saara, khud hi di lalkaar"
+   ],
+   [
+    "नर्मदा के पार गए, मराठों के सरदार",
+    "Narmada ke paar gaye, Marathon ke sardaar"
+   ]
+  ],
+  "v2": [
+   [
+    "मालवा में धावा बोला, गुजरात तक पहुँची आँच",
+    "Malwa mein dhaava bola, Gujarat tak pahunchi aanch"
+   ],
+   [
+    "दुश्मन ने घेरा एक बार, फिर भी निकली साँच",
+    "Dushman ne ghera ek baar, phir bhi nikli saanch"
+   ],
+   [
+    "सात बरस लड़ती रही, थका नहीं स्वराज",
+    "Saat baras ladti rahi, thaka nahin Swaraj"
+   ],
+   [
+    "सत्रह सौ सात आया, बचा रहा वो राज",
+    "Satrah sau saat aaya, bacha raha vo raaj"
+   ]
+  ],
+  "bridge": [
+   [
+    "इतिहास ने लिखा साफ़, रानी थी असली शक्ति",
+    "Itihaas ne likha saaf, raani thi asli shakti"
+   ],
+   [
+    "ताराराणी के नाम में, बसती है देशभक्ति",
+    "Taaraaraani ke naam mein, basti hai deshbhakti"
+   ]
+  ],
+  "scenes": [
+   "a young Maratha girl in a fully covering saree practising horse riding and spear in a fort courtyard at Satara, her father, a Maratha commander, watching proudly, sunrise",
+   "a grieving Maratha queen in a modest white saree with pallu over head holding her small son on a fort throne in 1700, nobles in saffron turbans bowing, oil lamps",
+   "a huge Mughal army camp with tents and elephants spread across the Deccan plateau, seen from a Sahyadri hill fort, ominous dusk",
+   "Maharani Tarabai fully covered in saree with pallu over head, standing at a war map in a fort hall, pointing with a sword, Maratha commanders listening",
+   "heroic low-angle shot of Maharani Tarabai on a white horse leading Maratha cavalry with saffron flags across a river at dawn, dust and spray",
+   "Maratha horsemen in saffron turbans riding fast across the wide Malwa plateau toward distant hills, golden afternoon, dust clouds",
+   "Maharani Tarabai riding out of a night camp with Maratha riders, torches, calm fearless face, escaping, no violence shown",
+   "a saffron flag waving over Panhala fort at sunrise, Maharani Tarabai standing on the ramparts with her son, legacy mood"
+  ],
+  "sceneTitles": [
+   "सेनापति की बेटी",
+   "1700 का दुख",
+   "घेरा",
+   "रणनीति",
+   "रानी की सवारी",
+   "मालवा तक",
+   "घेरे से निकली",
+   "ताराराणी"
+  ],
+  "facts": {
+   "confirmed": [
+    "ताराबाई का जन्म 1675, सातारा; पिता सेनापति हंबीरराव मोहिते",
+    "मार्च 1700 में छत्रपति राजाराम का निधन; छोटे बेटे शिवाजी (द्वितीय) की रीजेंट बनीं",
+    "मुग़लों से संधि ठुकराई और युद्ध की कमान खुद संभाली",
+    "1705 तक मराठे नर्मदा पार कर मालवा और गुजरात तक पहुँचे",
+    "1706 में मुग़लों ने 4 दिन घेरे रखा, मराठा हमले के बाद निकल गईं",
+    "1707 में औरंगज़ेब की मृत्यु; बाद में कोल्हापुर गादी की स्थापना; निधन 1761, सातारा",
+    "इतिहासकार जदुनाथ सरकार: महाराष्ट्र की सर्वोच्च मार्गदर्शक शक्ति रानी ताराबाई थीं"
+   ],
+   "legends": [],
+   "avoid": [
+    "किसी समुदाय के प्रति नफ़रत",
+    "शाहू या घरेलू विवादों पर अपमान",
+    "हिंसा का विवरण"
+   ]
+  },
+  "yt": {
+   "title": "Maharani Tarabai: औरंगज़ेब के सामने डटी मराठा रानी 🔥⚔️ | Itihaas",
+   "tags": [
+    "Tarabai",
+    "Maharani Tarabai",
+    "Tararani",
+    "Tarabai history in hindi",
+    "Maratha queen",
+    "Maratha history",
+    "Aurangzeb Deccan war",
+    "itihaas shorts",
+    "history song hindi",
+    "epic song hindi"
+   ],
+   "hashtags": [
+    "#shorts",
+    "#Tarabai",
+    "#Tararani",
+    "#Maratha",
+    "#Itihaas",
+    "#EpicSong"
+   ],
+   "desc": "महारानी ताराबाई — पति के जाने के बाद छोटे बेटे के लिए स्वराज संभाला और 1700 से 1707 तक औरंगज़ेब की फ़ौज के सामने मराठों का नेतृत्व किया।\nMaharani Tarabai history in Hindi.\nमराठों की रानी को सलाम लिखो 👇"
+  }
+ },
+ {
+  "id": "nala_nila",
+  "subject": "Nal-Neel aur Ram Setu",
+  "wiki": "Nala_(Ramayana)",
+  "legend": true,
+  "bpm": 130,
+  "caption": "high-energy mythological epic anthem, thundering war drums and nagada, conch shells, ocean waves, sitar and brass riffs, huge male choir, powerful roaring male lead with clear Hindi diction, fast storytelling verses, emotional bridge, explosive stadium chorus",
+  "eraLook": "ancient Indian epic era: southern sea shore at Rameswaram, vast blue ocean, forest of palm and sal trees, vanara warriors, bows and arrows, simple dhoti and bark-cloth, golden Lanka on the far horizon; no turbans, no guns, no modern objects",
+  "hero": "Nal: strong young vanara engineer with golden-brown fur, wise focused eyes, simple saffron dhoti, rudraksha beads, carrying a giant stone on his shoulder, standing on the sea shore",
+  "heroName": "नल-नील",
+  "pov": "POV: सामने अथाह सागर, उस पार लंका, और सिर्फ़ 5 दिन",
+  "cta": "सेतु बनाने वालों को 'जय श्री राम' लिखो 👇",
+  "hook": [
+   [
+    "नल-नील! नल-नील! सेतु बना!",
+    "Nal-Neel! Nal-Neel! Setu bana!"
+   ],
+   [
+    "पत्थर तैरे, सागर झुका!",
+    "Patthar taire, saagar jhuka!"
+   ],
+   [
+    "राम नाम से रस्ता बना!",
+    "Ram naam se rasta bana!"
+   ],
+   [
+    "नल-नील! नल-नील! सेतु बना!",
+    "Nal-Neel! Nal-Neel! Setu bana!"
+   ]
+  ],
+  "intro": [
+   [
+    "विश्वकर्मा के बेटे नल, वानर सेना के वीर",
+    "Vishvakarma ke bete Nal, vaanar sena ke veer"
+   ],
+   [
+    "भाई नील साथ खड़ा, दोनों थे बड़े धीर",
+    "Bhai Neel saath khada, dono the bade dheer"
+   ]
+  ],
+  "v1": [
+   [
+    "सागर तट पे राम खड़े, सामने गहरा नीर",
+    "Saagar tat pe Ram khade, saamne gehra neer"
+   ],
+   [
+    "उस पार थी सीता माँ, कैसे पहुँचे वीर",
+    "Us paar thi Sita Maa, kaise pahunche veer"
+   ],
+   [
+    "वरुण देव प्रकट हुए, बोले सुनो रघुराज",
+    "Varun Dev prakat hue, bole suno Raghuraj"
+   ],
+   [
+    "नल बनाएगा सेतु, यही है उसका काज",
+    "Nal banaayega setu, yahi hai uska kaaj"
+   ]
+  ],
+  "build": [
+   [
+    "पेड़ उखाड़े, चट्टानें लाईं, वानर दौड़े सारे",
+    "Ped ukhaade, chattaanen laayin, vaanar daude saare"
+   ],
+   [
+    "नल ने जोड़ा पत्थर-पत्थर, सागर के किनारे",
+    "Nal ne joda patthar-patthar, saagar ke kinaare"
+   ]
+  ],
+  "v2": [
+   [
+    "दस योजन का पुल बना, बस पाँच दिनों में",
+    "Das yojan ka pul bana, bas paanch dinon mein"
+   ],
+   [
+    "लोक-कथा कहती है, राम लिखा पत्थरों में",
+    "Lok-katha kehti hai, Ram likha pattharon mein"
+   ],
+   [
+    "राम नाम से तैर गए, भारी-भारी पत्थर",
+    "Ram naam se tair gaye, bhaari-bhaari patthar"
+   ],
+   [
+    "सेना चली लंका को, गूँजा हर इक अंबर",
+    "Sena chali Lanka ko, goonja har ik ambar"
+   ]
+  ],
+  "bridge": [
+   [
+    "मेहनत और भक्ति मिलें, तो सागर भी झुक जाए",
+    "Mehnat aur bhakti milen, to saagar bhi jhuk jaaye"
+   ],
+   [
+    "नल-नील का सेतु आज भी, राम कथा सुनाए",
+    "Nal-Neel ka setu aaj bhi, Ram katha sunaaye"
+   ]
+  ],
+  "scenes": [
+   "two young vanara brothers Nal and Neel with golden-brown fur standing proudly among the vanara army on a forest hill, divine architect's glow behind them",
+   "Shri Ram in simple saffron dhoti with bow standing on the sea shore at Rameswaram looking at the endless ocean, Lakshman and vanaras behind, dusk",
+   "the ocean god Varuna rising from the waves with folded hands before Shri Ram on the shore, glowing blue water, majestic",
+   "hundreds of vanaras carrying tree trunks and giant boulders down to the beach, Nal directing them with raised hand, busy morning",
+   "heroic low-angle shot of Nal placing a giant stone into the sea, the bridge stretching toward the horizon, waves crashing, sunrise",
+   "close-up of large stones floating on blue water with the word Ram written in glowing light, soft divine rays",
+   "the vanara army marching across a long stone bridge over the ocean toward golden Lanka on the horizon, saffron flags, wide aerial shot",
+   "Shri Ram blessing Nal and Neel on the finished bridge at sunset, vanaras cheering, legacy mood"
+  ],
+  "sceneTitles": [
+   "विश्वकर्मा के बेटे",
+   "सागर तट",
+   "वरुण देव",
+   "वानर सेना",
+   "पहला पत्थर",
+   "तैरते पत्थर",
+   "लंका की ओर",
+   "राम का आशीर्वाद"
+  ],
+  "facts": {
+   "confirmed": [
+    "वाल्मीकि रामायण: नल, विश्वकर्मा के पुत्र, वानर सेना में",
+    "समुद्र देवता (वरुण) ने सुझाया कि नल सेतु बनाए",
+    "वानरों ने पेड़ और चट्टानें लाकर सागर में डालीं",
+    "दस योजन लंबा सेतु पाँच दिन में बना",
+    "रामचरितमानस में नल और नील दोनों को श्रेय"
+   ],
+   "legends": [
+    "पत्थरों पर राम नाम लिखने से तैरना — बाद की कथाएँ और लोक-परंपरा",
+    "नल-नील को ऋषियों का वरदान कि उनके फेंके पत्थर नहीं डूबेंगे — लोक-कथा"
+   ],
+   "avoid": [
+    "महाकाव्य को इतिहास या विज्ञान बताना",
+    "राम सेतु पर विवाद"
+   ]
+  },
+  "yt": {
+   "title": "Nal-Neel ka Ram Setu: 5 दिन में सागर पर पुल 🌊🙏 | Ramayan Song",
+   "tags": [
+    "Nal Neel",
+    "Ram Setu",
+    "Nal Neel Ram Setu story",
+    "Ramayan shorts",
+    "Ram Setu story in hindi",
+    "floating stones Ram naam",
+    "Vishvakarma putra Nal",
+    "Ramayan story hindi",
+    "epic song hindi",
+    "mythology song hindi"
+   ],
+   "hashtags": [
+    "#shorts",
+    "#RamSetu",
+    "#NalNeel",
+    "#Ramayan",
+    "#JaiShriRam",
+    "#EpicSong"
+   ],
+   "desc": "विश्वकर्मा के पुत्र नल और उनके भाई नील — जिन्होंने वानर सेना के साथ सागर पर सेतु बनाया और राम की सेना लंका पहुँची।\nRam Setu story in Hindi, Ramayan.\nसेतु बनाने वालों को 'जय श्री राम' लिखो 👇"
+  }
  }
 ]
