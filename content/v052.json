@@ -252,8 +252,20 @@
    "#EpicSong"
   ],
   "playlist": "Mahabharat & Ramayan Ki Kahaniyan",
-  "description": "विभीषण — रावण का भाई, जिसने भरी सभा में सच कहा और धर्म के लिए राम की शरण ली। रामायण की प्रेरक कथा।\nVibhishan story in Hindi, Ramayan.\n'जय श्री राम' लिखो 👇\n\n📜 ये गाना महाकाव्य (रामायण) की कथा पर आधारित रचनात्मक प्रस्तुति है। Source: Wikipedia – Vibhishana\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
+  "description": "विभीषण — रावण का भाई, जिसने भरी सभा में सच कहा और धर्म के लिए राम की शरण ली। रामायण की प्रेरक कथा।\nVibhishan story in Hindi, Ramayan.\n'जय श्री राम' लिखो 👇\n\n📜 ये गाना महाकाव्य (रामायण) की कथा पर आधारित रचनात्मक प्रस्तुति है। Source: Wikipedia – Vibhishana\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original).\n\n🖼 Asli smarak/chitra: Lankatillaka Temple, Vibhishana 0547.jpg — Michael Gunther · CC BY-SA 4.0 · Wikimedia Commons (licence: CC BY-SA 4.0, share-alike). https://commons.wikimedia.org/wiki/File:Lankatillaka_Temple,_Vibhishana_0547.jpg"
  },
  "imgExplicit": true,
- "packId": "vibhishan"
+ "packId": "vibhishan",
+ "clipFrames": {
+  "2": 86,
+  "5": 86,
+  "7": 86
+ },
+ "clipDir": "v052",
+ "refCard": {
+  "img": "content/img/v052/ref.jpg",
+  "credit": "Michael Gunther · CC BY-SA 4.0 · Wikimedia Commons",
+  "title": "Vibhishan — ऐतिहासिक चित्र",
+  "source": "https://commons.wikimedia.org/wiki/File:Lankatillaka_Temple,_Vibhishana_0547.jpg"
+ }
 }

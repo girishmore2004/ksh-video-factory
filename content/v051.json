@@ -257,5 +257,10 @@
   "description": "हेमू — रेवाड़ी का एक साधारण व्यापारी, जो अपनी मेहनत और बहादुरी से 1556 में दिल्ली का राजा 'विक्रमादित्य' बना।\nHemu Vikramaditya history in Hindi.\nहेमू की हिम्मत को सलाम लिखो 👇\n\n📜 Historical note: ये इतिहास पर आधारित रचनात्मक प्रस्तुति है; लोककथाएँ 'कहते हैं' से अलग बताई गई हैं। Source: Wikipedia – Hemu\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
  },
  "imgExplicit": true,
- "packId": "hemu"
+ "packId": "hemu",
+ "clipFrames": {
+  "4": 86,
+  "6": 86
+ },
+ "clipDir": "v051"
 }
