@@ -242,5 +242,11 @@
  "madeForKids": true,
  "animalCast": true,
  "ytLane": "kids_song",
- "seed": "sg_rang_titli"
+ "seed": "sg_rang_titli",
+ "clipFrames": {
+  "1": 86,
+  "5": 86,
+  "7": 86
+ },
+ "clipDir": "k05"
 }
