@@ -1,0 +1,259 @@
+{
+ "title": "🎬 Video 54: सुग्रीव",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "male",
+ "fileName": "video-054-sugriva-itihaas",
+ "songTitle": "सुग्रीव",
+ "songEn": "सुग्रीव",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 126,
+ "key": "D minor",
+ "duration": 105,
+ "lang": "hi",
+ "vibe": "fast",
+ "genre": "itihaas",
+ "caption": "devotional high-energy mythological epic anthem, thundering war drums and nagada, conch shells, sitar and brass riffs, huge choir, powerful male lead with clear Hindi diction, fast storytelling verses, emotional bridge, explosive stadium chorus",
+ "captionFull": true,
+ "lyrics": "[Chorus - anthemic]\nसुग्रीव! वानर राजा!\nराम से मिली दोस्ती!\n\n[Intro - spoken]\nकिष्किंधा के जंगल में, दो वानर थे भाई\nबाली बड़ा, सुग्रीव छोटा, फिर आई इक खाई\n\n[Verse - storytelling]\nग़लतफ़हमी ऐसी हुई, बाली हुआ नाराज़\nसुग्रीव को निकाल दिया, छीन लिया सब राज\nऋष्यमूक पर्वत पे जा, छिप गया वो वीर\nहनुमान थे साथ उसके, मन में भारी पीर\n\n[Build - building energy]\nएक दिन आए दो धनुर्धर, ढूँढ रहे थे सीता\nअग्नि को साक्षी मान के, बनी दोस्ती गीता\n\n[Chorus - anthemic]\nसुग्रीव! वानर राजा!\nराम से मिली दोस्ती!\nकिष्किंधा फिर से जागा!\nसुग्रीव! वानर राजा!\n\n[Verse - storytelling]\nफूलों की माला पहनाई, लड़ने चला सुग्रीव\nराम का बाण चला वहाँ, लौटा उसका नसीब\nराजा बनके वचन निभाया, भेजी वानर सेना\nचारों दिशा में ढूँढो सीता, यही था उसका कहना\n\n[Bridge - powerful belting]\nदोस्त वही जो मुश्किल में, थाम ले तेरा हाथ\nराम और सुग्रीव जैसा, हो हर इक का साथ\n\n[Chorus - anthemic]\nसुग्रीव! वानर राजा!\nराम से मिली दोस्ती!\nकिष्किंधा फिर से जागा!\nसुग्रीव! वानर राजा!",
+ "lines": [
+  {
+   "hi": "सुग्रीव! वानर राजा!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Sugreev! Vaanar raja!"
+  },
+  {
+   "hi": "राम से मिली दोस्ती!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Ram se mili dosti!"
+  },
+  {
+   "hi": "किष्किंधा के जंगल में, दो वानर थे भाई",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Kishkindha ke jangal mein, do vaanar the bhaai"
+  },
+  {
+   "hi": "बाली बड़ा, सुग्रीव छोटा, फिर आई इक खाई",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Baali bada, Sugreev chhota, phir aayi ik khaai"
+  },
+  {
+   "hi": "ग़लतफ़हमी ऐसी हुई, बाली हुआ नाराज़",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Galatfehmi aisi hui, Baali hua naaraaz"
+  },
+  {
+   "hi": "सुग्रीव को निकाल दिया, छीन लिया सब राज",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Sugreev ko nikaal diya, chheen liya sab raaj"
+  },
+  {
+   "hi": "ऋष्यमूक पर्वत पे जा, छिप गया वो वीर",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Rishyamook parvat pe ja, chhip gaya vo veer"
+  },
+  {
+   "hi": "हनुमान थे साथ उसके, मन में भारी पीर",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Hanuman the saath uske, man mein bhaari peer"
+  },
+  {
+   "hi": "एक दिन आए दो धनुर्धर, ढूँढ रहे थे सीता",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Ek din aaye do dhanurdhar, dhoondh rahe the Sita"
+  },
+  {
+   "hi": "अग्नि को साक्षी मान के, बनी दोस्ती गीता",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Agni ko saakshi maan ke, bani dosti geeta"
+  },
+  {
+   "hi": "सुग्रीव! वानर राजा!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Sugreev! Vaanar raja!"
+  },
+  {
+   "hi": "राम से मिली दोस्ती!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Ram se mili dosti!"
+  },
+  {
+   "hi": "किष्किंधा फिर से जागा!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Kishkindha phir se jaaga!"
+  },
+  {
+   "hi": "सुग्रीव! वानर राजा!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Sugreev! Vaanar raja!"
+  },
+  {
+   "hi": "फूलों की माला पहनाई, लड़ने चला सुग्रीव",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Phoolon ki maala pehnaai, ladne chala Sugreev"
+  },
+  {
+   "hi": "राम का बाण चला वहाँ, लौटा उसका नसीब",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Ram ka baan chala vahaan, lauta uska naseeb"
+  },
+  {
+   "hi": "राजा बनके वचन निभाया, भेजी वानर सेना",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Raja banke vachan nibhaaya, bheji vaanar sena"
+  },
+  {
+   "hi": "चारों दिशा में ढूँढो सीता, यही था उसका कहना",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Chaaron disha mein dhoondho Sita, yahi tha uska kehna"
+  },
+  {
+   "hi": "दोस्त वही जो मुश्किल में, थाम ले तेरा हाथ",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Dost vahi jo mushkil mein, thaam le tera haath"
+  },
+  {
+   "hi": "राम और सुग्रीव जैसा, हो हर इक का साथ",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Ram aur Sugreev jaisa, ho har ik ka saath"
+  },
+  {
+   "hi": "सुग्रीव! वानर राजा!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Sugreev! Vaanar raja!"
+  },
+  {
+   "hi": "राम से मिली दोस्ती!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Ram se mili dosti!"
+  },
+  {
+   "hi": "किष्किंधा फिर से जागा!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Kishkindha phir se jaaga!"
+  },
+  {
+   "hi": "सुग्रीव! वानर राजा!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Sugreev! Vaanar raja!"
+  }
+ ],
+ "hl": "सुग्रीव",
+ "pov": "POV: पहाड़ पर छिपा एक राजा… और फिर मिला राम का साथ",
+ "img": [
+  "file:content/img/v054/0.jpg",
+  "file:content/img/v054/1.jpg",
+  "file:content/img/v054/2.jpg",
+  "file:content/img/v054/3.jpg",
+  "file:content/img/v054/4.jpg",
+  "file:content/img/v054/5.jpg",
+  "file:content/img/v054/6.jpg",
+  "file:content/img/v054/7.jpg"
+ ],
+ "hero": "Sugriva: vanara king with a golden-brown furry monkey-like face, kind brave eyes, golden crown and necklace, red silk dhoti, holding a mace",
+ "heroName": "सुग्रीव",
+ "depictSymbols": false,
+ "eraLook": "ancient Indian epic era: rocky hills and forests of Kishkindha, Rishyamukh mountain, Pampa lake, vanara warriors with maces and trees as weapons, bows and arrows, golden ornaments, no turbans, no guns, no modern objects",
+ "facts": {
+  "subject": "Sugriva",
+  "mode": "epic",
+  "source": "https://en.wikipedia.org/wiki/Sugriva",
+  "confirmed": [
+   "रामायण: सुग्रीव, किष्किंधा के वानर राजा, बाली के छोटे भाई",
+   "बाली ने निकाला तो ऋष्यमूक पर्वत पर रहे",
+   "राम से मित्रता; राम के बाण से बाली मारा गया, सुग्रीव फिर राजा बने",
+   "सीता की खोज में चारों दिशाओं में वानर भेजे"
+  ],
+  "legends": [
+   "माला पहनाकर पहचान का प्रसंग — कथा परंपरा"
+  ],
+  "avoid": [
+   "महाकाव्य को इतिहास बताना"
+  ]
+ },
+ "sceneTitles": [
+  "किष्किंधा",
+  "भाइयों में दरार",
+  "ऋष्यमूक पर",
+  "राम आए",
+  "अग्नि की दोस्ती",
+  "बाली से युद्ध",
+  "राजा सुग्रीव",
+  "सीता की खोज"
+ ],
+ "imgLook": "epic ancient Indian battlefield and royal forts, painterly cinematic realism, dust storms, burning torches, golden hour and fire glow, armour, chariots, flags, low-angle heroic framing, dramatic clouds",
+ "fx": {
+  "grade": "#ff6a00",
+  "gradeA": 0.22,
+  "gradeMode": "color",
+  "sat": 0.9,
+  "bright": 0.9,
+  "grain": 0.12,
+  "chroma": true,
+  "particles": "embers",
+  "text": "slam",
+  "fonts": [
+   "'Rozha One'",
+   "'Khand'"
+  ],
+  "acc": "#FF8A00",
+  "ink": "#FFF3DC",
+  "cut": 4,
+  "punch": 0.06
+ },
+ "cta": "राम-सुग्रीव की दोस्ती को प्रणाम — 'जय श्री राम' लिखो 👇",
+ "theme": 2,
+ "category": "itihaas",
+ "scenes": [],
+ "yt": {
+  "title": "सुग्रीव: पहाड़ पर छिपे राजा को मिला राम का साथ 🐒🏹 | Ramayan Song",
+  "tags": [
+   "Sugriva",
+   "Sugreev",
+   "Sugreev story in hindi",
+   "Ram Sugreev mitrata",
+   "Kishkindha",
+   "Ramayan shorts",
+   "Ramayan story hindi",
+   "bhakti song hindi",
+   "itihaas shorts",
+   "epic song hindi"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#Sugreev",
+   "#Ramayan",
+   "#JaiShriRam",
+   "#Dosti",
+   "#EpicSong"
+  ],
+  "playlist": "Mahabharat & Ramayan Ki Kahaniyan",
+  "description": "सुग्रीव — भाई से बिछड़ा, पहाड़ पर छिपा वानर राजा, जिसे राम की दोस्ती ने फिर किष्किंधा का राजा बनाया।\nSugreev story in Hindi, Ramayan.\n'जय श्री राम' लिखो 👇\n\n📜 ये गाना महाकाव्य (रामायण) की कथा पर आधारित रचनात्मक प्रस्तुति है। Source: Wikipedia – Sugriva\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
+ },
+ "imgExplicit": true,
+ "packId": "sugriva"
+}

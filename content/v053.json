@@ -1,0 +1,261 @@
+{
+ "title": "🎬 Video 53: Chand Bibi",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "female",
+ "fileName": "video-053-chand-bibi-itihaas",
+ "songTitle": "चाँद बीबी",
+ "songEn": "Chand Bibi",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 130,
+ "key": "D minor",
+ "duration": 105,
+ "lang": "hi",
+ "vibe": "fast",
+ "genre": "itihaas",
+ "caption": "high-energy historical war anthem, thundering dhol and nagada, war horns, sarangi and shehnai riffs, huge choir, powerful fierce female lead with clear Hindi diction, fast storytelling verses, emotional bridge, explosive chorus",
+ "captionFull": true,
+ "lyrics": "[Chorus - anthemic]\nचाँद बीबी! चाँद बीबी!\nक़िले की दीवार पे खड़ी!\n\n[Intro - spoken]\nअहमदनगर के क़िले में, जन्मी इक शहज़ादी\nपढ़ी-लिखी, समझदार, हिम्मत की थी आदी\n\n[Verse - storytelling]\nफ़ारसी, अरबी, मराठी, कन्नड़ सब जाने\nसितार बजाए हाथों से, राज-काज भी ठाने\nबीजापुर की रानी बनी, बच्चे राजा की ढाल\nसँभाला पूरा राज्य उसने, बरसों तक हर हाल\n\n[Build - building energy]\nपंद्रह सौ पंचानवे में, आई मुग़ल सेना भारी\nघेर लिया अहमदनगर, क़िले में थी तैयारी\n\n[Chorus - anthemic]\nचाँद बीबी! चाँद बीबी!\nक़िले की दीवार पे खड़ी!\nदक्कन की रानी लड़ी!\nचाँद बीबी! चाँद बीबी!\n\n[Verse - storytelling]\nदीवार में दरार पड़ी, रानी ख़ुद वहाँ आई\nरात भर पत्थर भरवाए, फिर से दीवार उठाई\nक़िला न टूटा उस बरस, सेना लौटी पीछे\nसमझौते से बचा लिया, अपना शहर नीचे\n\n[Bridge - powerful belting]\nतलवार भी, समझ भी, दोनों थे उसके पास\nचाँद बीबी का नाम आज भी, दक्कन का विश्वास\n\n[Chorus - anthemic]\nचाँद बीबी! चाँद बीबी!\nक़िले की दीवार पे खड़ी!\nदक्कन की रानी लड़ी!\nचाँद बीबी! चाँद बीबी!",
+ "lines": [
+  {
+   "hi": "चाँद बीबी! चाँद बीबी!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Chand Bibi! Chand Bibi!"
+  },
+  {
+   "hi": "क़िले की दीवार पे खड़ी!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Kile ki deewaar pe khadi!"
+  },
+  {
+   "hi": "अहमदनगर के क़िले में, जन्मी इक शहज़ादी",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Ahmednagar ke kile mein, janmi ik shahzaadi"
+  },
+  {
+   "hi": "पढ़ी-लिखी, समझदार, हिम्मत की थी आदी",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Padhi-likhi, samajhdaar, himmat ki thi aadi"
+  },
+  {
+   "hi": "फ़ारसी, अरबी, मराठी, कन्नड़ सब जाने",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Faarsi, Arabi, Marathi, Kannad sab jaane"
+  },
+  {
+   "hi": "सितार बजाए हाथों से, राज-काज भी ठाने",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Sitaar bajaaye haathon se, raaj-kaaj bhi thaane"
+  },
+  {
+   "hi": "बीजापुर की रानी बनी, बच्चे राजा की ढाल",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Bijapur ki raani bani, bachche raja ki dhaal"
+  },
+  {
+   "hi": "सँभाला पूरा राज्य उसने, बरसों तक हर हाल",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Sambhaala poora raajya usne, barson tak har haal"
+  },
+  {
+   "hi": "पंद्रह सौ पंचानवे में, आई मुग़ल सेना भारी",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Pandrah sau pachaanve mein, aayi Mughal sena bhaari"
+  },
+  {
+   "hi": "घेर लिया अहमदनगर, क़िले में थी तैयारी",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Gher liya Ahmednagar, kile mein thi taiyaari"
+  },
+  {
+   "hi": "चाँद बीबी! चाँद बीबी!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Chand Bibi! Chand Bibi!"
+  },
+  {
+   "hi": "क़िले की दीवार पे खड़ी!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Kile ki deewaar pe khadi!"
+  },
+  {
+   "hi": "दक्कन की रानी लड़ी!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Deccan ki raani ladi!"
+  },
+  {
+   "hi": "चाँद बीबी! चाँद बीबी!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Chand Bibi! Chand Bibi!"
+  },
+  {
+   "hi": "दीवार में दरार पड़ी, रानी ख़ुद वहाँ आई",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Deewaar mein daraar padi, raani khud vahaan aayi"
+  },
+  {
+   "hi": "रात भर पत्थर भरवाए, फिर से दीवार उठाई",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Raat bhar patthar bharwaaye, phir se deewaar uthaai"
+  },
+  {
+   "hi": "क़िला न टूटा उस बरस, सेना लौटी पीछे",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Kila na toota us baras, sena lauti peechhe"
+  },
+  {
+   "hi": "समझौते से बचा लिया, अपना शहर नीचे",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Samjhaute se bacha liya, apna shehar neeche"
+  },
+  {
+   "hi": "तलवार भी, समझ भी, दोनों थे उसके पास",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Talwaar bhi, samajh bhi, donon the uske paas"
+  },
+  {
+   "hi": "चाँद बीबी का नाम आज भी, दक्कन का विश्वास",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Chand Bibi ka naam aaj bhi, Deccan ka vishwaas"
+  },
+  {
+   "hi": "चाँद बीबी! चाँद बीबी!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Chand Bibi! Chand Bibi!"
+  },
+  {
+   "hi": "क़िले की दीवार पे खड़ी!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Kile ki deewaar pe khadi!"
+  },
+  {
+   "hi": "दक्कन की रानी लड़ी!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Deccan ki raani ladi!"
+  },
+  {
+   "hi": "चाँद बीबी! चाँद बीबी!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Chand Bibi! Chand Bibi!"
+  }
+ ],
+ "hl": "चाँद",
+ "pov": "POV: अहमदनगर का क़िला… और उसकी दीवार पर एक रानी",
+ "img": [
+  "file:content/img/v053/0.jpg",
+  "file:content/img/v053/1.jpg",
+  "file:content/img/v053/2.jpg",
+  "commons:a huge army camp with tents and horses surrounding Ahmednagar Fort, dust clouds, tension, wide shot",
+  "commons:heroic low-angle shot of Chand Bibi in armour over a modest covering robe and head covering standing on the fort wall with sword raised, soldiers cheering, banners, dramatic sky",
+  "file:content/img/v053/5.jpg",
+  "file:content/img/v053/6.jpg",
+  "file:content/img/v053/7.jpg"
+ ],
+ "hero": "Chand Bibi: Deccani queen in her 40s, calm brave face, fully covered in a modest long dark-green robe with a head covering and veil over hair, armoured breastplate on top, sword at her side",
+ "heroName": "चाँद बीबी",
+ "depictSymbols": false,
+ "eraLook": "late 16th century Deccan: Ahmednagar Fort with round bastions and a moat, Bijapur palaces, Deccani soldiers with curved swords, spears, round shields, horses, cannons only on distant walls; no modern objects",
+ "facts": {
+  "subject": "Chand Bibi",
+  "mode": "history",
+  "source": "https://en.wikipedia.org/wiki/Chand_Bibi",
+  "confirmed": [
+   "चाँद बीबी, जन्म 1550 अहमदनगर, मृत्यु 1600",
+   "कई भाषाएँ जानती थीं, सितार बजाती थीं",
+   "बीजापुर की संरक्षिका (रीजेंट) रहीं",
+   "1595–96 में अहमदनगर क़िले की मुग़ल घेराबंदी से रक्षा की",
+   "1596 में बरार देकर समझौते से घेरा हटवाया"
+  ],
+  "legends": [
+   "रातों-रात दीवार की दरार भरवाने का प्रसंग — परंपरागत वर्णन"
+  ],
+  "avoid": [
+   "किसी समुदाय के प्रति नफ़रत",
+   "मौत का हिंसक चित्रण"
+  ]
+ },
+ "sceneTitles": [
+  "अहमदनगर",
+  "पढ़ी-लिखी शहज़ादी",
+  "बीजापुर की रानी",
+  "घेरा",
+  "दीवार पे रानी",
+  "रात की मरम्मत",
+  "समझदारी",
+  "अमर नाम"
+ ],
+ "imgLook": "epic ancient Indian battlefield and royal forts, painterly cinematic realism, dust storms, burning torches, golden hour and fire glow, armour, chariots, flags, low-angle heroic framing, dramatic clouds",
+ "fx": {
+  "grade": "#ff6a00",
+  "gradeA": 0.22,
+  "gradeMode": "color",
+  "sat": 0.9,
+  "bright": 0.9,
+  "grain": 0.12,
+  "chroma": true,
+  "particles": "embers",
+  "text": "slam",
+  "fonts": [
+   "'Rozha One'",
+   "'Khand'"
+  ],
+  "acc": "#FF8A00",
+  "ink": "#FFF3DC",
+  "cut": 4,
+  "punch": 0.06
+ },
+ "cta": "चाँद बीबी की बहादुरी को सलाम लिखो 👇",
+ "theme": 2,
+ "category": "itihaas",
+ "scenes": [],
+ "yt": {
+  "title": "Chand Bibi: क़िले की दीवार पर खड़ी दक्कन की रानी 🏰⚔️ | Itihaas",
+  "tags": [
+   "Chand Bibi",
+   "Chand Bibi history in hindi",
+   "Ahmednagar Fort",
+   "Deccan history",
+   "Bijapur",
+   "women warriors of India",
+   "itihaas shorts",
+   "history song hindi",
+   "epic song hindi",
+   "veer naari"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#ChandBibi",
+   "#Ahmednagar",
+   "#Deccan",
+   "#Itihaas",
+   "#EpicSong"
+  ],
+  "playlist": "Itihaas Ke Yodha",
+  "description": "चाँद बीबी — अहमदनगर की शहज़ादी और बीजापुर की रानी, जिसने 1595–96 में मुग़ल घेराबंदी के सामने अहमदनगर क़िले की रक्षा की।\nChand Bibi history in Hindi.\nचाँद बीबी की बहादुरी को सलाम लिखो 👇\n\n📜 Historical note: ये इतिहास पर आधारित रचनात्मक प्रस्तुति है; लोककथाएँ 'कहते हैं' से अलग बताई गई हैं। Source: Wikipedia – Chand Bibi\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
+ },
+ "imgExplicit": true,
+ "packId": "chand_bibi"
+}

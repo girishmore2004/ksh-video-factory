@@ -585,5 +585,19 @@
   "title": "🧒 Kids song: Brush Karo Chamko",
   "vibe": "normal",
   "ai": true
+ },
+ {
+  "file": "v053.json",
+  "type": "song",
+  "title": "🎬 Video 53: Chand Bibi",
+  "vibe": "fast",
+  "ai": true
+ },
+ {
+  "file": "v054.json",
+  "type": "song",
+  "title": "🎬 Video 54: सुग्रीव",
+  "vibe": "fast",
+  "ai": true
  }
 ]
