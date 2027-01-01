@@ -255,5 +255,10 @@
   "description": "सुग्रीव — भाई से बिछड़ा, पहाड़ पर छिपा वानर राजा, जिसे राम की दोस्ती ने फिर किष्किंधा का राजा बनाया।\nSugreev story in Hindi, Ramayan.\n'जय श्री राम' लिखो 👇\n\n📜 ये गाना महाकाव्य (रामायण) की कथा पर आधारित रचनात्मक प्रस्तुति है। Source: Wikipedia – Sugriva\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
  },
  "imgExplicit": true,
- "packId": "sugriva"
+ "packId": "sugriva",
+ "clipFrames": {
+  "2": 86,
+  "4": 86
+ },
+ "clipDir": "v054"
 }

@@ -254,8 +254,19 @@
    "#EpicSong"
   ],
   "playlist": "Itihaas Ke Yodha",
-  "description": "चाँद बीबी — अहमदनगर की शहज़ादी और बीजापुर की रानी, जिसने 1595–96 में मुग़ल घेराबंदी के सामने अहमदनगर क़िले की रक्षा की।\nChand Bibi history in Hindi.\nचाँद बीबी की बहादुरी को सलाम लिखो 👇\n\n📜 Historical note: ये इतिहास पर आधारित रचनात्मक प्रस्तुति है; लोककथाएँ 'कहते हैं' से अलग बताई गई हैं। Source: Wikipedia – Chand Bibi\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
+  "description": "चाँद बीबी — अहमदनगर की शहज़ादी और बीजापुर की रानी, जिसने 1595–96 में मुग़ल घेराबंदी के सामने अहमदनगर क़िले की रक्षा की।\nChand Bibi history in Hindi.\nचाँद बीबी की बहादुरी को सलाम लिखो 👇\n\n📜 Historical note: ये इतिहास पर आधारित रचनात्मक प्रस्तुति है; लोककथाएँ 'कहते हैं' से अलग बताई गई हैं। Source: Wikipedia – Chand Bibi\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original).\n\n🖼 Asli smarak/chitra: Chand Bibi of Bijapur.jpg — S. N. Gorakshkar · Public domain · Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Chand_Bibi_of_Bijapur.jpg"
  },
  "imgExplicit": true,
- "packId": "chand_bibi"
+ "packId": "chand_bibi",
+ "clipFrames": {
+  "1": 86,
+  "2": 86
+ },
+ "clipDir": "v053",
+ "refCard": {
+  "img": "content/img/v053/ref.jpg",
+  "credit": "S. N. Gorakshkar · Public domain · Wikimedia Commons",
+  "title": "Chand Bibi — ऐतिहासिक चित्र",
+  "source": "https://commons.wikimedia.org/wiki/File:Chand_Bibi_of_Bijapur.jpg"
+ }
 }
