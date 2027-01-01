@@ -1,0 +1,246 @@
+{
+ "title": "🧒 Kids song: Brush Karo Chamko",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "female",
+ "fileName": "kids-song-06-daant-brush",
+ "songTitle": "चमकी",
+ "songEn": "Brush Karo Chamko",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 114,
+ "key": "D minor",
+ "duration": 80,
+ "lang": "hi",
+ "vibe": "normal",
+ "genre": "family",
+ "caption": "cheerful Hindi nursery-rhyme kids song, bright ukulele, xylophone, claps, light dholak, playful flute, simple catchy melody, warm sweet female lead singing slowly with very clear Hindi diction, happy kids chorus repeating the hook",
+ "captionFull": true,
+ "lyrics": "[Chorus - happy singalong]\nब्रश करो, चमको-चमको!\nऊपर-नीचे, गोल-गोल घुमाओ!\n\n[Intro]\nसुबह उठी चमकी रानी, आँखें मलती आई\nगुलाबी ब्रश हाथ में लेकर, शीशे में मुस्काई\n\n[Verse]\nथोड़ा सा पेस्ट, मटर के दाने जितना\nज़्यादा नहीं लगाना, बस इतना-इतना\nआगे के दाँत, पीछे के दाँत\nसबको साफ़ करो, यही है बात\n\n[Build]\nजीभ को भी हल्के से, ब्रश से सहलाओ\nकुल्ला करो छप-छप, पानी से नहलाओ\n\n[Chorus - happy singalong]\nब्रश करो, चमको-चमको!\nऊपर-नीचे, गोल-गोल घुमाओ!\nझाग बनाओ, मुस्कुराओ!\nब्रश करो, चमको-चमको!\n\n[Verse]\nरात को सोने से पहले, फिर से ब्रश करना\nटॉफ़ी-चॉकलेट खाकर, कुल्ला ज़रूर करना\nकीड़े भागें दूर-दूर, दाँत रहें मज़बूत\nचमकी जैसी स्माइल हो, सबसे प्यारी ख़ूब\n\n[Bridge]\nसुबह-शाम दो बार, ब्रश है अपना यार\nचमकी के संग गाओ, दाँत चमकें हर बार\n\n[Chorus - happy singalong]\nब्रश करो, चमको-चमको!\nऊपर-नीचे, गोल-गोल घुमाओ!\nझाग बनाओ, मुस्कुराओ!\nब्रश करो, चमको-चमको!",
+ "lines": [
+  {
+   "hi": "ब्रश करो, चमको-चमको!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Brush karo, chamko-chamko!"
+  },
+  {
+   "hi": "ऊपर-नीचे, गोल-गोल घुमाओ!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Upar-neeche, gol-gol ghumaao!"
+  },
+  {
+   "hi": "सुबह उठी चमकी रानी, आँखें मलती आई",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Subah uthi Chamki rani, aankhen malti aayi"
+  },
+  {
+   "hi": "गुलाबी ब्रश हाथ में लेकर, शीशे में मुस्काई",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Gulaabi brush haath mein lekar, sheeshe mein muskaayi"
+  },
+  {
+   "hi": "थोड़ा सा पेस्ट, मटर के दाने जितना",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Thoda sa paste, matar ke daane jitna"
+  },
+  {
+   "hi": "ज़्यादा नहीं लगाना, बस इतना-इतना",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Zyaada nahin lagaana, bas itna-itna"
+  },
+  {
+   "hi": "आगे के दाँत, पीछे के दाँत",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Aage ke daant, peechhe ke daant"
+  },
+  {
+   "hi": "सबको साफ़ करो, यही है बात",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Sabko saaf karo, yahi hai baat"
+  },
+  {
+   "hi": "जीभ को भी हल्के से, ब्रश से सहलाओ",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Jeebh ko bhi halke se, brush se sahlaao"
+  },
+  {
+   "hi": "कुल्ला करो छप-छप, पानी से नहलाओ",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Kulla karo chhap-chhap, paani se nahlaao"
+  },
+  {
+   "hi": "ब्रश करो, चमको-चमको!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Brush karo, chamko-chamko!"
+  },
+  {
+   "hi": "ऊपर-नीचे, गोल-गोल घुमाओ!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Upar-neeche, gol-gol ghumaao!"
+  },
+  {
+   "hi": "झाग बनाओ, मुस्कुराओ!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Jhaag banaao, muskuraao!"
+  },
+  {
+   "hi": "ब्रश करो, चमको-चमको!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Brush karo, chamko-chamko!"
+  },
+  {
+   "hi": "रात को सोने से पहले, फिर से ब्रश करना",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Raat ko sone se pehle, phir se brush karna"
+  },
+  {
+   "hi": "टॉफ़ी-चॉकलेट खाकर, कुल्ला ज़रूर करना",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Toffee-chocolate khaakar, kulla zaroor karna"
+  },
+  {
+   "hi": "कीड़े भागें दूर-दूर, दाँत रहें मज़बूत",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Keede bhaagein door-door, daant rahein mazboot"
+  },
+  {
+   "hi": "चमकी जैसी स्माइल हो, सबसे प्यारी ख़ूब",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Chamki jaisi smile ho, sabse pyaari khoob"
+  },
+  {
+   "hi": "सुबह-शाम दो बार, ब्रश है अपना यार",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Subah-shaam do baar, brush hai apna yaar"
+  },
+  {
+   "hi": "चमकी के संग गाओ, दाँत चमकें हर बार",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Chamki ke sang gaao, daant chamkein har baar"
+  },
+  {
+   "hi": "ब्रश करो, चमको-चमको!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Brush karo, chamko-chamko!"
+  },
+  {
+   "hi": "ऊपर-नीचे, गोल-गोल घुमाओ!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Upar-neeche, gol-gol ghumaao!"
+  },
+  {
+   "hi": "झाग बनाओ, मुस्कुराओ!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Jhaag banaao, muskuraao!"
+  },
+  {
+   "hi": "ब्रश करो, चमको-चमको!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Brush karo, chamko-chamko!"
+  }
+ ],
+ "hl": "चमकी",
+ "pov": "चमकी का ब्रश गाना 🪥✨",
+ "img": [
+  "file:content/img/k06/0.jpg",
+  "file:content/img/k06/1.jpg",
+  "file:content/img/k06/2.jpg",
+  "file:content/img/k06/3.jpg",
+  "file:content/img/k06/4.jpg",
+  "file:content/img/k06/5.jpg",
+  "file:content/img/k06/6.jpg",
+  "file:content/img/k06/7.jpg"
+ ],
+ "hero": "a little girl about 6 with a pink toothbrush and pigtails",
+ "heroName": "चमकी",
+ "depictSymbols": false,
+ "eraLook": "cute preschool 3D cartoon animation, Pixar-like rounded shapes, big expressive eyes, bright cheerful colours, soft cinematic lighting, depth of field, bathroom with a cute mirror and toothbrushes, Indian setting, nothing scary, all characters fully clothed or animal characters",
+ "facts": {
+  "subject": "Chamki",
+  "mode": "fiction"
+ },
+ "sceneTitles": [
+  "सुबह-सुबह",
+  "थोड़ा सा पेस्ट",
+  "ऊपर-नीचे",
+  "कुल्ला!",
+  "चमकती स्माइल",
+  "ब्रश डांस",
+  "रात का ब्रश",
+  "शुभ रात्रि"
+ ],
+ "imgLook": "cute preschool 3D cartoon animation, Pixar-like rounded shapes, big expressive eyes, bright cheerful colours, soft cinematic lighting, depth of field, bathroom with a cute mirror and toothbrushes, Indian setting, nothing scary, all characters fully clothed or animal characters",
+ "fx": {
+  "grade": "#ffd27a",
+  "gradeA": 0.1,
+  "gradeMode": "soft-light",
+  "sat": 1.15,
+  "bright": 1.08,
+  "grain": 0,
+  "particles": "kidsemoji",
+  "text": "bouncy",
+  "fonts": [
+   "'Yatra One'",
+   "'Hind'"
+  ],
+  "acc": "#FF8A00",
+  "ink": "#FFFFFF",
+  "cut": 5
+ },
+ "cta": "गाना पसंद आया? कमेंट में बताओ 👇",
+ "theme": 2,
+ "category": "family",
+ "scenes": [],
+ "yt": {
+  "title": "चमकी का ब्रश गाना 🪥✨ | Hindi Kids Song | दाँत साफ़ रखो",
+  "tags": [
+   "hindi kids song",
+   "brush song hindi",
+   "brushing teeth song",
+   "hindi rhymes",
+   "bachon ke gaane",
+   "good habits song",
+   "nursery rhymes hindi",
+   "daant saaf song",
+   "learning song hindi",
+   "Chamki"
+  ],
+  "hashtags": [
+   "#KidsSong",
+   "#HindiRhymes",
+   "#BachonKeGaane",
+   "#NurseryRhymes"
+  ],
+  "playlist": "Kids Songs – Kya Scene Hai?",
+  "description": "चमकी के साथ गाओ और सीखो सही तरीके से ब्रश करना — सुबह और रात दोनों बार! 🪥✨\nबच्चों के लिए दाँतों की सफ़ाई का मज़ेदार गाना।\nआप दिन में कितनी बार ब्रश करते हो? कमेंट में लिखो 👇\n\nHindi kids song | Bachchon ke gaane | Original characters & song by Kya Scene Hai?"
+ },
+ "imgExplicit": true,
+ "style3d": true,
+ "madeForKids": true,
+ "animalCast": false,
+ "ytLane": "kids_song",
+ "seed": "sg_daant_brush"
+}

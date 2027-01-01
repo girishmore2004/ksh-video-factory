@@ -578,5 +578,12 @@
   "title": "🎬 Video 52: विभीषण",
   "vibe": "fast",
   "ai": true
+ },
+ {
+  "file": "k06.json",
+  "type": "song",
+  "title": "🧒 Kids song: Brush Karo Chamko",
+  "vibe": "normal",
+  "ai": true
  }
 ]

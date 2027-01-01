@@ -1,8 +1,10 @@
 sg_chuchu_rail
+sg_daant_brush
 sg_gappu_snan
 sg_ginti_bandar
 sg_rang_titli
 st_bholu_bandar
 st_chiku_titli
+st_gattu_ped
 st_moti_kutta
 st_raju_robot
