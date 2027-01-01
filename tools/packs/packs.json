@@ -4357,5 +4357,322 @@
    ],
    "desc": "विश्वकर्मा के पुत्र नल और उनके भाई नील — जिन्होंने वानर सेना के साथ सागर पर सेतु बनाया और राम की सेना लंका पहुँची।\nRam Setu story in Hindi, Ramayan.\nसेतु बनाने वालों को 'जय श्री राम' लिखो 👇"
   }
+ },
+ {
+  "id": "ahilyabai",
+  "subject": "Ahilyabai Holkar",
+  "wiki": "Ahilyabai_Holkar",
+  "legend": false,
+  "bpm": 128,
+  "caption": "majestic high-energy historical anthem, thundering dhol and nagada, temple bells, shehnai and tutari riffs, huge choir, powerful graceful female lead with clear Hindi diction, fast storytelling verses, emotional bridge, explosive devotional chorus",
+  "eraLook": "18th century Malwa: Maheshwar fort and stone ghats on the Narmada river, Indore Rajwada, Maratha soldiers in white angarkha and maroon pheta with swords and spears, saffron flags, temples with oil lamps; no guns in hands, no modern objects",
+  "hero": "Ahilyabai Holkar: Maratha queen, calm wise eyes, fully covered in a simple plain white nine-yard saree with the pallu over her head, rudraksha mala, holding a small Shivling in her palm, seated on a simple throne",
+  "heroName": "अहिल्याबाई होलकर",
+  "pov": "POV: पति, ससुर, बेटा सब गए… और रानी ने संभाला पूरा मालवा",
+  "cta": "लोकमाता अहिल्याबाई को प्रणाम लिखो 👇",
+  "hook": [
+   [
+    "अहिल्या! अहिल्या! लोकमाता अहिल्या!",
+    "Ahilya! Ahilya! Lokmata Ahilya!"
+   ],
+   [
+    "हाथ में शिवलिंग, दिल में प्रजा!",
+    "Haath mein Shivling, dil mein praja!"
+   ],
+   [
+    "मालवा की रानी, न्याय की धारा!",
+    "Malwa ki raani, nyaay ki dhaara!"
+   ],
+   [
+    "अहिल्या! अहिल्या! लोकमाता अहिल्या!",
+    "Ahilya! Ahilya! Lokmata Ahilya!"
+   ]
+  ],
+  "intro": [
+   [
+    "चौंडी गाँव में जन्मी, मानकोजी की बेटी प्यारी",
+    "Chaundi gaanv mein janmi, Mankoji ki beti pyaari"
+   ],
+   [
+    "मंदिर में मल्हारराव ने देखी, सेवा उसकी न्यारी",
+    "Mandir mein Malharrao ne dekhi, seva uski nyaari"
+   ]
+  ],
+  "v1": [
+   [
+    "सत्रह सौ तैंतीस आया, खंडेराव संग ब्याह हुआ",
+    "Satrah sau taintees aaya, Khanderao sang byaah hua"
+   ],
+   [
+    "कुम्हेर के घेरे में फिर, पति का साया स्याह हुआ",
+    "Kumher ke ghere mein phir, pati ka saaya syaah hua"
+   ],
+   [
+    "सती होने चली थी वो, ससुर ने रोका हाथ",
+    "Sati hone chali thi vo, sasur ne roka haath"
+   ],
+   [
+    "बोले जीना है तुझको, देना प्रजा का साथ",
+    "Bole jeena hai tujhko, dena praja ka saath"
+   ]
+  ],
+  "build": [
+   [
+    "ससुर गए, फिर बेटा गया, टूटा दुख का पहाड़",
+    "Sasur gaye, phir beta gaya, toota dukh ka pahaad"
+   ],
+   [
+    "फिर भी रानी उठ खड़ी हुई, बनके मालवा की आड़",
+    "Phir bhi raani uth khadi hui, banke Malwa ki aad"
+   ]
+  ],
+  "v2": [
+   [
+    "सत्रह सौ सड़सठ में रानी, बैठी होलकर गद्दी पर",
+    "Satrah sau sadsath mein raani, baithi Holkar gaddi par"
+   ],
+   [
+    "नर्मदा किनारे महेश्वर में, न्याय मिला हर दर पर",
+    "Narmada kinaare Maheshwar mein, nyaay mila har dar par"
+   ],
+   [
+    "काशी विश्वनाथ फिर बनवाया, सत्रह सौ अस्सी साल",
+    "Kashi Vishwanath phir banvaaya, satrah sau assi saal"
+   ],
+   [
+    "घाट, मंदिर, धर्मशालाएँ, पूरे भारत में कमाल",
+    "Ghaat, mandir, dharmshaalaayen, poore Bharat mein kamaal"
+   ]
+  ],
+  "bridge": [
+   [
+    "अट्ठाईस बरस का सुशासन, दुनिया ने भी माना",
+    "Atthaais baras ka sushaasan, duniya ne bhi maana"
+   ],
+   [
+    "लोकमाता अहिल्या को, आज भी सबने जाना",
+    "Lokmata Ahilya ko, aaj bhi sabne jaana"
+   ]
+  ],
+  "scenes": [
+   "a small Maharashtra village temple at dawn, a young girl in a fully covering simple saree offering water to a Shivling, a Maratha chief on horseback watching kindly from the gate",
+   "a traditional Maratha royal wedding in 1733 with a young bride fully covered in a saree and veil and a young groom in a white angarkha and turban, marigold garlands, oil lamps, family blessing",
+   "a somber Maratha army camp near a fort at dusk, saffron flags lowered, soldiers bowing their heads in grief, no violence shown",
+   "an old Maratha chief in a turban gently holding up his hand before a grieving young widow in a white saree with pallu over head, pleading with her to live, oil lamp light",
+   "heroic shot of Ahilyabai Holkar in a white saree with pallu over head seated on a simple throne in the Maheshwar fort hall, ministers and commoners waiting to be heard, morning light",
+   "Ahilyabai Holkar standing on the stone ghats of Maheshwar on the Narmada river at sunrise, boats, temples and the fort behind her, calm powerful mood",
+   "the Kashi Vishwanath temple in Varanasi being rebuilt in the 18th century, workers carving stone, the Ganga ghats in the background, golden light",
+   "Ahilyabai Holkar with a Shivling in her palm on the fort ramparts at sunset, thousands of oil lamps lit along the Narmada ghats below, legacy mood"
+  ],
+  "sceneTitles": [
+   "चौंडी की बेटी",
+   "1733 का ब्याह",
+   "कुम्हेर का दुख",
+   "जीने का वचन",
+   "महेश्वर दरबार",
+   "नर्मदा के घाट",
+   "काशी विश्वनाथ",
+   "लोकमाता"
+  ],
+  "facts": {
+   "confirmed": [
+    "जन्म 31 मई 1725, चौंडी (अहिल्यानगर, महाराष्ट्र); पिता मानकोजी शिंदे, गाँव के पाटिल",
+    "मल्हारराव होलकर ने मंदिर में देखा; 1733 में खंडेराव से विवाह",
+    "1754 में कुम्हेर के घेरे में खंडेराव का निधन; सती होना चाहा, मल्हारराव ने रोका",
+    "1766 में मल्हारराव, 1767 में बेटे मालेराव का निधन; दिसंबर 1767 से शासक",
+    "महेश्वर को राजधानी बनाया; तुकोजी होलकर सेनापति",
+    "1780 में काशी विश्वनाथ मंदिर बनवाया; देश भर में मंदिर, घाट, धर्मशालाएँ",
+    "निधन 13 अगस्त 1795, इंदौर; 'लोकमाता', जॉन की ने 'Philosopher Queen' कहा"
+   ],
+   "legends": [],
+   "avoid": [
+    "किसी समुदाय या धर्म के प्रति नफ़रत",
+    "हिंसा का विवरण",
+    "सती प्रथा का महिमामंडन"
+   ]
+  },
+  "yt": {
+   "title": "अहिल्याबाई होलकर: सती नहीं, सेवा चुनी — लोकमाता रानी 🔱🙏 | Itihaas",
+   "tags": [
+    "Ahilyabai Holkar",
+    "Ahilyabai",
+    "Lokmata Ahilyabai",
+    "Ahilyabai Holkar history in hindi",
+    "Maheshwar",
+    "Holkar history",
+    "Maratha queen",
+    "itihaas shorts",
+    "history song hindi",
+    "epic song hindi"
+   ],
+   "hashtags": [
+    "#shorts",
+    "#Ahilyabai",
+    "#AhilyabaiHolkar",
+    "#Lokmata",
+    "#Itihaas",
+    "#EpicSong"
+   ],
+   "desc": "अहिल्याबाई होलकर — पति, ससुर और बेटे को खोकर भी 1767 से 1795 तक मालवा पर न्याय से राज किया, महेश्वर को राजधानी बनाया और काशी विश्वनाथ समेत देश भर में मंदिर व घाट बनवाए।\nAhilyabai Holkar history in Hindi.\nलोकमाता अहिल्याबाई को प्रणाम लिखो 👇"
+  }
+ },
+ {
+  "id": "ram",
+  "subject": "Shri Ram",
+  "wiki": "Rama",
+  "legend": true,
+  "bpm": 124,
+  "caption": "devotional high-energy mythological epic anthem, thundering war drums and nagada, conch shells, temple bells, sitar and brass riffs, huge choir chanting, powerful male lead with clear Hindi diction, fast storytelling verses, emotional bridge, explosive stadium chorus",
+  "eraLook": "ancient Indian epic era: golden palaces of Ayodhya, Janakpur court, forests of Panchavati, the ocean shore and the stone bridge to Lanka, bows and arrows, golden ornaments, saffron flags, no turbans, no guns, no modern objects",
+  "hero": "Shri Ram: young prince with serene dusky blue skin, calm compassionate eyes, golden crown, yellow silk dhoti and angavastram, tilak on forehead, a great bow on his shoulder and a quiver of arrows",
+  "heroName": "श्री राम",
+  "pov": "POV: कल राजा बनना था… और आज चौदह बरस का वनवास",
+  "cta": "'जय श्री राम' लिखो 👇",
+  "hook": [
+   [
+    "जय श्री राम! जय श्री राम!",
+    "Jai Shri Ram! Jai Shri Ram!"
+   ],
+   [
+    "वचन निभाया, राज ठुकराया!",
+    "Vachan nibhaaya, raaj thukraaya!"
+   ],
+   [
+    "धनुष उठाया, धर्म बचाया!",
+    "Dhanush uthaaya, dharm bachaaya!"
+   ],
+   [
+    "जय श्री राम! जय श्री राम!",
+    "Jai Shri Ram! Jai Shri Ram!"
+   ]
+  ],
+  "intro": [
+   [
+    "अयोध्या में दशरथ के घर, जन्मे राम दुलारे",
+    "Ayodhya mein Dashrath ke ghar, janme Ram dulaare"
+   ],
+   [
+    "कौशल्या की आँखों के तारे, सबके प्राण पियारे",
+    "Kaushalya ki aankhon ke taare, sabke praan piyaare"
+   ]
+  ],
+  "v1": [
+   [
+    "जनकपुरी में शिव का धनुष, राम ने जब उठाया",
+    "Janakpuri mein Shiv ka dhanush, Ram ne jab uthaaya"
+   ],
+   [
+    "टूटा धनुष, गूँजा जग, सीता ने वर पाया",
+    "Toota dhanush, goonja jag, Sita ne var paaya"
+   ],
+   [
+    "राज तिलक की घड़ी आई, कैकेयी ने माँगे वर",
+    "Raaj tilak ki ghadi aayi, Kaikeyi ne maange var"
+   ],
+   [
+    "चौदह बरस का वनवास, राम चले मुस्काकर",
+    "Chaudah baras ka vanvaas, Ram chale muskaakar"
+   ]
+  ],
+  "build": [
+   [
+    "सीता-लक्ष्मण साथ चले, छोड़ा महल का सुख",
+    "Sita-Lakshman saath chale, chhoda mahal ka sukh"
+   ],
+   [
+    "पिता के वचन की ख़ातिर, हँसकर झेला दुख",
+    "Pita ke vachan ki khaatir, hanskar jhela dukh"
+   ]
+  ],
+  "v2": [
+   [
+    "पंचवटी से सीता हर ली, रावण ने छल से",
+    "Panchvati se Sita har li, Raavan ne chhal se"
+   ],
+   [
+    "हनुमान-सुग्रीव संग आए, वानर दल के बल से",
+    "Hanuman-Sugreev sang aaye, vaanar dal ke bal se"
+   ],
+   [
+    "सागर पे बाँधा सेतु, लंका में हुआ रण",
+    "Saagar pe baandha setu, Lanka mein hua ran"
+   ],
+   [
+    "धर्म की जीत हुई, अयोध्या लौटे रघुनंदन",
+    "Dharm ki jeet hui, Ayodhya laute Raghunandan"
+   ]
+  ],
+  "bridge": [
+   [
+    "मर्यादा पुरुषोत्तम वो, सच का दिया संदेश",
+    "Maryaada Purushottam vo, sach ka diya sandesh"
+   ],
+   [
+    "दीपों से जगमग हुआ, उस दिन सारा देश",
+    "Deepon se jagmag hua, us din saara desh"
+   ]
+  ],
+  "scenes": [
+   "the golden city of Ayodhya on the Sarayu river at sunrise, palace domes and saffron flags, a royal mother holding a glowing baby prince, joyful crowds",
+   "young Ram lifting and breaking the giant bow of Shiva in King Janaka's court, sparks of light, princess Sita fully covered in a red saree holding a flower garland, awestruck court",
+   "King Dashrath sitting heartbroken on his throne while a queen in a fully covering saree stands with arms folded, ministers shocked, dim palace light",
+   "Ram, Sita fully covered in a simple saffron saree and Lakshman in simple bark-cloth robes walking out of the Ayodhya gate into the forest, crying citizens, Ram smiling calmly",
+   "a peaceful forest hut at Panchavati with Sita fully covered in a saree, a golden deer in the trees, ominous clouds gathering, no violence shown",
+   "Ram meeting Hanuman and the vanara king Sugriva on a rocky mountain, a huge vanara army behind them, golden light, friendship",
+   "heroic wide shot of the vanara army building a stone bridge across the ocean toward Lanka, floating stones marked with Ram's name, Ram watching with his bow, dramatic sky",
+   "Ram, Sita and Lakshman returning to Ayodhya in a flying chariot at night, the whole city lit with thousands of oil lamps, people celebrating"
+  ],
+  "sceneTitles": [
+   "अयोध्या के राम",
+   "शिव धनुष",
+   "कैकेयी के वर",
+   "वनवास",
+   "पंचवटी",
+   "हनुमान से मिलन",
+   "राम सेतु",
+   "दीपों की रात"
+  ],
+  "facts": {
+   "confirmed": [
+    "रामायण (वाल्मीकि): राम, अयोध्या के राजा दशरथ और कौशल्या के पुत्र",
+    "जनक की सभा में शिव धनुष तोड़कर सीता से विवाह",
+    "कैकेयी के दो वरों से चौदह वर्ष का वनवास; सीता-लक्ष्मण साथ गए",
+    "रावण ने पंचवटी से सीता का हरण किया; हनुमान-सुग्रीव से मित्रता",
+    "वानर सेना ने समुद्र पर सेतु बनाया; लंका युद्ध में रावण पराजित, अयोध्या वापसी"
+   ],
+   "legends": [
+    "अयोध्या वापसी पर दीप जलाने का प्रसंग — दीपावली की परंपरा",
+    "तैरते पत्थरों पर राम नाम — कथा परंपरा"
+   ],
+   "avoid": [
+    "महाकाव्य को इतिहास बताना",
+    "किसी समुदाय के प्रति नफ़रत",
+    "हिंसा का विवरण"
+   ]
+  },
+  "yt": {
+   "title": "श्री राम: एक वचन के लिए छोड़ा राजपाट 🏹🚩 | Ramayan Song",
+   "tags": [
+    "Shri Ram",
+    "Ram",
+    "Ram story in hindi",
+    "Ramayan",
+    "Ram vanvas",
+    "Ram setu",
+    "Ramayan shorts",
+    "bhakti song hindi",
+    "Jai Shri Ram song",
+    "epic song hindi"
+   ],
+   "hashtags": [
+    "#shorts",
+    "#JaiShriRam",
+    "#Ramayan",
+    "#ShriRam",
+    "#Bhakti",
+    "#EpicSong"
+   ],
+   "desc": "श्री राम — पिता के वचन के लिए राजतिलक छोड़ चौदह बरस के वनवास पर गए, सेतु बाँधकर लंका पहुँचे और धर्म की जीत के बाद अयोध्या लौटे।\nRam story in Hindi, Ramayan.\n'जय श्री राम' लिखो 👇"
+  }
  }
 ]
