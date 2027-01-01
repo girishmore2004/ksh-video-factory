@@ -242,5 +242,10 @@
  "madeForKids": true,
  "animalCast": false,
  "ytLane": "kids_song",
- "seed": "sg_daant_brush"
+ "seed": "sg_daant_brush",
+ "clipFrames": {
+  "1": 86,
+  "4": 86
+ },
+ "clipDir": "k06"
 }
