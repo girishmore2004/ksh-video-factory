@@ -255,8 +255,19 @@
    "#EpicSong"
   ],
   "playlist": "Itihaas Ke Yodha",
-  "description": "महारानी ताराबाई — पति के जाने के बाद छोटे बेटे के लिए स्वराज संभाला और 1700 से 1707 तक औरंगज़ेब की फ़ौज के सामने मराठों का नेतृत्व किया।\nMaharani Tarabai history in Hindi.\nमराठों की रानी को सलाम लिखो 👇\n\n📜 Historical note: ये इतिहास पर आधारित रचनात्मक प्रस्तुति है; लोककथाएँ 'कहते हैं' से अलग बताई गई हैं। Source: Wikipedia – Tarabai\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
+  "description": "महारानी ताराबाई — पति के जाने के बाद छोटे बेटे के लिए स्वराज संभाला और 1700 से 1707 तक औरंगज़ेब की फ़ौज के सामने मराठों का नेतृत्व किया।\nMaharani Tarabai history in Hindi.\nमराठों की रानी को सलाम लिखो 👇\n\n📜 Historical note: ये इतिहास पर आधारित रचनात्मक प्रस्तुति है; लोककथाएँ 'कहते हैं' से अलग बताई गई हैं। Source: Wikipedia – Tarabai\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original).\n\n🖼 Asli smarak/chitra: Maharani Tarabai of Karvir.jpg — M. V. Dhurandhar · Public domain · Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Maharani_Tarabai_of_Karvir.jpg"
  },
  "imgExplicit": true,
- "packId": "tarabai"
+ "packId": "tarabai",
+ "clipFrames": {
+  "0": 86,
+  "5": 86
+ },
+ "clipDir": "v055",
+ "refCard": {
+  "img": "content/img/v055/ref.jpg",
+  "credit": "M. V. Dhurandhar · Public domain · Wikimedia Commons",
+  "title": "Maharani Tarabai — ऐतिहासिक चित्र",
+  "source": "https://commons.wikimedia.org/wiki/File:Maharani_Tarabai_of_Karvir.jpg"
+ }
 }
