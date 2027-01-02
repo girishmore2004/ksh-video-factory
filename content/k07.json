@@ -242,5 +242,10 @@
  "madeForKids": true,
  "animalCast": true,
  "ytLane": "kids_song",
- "seed": "sg_subah_suraj"
+ "seed": "sg_subah_suraj",
+ "clipFrames": {
+  "2": 86,
+  "6": 86
+ },
+ "clipDir": "k07"
 }
