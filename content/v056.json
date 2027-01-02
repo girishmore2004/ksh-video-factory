@@ -1,0 +1,262 @@
+{
+ "title": "🎬 Video 56: Nal-Neel ka Ram Setu",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "male",
+ "fileName": "video-056-nal-neel-aur-ram-setu-itihaas",
+ "songTitle": "नल-नील",
+ "songEn": "Nal-Neel ka Ram Setu",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 130,
+ "key": "D minor",
+ "duration": 105,
+ "lang": "hi",
+ "vibe": "fast",
+ "genre": "itihaas",
+ "caption": "high-energy mythological epic anthem, thundering war drums and nagada, conch shells, ocean waves, sitar and brass riffs, huge male choir, powerful roaring male lead with clear Hindi diction, fast storytelling verses, emotional bridge, explosive stadium chorus",
+ "captionFull": true,
+ "lyrics": "[Chorus - anthemic]\nनल-नील! नल-नील! सेतु बना!\nपत्थर तैरे, सागर झुका!\n\n[Intro - spoken]\nविश्वकर्मा के बेटे नल, वानर सेना के वीर\nभाई नील साथ खड़ा, दोनों थे बड़े धीर\n\n[Verse - storytelling]\nसागर तट पे राम खड़े, सामने गहरा नीर\nउस पार थी सीता माँ, कैसे पहुँचे वीर\nवरुण देव प्रकट हुए, बोले सुनो रघुराज\nनल बनाएगा सेतु, यही है उसका काज\n\n[Build - building energy]\nपेड़ उखाड़े, चट्टानें लाईं, वानर दौड़े सारे\nनल ने जोड़ा पत्थर-पत्थर, सागर के किनारे\n\n[Chorus - anthemic]\nनल-नील! नल-नील! सेतु बना!\nपत्थर तैरे, सागर झुका!\nराम नाम से रस्ता बना!\nनल-नील! नल-नील! सेतु बना!\n\n[Verse - storytelling]\nदस योजन का पुल बना, बस पाँच दिनों में\nलोक-कथा कहती है, राम लिखा पत्थरों में\nराम नाम से तैर गए, भारी-भारी पत्थर\nसेना चली लंका को, गूँजा हर इक अंबर\n\n[Bridge - powerful belting]\nमेहनत और भक्ति मिलें, तो सागर भी झुक जाए\nनल-नील का सेतु आज भी, राम कथा सुनाए\n\n[Chorus - anthemic]\nनल-नील! नल-नील! सेतु बना!\nपत्थर तैरे, सागर झुका!\nराम नाम से रस्ता बना!\nनल-नील! नल-नील! सेतु बना!",
+ "lines": [
+  {
+   "hi": "नल-नील! नल-नील! सेतु बना!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Nal-Neel! Nal-Neel! Setu bana!"
+  },
+  {
+   "hi": "पत्थर तैरे, सागर झुका!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Patthar taire, saagar jhuka!"
+  },
+  {
+   "hi": "विश्वकर्मा के बेटे नल, वानर सेना के वीर",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Vishvakarma ke bete Nal, vaanar sena ke veer"
+  },
+  {
+   "hi": "भाई नील साथ खड़ा, दोनों थे बड़े धीर",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Bhai Neel saath khada, dono the bade dheer"
+  },
+  {
+   "hi": "सागर तट पे राम खड़े, सामने गहरा नीर",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Saagar tat pe Ram khade, saamne gehra neer"
+  },
+  {
+   "hi": "उस पार थी सीता माँ, कैसे पहुँचे वीर",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Us paar thi Sita Maa, kaise pahunche veer"
+  },
+  {
+   "hi": "वरुण देव प्रकट हुए, बोले सुनो रघुराज",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Varun Dev prakat hue, bole suno Raghuraj"
+  },
+  {
+   "hi": "नल बनाएगा सेतु, यही है उसका काज",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Nal banaayega setu, yahi hai uska kaaj"
+  },
+  {
+   "hi": "पेड़ उखाड़े, चट्टानें लाईं, वानर दौड़े सारे",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Ped ukhaade, chattaanen laayin, vaanar daude saare"
+  },
+  {
+   "hi": "नल ने जोड़ा पत्थर-पत्थर, सागर के किनारे",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Nal ne joda patthar-patthar, saagar ke kinaare"
+  },
+  {
+   "hi": "नल-नील! नल-नील! सेतु बना!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Nal-Neel! Nal-Neel! Setu bana!"
+  },
+  {
+   "hi": "पत्थर तैरे, सागर झुका!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Patthar taire, saagar jhuka!"
+  },
+  {
+   "hi": "राम नाम से रस्ता बना!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Ram naam se rasta bana!"
+  },
+  {
+   "hi": "नल-नील! नल-नील! सेतु बना!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Nal-Neel! Nal-Neel! Setu bana!"
+  },
+  {
+   "hi": "दस योजन का पुल बना, बस पाँच दिनों में",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Das yojan ka pul bana, bas paanch dinon mein"
+  },
+  {
+   "hi": "लोक-कथा कहती है, राम लिखा पत्थरों में",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Lok-katha kehti hai, Ram likha pattharon mein"
+  },
+  {
+   "hi": "राम नाम से तैर गए, भारी-भारी पत्थर",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Ram naam se tair gaye, bhaari-bhaari patthar"
+  },
+  {
+   "hi": "सेना चली लंका को, गूँजा हर इक अंबर",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Sena chali Lanka ko, goonja har ik ambar"
+  },
+  {
+   "hi": "मेहनत और भक्ति मिलें, तो सागर भी झुक जाए",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Mehnat aur bhakti milen, to saagar bhi jhuk jaaye"
+  },
+  {
+   "hi": "नल-नील का सेतु आज भी, राम कथा सुनाए",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Nal-Neel ka setu aaj bhi, Ram katha sunaaye"
+  },
+  {
+   "hi": "नल-नील! नल-नील! सेतु बना!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Nal-Neel! Nal-Neel! Setu bana!"
+  },
+  {
+   "hi": "पत्थर तैरे, सागर झुका!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Patthar taire, saagar jhuka!"
+  },
+  {
+   "hi": "राम नाम से रस्ता बना!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Ram naam se rasta bana!"
+  },
+  {
+   "hi": "नल-नील! नल-नील! सेतु बना!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Nal-Neel! Nal-Neel! Setu bana!"
+  }
+ ],
+ "hl": "नल-नील",
+ "pov": "POV: सामने अथाह सागर, उस पार लंका, और सिर्फ़ 5 दिन",
+ "img": [
+  "commons:two young vanara brothers Nal and Neel with golden-brown fur standing proudly among the vanara army on a forest hill, divine architect's glow behind them",
+  "commons:Shri Ram in simple saffron dhoti with bow standing on the sea shore at Rameswaram looking at the endless ocean, Lakshman and vanaras behind, dusk",
+  "commons:the ocean god Varuna rising from the waves with folded hands before Shri Ram on the shore, glowing blue water, majestic",
+  "commons:hundreds of vanaras carrying tree trunks and giant boulders down to the beach, Nal directing them with raised hand, busy morning",
+  "commons:heroic low-angle shot of Nal placing a giant stone into the sea, the bridge stretching toward the horizon, waves crashing, sunrise",
+  "commons:close-up of large stones floating on blue water with the word Ram written in glowing light, soft divine rays",
+  "file:content/img/v056/6.jpg",
+  "commons:Shri Ram blessing Nal and Neel on the finished bridge at sunset, vanaras cheering, legacy mood"
+ ],
+ "hero": "Nal: strong young vanara engineer with golden-brown fur, wise focused eyes, simple saffron dhoti, rudraksha beads, carrying a giant stone on his shoulder, standing on the sea shore",
+ "heroName": "नल-नील",
+ "depictSymbols": false,
+ "eraLook": "ancient Indian epic era: southern sea shore at Rameswaram, vast blue ocean, forest of palm and sal trees, vanara warriors, bows and arrows, simple dhoti and bark-cloth, golden Lanka on the far horizon; no turbans, no guns, no modern objects",
+ "facts": {
+  "subject": "Nal-Neel aur Ram Setu",
+  "mode": "epic",
+  "source": "https://en.wikipedia.org/wiki/Nala_(Ramayana)",
+  "confirmed": [
+   "वाल्मीकि रामायण: नल, विश्वकर्मा के पुत्र, वानर सेना में",
+   "समुद्र देवता (वरुण) ने सुझाया कि नल सेतु बनाए",
+   "वानरों ने पेड़ और चट्टानें लाकर सागर में डालीं",
+   "दस योजन लंबा सेतु पाँच दिन में बना",
+   "रामचरितमानस में नल और नील दोनों को श्रेय"
+  ],
+  "legends": [
+   "पत्थरों पर राम नाम लिखने से तैरना — बाद की कथाएँ और लोक-परंपरा",
+   "नल-नील को ऋषियों का वरदान कि उनके फेंके पत्थर नहीं डूबेंगे — लोक-कथा"
+  ],
+  "avoid": [
+   "महाकाव्य को इतिहास या विज्ञान बताना",
+   "राम सेतु पर विवाद"
+  ]
+ },
+ "sceneTitles": [
+  "विश्वकर्मा के बेटे",
+  "सागर तट",
+  "वरुण देव",
+  "वानर सेना",
+  "पहला पत्थर",
+  "तैरते पत्थर",
+  "लंका की ओर",
+  "राम का आशीर्वाद"
+ ],
+ "imgLook": "epic ancient Indian battlefield and royal forts, painterly cinematic realism, dust storms, burning torches, golden hour and fire glow, armour, chariots, flags, low-angle heroic framing, dramatic clouds",
+ "fx": {
+  "grade": "#ff6a00",
+  "gradeA": 0.22,
+  "gradeMode": "color",
+  "sat": 0.9,
+  "bright": 0.9,
+  "grain": 0.12,
+  "chroma": true,
+  "particles": "embers",
+  "text": "slam",
+  "fonts": [
+   "'Rozha One'",
+   "'Khand'"
+  ],
+  "acc": "#FF8A00",
+  "ink": "#FFF3DC",
+  "cut": 4,
+  "punch": 0.06
+ },
+ "cta": "सेतु बनाने वालों को 'जय श्री राम' लिखो 👇",
+ "theme": 2,
+ "category": "itihaas",
+ "scenes": [],
+ "yt": {
+  "title": "Nal-Neel ka Ram Setu: 5 दिन में सागर पर पुल 🌊🙏 | Ramayan Song",
+  "tags": [
+   "Nal Neel",
+   "Ram Setu",
+   "Nal Neel Ram Setu story",
+   "Ramayan shorts",
+   "Ram Setu story in hindi",
+   "floating stones Ram naam",
+   "Vishvakarma putra Nal",
+   "Ramayan story hindi",
+   "epic song hindi",
+   "mythology song hindi"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#RamSetu",
+   "#NalNeel",
+   "#Ramayan",
+   "#JaiShriRam",
+   "#EpicSong"
+  ],
+  "playlist": "Mahabharat & Ramayan Ki Kahaniyan",
+  "description": "विश्वकर्मा के पुत्र नल और उनके भाई नील — जिन्होंने वानर सेना के साथ सागर पर सेतु बनाया और राम की सेना लंका पहुँची।\nRam Setu story in Hindi, Ramayan.\nसेतु बनाने वालों को 'जय श्री राम' लिखो 👇\n\n📜 ये गाना महाकाव्य (रामायण) की कथा पर आधारित रचनात्मक प्रस्तुति है। Source: Wikipedia – Nala (Ramayana)\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
+ },
+ "imgExplicit": true,
+ "packId": "nala_nila"
+}

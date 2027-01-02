@@ -606,5 +606,19 @@
   "title": "🧒 Kids song: Suraj Dada Utho",
   "vibe": "normal",
   "ai": true
+ },
+ {
+  "file": "v055.json",
+  "type": "song",
+  "title": "🎬 Video 55: Maharani Tarabai",
+  "vibe": "fast",
+  "ai": true
+ },
+ {
+  "file": "v056.json",
+  "type": "song",
+  "title": "🎬 Video 56: Nal-Neel ka Ram Setu",
+  "vibe": "fast",
+  "ai": true
  }
 ]

@@ -1,0 +1,262 @@
+{
+ "title": "🎬 Video 55: Maharani Tarabai",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "female",
+ "fileName": "video-055-maharani-tarabai-itihaas",
+ "songTitle": "महारानी ताराबाई",
+ "songEn": "Maharani Tarabai",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 134,
+ "key": "D minor",
+ "duration": 105,
+ "lang": "hi",
+ "vibe": "fast",
+ "genre": "itihaas",
+ "caption": "high-energy historical war anthem, thundering dhol and nagada, tutari horns, shehnai riffs, huge choir, powerful fierce female lead with clear Hindi diction, fast powada-style storytelling verses, emotional bridge, explosive chorus",
+ "captionFull": true,
+ "lyrics": "[Chorus - anthemic]\nताराराणी! ताराराणी!\nघोड़े पे रानी, हाथ में तलवार!\n\n[Intro - spoken]\nहंबीरराव की बेटी थी, सातारा में जन्मी वीर\nबचपन से सीखी उसने, घोड़ा, भाला और तीर\n\n[Verse - storytelling]\nसत्रह सौ में राजाराम, छोड़ गए संसार\nबेटा था बस छोटा सा, सिर पे था सब भार\nऔरंगज़ेब की फ़ौज खड़ी, दक्खन था घेरे में\nरानी बोली संधि नहीं, लड़ेंगे हर डेरे में\n\n[Build - building energy]\nखुद चलाया रण सारा, खुद ही दी ललकार\nनर्मदा के पार गए, मराठों के सरदार\n\n[Chorus - anthemic]\nताराराणी! ताराराणी!\nघोड़े पे रानी, हाथ में तलवार!\nझुकी नहीं, रुकी नहीं!\nताराराणी! ताराराणी!\n\n[Verse - storytelling]\nमालवा में धावा बोला, गुजरात तक पहुँची आँच\nदुश्मन ने घेरा एक बार, फिर भी निकली साँच\nसात बरस लड़ती रही, थका नहीं स्वराज\nसत्रह सौ सात आया, बचा रहा वो राज\n\n[Bridge - powerful belting]\nइतिहास ने लिखा साफ़, रानी थी असली शक्ति\nताराराणी के नाम में, बसती है देशभक्ति\n\n[Chorus - anthemic]\nताराराणी! ताराराणी!\nघोड़े पे रानी, हाथ में तलवार!\nझुकी नहीं, रुकी नहीं!\nताराराणी! ताराराणी!",
+ "lines": [
+  {
+   "hi": "ताराराणी! ताराराणी!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Taaraaraani! Taaraaraani!"
+  },
+  {
+   "hi": "घोड़े पे रानी, हाथ में तलवार!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Ghode pe raani, haath mein talwaar!"
+  },
+  {
+   "hi": "हंबीरराव की बेटी थी, सातारा में जन्मी वीर",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Hambirrao ki beti thi, Satara mein janmi veer"
+  },
+  {
+   "hi": "बचपन से सीखी उसने, घोड़ा, भाला और तीर",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Bachpan se seekhi usne, ghoda, bhaala aur teer"
+  },
+  {
+   "hi": "सत्रह सौ में राजाराम, छोड़ गए संसार",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Satrah sau mein Rajaram, chhod gaye sansaar"
+  },
+  {
+   "hi": "बेटा था बस छोटा सा, सिर पे था सब भार",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Beta tha bas chhota sa, sir pe tha sab bhaar"
+  },
+  {
+   "hi": "औरंगज़ेब की फ़ौज खड़ी, दक्खन था घेरे में",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Aurangzeb ki fauj khadi, Dakkhan tha ghere mein"
+  },
+  {
+   "hi": "रानी बोली संधि नहीं, लड़ेंगे हर डेरे में",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Raani boli sandhi nahin, ladenge har dere mein"
+  },
+  {
+   "hi": "खुद चलाया रण सारा, खुद ही दी ललकार",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Khud chalaaya ran saara, khud hi di lalkaar"
+  },
+  {
+   "hi": "नर्मदा के पार गए, मराठों के सरदार",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Narmada ke paar gaye, Marathon ke sardaar"
+  },
+  {
+   "hi": "ताराराणी! ताराराणी!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Taaraaraani! Taaraaraani!"
+  },
+  {
+   "hi": "घोड़े पे रानी, हाथ में तलवार!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Ghode pe raani, haath mein talwaar!"
+  },
+  {
+   "hi": "झुकी नहीं, रुकी नहीं!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Jhuki nahin, ruki nahin!"
+  },
+  {
+   "hi": "ताराराणी! ताराराणी!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Taaraaraani! Taaraaraani!"
+  },
+  {
+   "hi": "मालवा में धावा बोला, गुजरात तक पहुँची आँच",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Malwa mein dhaava bola, Gujarat tak pahunchi aanch"
+  },
+  {
+   "hi": "दुश्मन ने घेरा एक बार, फिर भी निकली साँच",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Dushman ne ghera ek baar, phir bhi nikli saanch"
+  },
+  {
+   "hi": "सात बरस लड़ती रही, थका नहीं स्वराज",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Saat baras ladti rahi, thaka nahin Swaraj"
+  },
+  {
+   "hi": "सत्रह सौ सात आया, बचा रहा वो राज",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Satrah sau saat aaya, bacha raha vo raaj"
+  },
+  {
+   "hi": "इतिहास ने लिखा साफ़, रानी थी असली शक्ति",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Itihaas ne likha saaf, raani thi asli shakti"
+  },
+  {
+   "hi": "ताराराणी के नाम में, बसती है देशभक्ति",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Taaraaraani ke naam mein, basti hai deshbhakti"
+  },
+  {
+   "hi": "ताराराणी! ताराराणी!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Taaraaraani! Taaraaraani!"
+  },
+  {
+   "hi": "घोड़े पे रानी, हाथ में तलवार!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Ghode pe raani, haath mein talwaar!"
+  },
+  {
+   "hi": "झुकी नहीं, रुकी नहीं!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Jhuki nahin, ruki nahin!"
+  },
+  {
+   "hi": "ताराराणी! ताराराणी!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Taaraaraani! Taaraaraani!"
+  }
+ ],
+ "hl": "महारानी",
+ "pov": "POV: पति गए, बेटा छोटा, और सामने औरंगज़ेब की पूरी फ़ौज",
+ "img": [
+  "file:content/img/v055/0.jpg",
+  "file:content/img/v055/1.jpg",
+  "file:content/img/v055/2.jpg",
+  "file:content/img/v055/3.jpg",
+  "file:content/img/v055/4.jpg",
+  "file:content/img/v055/5.jpg",
+  "file:content/img/v055/6.jpg",
+  "file:content/img/v055/7.jpg"
+ ],
+ "hero": "Maharani Tarabai: Maratha queen in her late 20s, determined fierce eyes, fully covered in a nine-yard saffron-and-maroon Paithani saree with the pallu over her head, gold nose ring, pearl necklace, sword in hand, riding a white horse",
+ "heroName": "महारानी ताराबाई",
+ "depictSymbols": false,
+ "eraLook": "around 1700 Maratha Deccan: Sahyadri hill forts, Satara and Panhala forts, Maratha warriors in white angarkha and saffron pheta, swords, spears and shields, saffron flags, horses; no guns in hands, no modern objects",
+ "facts": {
+  "subject": "Maharani Tarabai",
+  "mode": "history",
+  "source": "https://en.wikipedia.org/wiki/Tarabai",
+  "confirmed": [
+   "ताराबाई का जन्म 1675, सातारा; पिता सेनापति हंबीरराव मोहिते",
+   "मार्च 1700 में छत्रपति राजाराम का निधन; छोटे बेटे शिवाजी (द्वितीय) की रीजेंट बनीं",
+   "मुग़लों से संधि ठुकराई और युद्ध की कमान खुद संभाली",
+   "1705 तक मराठे नर्मदा पार कर मालवा और गुजरात तक पहुँचे",
+   "1706 में मुग़लों ने 4 दिन घेरे रखा, मराठा हमले के बाद निकल गईं",
+   "1707 में औरंगज़ेब की मृत्यु; बाद में कोल्हापुर गादी की स्थापना; निधन 1761, सातारा",
+   "इतिहासकार जदुनाथ सरकार: महाराष्ट्र की सर्वोच्च मार्गदर्शक शक्ति रानी ताराबाई थीं"
+  ],
+  "legends": [],
+  "avoid": [
+   "किसी समुदाय के प्रति नफ़रत",
+   "शाहू या घरेलू विवादों पर अपमान",
+   "हिंसा का विवरण"
+  ]
+ },
+ "sceneTitles": [
+  "सेनापति की बेटी",
+  "1700 का दुख",
+  "घेरा",
+  "रणनीति",
+  "रानी की सवारी",
+  "मालवा तक",
+  "घेरे से निकली",
+  "ताराराणी"
+ ],
+ "imgLook": "epic ancient Indian battlefield and royal forts, painterly cinematic realism, dust storms, burning torches, golden hour and fire glow, armour, chariots, flags, low-angle heroic framing, dramatic clouds",
+ "fx": {
+  "grade": "#ff6a00",
+  "gradeA": 0.22,
+  "gradeMode": "color",
+  "sat": 0.9,
+  "bright": 0.9,
+  "grain": 0.12,
+  "chroma": true,
+  "particles": "embers",
+  "text": "slam",
+  "fonts": [
+   "'Rozha One'",
+   "'Khand'"
+  ],
+  "acc": "#FF8A00",
+  "ink": "#FFF3DC",
+  "cut": 4,
+  "punch": 0.06
+ },
+ "cta": "मराठों की रानी को सलाम लिखो 👇",
+ "theme": 2,
+ "category": "itihaas",
+ "scenes": [],
+ "yt": {
+  "title": "Maharani Tarabai: औरंगज़ेब के सामने डटी मराठा रानी 🔥⚔️ | Itihaas",
+  "tags": [
+   "Tarabai",
+   "Maharani Tarabai",
+   "Tararani",
+   "Tarabai history in hindi",
+   "Maratha queen",
+   "Maratha history",
+   "Aurangzeb Deccan war",
+   "itihaas shorts",
+   "history song hindi",
+   "epic song hindi"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#Tarabai",
+   "#Tararani",
+   "#Maratha",
+   "#Itihaas",
+   "#EpicSong"
+  ],
+  "playlist": "Itihaas Ke Yodha",
+  "description": "महारानी ताराबाई — पति के जाने के बाद छोटे बेटे के लिए स्वराज संभाला और 1700 से 1707 तक औरंगज़ेब की फ़ौज के सामने मराठों का नेतृत्व किया।\nMaharani Tarabai history in Hindi.\nमराठों की रानी को सलाम लिखो 👇\n\n📜 Historical note: ये इतिहास पर आधारित रचनात्मक प्रस्तुति है; लोककथाएँ 'कहते हैं' से अलग बताई गई हैं। Source: Wikipedia – Tarabai\n\nMusic & vocals: AI-generated. Lyrics: Kya Scene Hai? (original)."
+ },
+ "imgExplicit": true,
+ "packId": "tarabai"
+}
