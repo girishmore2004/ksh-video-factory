@@ -1,0 +1,48 @@
+{
+ "hook": [
+  ["चंदा मामा लोरी गाएँ!", "Chanda Mama lori gaayen!"],
+  ["तारे झिलमिल साथ निभाएँ!", "Taare jhilmil saath nibhaayen!"],
+  ["आँखें मूँदो, सपने आएँ!", "Aankhen moondo, sapne aayen!"],
+  ["चंदा मामा लोरी गाएँ!", "Chanda Mama lori gaayen!"]
+ ],
+ "intro": [
+  ["रात हुई गाँव में प्यारी, चुप हो गए सब घर", "Raat hui gaon mein pyaari, chup ho gaye sab ghar"],
+  ["चंदा मामा झाँक रहे हैं, नीले आसमाँ पर", "Chanda Mama jhaank rahe hain, neele aasmaan par"]
+ ],
+ "v1": [
+  ["गाय सो गई, बछड़ा सोया, सोई चिड़िया रानी", "Gaay so gayi, bachhda soya, soyi chidiya raani"],
+  ["पेड़ों ने भी पत्ते ओढ़े, सोया नदी का पानी", "Pedon ne bhi patte odhe, soya nadi ka paani"],
+  ["चंदा मामा धीरे बोले, तुम भी सो जाओ", "Chanda Mama dheere bole, tum bhi so jaao"],
+  ["मीठी-मीठी नींद के झूले, झूलो और मुस्काओ", "Meethi-meethi neend ke jhoole, jhoolo aur muskaao"]
+ ],
+ "build": [
+  ["धीरे-धीरे साँस लो, तकिया है नरम-नरम", "Dheere-dheere saans lo, takiya hai naram-naram"],
+  ["माँ की गोदी, प्यार की चादर, कितनी गरम-गरम", "Maa ki godi, pyaar ki chaadar, kitni garam-garam"]
+ ],
+ "v2": [
+  ["तारों की नाव में बैठो, चलो बादल पार", "Taaron ki naav mein baitho, chalo baadal paar"],
+  ["सपनों में खिलौने मिलेंगे, परियों का संसार", "Sapnon mein khilaune milenge, pariyon ka sansaar"],
+  ["जुगनू लाए नन्ही बत्ती, रस्ता करे उजाला", "Jugnu laaye nanhi batti, rasta kare ujaala"],
+  ["चंदा मामा पहरा देंगे, सारी रात निराला", "Chanda Mama pehra denge, saari raat niraala"]
+ ],
+ "bridge": [
+  ["जल्दी सोना, जल्दी उठना, बनोगे तुम बलवान", "Jaldi sona, jaldi uthna, banoge tum balwaan"],
+  ["सुबह सूरज फिर आएगा, लेकर नई मुस्कान", "Subah sooraj phir aayega, lekar nayi muskaan"]
+ ],
+ "shots": [
+  "a quiet village at night with small houses and warm lamp-lit windows, chanda the gentle smiling full moon rising over the rooftops, wide shot",
+  "chanda the smiling full moon peeking through soft clouds over a deep blue starry sky, sleepy eyes, gentle glow",
+  "a sleeping cow and calf in a cosy village shed and a tiny sparrow asleep in its nest, soft moonlight from chanda the moon",
+  "trees swaying gently and a calm river reflecting chanda the smiling moon, fireflies glowing, peaceful night",
+  "a cosy bedroom window with a soft pillow and blanket, chanda the moon smiling in through the window, warm and calm, no people",
+  "a little boat made of stars floating over fluffy clouds toward a dreamland of toys, chanda the moon watching kindly, magical",
+  "tiny fireflies carrying little lights along a path through the village, chanda the moon glowing above, dreamy",
+  "chanda the moon with closed sleepy eyes above the sleeping village, a soft sunrise glow beginning at the far horizon, calm"
+ ],
+ "sceneTitles": ["गाँव की रात", "चंदा मामा", "सब सो गए", "नदी सोई", "नरम तकिया", "तारों की नाव", "जुगनू की बत्ती", "मीठी नींद"],
+ "yt": {
+  "title": "चंदा मामा लोरी गाएँ 🌙✨ | Hindi Lori for Kids | सोने का गाना",
+  "desc": "चंदा मामा गाँव पर झाँकते हैं, तारे झिलमिलाते हैं, और सब प्यार से सो जाते हैं 🌙\nबच्चों के लिए मीठी हिंदी लोरी — जल्दी सोओ, जल्दी उठो!\nआप रात को कितने बजे सोते हो? कमेंट में बताओ 👇",
+  "tags": ["hindi lori", "chanda mama lori", "lullaby for kids hindi", "sone ka gaana", "hindi rhymes", "bachon ke gaane", "nursery rhymes hindi", "bedtime song hindi", "kids cartoon song", "chanda mama"]
+ }
+}
