@@ -1,0 +1,196 @@
+{
+ "title": "🧒 Kids story: Lalli Gaay aur Tooti Ghanti",
+ "fileName": "kids-story-07-lalli-gai",
+ "style": "kidsstory",
+ "genre": "family",
+ "category": "family",
+ "style3d": true,
+ "animalCast": true,
+ "hero": "a sweet white cow calf with brown spots and a small brass bell",
+ "heroName": "लल्ली",
+ "eraLook": "cute preschool 3D cartoon animation, Pixar-like rounded shapes, big expressive eyes, bright cheerful colours, soft cinematic lighting, depth of field, green farm with a cowshed and mustard fields, Indian setting, nothing scary, all characters fully clothed or animal characters",
+ "imgLook": "cute preschool 3D cartoon animation, Pixar-like rounded shapes, big expressive eyes, bright cheerful colours, soft cinematic lighting, depth of field, green farm with a cowshed and mustard fields, Indian setting, nothing scary, all characters fully clothed or animal characters",
+ "facts": {
+  "subject": "Lalli",
+  "mode": "fiction"
+ },
+ "img": [
+  "file:content/img/ks07/0.jpg",
+  "file:content/img/ks07/1.jpg",
+  "file:content/img/ks07/2.jpg",
+  "file:content/img/ks07/3.jpg",
+  "file:content/img/ks07/4.jpg",
+  "commons:lalli the cow calf and kalu the goat kid searching in the tall grass with noses down, kalu finding a tiny shiny bell clapper, happy surprise (lalli: a sweet white cow calf with brown spots and a small brass bell) (kalu: a playful black goat kid with tiny horns)",
+  "file:content/img/ks07/6.jpg",
+  "file:content/img/ks07/7.jpg"
+ ],
+ "story": [
+  {
+   "lines": [
+    [
+     "narrator",
+     "हरे-भरे खेत में रहती थी लल्ली बछिया… गले में छोटी सी पीतल की घंटी!",
+     "Hare-bhare khet mein rehti thi Lalli bachhiya… gale mein chhoti si peetal ki ghanti!"
+    ],
+    [
+     "lalli",
+     "टन-टन-टन! देखो, मेरी घंटी कितनी प्यारी बजती है!",
+     "Tan-tan-tan! Dekho, meri ghanti kitni pyaari bajti hai!"
+    ]
+   ],
+   "title": true
+  },
+  {
+   "lines": [
+    [
+     "narrator",
+     "एक दिन कालू बकरी का बच्चा उछलता-कूदता आया।",
+     "Ek din Kalu bakri ka bachcha uchhalta-koodta aaya."
+    ],
+    [
+     "kalu",
+     "में-में! लल्ली, चलो सरसों के खेत में भागम-भाग खेलें!",
+     "Mein-mein! Lalli, chalo sarson ke khet mein bhaagam-bhaag khelen!"
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     "narrator",
+     "दोनों दौड़े… और धप्प! लल्ली की घंटी पत्थर से टकराई।",
+     "Dono daude… aur dhapp! Lalli ki ghanti patthar se takraayi."
+    ],
+    [
+     "lalli",
+     "अरे! मेरी घंटी… अब ये बज ही नहीं रही! टूट गई!",
+     "Are! Meri ghanti… ab ye baj hi nahin rahi! Toot gayi!"
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     "narrator",
+     "लल्ली ज़ोर-ज़ोर से रोने लगी और पैर पटकने लगी।",
+     "Lalli zor-zor se rone lagi aur pair patakne lagi."
+    ],
+    [
+     "lalli",
+     "मुझे अभी के अभी नई घंटी चाहिए! अभी!",
+     "Mujhe abhi ke abhi nayi ghanti chahiye! Abhi!"
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     "kalu",
+     "रोने से घंटी नहीं जुड़ेगी, लल्ली। चलो, धीरे-धीरे सोचें।",
+     "Rone se ghanti nahin judegi, Lalli. Chalo, dheere-dheere sochen."
+    ],
+    [
+     "narrator",
+     "लल्ली ने लंबी साँस ली… एक, दो, तीन… और चुप हो गई।",
+     "Lalli ne lambi saans li… ek, do, teen… aur chup ho gayi."
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     "narrator",
+     "दोनों ने घास में ढूँढा, ढूँढा… और मिल गया घंटी का छोटा सा लटकन!",
+     "Dono ne ghaas mein dhoondha, dhoondha… aur mil gaya ghanti ka chhota sa latkan!"
+    ],
+    [
+     "kalu",
+     "ये रहा! इसी के बिना घंटी चुप थी!",
+     "Ye raha! Isi ke bina ghanti chup thi!"
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     "narrator",
+     "लल्ली ने धीरे से, आराम से लटकन वापस लगाया… और…",
+     "Lalli ne dheere se, aaraam se latkan vaapas lagaaya… aur…"
+    ],
+    [
+     "lalli",
+     "टन-टन-टन! मेरी घंटी फिर से गा रही है!",
+     "Tan-tan-tan! Meri ghanti phir se ga rahi hai!"
+    ]
+   ]
+  },
+  {
+   "lines": [
+    [
+     "lalli",
+     "रोने से कुछ नहीं हुआ, धीरज से सब ठीक हो गया। थैंक यू कालू!",
+     "Rone se kuchh nahin hua, dheeraj se sab theek ho gaya. Thank you Kalu!"
+    ],
+    [
+     "kalu",
+     "में-में! दोस्त इसीलिए तो होते हैं!",
+     "Mein-mein! Dost isiliye to hote hain!"
+    ],
+    [
+     "narrator",
+     "बच्चों, जब कुछ टूट जाए तो आप क्या करते हो? कमेंट में बताओ!",
+     "Bachchon, jab kuchh toot jaaye to aap kya karte ho? Comment mein batao!"
+    ]
+   ],
+   "end": true
+  }
+ ],
+ "voices": {
+  "narrator": {
+   "voice": "hi-IN-SwaraNeural",
+   "rate": -6,
+   "pitch": 0,
+   "name": "कहानी",
+   "emoji": "📖",
+   "color": "#7C4DFF"
+  },
+  "lalli": {
+   "voice": "hi-IN-SwaraNeural",
+   "rate": 4,
+   "pitch": 38,
+   "name": "लल्ली",
+   "color": "#2E9BFF"
+  },
+  "kalu": {
+   "voice": "hi-IN-SwaraNeural",
+   "rate": 14,
+   "pitch": 50,
+   "name": "कालू",
+   "color": "#FF5DA2"
+  }
+ },
+ "moral": "सीख: मुश्किल में घबराओ मत, धीरज रखो",
+ "storyTitle": [
+  "लल्ली की घंटी",
+  "धीरज का फल"
+ ],
+ "madeForKids": true,
+ "ytLane": "kids_story",
+ "seed": "st_lalli_gai",
+ "yt": {
+  "title": "लल्ली बछिया की टूटी घंटी 🐄🔔 | Hindi Kids Story | धीरज का फल",
+  "description": "लल्ली बछिया की प्यारी घंटी खेल-खेल में चुप हो गई… रोने से नहीं, धीरज और दोस्त कालू की मदद से सब ठीक हुआ!\nसीख: मुश्किल में घबराओ मत, धीरज रखो।\nबच्चों, जब कुछ टूट जाए तो आप क्या करते हो? कमेंट में बताओ 👇\n\nHindi kids story | Bachchon ki kahani | Original characters & story by Kya Scene Hai?\n\n#HindiKahani #KidsStory #BachonKiKahani #MoralStory",
+  "tags": [
+   "hindi kids story",
+   "moral story for kids",
+   "bachon ki kahani",
+   "hindi kahani",
+   "cow story hindi",
+   "dheeraj ki kahani",
+   "patience story for kids",
+   "kids cartoon hindi",
+   "Lalli bachhiya",
+   "cartoon story hindi"
+  ]
+ }
+}

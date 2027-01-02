@@ -1,0 +1,246 @@
+{
+ "title": "🧒 Kids song: Suraj Dada Utho",
+ "style": "song",
+ "mood": "zindagi",
+ "gender": "female",
+ "fileName": "kids-song-07-subah-suraj",
+ "songTitle": "मुर्गू",
+ "songEn": "Suraj Dada Utho",
+ "takhallus": "Kya Scene Hai? · Original Song",
+ "bpm": 110,
+ "key": "D minor",
+ "duration": 80,
+ "lang": "hi",
+ "vibe": "normal",
+ "genre": "family",
+ "caption": "cheerful Hindi nursery-rhyme kids song, bright ukulele, xylophone, claps, light dholak, playful flute, simple catchy melody, warm sweet female lead singing slowly with very clear Hindi diction, happy kids chorus repeating the hook",
+ "captionFull": true,
+ "lyrics": "[Chorus - happy singalong]\nकुकड़ू-कू! कुकड़ू-कू!\nसूरज दादा जाग गए!\n\n[Intro]\nगाँव में मुर्गू राजा, लाल कलगी वाला\nछत पे चढ़ के बोला, आया नया उजाला\n\n[Verse]\nपूरब में सूरज दादा, धीरे-धीरे आए\nसोने जैसी किरणें लेकर, खेतों पे मुस्काए\nचिड़िया गाई चीं-चीं-चीं, गाय बोली बाँ\nमुर्गू बोला आलसी मत बनो, उठो मेरी जान\n\n[Build]\nआँखें खोलो, हाथ फैलाओ, लंबी लो अंगड़ाई\nजल्दी उठे जो बच्चा, उसकी हुई बड़ाई\n\n[Chorus - happy singalong]\nकुकड़ू-कू! कुकड़ू-कू!\nसूरज दादा जाग गए!\nउठो-उठो, सुबह हुई!\nकुकड़ू-कू! कुकड़ू-कू!\n\n[Verse]\nब्रश किया, मुँह धोया, पानी पिया ठंडा\nखेतों में सैर करी, हाथ में छोटा झंडा\nताज़ी हवा, हरी घास, मन हुआ खुश-खुश\nसुबह की धूप मिली तो, तन हुआ ताज़ा-ताज़ा बस\n\n[Bridge]\nरात को जल्दी सोओ, सुबह जल्दी जागो\nमुर्गू जैसे चुस्त रहो, आलस से भागो\n\n[Chorus - happy singalong]\nकुकड़ू-कू! कुकड़ू-कू!\nसूरज दादा जाग गए!\nउठो-उठो, सुबह हुई!\nकुकड़ू-कू! कुकड़ू-कू!",
+ "lines": [
+  {
+   "hi": "कुकड़ू-कू! कुकड़ू-कू!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Kukdoo-koo! Kukdoo-koo!"
+  },
+  {
+   "hi": "सूरज दादा जाग गए!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Suraj Dada jaag gaye!"
+  },
+  {
+   "hi": "गाँव में मुर्गू राजा, लाल कलगी वाला",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Gaanv mein Murgu Raja, laal kalgi waala"
+  },
+  {
+   "hi": "छत पे चढ़ के बोला, आया नया उजाला",
+   "sec": "Intro",
+   "img": 0,
+   "ro": "Chhat pe chadh ke bola, aaya naya ujaala"
+  },
+  {
+   "hi": "पूरब में सूरज दादा, धीरे-धीरे आए",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Poorab mein Suraj Dada, dheere-dheere aaye"
+  },
+  {
+   "hi": "सोने जैसी किरणें लेकर, खेतों पे मुस्काए",
+   "sec": "Verse",
+   "img": 1,
+   "ro": "Sone jaisi kirnen lekar, kheton pe muskaaye"
+  },
+  {
+   "hi": "चिड़िया गाई चीं-चीं-चीं, गाय बोली बाँ",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Chidiya gaayi cheen-cheen-cheen, gaay boli baan"
+  },
+  {
+   "hi": "मुर्गू बोला आलसी मत बनो, उठो मेरी जान",
+   "sec": "Verse",
+   "img": 2,
+   "ro": "Murgu bola aalsi mat bano, utho meri jaan"
+  },
+  {
+   "hi": "आँखें खोलो, हाथ फैलाओ, लंबी लो अंगड़ाई",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Aankhen kholo, haath phailaao, lambi lo angdaai"
+  },
+  {
+   "hi": "जल्दी उठे जो बच्चा, उसकी हुई बड़ाई",
+   "sec": "Build-up",
+   "img": 3,
+   "ro": "Jaldi uthe jo bachcha, uski hui badaai"
+  },
+  {
+   "hi": "कुकड़ू-कू! कुकड़ू-कू!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Kukdoo-koo! Kukdoo-koo!"
+  },
+  {
+   "hi": "सूरज दादा जाग गए!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Suraj Dada jaag gaye!"
+  },
+  {
+   "hi": "उठो-उठो, सुबह हुई!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Utho-utho, subah hui!"
+  },
+  {
+   "hi": "कुकड़ू-कू! कुकड़ू-कू!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Kukdoo-koo! Kukdoo-koo!"
+  },
+  {
+   "hi": "ब्रश किया, मुँह धोया, पानी पिया ठंडा",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Brush kiya, munh dhoya, paani piya thanda"
+  },
+  {
+   "hi": "खेतों में सैर करी, हाथ में छोटा झंडा",
+   "sec": "Verse",
+   "img": 5,
+   "ro": "Kheton mein sair kari, haath mein chhota jhanda"
+  },
+  {
+   "hi": "ताज़ी हवा, हरी घास, मन हुआ खुश-खुश",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Taazi hawa, hari ghaas, man hua khush-khush"
+  },
+  {
+   "hi": "सुबह की धूप मिली तो, तन हुआ ताज़ा-ताज़ा बस",
+   "sec": "Verse",
+   "img": 6,
+   "ro": "Subah ki dhoop mili to, tan hua taaza-taaza bas"
+  },
+  {
+   "hi": "रात को जल्दी सोओ, सुबह जल्दी जागो",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Raat ko jaldi soo, subah jaldi jaago"
+  },
+  {
+   "hi": "मुर्गू जैसे चुस्त रहो, आलस से भागो",
+   "sec": "Bridge",
+   "img": 7,
+   "ro": "Murgu jaise chust raho, aalas se bhaago"
+  },
+  {
+   "hi": "कुकड़ू-कू! कुकड़ू-कू!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Kukdoo-koo! Kukdoo-koo!"
+  },
+  {
+   "hi": "सूरज दादा जाग गए!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Suraj Dada jaag gaye!"
+  },
+  {
+   "hi": "उठो-उठो, सुबह हुई!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Utho-utho, subah hui!"
+  },
+  {
+   "hi": "कुकड़ू-कू! कुकड़ू-कू!",
+   "sec": "Chorus",
+   "img": 4,
+   "ro": "Kukdoo-koo! Kukdoo-koo!"
+  }
+ ],
+ "hl": "मुर्गू",
+ "pov": "सूरज दादा उठो, मुर्गू बोला कुकड़ू-कू 🐓🌅",
+ "img": [
+  "file:content/img/k07/0.jpg",
+  "file:content/img/k07/1.jpg",
+  "file:content/img/k07/2.jpg",
+  "file:content/img/k07/3.jpg",
+  "file:content/img/k07/4.jpg",
+  "commons:murgu the rooster drinking water from a small clay pot near a hand pump, splashes sparkling in morning sun (murgu: a cheerful rooster with a red comb)",
+  "file:content/img/k07/6.jpg",
+  "commons:murgu the rooster and his animal friends smiling together in the bright sunny village, warm golden light (murgu: a cheerful rooster with a red comb)"
+ ],
+ "hero": "a cheerful rooster with a red comb",
+ "heroName": "मुर्गू",
+ "depictSymbols": false,
+ "eraLook": "cute preschool 3D cartoon animation, Pixar-like rounded shapes, big expressive eyes, bright cheerful colours, soft cinematic lighting, depth of field, village sunrise with rooster and fields, Indian setting, nothing scary, all characters fully clothed or animal characters",
+ "facts": {
+  "subject": "Murgu",
+  "mode": "fiction"
+ },
+ "sceneTitles": [
+  "कुकड़ू-कू",
+  "लाल कलगी",
+  "सूरज दादा",
+  "चीं-चीं, बाँ",
+  "अंगड़ाई",
+  "ठंडा पानी",
+  "सुबह की सैर",
+  "ताज़ा दिन"
+ ],
+ "imgLook": "cute preschool 3D cartoon animation, Pixar-like rounded shapes, big expressive eyes, bright cheerful colours, soft cinematic lighting, depth of field, village sunrise with rooster and fields, Indian setting, nothing scary, all characters fully clothed or animal characters",
+ "fx": {
+  "grade": "#ffd27a",
+  "gradeA": 0.1,
+  "gradeMode": "soft-light",
+  "sat": 1.15,
+  "bright": 1.08,
+  "grain": 0,
+  "particles": "kidsemoji",
+  "text": "bouncy",
+  "fonts": [
+   "'Yatra One'",
+   "'Hind'"
+  ],
+  "acc": "#FF8A00",
+  "ink": "#FFFFFF",
+  "cut": 5
+ },
+ "cta": "गाना पसंद आया? कमेंट में बताओ 👇",
+ "theme": 2,
+ "category": "family",
+ "scenes": [],
+ "yt": {
+  "title": "सूरज दादा उठो, मुर्गू बोला कुकड़ू-कू 🐓🌅 | Hindi Kids Song | सुबह जल्दी उठो",
+  "tags": [
+   "hindi kids song",
+   "subah jaldi utho song",
+   "morning song for kids hindi",
+   "hindi rhymes",
+   "bachon ke gaane",
+   "rooster song",
+   "murga kukdoo koo",
+   "nursery rhymes hindi",
+   "good habits song",
+   "kids cartoon song"
+  ],
+  "hashtags": [
+   "#KidsSong",
+   "#HindiRhymes",
+   "#BachonKeGaane",
+   "#NurseryRhymes"
+  ],
+  "playlist": "Kids Songs – Kya Scene Hai?",
+  "description": "मुर्गू राजा कुकड़ू-कू करके सबको जगाता है — सूरज दादा आ गए, उठो-उठो सुबह हुई! 🌅\nबच्चों के लिए सुबह जल्दी उठने की अच्छी आदत का गाना।\nआप सुबह कितने बजे उठते हो? कमेंट में बताओ 👇\n\nHindi kids song | Bachchon ke gaane | Original characters & song by Kya Scene Hai?"
+ },
+ "imgExplicit": true,
+ "style3d": true,
+ "madeForKids": true,
+ "animalCast": true,
+ "ytLane": "kids_song",
+ "seed": "sg_subah_suraj"
+}

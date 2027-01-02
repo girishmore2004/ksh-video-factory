@@ -3,8 +3,10 @@ sg_daant_brush
 sg_gappu_snan
 sg_ginti_bandar
 sg_rang_titli
+sg_subah_suraj
 st_bholu_bandar
 st_chiku_titli
 st_gattu_ped
+st_lalli_gai
 st_moti_kutta
 st_raju_robot

@@ -599,5 +599,12 @@
   "title": "🎬 Video 54: सुग्रीव",
   "vibe": "fast",
   "ai": true
+ },
+ {
+  "file": "k07.json",
+  "type": "song",
+  "title": "🧒 Kids song: Suraj Dada Utho",
+  "vibe": "normal",
+  "ai": true
  }
 ]
